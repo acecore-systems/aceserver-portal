@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:3cbf55c71712498a9bdb29e6bcd3aeb5f1eab866ed462e1ae3607bd4c710a154
+sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -122,6 +122,8 @@ On June 17, 2021, KOTA-SAN proposed a screenshot contest to mark the launch of a
 In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 by inviting listener messages and explaining the program and schedule. はっ also announced the next broadcast and its topic for listener messages.
 
 In autumn 2021, てぃあ prepared a spot for a Christmas display beside the town hall, built the tree, and invited people to help decorate. YM reported building a Christmas house.
+
+On February 22, 2021, Kuro neko said they planned to film with shaders once the streetlights were in place. On March 9, schall\_pvp\_xd announced an event for that day and directed players to the Discord event room for details. [Plan to film after the streetlights were installed](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Same-day event announcement](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Directions to the Discord event room](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
 On April 1, 2021, KITUNEKO0605 showed players the casino and art museum in-game and introduced a castle built by a player who specialized in building. [Casino tour](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Art museum tour](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Castle introduction](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
 
@@ -463,6 +465,8 @@ In May, kuroneko229 announced that anyone could build in Development City at the
 
 In June 2021, KOTA-SAN reported the launch of the collaborative building project Yasuragi no Mori and said they had planted a tree to mark its start. That month, KOTA-SAN also reported that a device for making invisible item frames had been built at Yasuragi no Mori. On October 29, 2022, KOTA-SAN reported building a distribution station for invisible item frames.
 
+On February 28, 2021, Hako_Otoko asked Henapon to help maintain the Nether ice road toward the first fortress and explained how to match the existing design. [Request for help with the ice road](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Road section](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Guidance on matching the existing road](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
 On March 24, 2021, Jagdsolid said they had built an iron golem farm after the earlier farm installed by staff was discontinued. They also told players that iron was available in Suke Village. [Building the iron golem farm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Where to get iron in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 On May 23, 2021, Hexia6164 asked for volunteers to help build a tree farm. [Call for help building a tree farm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
@@ -770,6 +774,8 @@ On September 3, 2021, てぃあ explained that the guidance for new players had 
 In August 2021, KOTA-SAN compiled a list of useful commands for the plugins installed at the time.
 
 According to old Discord records, in August 2021 KOTA-SAN reported creating and launching Ace-kun, a bot that automatically sent instructions to newcomers in the lobby. In January 2022, KOTA-SAN reported restoring Ace-kun as one of the co-creators of Ace-kun and Kutya. In May, KOTA-SAN added automatic posting of a self-introduction template.
+
+On February 28, 2021, Jagdsolid explained in-game that the Public Works Department took care of streetlights and shared facilities, while the Work Group took on jobs such as dismantling Nether fortresses and building farms. [Public Works Department overview](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Work Group overview](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
 On May 1, 2021, MKOTA\_SAN explained in-game how the server handled explosion damage to blocks and skipping the night by sleeping at the time. [Explanation of block damage](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Explanation of how to skip the night](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
 

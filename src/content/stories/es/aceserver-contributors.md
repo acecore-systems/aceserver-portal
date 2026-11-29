@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:3cbf55c71712498a9bdb29e6bcd3aeb5f1eab866ed462e1ae3607bd4c710a154
+sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -122,6 +122,8 @@ El 17 de junio de 2021, KOTA-SAN propuso un concurso de capturas de pantalla par
 En los registros del antiguo canal de Discord de E-ha Radio, KOTA-SAN colaboró con el programa en 2021 pidiendo mensajes a los oyentes y explicando los contenidos y el calendario. はっ también anunció la siguiente emisión y el tema de los mensajes.
 
 En otoño de 2021, てぃあ preparó un espacio para las decoraciones navideñas al lado del ayuntamiento, construyó el árbol e invitó a colaborar con la decoración. YM informó de que había construido una casa navideña.
+
+El 22 de febrero de 2021, Kuro neko dijo que pensaba grabar con shaders una vez instaladas las farolas. El 9 de marzo, schall\_pvp\_xd anunció un evento para ese día e indicó que los detalles estaban en el canal de eventos de Discord. [Plan de grabación después de instalar las farolas](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Anuncio del evento del día](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indicación del canal de eventos](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
 El 1 de abril de 2021, KITUNEKO0605 mostró en el juego el casino y el museo de arte y presentó un castillo de un jugador especializado en construcción. [Visita al casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visita al museo de arte](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Presentación del castillo](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
 
@@ -463,6 +465,8 @@ En mayo, kuroneko229 anunció que en aquel momento cualquiera podía construir e
 
 En junio de 2021, KOTA-SAN informó del inicio del proyecto de construcción colaborativa Yasuragi no Mori y contó que había plantado un árbol para marcar el comienzo. Ese mismo mes también informó de que en Yasuragi no Mori se había construido un dispositivo para fabricar marcos invisibles para objetos. El 29 de octubre de 2022, KOTA-SAN informó de que había construido un punto de distribución de marcos invisibles para objetos.
 
+El 28 de febrero de 2021, Hako_Otoko le pidió a Henapon ayuda para acondicionar el camino de hielo hacia la primera fortaleza del Nether y explicó que debía seguir el diseño existente. [Petición de ayuda para el camino de hielo](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tramo del camino](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Indicaciones para seguir el diseño existente](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
 El 24 de marzo de 2021, Jagdsolid explicó que construyó una granja de gólems de hierro tras el cierre de la que había instalado el equipo del servidor. Ese día también indicó que se podía conseguir hierro en la aldea Suke. [Construcción de la granja de gólems de hierro](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Dónde conseguir hierro en la aldea Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 El 23 de mayo de 2021, Hexia6164 pidió voluntarios para ayudar a construir una granja de árboles. [Petición de ayuda para construir una granja de árboles](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
@@ -770,6 +774,8 @@ El 3 de septiembre de 2021, てぃあ explicó que en la guía para nuevos jugad
 En agosto de 2021, KOTA-SAN recopiló comandos útiles de los plugins que estaban instalados en ese momento.
 
 Según los registros del antiguo canal de Discord, en agosto de 2021 KOTA-SAN informó de que había creado y puesto en marcha Ace-kun, un bot que enviaba instrucciones automáticamente a quienes acababan de entrar en el vestíbulo. En enero de 2022, como uno de los creadores de Ace-kun y Kutya, KOTA-SAN anunció el restablecimiento de Ace-kun. En mayo, añadió la publicación automática de una plantilla de presentación personal.
+
+El 28 de febrero de 2021, Jagdsolid explicó en el juego que el Departamento de Obras Públicas se encargaba del alumbrado y de las instalaciones compartidas. El Grupo de Trabajo asumía tareas como desmantelar fortalezas del Nether y construir granjas. [Presentación del Departamento de Obras Públicas](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Presentación del Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
 El 1 de mayo de 2021, MKOTA\_SAN explicó en el juego cómo funcionaban entonces los daños por explosiones en los bloques y cómo saltarse la noche al dormir. [Explicación de los daños en bloques](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Explicación de cómo saltarse la noche](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
 

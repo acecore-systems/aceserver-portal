@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:3cbf55c71712498a9bdb29e6bcd3aeb5f1eab866ed462e1ae3607bd4c710a154
+sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -122,6 +122,8 @@ Am 17. Juni 2021 schlug KOTA-SAN einen Screenshot-Wettbewerb zur Eröffnung eine
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal von E-ha Radio unterstützte KOTA-SAN die Sendung 2021, indem er um Nachrichten der Zuhörer bat und Themen und Termine vorstellte. はっ kündigte ebenfalls die nächste Sendung und das Thema für die Zuschriften an.
 
 Im Herbst 2021 richtete てぃあ neben dem Rathaus einen Platz für Weihnachtsschmuck ein, baute den Baum und lud zum Schmücken ein. YM berichtete, ein Weihnachtshaus gebaut zu haben.
+
+Am 22. Februar 2021 berichtete Kuro neko von dem Plan, nach der Installation der Straßenlampen mit Shadern zu filmen. Am 9. März kündigte schall\_pvp\_xd für denselben Tag eine Veranstaltung an und verwies für Einzelheiten auf den Veranstaltungskanal in Discord. [Aufnahmeplan nach der Installation der Straßenlampen](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Veranstaltungsankündigung für denselben Tag](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Hinweis zum Discord-Kanal](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
 Am 1. April 2021 zeigte KITUNEKO0605 im Spiel das Casino und das Kunstmuseum und stellte ein Schloss vor, das ein auf Bauprojekte spezialisierter Spieler errichtet hatte. [Führung durch das Casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Führung durch das Kunstmuseum](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Vorstellung des Schlosses](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
 
@@ -463,6 +465,8 @@ Im Mai erklärte kuroneko229, dass damals jeder in der Entwicklungsstadt bauen k
 
 Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi no Mori und davon, zum Beginn des Projekts einen Baum gepflanzt zu haben. Im selben Monat berichtete KOTA-SAN auch, dass in Yasuragi no Mori eine Vorrichtung zur Herstellung unsichtbarer Gegenstandsrahmen gebaut worden war. Am 29. Oktober 2022 berichtete KOTA-SAN, eine Ausgabestelle für unsichtbare Gegenstandsrahmen eingerichtet zu haben.
 
+Am 28. Februar 2021 bat Hako_Otoko Henapon um Mithilfe am Eisweg zur ersten Netherfestung und erklärte, dass der neue Abschnitt zum vorhandenen Weg passen sollte. [Bitte um Mithilfe am Eisweg](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Abschnitt des Eiswegs](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Hinweis zum bestehenden Weg](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
 Am 24. März 2021 erklärte Jagdsolid, nach der Stilllegung der früheren Eisengolemfarm des Serverteams selbst eine gebaut zu haben. Außerdem wies Jagdsolid darauf hin, dass es auch in Suke Village Eisen gab. [Bau der Eisengolemfarm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Eisen in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 Am 23. Mai 2021 suchte Hexia6164 Freiwillige für den Bau einer Baumfarm. [Aufruf zur Mithilfe beim Bau einer Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
@@ -770,6 +774,8 @@ Am 3. September 2021 erklärte てぃあ, neuen Spielern in der Einführung gera
 Im August 2021 stellte KOTA-SAN nützliche Befehle für die damals installierten Plugins zusammen.
 
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal berichtete KOTA-SAN im August 2021, den Bot Ace-kun erstellt und in Betrieb genommen zu haben. Der Bot schickte neuen Teilnehmern in der Lobby automatisch eine Anleitung. Im Januar 2022 meldete KOTA-SAN als einer der Mitentwickler von Ace-kun und Kutya, dass Ace-kun wieder lief. Im Mai ergänzte KOTA-SAN die automatische Veröffentlichung einer Vorlage für die persönliche Vorstellung.
+
+Am 28. Februar 2021 erklärte Jagdsolid im Spiel, dass die Abteilung für öffentliche Arbeiten Straßenbeleuchtung und Gemeinschaftseinrichtungen betreute. Zu den Aufgaben der Arbeitsgruppe gehörten der Abbau von Netherfestungen und der Bau von Farmen. [Vorstellung der Abteilung für öffentliche Arbeiten](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Vorstellung der Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
 Am 1. Mai 2021 erklärte MKOTA\_SAN im Spiel, wie der Server damals Blockschäden durch Explosionen und das Überspringen der Nacht durch Schlafen handhabte. [Erklärung zu Blockschäden](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Erklärung zum Überspringen der Nacht](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
 

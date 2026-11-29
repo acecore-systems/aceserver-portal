@@ -143,6 +143,26 @@ export const contributorProfiles = [
     playerName: 'NCGpoteti',
     image: '/uploads/contributors/ncgpoteti.png',
   },
+  {
+    id: 'publicWorksGuide',
+    name: 'Jagdsolid',
+    month: '2021-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'Jagdsolid',
+    image: '/uploads/contributors/jagdsolid.png',
+  },
+  {
+    id: 'filmingSample',
+    name: 'moko1128',
+    month: '2021-04',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'moko1128',
+    image: '/uploads/contributors/moko1128.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -224,6 +244,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      publicWorksGuide:
+        '公共事業部の街灯と共用施設の整備をゲーム内で案内しました。',
+      filmingSample: '参考動画を共有し、影を付けた撮影を提案しました。',
       parkArchive:
         '遊園地周辺の地図や、ネザーの線路・ゲートを写真で記録しました。',
       filmingMap: 'PV撮影に備えて、n城周辺の足場や木の位置を地図に示しました。',
@@ -283,6 +306,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      publicWorksGuide:
+        'Introduced the Public Works Department’s streetlights and shared facilities in-game.',
+      filmingSample:
+        'Shared sample footage and suggested filming with shadows enabled.',
       parkArchive:
         'Shared images documenting the area around the amusement park, along with Nether tracks and portals.',
       filmingMap:
@@ -352,6 +379,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      publicWorksGuide: '在游戏内介绍了公共事业部的路灯和共用设施建设。',
+      filmingSample: '分享了参考视频，并建议开启阴影效果拍摄。',
       parkArchive: '用图片记录了游乐园周边以及下界的轨道和传送门。',
       filmingMap: '为宣传片拍摄做准备，在地图上标出了 n 城周边的脚手架和树木。',
       stoneSupply: '提出定期为建设工程送来石料。',
@@ -404,6 +433,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      publicWorksGuide:
+        'Presentó en el juego el alumbrado y las instalaciones compartidas del Departamento de Obras Públicas.',
+      filmingSample:
+        'Compartió un vídeo de referencia y propuso grabar con sombras.',
       parkArchive:
         'Documentó con imágenes el entorno del parque de atracciones y las vías y portales del Nether.',
       filmingMap:
@@ -477,6 +510,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      publicWorksGuide:
+        'Apresentou no jogo a iluminação das ruas e as instalações compartilhadas do Departamento de Obras Públicas.',
+      filmingSample:
+        'Compartilhou um vídeo de referência e sugeriu filmar com sombras.',
       parkArchive:
         'Registrou em imagens os arredores do parque de diversões e os trilhos e portais do Nether.',
       filmingMap:
@@ -550,6 +587,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      publicWorksGuide:
+        'A présenté en jeu les lampadaires et les installations communes du service des travaux publics.',
+      filmingSample:
+        'A partagé une vidéo de référence et proposé de filmer avec les ombres activées.',
       parkArchive:
         'A documenté en images les environs du parc d’attractions ainsi que des rails et des portails du Nether.',
       filmingMap:
@@ -621,6 +662,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      publicWorksGuide:
+        '게임에서 공공사업부의 가로등과 공용 시설 정비 활동을 소개했습니다.',
+      filmingSample:
+        '참고 영상을 공유하고 그림자 효과를 켠 촬영을 제안했습니다.',
       parkArchive:
         '놀이공원 주변과 네더의 철도 및 포털을 이미지로 기록했습니다.',
       filmingMap:
@@ -685,6 +730,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      publicWorksGuide:
+        'Stellte im Spiel die Straßenbeleuchtung und Gemeinschaftseinrichtungen der Abteilung für öffentliche Arbeiten vor.',
+      filmingSample:
+        'Teilte eine Beispielaufnahme und schlug vor, mit aktivierten Schatten zu filmen.',
       parkArchive:
         'Dokumentierte die Umgebung des Vergnügungsparks sowie Schienen und Portale im Nether mit Bildern.',
       filmingMap:
@@ -757,6 +806,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      publicWorksGuide:
+        'Рассказал в игре о фонарях и общих объектах, которыми занимался отдел общественных работ.',
+      filmingSample:
+        'Поделился примером видео и предложил снимать с включёнными тенями.',
       parkArchive:
         'Запечатлел на изображениях окрестности парка аттракционов, рельсы и порталы в Нижнем мире.',
       filmingMap:
