@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
+sourceHash: sha256:b66757268ae35626a82bea2fde239faf35473ff8182c8629a761367fc7a8f11b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -199,7 +199,7 @@ Le 25 septembre 2023, Pluto a partagé la version 2.0 de la carte Minecraft Only
 
 Le 7 août 2024, タケ a annoncé la fin de l’ensemble du programme de la fête du deuxième anniversaire. La visite a dévoilé la nouvelle signalétique des stations et présenté la nouvelle station ainsi que le prolongement de la ligne Jiyūgaoka. [Compte rendu du deuxième anniversaire](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-La vidéo « &#26032;A&#39894;PV&#25913;&#35330;&#29256; », datée du 9 octobre 2023, est non répertoriée sur la chaîne YouTube au nom de ゆり. L’ancien Discord conserve aussi une trace de cette vidéo. La vidéo montre Ace Town, l’hôtel de ville, l’ancien empire de Sega et le quartier de style occidental d’Eirin-tai. Elle se termine par des photos de groupe et une carte de l’ancien monde.
+La vidéo « &#26032;A&#39894;PV&#25913;&#35330;&#29256; », datée du 9 octobre 2023, est non répertoriée sur la chaîne YouTube au nom de ゆり. L’ancien Discord conserve aussi une trace de cette vidéo. La vidéo montre Ace Town, l’hôtel de ville, l’ancien empire de Sega et le quartier de style occidental d’Eirin-tai. Elle se termine par des photos de groupe et une carte de l’ancien monde. Certaines photos de groupe et la carte de fin portent une mention attribuant ces images au site d’Aceserver.
 
 Pour la fête des récoltes de Hatt en 2023, taiyaki5190 a présenté les règles et le programme. La date prévue a été déplacée du 15 au 29 octobre. Le 28 octobre, Taiyaki a annoncé la tenue de l’événement le lendemain et expliqué comment participer. Des messages publiés après la fête évoquent les récompenses de participation et les impressions de participants. [Annonce du changement de date](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Annonce de participation](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
@@ -537,6 +537,8 @@ En novembre 2022, あすたん a invité les joueurs à participer à la constru
 
 Le 26 novembre 2022, taibon852 a annoncé que le comptoir de Taibon fermerait le lendemain. Dès les débuts du serveur, taibon852 y avait préparé des échanges avec des villageois bibliothécaires pour que les joueurs puissent obtenir de bons enchantements. Le message remercie Hayakun et &#33775; pour leur aide dans le choix des échanges et contient trois images. [Annonce de fermeture du comptoir et remerciements](https://discord.com/channels/737538781024092170/779569416438415421/1045990792168226846)
 
+Le 4 décembre 2022, dans le chat du jeu, une personne a raconté qu’Asutan lui avait fourni un terrain au moment où elle envisageait de déménager. Elle y a ensuite construit et s’y est installée. [Témoignage sur le terrain fourni](https://discord.com/channels/737538781024092170/737538781024092173/1048631784121847858)
+
 En décembre de la même année, ジェスター (qui publiait sous le nom Dōke Shinshi@Jester Sub) a annoncé avoir créé avec Buraki une culture de pastèques dans le style d’un complexe balnéaire, avec une plage. [Compte rendu de la construction de la culture de pastèques](https://discord.com/channels/737538781024092170/779569416438415421/1048866874760364042)
 
 Le 12 décembre 2022, ゆり a indiqué vouloir construire un hôtel de ville sur le nouveau serveur et a demandé des idées, notamment pour le thème du bâtiment. [Appel à idées pour l’hôtel de ville](https://discord.com/channels/737538781024092170/1051846941211885639/1051846941211885639)
@@ -548,6 +550,8 @@ Les archives de l’ancien Discord sur l’auberge thermale indiquent qu’edama
 Fin décembre 2022, edamameRex_java a annoncé l’achèvement de la construction de l’auberge thermale, d’après les archives du projet.
 
 En février 2023, あすたん a expliqué comment organiser le creusement collectif pour une installation destinée aux piglins zombifiés.
+
+Le 4 février 2023, Moon\_666 a rappelé que, pendant sa construction, la base de l’événement n’avait fonctionné qu’une fois une cloche installée. [Réglages de la base de l’événement](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
 
 Le 4 février 2023, AGE_inari a annoncé avoir terminé une construction représentant le Gundam Barbatos dans sa quatrième forme, le premier modèle du groupe Gundam Corporation, et a invité les joueurs à venir le voir. [Annonce de l’achèvement du Barbatos](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 

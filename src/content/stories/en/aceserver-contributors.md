@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
+sourceHash: sha256:b66757268ae35626a82bea2fde239faf35473ff8182c8629a761367fc7a8f11b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -199,7 +199,7 @@ On September 25, 2023, Pluto shared version 2.0 of the Minecraft map Only Up and
 
 On August 7, 2024, タケ reported that the second anniversary festival’s full program had concluded. The tour unveiled new station signage and introduced the Jiyūgaoka Line’s new station and extension. [Second anniversary festival report](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-The October 9, 2023 video “&#26032;A&#39894;PV&#25913;&#35330;&#29256;” is unlisted on the YouTube channel under ゆり’s name. A record of the video is also preserved in the old Discord. The video visits Ace Town, city hall, the former Sega Empire, and Eirin-tai’s Western-style district. Its closing section includes group pictures and a map of the old world.
+The October 9, 2023 video “&#26032;A&#39894;PV&#25913;&#35330;&#29256;” is unlisted on the YouTube channel under ゆり’s name. A record of the video is also preserved in the old Discord. The video visits Ace Town, city hall, the former Sega Empire, and Eirin-tai’s Western-style district. Its closing section includes group pictures and a map of the old world. Some of the group photos and the map near the end carry an on-screen credit to the Aceserver website.
 
 For the 2023 Hatt Harvest Festival, taiyaki5190 shared the rules and schedule. The planned date moved from October 15 to October 29. On October 28, Taiyaki confirmed the festival was due the following day and explained how to join. Posts after the event include information about participation rewards and comments from people who took part. [Date change announcement](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Participation announcement](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
@@ -537,6 +537,8 @@ In November 2022, あすたん invited people to help build the Asutan Kingdom. 
 
 On November 26, 2022, taibon852 announced that Taibon’s trading hall would close the following day. The post recalled setting up librarian trades near the server’s start so players could get good enchantments. taibon852 thanked Hayakun and &#33775; for helping select the trades and shared three images. [Trading hall closure announcement and acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1045990792168226846)
 
+On December 4, 2022, a player recalled in game chat that Asutan had provided land when they were looking to move, and that they built and settled there. [Recollection of the land offer](https://discord.com/channels/737538781024092170/737538781024092173/1048631784121847858)
+
 That December, ジェスター (then posting as Dōke Shinshi@Jester Sub) reported working with Buraki to build a resort-style watermelon farm with a beach. [Watermelon farm report](https://discord.com/channels/737538781024092170/779569416438415421/1048866874760364042)
 
 On December 12, 2022, ゆり said they wanted to build a town hall on the new server and asked for ideas, including suggestions for the building’s theme. [Call for town hall ideas](https://discord.com/channels/737538781024092170/1051846941211885639/1051846941211885639)
@@ -548,6 +550,8 @@ In the old Discord records for the hot-spring inn project, project leader edamam
 At the end of December 2022, edamameRex_java reported that construction of the hot-spring inn had finished, according to the original project records.
 
 In February 2023, あすたん shared how to organize a group excavation for a zombified piglin facility.
+
+On February 4, 2023, Moon\_666 recalled that the event base did not work until a bell was placed during construction. [Event base adjustments](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
 
 On February 4, 2023, AGE_inari reported completing a build of Gundam Barbatos in its fourth form, the first model by the Gundam Corporation group, and invited visitors to see it. [Barbatos completion report](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 

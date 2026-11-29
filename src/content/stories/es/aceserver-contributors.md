@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
+sourceHash: sha256:b66757268ae35626a82bea2fde239faf35473ff8182c8629a761367fc7a8f11b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -199,7 +199,7 @@ El 25 de septiembre de 2023, Pluto compartió la versión 2.0 del mapa de Minecr
 
 El 7 de agosto de 2024, タケ informó de que había concluido todo el programa del festival del segundo aniversario. En el recorrido se presentaron la nueva señalización de estaciones, la nueva estación y el tramo de ampliación de la línea Jiyūgaoka. [Informe del festival del segundo aniversario](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-El video «&#26032;A&#39894;PV&#25913;&#35330;&#29256;», fechado el 9 de octubre de 2023, figura como no listado en el canal de YouTube a nombre de ゆり. En el antiguo Discord también se conserva un registro del video. El video recorre Ace Town, el ayuntamiento, el antiguo Imperio Sega y el distrito de estilo occidental de Eirin-tai. Al final aparecen fotos de grupo y un mapa del mundo anterior.
+El video «&#26032;A&#39894;PV&#25913;&#35330;&#29256;», fechado el 9 de octubre de 2023, figura como no listado en el canal de YouTube a nombre de ゆり. En el antiguo Discord también se conserva un registro del video. El video recorre Ace Town, el ayuntamiento, el antiguo Imperio Sega y el distrito de estilo occidental de Eirin-tai. Al final aparecen fotos de grupo y un mapa del mundo anterior. Algunas fotos de grupo y el mapa del cierre llevan una mención al sitio web de Aceserver como fuente.
 
 Para el Festival de la Cosecha de Hatt de 2023, taiyaki5190 publicó las reglas y el calendario. La fecha prevista cambió del 15 al 29 de octubre. El 28 de octubre, Taiyaki anunció que el festival se celebraría al día siguiente y explicó cómo participar. En los mensajes posteriores figuran avisos sobre las recompensas de participación y comentarios de participantes. [Anuncio del cambio de fecha](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Anuncio de participación](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
@@ -537,6 +537,8 @@ En noviembre de 2022, あすたん invitó a colaborar en la construcción del R
 
 El 26 de noviembre de 2022, taibon852 anunció que el salón de comercio de Taibon cerraría al día siguiente. Recordó que al inicio del servidor había preparado los intercambios con aldeanos bibliotecarios para que los jugadores pudieran conseguir buenos encantamientos. Agradeció a Hayakun y &#33775; su ayuda al seleccionar los intercambios y adjuntó tres imágenes. [Anuncio de cierre del salón y agradecimientos](https://discord.com/channels/737538781024092170/779569416438415421/1045990792168226846)
 
+El 4 de diciembre de 2022, un jugador recordó en el chat que Asutan le había facilitado un terreno cuando pensaba mudarse y que allí construyó y se instaló. [Recuerdo de la cesión del terreno](https://discord.com/channels/737538781024092170/737538781024092173/1048631784121847858)
+
 En diciembre del mismo año, ジェスター (con el nombre de entonces Dōke Shinshi@Jester Sub) informó de que había construido con Buraki un cultivo de sandías al estilo de un complejo turístico, con playa. [Informe de la construcción del cultivo de sandías](https://discord.com/channels/737538781024092170/779569416438415421/1048866874760364042)
 
 El 12 de diciembre de 2022, ゆり dijo que quería construir un ayuntamiento en el nuevo servidor y pidió ideas, entre ellas propuestas para el tema del edificio. [Convocatoria de ideas para el ayuntamiento](https://discord.com/channels/737538781024092170/1051846941211885639/1051846941211885639)
@@ -548,6 +550,8 @@ Los registros del antiguo canal de Discord sobre la posada de aguas termales rec
 A finales de diciembre de 2022, edamameRex_java informó de que había concluido la construcción de la posada de aguas termales, según los registros del proyecto.
 
 En febrero de 2023, あすたん explicó cómo coordinar la excavación colectiva para una instalación de piglins zombificados.
+
+El 4 de febrero de 2023, Moon\_666 recordó que, al construir la base del evento, no funcionó hasta que colocaron una campana. [Ajustes en la base del evento](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
 
 El 4 de febrero de 2023, AGE_inari anunció que había terminado la construcción del Gundam Barbatos en su cuarta forma, el primer modelo del grupo Gundam Corporation, e invitó a visitarla. [Anuncio de la finalización del Barbatos](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
+sourceHash: sha256:b66757268ae35626a82bea2fde239faf35473ff8182c8629a761367fc7a8f11b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -199,7 +199,7 @@ Am 25. September 2023 teilte Pluto Version 2.0 der Minecraft-Karte Only Up und v
 
 Am 7. August 2024 meldete タケ den Abschluss des gesamten Programms zum zweiten Jubiläumsfest. Die Tour stellte die neue Stationsbeschilderung sowie den neuen Bahnhof und die Verlängerung der Jiyūgaoka-Linie vor. [Bericht zum zweiten Jubiläumsfest](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-Das Video „&#26032;A&#39894;PV&#25913;&#35330;&#29256;“ vom 9. Oktober 2023 ist auf dem YouTube-Kanal unter dem Namen ゆり als nicht gelistet gekennzeichnet. Im früheren Discord ist ebenfalls ein Eintrag dazu erhalten. Das Video zeigt Ace Town, das Rathaus, das frühere Sega-Reich und den westlich geprägten Bezirk von Eirin-tai. Am Ende sind Gruppenbilder und eine Karte der alten Welt zu sehen.
+Das Video „&#26032;A&#39894;PV&#25913;&#35330;&#29256;“ vom 9. Oktober 2023 ist auf dem YouTube-Kanal unter dem Namen ゆり als nicht gelistet gekennzeichnet. Im früheren Discord ist ebenfalls ein Eintrag dazu erhalten. Das Video zeigt Ace Town, das Rathaus, das frühere Sega-Reich und den westlich geprägten Bezirk von Eirin-tai. Am Ende sind Gruppenbilder und eine Karte der alten Welt zu sehen. Bei einigen Gruppenfotos und der Karte am Ende wird die Website von Aceserver als Bildquelle eingeblendet.
 
 Für das Hatt-Erntefest 2023 stellte taiyaki5190 Regeln und Zeitplan vor. Der geplante Termin wurde vom 15. auf den 29. Oktober verschoben. Am 28. Oktober kündigte Taiyaki das Fest für den folgenden Tag an und erläuterte die Teilnahme. Beiträge nach dem Fest enthalten Hinweise zu den Teilnahmebelohnungen und Eindrücke von Teilnehmern. [Ankündigung des neuen Termins](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Ankündigung zur Teilnahme](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
@@ -537,6 +537,8 @@ Im November 2022 bat あすたん um Mithilfe beim Bau des Königreichs Asutan. 
 
 Am 26. November 2022 kündigte taibon852 an, Taibons Handelshalle am nächsten Tag zu schließen. Zum Start des Servers hatte taibon852 dort Angebote der Bibliothekare eingerichtet, damit alle an gute Verzauberungen kommen konnten. Im Beitrag dankte taibon852 Hayakun und &#33775; für ihre Hilfe bei der Auswahl der Angebote und fügte drei Bilder bei. [Schließungsankündigung und Danksagung](https://discord.com/channels/737538781024092170/779569416438415421/1045990792168226846)
 
+Am 4. Dezember 2022 berichtete eine Person im Spielchat, dass Asutan beim geplanten Umzug ein Grundstück zur Verfügung gestellt hatte. Dort baute und wohnte die Person anschließend. [Rückblick auf das bereitgestellte Grundstück](https://discord.com/channels/737538781024092170/737538781024092173/1048631784121847858)
+
 Im Dezember desselben Jahres berichtete ジェスター (unter dem damaligen Namen Dōke Shinshi@Jester Sub), gemeinsam mit Buraki einen Melonenanbau im Stil einer Ferienanlage mit Strand gebaut zu haben. [Bericht zum Bau des Melonenanbaus](https://discord.com/channels/737538781024092170/779569416438415421/1048866874760364042)
 
 Am 12. Dezember 2022 kündigte ゆり an, auf dem neuen Server ein Rathaus bauen zu wollen, und bat um Ideen unter anderem zum Thema des Gebäudes. [Aufruf zu Ideen für das Rathaus](https://discord.com/channels/737538781024092170/1051846941211885639/1051846941211885639)
@@ -548,6 +550,8 @@ Den Aufzeichnungen aus dem früheren Discord-Kanal zum Bau des Gasthauses an den
 Ende Dezember 2022 meldete edamameRex_java laut den Aufzeichnungen des Bauprojekts, dass das Gasthaus an den heißen Quellen fertiggestellt war.
 
 Im Februar 2023 erklärte あすたん, wie die gemeinsamen Ausgrabungen für eine Anlage für zombifizierte Piglins ablaufen sollten.
+
+Am 4. Februar 2023 erinnerte Moon\_666 daran, dass die Basis für das Event während des Baus erst nach dem Aufstellen einer Glocke funktionierte. [Anpassungen an der Eventbasis](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
 
 Am 4. Februar 2023 meldete AGE_inari die Fertigstellung eines Bauwerks nach dem Vorbild des Gundam Barbatos in seiner vierten Form. Es war das erste Modell der Gruppe Gundam Corporation. AGE_inari lud zur Besichtigung ein. [Fertigstellung des Barbatos](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 

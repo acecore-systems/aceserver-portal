@@ -159,7 +159,7 @@ export interface ContributorStoryCopy {
   history: string
   playerName: string
   skinAlt: string
-  announceLink: string
+  discordPostLink: string
   discordNote: string
   profileDetails: Record<ProfileId, string>
   boatCourse: string
@@ -181,7 +181,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: '活動の記録',
     playerName: 'Minecraft ID',
     skinAlt: '{name}のMinecraftスキンの顔',
-    announceLink: 'Discordの告知',
+    discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
       dungeonFloors:
@@ -235,7 +235,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: 'Activity record',
     playerName: 'Minecraft ID',
     skinAlt: 'Face of {name}’s Minecraft skin',
-    announceLink: 'Discord announcement',
+    discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
       dungeonFloors:
@@ -297,7 +297,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: '活动记录',
     playerName: 'Minecraft ID',
     skinAlt: '{name} 的 Minecraft 皮肤头像',
-    announceLink: 'Discord 公告',
+    discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
       dungeonFloors: '介绍了多人合作建造地下城并按楼层分工的做法。',
@@ -344,7 +344,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: 'Historial de actividades',
     playerName: 'ID de Minecraft',
     skinAlt: 'Cara de la skin de Minecraft de {name}',
-    announceLink: 'Anuncio en Discord',
+    discordPostLink: 'Publicación original en Discord',
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
@@ -409,7 +409,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: 'Histórico de atividades',
     playerName: 'ID do Minecraft',
     skinAlt: 'Rosto da skin de Minecraft de {name}',
-    announceLink: 'Anúncio no Discord',
+    discordPostLink: 'Publicação original no Discord',
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
@@ -474,7 +474,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: 'Historique des activités',
     playerName: 'ID Minecraft',
     skinAlt: 'Visage du skin Minecraft de {name}',
-    announceLink: 'Annonce sur Discord',
+    discordPostLink: 'Publication originale sur Discord',
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
@@ -538,7 +538,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: '활동 기록',
     playerName: 'Minecraft ID',
     skinAlt: '{name}의 Minecraft 스킨 얼굴',
-    announceLink: 'Discord 공지',
+    discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
       dungeonFloors:
@@ -595,7 +595,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: 'Chronik',
     playerName: 'Minecraft-ID',
     skinAlt: 'Gesicht des Minecraft-Skins von {name}',
-    announceLink: 'Ankündigung auf Discord',
+    discordPostLink: 'Originalbeitrag auf Discord',
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
@@ -660,7 +660,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     history: 'Хроника',
     playerName: 'ID в Minecraft',
     skinAlt: 'Лицо скина {name} в Minecraft',
-    announceLink: 'Объявление в Discord',
+    discordPostLink: 'Исходная запись в Discord',
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {

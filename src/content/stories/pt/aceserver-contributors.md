@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
+sourceHash: sha256:b66757268ae35626a82bea2fde239faf35473ff8182c8629a761367fc7a8f11b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -199,7 +199,7 @@ A 25 de setembro de 2023, Pluto partilhou a versão 2.0 do mapa de Minecraft Onl
 
 Em 7 de agosto de 2024, タケ informou que toda a programação da festa de dois anos havia terminado. O passeio apresentou a nova sinalização das estações, a nova estação e o trecho de extensão da linha Jiyūgaoka. [Relato da festa de dois anos](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-O vídeo “&#26032;A&#39894;PV&#25913;&#35330;&#29256;”, de 9 de outubro de 2023, está como não listado no canal do YouTube com o nome de ゆり. O antigo Discord também conserva um registro do vídeo. O vídeo mostra Ace Town, a prefeitura, o antigo Império Sega e o distrito de estilo ocidental de Eirin-tai. O trecho final inclui fotos de grupo e um mapa do mundo antigo.
+O vídeo “&#26032;A&#39894;PV&#25913;&#35330;&#29256;”, de 9 de outubro de 2023, está como não listado no canal do YouTube com o nome de ゆり. O antigo Discord também conserva um registro do vídeo. O vídeo mostra Ace Town, a prefeitura, o antigo Império Sega e o distrito de estilo ocidental de Eirin-tai. O trecho final inclui fotos de grupo e um mapa do mundo antigo. Algumas fotografias de grupo e o mapa no final creditam no ecrã o site do Aceserver.
 
 Para o Festival da Colheita de Hatt de 2023, taiyaki5190 divulgou as regras e a programação. A data prevista mudou de 15 para 29 de outubro. Em 28 de outubro, Taiyaki informou que o festival seria no dia seguinte e explicou como participar. Publicações posteriores incluem informações sobre as recompensas e comentários dos participantes. [Anúncio da mudança de data](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Anúncio sobre a participação](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
@@ -537,6 +537,8 @@ Em novembro de 2022, あすたん convidou jogadores a ajudar na construção do
 
 Em 26 de novembro de 2022, taibon852 anunciou que o salão de trocas de Taibon fecharia no dia seguinte. No início do servidor, taibon852 havia preparado trocas com aldeões bibliotecários para ajudar os jogadores a conseguir bons encantamentos. A publicação agradeceu a Hayakun e &#33775; pela ajuda na escolha das trocas e incluiu três imagens. [Anúncio de fechamento do salão e agradecimentos](https://discord.com/channels/737538781024092170/779569416438415421/1045990792168226846)
 
+A 4 de dezembro de 2022, um jogador contou no chat que Asutan lhe tinha cedido um terreno quando pensava mudar-se e que ali construiu e se instalou. [Relato sobre a cedência do terreno](https://discord.com/channels/737538781024092170/737538781024092173/1048631784121847858)
+
 Em dezembro do mesmo ano, ジェスター (que publicava como Dōke Shinshi@Jester Sub) informou que construiu com Buraki um cultivo de melancias em estilo de resort, com praia. [Relato da construção do cultivo de melancias](https://discord.com/channels/737538781024092170/779569416438415421/1048866874760364042)
 
 Em 12 de dezembro de 2022, ゆり disse que queria construir uma prefeitura no novo servidor e pediu ideias, inclusive para o tema do edifício. [Pedido de ideias para a prefeitura](https://discord.com/channels/737538781024092170/1051846941211885639/1051846941211885639)
@@ -548,6 +550,8 @@ Os registros do antigo canal do Discord sobre a pousada de águas termais inform
 No fim de dezembro de 2022, edamameRex_java informou que a construção da pousada de águas termais havia terminado, conforme consta nos registros do projeto.
 
 Em fevereiro de 2023, あすたん explicou como organizar uma escavação conjunta para uma instalação de piglins-zumbis.
+
+A 4 de fevereiro de 2023, Moon\_666 recordou que, durante a construção da base do evento, ela só funcionou depois de instalarem um sino. [Ajustes na base do evento](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
 
 Em 4 de fevereiro de 2023, AGE_inari anunciou que havia concluído a construção do Gundam Barbatos em sua quarta forma, o primeiro modelo do grupo Gundam Corporation, e convidou os jogadores a visitá-lo. [Anúncio da conclusão do Barbatos](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 
