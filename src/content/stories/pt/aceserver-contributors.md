@@ -2,9 +2,9 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b0a68bd27d67a61b182d7dc6bb58d60d44c317be502b84aafa129f408a3714ff
+sourceHash: sha256:0276136a013ad5ec69f00bd7a7349a077ecbbf471ad1a6ba2f1e2247c3136544
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-11-25T00:00:00+09:00
+lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -183,7 +183,7 @@ Em 23 de julho de 2023, タケ anunciou que a linha 1 do Monotrilho Ace estava c
 
 Em 16 de agosto de 2023, ゆり procurou jogadores interessados em uma partida personalizada de Apex Legends. Mugi pediu que pessoas interessadas em Rainbow Six Siege (R6S) reagissem, e PillowKebap fez o mesmo para League of Legends. [Consulta de interesse em Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Consulta de interesse em Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Consulta de interesse em League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
-A 25 de setembro de 2023, Pluto partilhou a versão 2.0 do mapa de Minecraft Only Up e publicou, no mesmo dia, a versão 2.1 com correções de erros. O ficheiro da versão 2.1 incluía os dados do mundo no formato da Java Edition. No dia seguinte, Pluto partilhou a versão 2.2 com alterações ao percurso e a versão 2.3 com ajustes à dificuldade.
+A 25 de setembro de 2023, Pluto partilhou a versão 2.0 do mapa de Minecraft Only Up e publicou, no mesmo dia, a versão 2.1 com correções de erros. No dia seguinte, Pluto partilhou a versão 2.2 com alterações ao percurso e a versão 2.3 com ajustes à dificuldade. Os ficheiros das versões 2.1 a 2.3 incluíam os dados do mundo no formato da Java Edition.
 
 Em 7 de agosto de 2024, タケ informou que toda a programação da festa de dois anos havia terminado. O passeio apresentou a nova sinalização das estações, a nova estação e o trecho de extensão da linha Jiyūgaoka. [Relato da festa de dois anos](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
@@ -205,7 +205,7 @@ Em 4 de fevereiro de 2024, ゆり informou que havia composto a música-tema ofi
 
 Em 12 de março de 2024, um mapa PvE criado por Harubie foi anunciado no Discord para download. A versão 2.0 foi publicada no mesmo dia. O ficheiro da versão 2.0 continha os dados do mundo no formato da Java Edition. [Anúncio do mapa PvE](https://discord.com/channels/737538781024092170/1216934048719442030) [Publicação de distribuição da versão 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
-Na publicação da versão 3.0, Pluto informou que o mundo incluía um pacote de recursos e recomendou grupos de cerca de três a cinco jogadores. A versão 3.1 complementou as instruções e corrigiu erros. As notas das versões 3.2 e 3.3 relataram ajustes de dificuldade e melhorias no mapa. O download da versão 3.3 incluía os dados do mundo “&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;” e seu pacote de recursos. [Anúncio da versão 3.0](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Alterações da versão 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Alterações da versão 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Alterações da versão 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
+Na publicação da versão 3.0, Pluto informou que o mundo incluía um pacote de recursos e recomendou grupos de cerca de três a cinco jogadores. A versão 3.1 complementou as instruções e corrigiu erros. As notas das versões 3.2 e 3.3 relataram ajustes de dificuldade e melhorias no mapa. O download da versão 3.3 incluía os dados do mundo “&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;” e seu pacote de recursos. Os ficheiros das versões 3.0 a 3.2 também incluíam os dados do mundo e um pacote de recursos em ZIP. [Anúncio da versão 3.0](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Alterações da versão 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Alterações da versão 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Alterações da versão 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
 
 Na primavera de 2024, sekisei informou o horário de início e o contato do Ace Guesser v2. No verão, Pluto anunciou um evento de parkour.
 
@@ -269,11 +269,15 @@ Em outubro de 2025, durante a preparação do boletim do Aceserver, sekisei info
 
 Em 18 de outubro de 2025, End&#12539;コッカー compartilhou um gráfico que comparava vários servidores de Minecraft pela proximidade com o jogo original e pela liberdade de escolher como jogar. O gráfico foi usado para avaliar onde o Aceserver se encaixava naquela época.
 
+A 6 de outubro de 2025, sekisei recordou ter percorrido o mundo no modo Espetador para gravar imagens para um vídeo de apresentação do Aceserver. A 19 de outubro, sh31415 relatou ter testado uma competição em que os jogadores recolhiam doces.
+
 Em 26 de outubro de 2025, End&#12539;コッカー agradeceu a quem colaborou com a Vila de Halloween e com o evento. [Agradecimentos da Vila de Halloween e do evento](https://discord.com/channels/737538781024092170/779569416438415421/1432012641571704905)
 
 Em 28 de outubro de 2025, sekisei propôs realizar encontros e eventos regulares depois que os participantes se reunissem e usar também um servidor de jogo compartilhado para ampliar a convivência.
 
 Em outubro de 2025, sh agradeceu a quem ajudou a preparar eventos do Comitê de Revitalização do Aceserver e pediu ideias para o próximo. Em novembro, um anúncio apresentou amagi_467 como idealizador do primeiro torneio de mahjong do Aceserver, que o comitê planejava organizar. [Agradecimentos e pedido de ideias](https://discord.com/channels/737538781024092170/774152638450237460/1432028687376715897) [Anúncio do torneio de mahjong](https://discord.com/channels/737538781024092170/774152638450237460/1442742157315149865)
+
+A 7 de novembro de 2025, Merutak sugeriu apresentar o mapa do mundo a quem chegava ao servidor.
 
 Em 8 de novembro de 2025, End&#12539;コッカー sugeriu um encontro informal em que os participantes fariam um passeio e sugeririam destinos ao longo da visita. [Proposta de encontro para um passeio](https://discord.com/channels/737538781024092170/773171457487929344/1436565950622077009)
 
