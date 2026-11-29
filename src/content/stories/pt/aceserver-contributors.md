@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:2b93ad36d7b82b9fdf1b8e4c915e87951f0a442530f08fdc9d68671816720c63
+sourceHash: sha256:da854ce1123600393566442053acbdc815c9519c5e8b57cac0ed3d0f1f0258a8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -21,9 +21,15 @@ Em novembro de 2020, てぃあ propôs um concurso de construção de casas, com
 
 Em 19 de novembro de 2020, Mugi alertou que, sem noite, os aldeões não poderiam dormir, as farms de golens de ferro deixariam de funcionar e as ofertas dos aldeões nos centros de comércio não seriam repostas. Gui respondeu ao aviso. No dia seguinte, ao responder como o servidor havia sido montado, Gui explicou que o modo multijogador rodava em um servidor alugado.
 
+Em 23 de novembro de 2020, Premi\_29 se ofereceu para ajudar a nivelar o terreno. Gui indicou はっくん, responsável pelos trabalhos de manutenção, e riom\_220 acolheu a oferta. Em 2 de dezembro, Gui voltou a indicar はっくん para dúvidas sobre o trabalho. [Oferta de ajuda de Premi_29](https://discord.com/channels/737538781024092170/737538781024092173/780248655784312892) [Indicação de Gui sobre o responsável](https://discord.com/channels/737538781024092170/737538781024092173/780249046232727583) [Resposta de riom_220](https://discord.com/channels/737538781024092170/737538781024092173/780249074199691274) [Orientação de dezembro](https://discord.com/channels/737538781024092170/737538781024092173/783316376483266593)
+
 Em 8 de dezembro de 2020, uma notificação informou que o mundo que havia sido interrompido voltou a funcionar. Gui anunciou a reabertura e um evento para os jogadores afetados. [Notificação de reinício do mundo](https://discord.com/channels/737538781024092170/737538781024092173/785462010485276672) [Anúncio de Gui sobre a reabertura e o evento](https://discord.com/channels/737538781024092170/737538781024092173/785462604797706251)
 
+Em 26 de novembro de 2020, shoooou pediu aos integrantes da construtora ajuda para instalar trilhos no Nether. Em 30 de novembro, teartan contou que decidiu com Gui transferir para o subsolo os trilhos ao redor da base e que Yuki havia aceitado construir a estação. Naquele dia, teartan propôs reunir a prefeitura e a estação em um prédio, e Yuki\_0909 disse que reservaria espaço para uma passagem de ligação. [Pedido de ajuda para instalar trilhos no Nether](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Decisão de transferir os trilhos para o subsolo](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Relato de que Yuki assumiu a construção](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Proposta de prefeitura e estação no mesmo prédio](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Espaço para uma passagem de ligação](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
+
 Em dezembro de 2020, てぃあ coordenou as primeiras obras da ferrovia e explicou o procedimento de solicitação exigido antes de construir naquela época. [Anúncio sobre a construção da ferrovia](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
+
+Em 5 de dezembro de 2020, um jogador perguntou sobre a orientação do nome de uma estação. teartan explicou que a equipe havia posicionado as estruturas de acordo com a orientação do mapa. [Orientação sobre a posição das estruturas](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [Instalação de acordo com o mapa](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
 
 Em dezembro de 2020, てぃあ anunciou a abertura de uma Wiki inicial com as regras. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
@@ -124,6 +130,8 @@ A 17 de junho de 2021, KOTA-SAN propôs um concurso de capturas de ecrã para as
 Nos registros do antigo canal do Discord da E-ha Radio, KOTA-SAN apoiou o programa em 2021 pedindo mensagens dos ouvintes e explicando o conteúdo e a programação. はっ também anunciou a próxima transmissão e o tema das mensagens.
 
 No outono de 2021, てぃあ preparou um espaço ao lado da prefeitura para as decorações de Natal, construiu a árvore e convidou pessoas a ajudar na decoração. YM informou que havia construído uma casa de Natal.
+
+Em 2 de dezembro de 2020, syu\_kuri\_mu\_ convidou outros jogadores para participar de uma sessão de fotos na casa de banhos do jogo. [Convite para a sessão de fotos na casa de banhos](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
 Em 22 de fevereiro de 2021, Kuro neko disse que planejava gravar com shaders depois da instalação dos postes de iluminação. Em 9 de março, schall\_pvp\_xd anunciou um evento para aquele dia e orientou os jogadores a consultar o canal de eventos do Discord. [Plano de gravação após a instalação da iluminação](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Anúncio do evento do dia](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indicação do canal de eventos](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 

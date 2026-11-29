@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:2b93ad36d7b82b9fdf1b8e4c915e87951f0a442530f08fdc9d68671816720c63
+sourceHash: sha256:da854ce1123600393566442053acbdc815c9519c5e8b57cac0ed3d0f1f0258a8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -21,9 +21,15 @@ In November 2020, てぃあ proposed a themed home-building contest with voting 
 
 On November 19, 2020, Mugi pointed out that without nighttime, villagers could not sleep, which would stop iron golem farms from working. Mugi also warned that villagers at trading halls would stop restocking. Gui acknowledged the report. The next day, when a player asked how the server had been set up, Gui explained that multiplayer was hosted on a rented server.
 
+On November 23, 2020, Premi\_29 offered to help level the land. Gui directed them to はっくん, who was coordinating maintenance, and riom\_220 welcomed the help. On December 2, Gui again pointed players to はっくん for questions about the work. [Premi_29’s offer to help](https://discord.com/channels/737538781024092170/737538781024092173/780248655784312892) [Gui’s maintenance contact](https://discord.com/channels/737538781024092170/737538781024092173/780249046232727583) [riom_220’s reply](https://discord.com/channels/737538781024092170/737538781024092173/780249074199691274) [December guidance](https://discord.com/channels/737538781024092170/737538781024092173/783316376483266593)
+
 On December 8, 2020, a notification showed that the stopped world had come back online. Gui announced the reopening and an event for affected players. [World startup notification](https://discord.com/channels/737538781024092170/737538781024092173/785462010485276672) [Gui’s reopening and event announcement](https://discord.com/channels/737538781024092170/737538781024092173/785462604797706251)
 
+On November 26, 2020, shoooou asked members of the construction company to help lay Nether tracks. On November 30, teartan said they and Gui had decided to move the railway around the base underground and reported that Yuki had taken on the station build. That day, teartan proposed a combined town hall and station, and Yuki\_0909 said they would set aside space for a connecting passage. [Call for help laying Nether tracks](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Decision to move the railway underground](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Report that Yuki took on the station build](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Proposal for a combined town hall and station](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Space for a connecting passage](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
+
 In December 2020, てぃあ coordinated early railway construction and explained the application process builders were asked to follow at the time. [Railway construction announcement](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
+
+On December 5, 2020, a player asked about the direction of a station name. teartan explained that staff had placed the fixtures to match the map’s orientation. [Guidance on the direction of the fixtures](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [Installation aligned with the map](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
 
 In December 2020, てぃあ announced the launch of an early Wiki containing the rules. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
@@ -124,6 +130,8 @@ On June 17, 2021, KOTA-SAN proposed a screenshot contest to mark the launch of a
 In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 by inviting listener messages and explaining the program and schedule. はっ also announced the next broadcast and its topic for listener messages.
 
 In autumn 2021, てぃあ prepared a spot for a Christmas display beside the town hall, built the tree, and invited people to help decorate. YM reported building a Christmas house.
+
+On December 2, 2020, syu\_kuri\_mu\_ invited other players to join a photo shoot at an in-game bathhouse. [Invitation to the bathhouse photo shoot](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
 On February 22, 2021, Kuro neko said they planned to film with shaders once the streetlights were in place. On March 9, schall\_pvp\_xd announced an event for that day and directed players to the Discord event room for details. [Plan to film after the streetlights were installed](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Same-day event announcement](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Directions to the Discord event room](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
