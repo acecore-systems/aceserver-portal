@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:9676a18833b11a22e039151d5b68c0377efcadd3d62dd6253f155523897528f3
+sourceHash: sha256:5197589b4b92674c02a6add38120548aa63ab7115f0654ce8c127fb2fb706900
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -201,6 +201,8 @@ Im November 2023 rief あすたん zu Einsendungen für den Aceserver-Fotowettbe
 
 Am 7. November 2023 skizzierte &#12405;&#12359;&#12427;&#12398; AcrobatSniper, einen Wettbewerb mit Bögen und Doppelsprüngen. Im Entwurf war Master\_Yinfe für Kommentar und Kamera vorgesehen. Am 15. November entwarf &#12422;&#12426; ein Suchspiel, bei dem die Welt vorab zugänglich sein und die Spieler anhand eines Fotos einen Ort finden und melden sollten. Im alten Thread sind auch eine Titelgrafik zu ACEGUESSR und eine Übersicht der richtigen Antworten erhalten.
 
+Am 9. Dezember wurde AcrobatSniper im Spiel als PvP-Turnier des Winterevents angekündigt. Die Anmeldung blieb bis kurz vor Beginn offen. [Turnierankündigung](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Anmeldehinweis](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
+
 Im Winter 2023 suchte edamameRex_java nach Bauwerken für eine noch in Arbeit befindliche Karte für ein Fangspiel. In dieser Zeit wurde auch die Verschiebung von Aceserver auf der Flucht bekannt gegeben.
 
 Zum Jahreswechsel 2023–2024 wurde das Team der Ace Monorail Take Company (Take no Niwa, sekisei und Shino) als Veranstalter genannt, mit Unterstützung von Taibon (\_BE_taibon0727), あすたん und dem Aceserver-Team. タケ stellte die Veranstaltungswebsite vor und meldete die Korrektur eines Stempels in der Stempelrallye. Zu dieser Zeit wurde auch die Verschiebung von Aguesser vol2 bekannt gegeben.
@@ -208,6 +210,8 @@ Zum Jahreswechsel 2023–2024 wurde das Team der Ace Monorail Take Company (Take
 Am 1. Januar 2024 meldete タケ das Ende der Neujahrsfeier und die Verteilung von Glücksbringern. [Bericht zur Neujahrsfeier](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
 Am 4. Februar 2024 berichtete ゆり, das offizielle Titellied von Aceserver komponiert zu haben. ゆり wies darauf hin, dass es sich um eine kurze Fassung handelte, und regte an, Vorschläge für den Liedtext zu sammeln. Später am selben Tag teilte ゆり eine vorläufige Fassung mit dem Titel „ACE&#12394;&#20882;&#38522;“. [Bericht zur Komposition des Titellieds](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Hinweis zur vorläufigen Fassung](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072)
+
+Am 29. Dezember 2023 meldete Take\_no\_niwa die Fertigstellung eines Kartenkunstwerks. Am 7. Februar 2024 zeigte yoshi\_game ein mit einer Spielkarte erstelltes Kartenkunstwerk. [Fertigstellung durch Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Kartenkunst von yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
 
 Am 12. März 2024 wurde eine von Harubie erstellte PvE-Karte auf Discord zum Download angekündigt. Version 2.0 erschien noch am selben Tag. Der Download für Version 2.0 enthielt Weltdaten im Format der Java Edition. [Ankündigung der PvE-Karte](https://discord.com/channels/737538781024092170/1216934048719442030) [Beitrag zum Download von Version 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
@@ -224,6 +228,8 @@ Am 24. Juni 2024 regte &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; 
 Am 14. Juli 2024 empfahl タケ eine große, detailliert gestaltete Welt zum Herunterladen, um eine passende Atmosphäre für eine Veranstaltung zu schaffen. Als mögliches Beispiel für ein Versteckspiel nannte タケ „&#20304;&#23665;&#30476;“. Am 4. August berichtete タケ in einem anderen Beitrag über Vorbereitungen und Dekoration für eine Veranstaltung. [Vorschlag für eine Welt zum Herunterladen](https://discord.com/channels/737538781024092170/773171457487929344/1262046391820353576) [Bericht über Vorbereitungen und Dekoration](https://discord.com/channels/737538781024092170/773171457487929344/1269342768443031552)
 
 Im Juli 2024 bat タケ am Schwarzen Brett um Bilder von Bauwerken auf dem Server. Unter dem Namen Golden Cocker Sub wurde je ein Bild von Hitotoki no Sato, Deai no Restaurant und Tōgenkyō veröffentlicht. [Aufruf zur Einsendung von Bildern](https://discord.com/channels/737538781024092170/1264608467927302188/1265475520519340052) [Hitotoki no Sato](https://discord.com/channels/737538781024092170/1264608467927302188/1265927096719642624) [Deai no Restaurant](https://discord.com/channels/737538781024092170/1264608467927302188/1265927525008150589) [Tōgenkyō](https://discord.com/channels/737538781024092170/1264608467927302188/1265927832513675328)
+
+Am 2. August 2024 teilte momiji9823 im Spielchat den Beitritt zum Veranstaltungsteam mit. Bei den Vorbereitungen am 15. August hieß es, dass Ohagi parallel zum PvP beim Feuerwerk helfen sollte. Auch miin2000 bot Hilfe an. [Beitritt zum Veranstaltungsteam](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Vorbereitung des Feuerwerks](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [Hilfsangebot von miin2000](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
 Beim Sommerfest am 17. August 2024 erläuterte sekisei die Regeln und die Teameinteilung des Angelwettbewerbs und gab den Start bekannt. sh stellte die Ultra-Gegenstandssuche vor, erklärte die Teilnahme und teilte am nächsten Tag ein Video der offiziellen Übertragung. In den Aufzeichnungen zur Vorbereitung des Sommerfests erwähnte sh, dass Ohagi das Gebäude für den Flohmarkt gebaut hatte. はっ erläuterte den Ablauf und die Teameinteilung des Nachrichtenstaffelspiels mit minimaler Abstraktion. [Offizielle Übertragung des Nachrichtenstaffelspiels mit minimaler Abstraktion](https://www.youtube.com/live/Fy27JdYPero)
 
@@ -270,6 +276,8 @@ Am 28. Juli 2025 teilte &#12486;&#12451;&#12512;&#12540; einen Screenshot aus de
 Am 12. August 2025 bat &#12415;&#12389;&#12364;&#12397; um Namensvorschläge für vier Linien der &#34746;&#36794;-Bahn. Dazu teilte &#12415;&#12389;&#12364;&#12397; einen vorläufigen Streckenplan und vier Bilder, die die Linien anhand von Screenshots der Bahnhöfe und geplanter Bahnhofsstandorte vorstellten. &#12454;&#12455;&#12531;&#12486;&#12451; (Hosttech255) reichte Vorschläge ein. In den Ankündigungen am 30. August und 7. September nannte &#12415;&#12389;&#12364;&#12397; die Namen &#20959;&#20958;&#32218; (&#12392;&#12367;&#12365;&#12379;&#12435;), &#20116;&#12484;&#23798;&#25903;&#32218;, &#21512;&#27700;&#28304;&#25903;&#32218; und &#27700;&#26332;&#25903;&#32218;.
 
 Im September 2025 stellte End&#12539;コッカー die Arbeit der vier Bereiche Eisenbahn, Veranstaltungen, Bauen und gemeinsame Arbeiten vor und warb um Mitglieder für das Belebungskomitee von Aceserver.
+
+Am 22. Juli 2025 sammelte NocolorMercury80 Bauideen für zwei freie Flächen auf dem Rennstreckengelände. Am 3. August erwähnte NocolorMercury80, dass izaiza beim Bau des Gleisabschnitts ab dem Bahnhof &#32013;&#33538;&#20970;&#26449; geholfen hatte. Am 27. August kam der Vorschlag hinzu, Helfer für 16 Bauplätze auf dem Gelände und drei am Bahnhof KKR Circuit zu suchen. [Aufruf zu Bauideen](https://discord.com/channels/737538781024092170/737538781024092173/1397100852594085898) [izaizas Hilfe beim Gleisbau](https://discord.com/channels/737538781024092170/737538781024092173/1401222805718306850) [Vorgeschlagene Bauplätze](https://discord.com/channels/737538781024092170/737538781024092173/1410193868980355072)
 
 Am 9. September 2025 stellte 山田 die Landschaft und Details der Bahnstrecke mit einem Kartenbild vor, das eine Gleiskurve und eine Brücke über das Meer zeigte. Dazu kam eine Ansicht des Mauerwerks aus dem Spiel. [Karte mit Gleisen und Brücke](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [Ansicht des Mauerwerks aus dem Spiel](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
 
@@ -784,6 +792,8 @@ Am 26. März 2024 erklärte Mugi, dass die Supporter damals das Serverteam unter
 Am 4. April 2024 wurde um Hinweise auf nützliche Gemeinschaftseinrichtungen und Sehenswürdigkeiten für den Infokanal gebeten. Die Vorschläge sollten Koordinaten und eine Beschreibung enthalten. [Aufruf zu Hinweisen auf Einrichtungen](https://discord.com/channels/737538781024092170/1225371645196107906/1225371648023072820)
 
 Am 2. Mai 2024 äußerte taka8621 Bedenken, dass sich Bauwerke am Handelsposten des Serverteams konzentrieren könnten. Moon\_666 schlug vor, den Handelsposten beizubehalten und verzauberte Bücher hinzuzufügen. [Bedenken wegen der Konzentration von Bauwerken](https://discord.com/channels/737538781024092170/773171457487929344/1235256015130202267) [Vorschlag zum Handelsposten und zu verzauberten Büchern](https://discord.com/channels/737538781024092170/773171457487929344/1235254526353735743)
+
+Im Mai 2024 wurde im alten Discord ein Entwurf für eine Videoanleitung zum Einstieg auf Aceserver geteilt. Die erhaltenen Fassungen behandeln den Zugang über Java und Bedrock, die Vorbereitung einer Nintendo Switch. Ein Hinweis lenkt zum Kapitel über die Verknüpfung mit Discord.
 
 Am 2. und 9. Juni 2024 teilte taka8621 Pläne für praktische Übungen mit Minecraft-Plugins. Vorgesehen war, ein Projekt und eine Testumgebung einzurichten, das erstellte Plugin auszuführen und einen eigenen Befehl zu erstellen und zu testen.
 
