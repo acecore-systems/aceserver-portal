@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:37de55fe0141c9690ac28055edce969206df623e6009408f11ff5e76a36567f9
+sourceHash: sha256:9676a18833b11a22e039151d5b68c0377efcadd3d62dd6253f155523897528f3
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -121,6 +121,8 @@ En abril de 2022, NCGpotechi preparó seis posibles emplazamientos para el concu
 
 En mayo de 2022, キツネコ anunció una carrera de barcos alternativa en un circuito construido por Hako_Otoko. [Publicación original](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
+El 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pidió propuestas de nombre para la estación junto al punto de aparición original y compartió una captura de la estación dentro del juego. [Convocatoria para nombrar la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Captura de la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
 Antes del Nuevo Festival de Verano del 21 de agosto de 2022, ゆり pidió propuestas para puestos y actividades. El 15 de agosto, ゆり informó de que había preparado un lugar para guardar los fuegos artificiales. El día del festival, confirmó que se celebraría y compartió el programa, que incluía fuegos artificiales, un adelanto del video promocional y la clausura. [Anuncio del día del festival](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
 edamameRex_java (Edamame) anunció su puesto. Moon_666 presentó lo que habría en su puesto, incluido un gacha. Tras el festival, Yukke compartió sus impresiones y dio las gracias a ゆり, Edamame y los responsables de los puestos. [Anuncio del puesto de Edamame](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Anuncio del puesto de Moon_666](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Impresiones y agradecimientos tras el festival](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
@@ -197,7 +199,7 @@ El 19 de octubre de 2023, PillowKebap buscó personas para probar el PvP. [Convo
 
 En noviembre de 2023, あすたん abrió la convocatoria del concurso de fotografía de Aceserver y Hatto fue anunciado como jurado. Biwahoshi estuvo entre quienes presentaron obras. [Anuncio del concurso de fotografía](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
-El 7 de noviembre de 2023, &#12405;&#12359;&#12427;&#12398; presentó la propuesta de AcrobatSniper, una competición con arcos y saltos dobles. En la propuesta figuraba Master\_Yinfe para la narración y la cámara. El 15 de noviembre, &#12422;&#12426; diseñó una búsqueda de lugares a partir de fotos, con acceso anticipado al mundo y un aviso al encontrar el lugar de cada pista.
+El 7 de noviembre de 2023, &#12405;&#12359;&#12427;&#12398; presentó la propuesta de AcrobatSniper, una competición con arcos y saltos dobles. En la propuesta figuraba Master\_Yinfe para la narración y la cámara. El 15 de noviembre, &#12422;&#12426; diseñó una búsqueda de lugares a partir de fotos, con acceso anticipado al mundo y un aviso al encontrar el lugar de cada pista. En el hilo antiguo también se conservan una imagen del título de ACEGUESSR y una tabla con el número de aciertos.
 
 En el invierno de 2023, edamameRex_java pidió construcciones para un mapa de un juego de persecución que se estaba preparando. Por esas fechas también se anunció el aplazamiento de Aceserver a la fuga.
 

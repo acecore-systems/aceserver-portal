@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:37de55fe0141c9690ac28055edce969206df623e6009408f11ff5e76a36567f9
+sourceHash: sha256:9676a18833b11a22e039151d5b68c0377efcadd3d62dd6253f155523897528f3
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -121,6 +121,8 @@ Im April 2022 bereitete NCGpotechi sechs mögliche Standorte für den Bauwettbew
 
 Im Mai 2022 kündigte キツネコ ein alternatives Bootsrennen auf einer von Hako_Otoko gebauten Strecke an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
+Am 3. August 2022 bat &#12479;&#12465;&#12398;&#24237; um Namensvorschläge für den Bahnhof direkt neben dem ursprünglichen Spawnpunkt und zeigte ihn auf einem Screenshot aus dem Spiel. [Aufruf zu Namensvorschlägen](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Screenshot des Bahnhofs](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
 Für das Neue Sommerfest am 21. August 2022 suchte ゆり nach Ständen und Programmpunkten. Am 15. August berichtete ゆり, einen Lagerplatz für das Feuerwerk eingerichtet zu haben. Am Veranstaltungstag kündigte ゆり die Durchführung an und stellte das Programm vor, darunter Feuerwerk, eine Vorschau des Werbevideos und der Abschluss. [Ankündigung am Festtag](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
 edamameRex_java (Edamame) kündigte einen eigenen Stand an. Moon_666 stellte das Angebot am eigenen Stand vor, darunter ein Gacha. Nach dem Fest teilte Yukke Eindrücke und dankte ゆり, Edamame und den Standbetreibern. [Ankündigung von Edamames Stand](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Ankündigung von Moon_666s Stand](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Eindrücke und Dank nach dem Fest](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
@@ -197,7 +199,7 @@ Am 19. Oktober 2023 suchte PillowKebap nach Testspielern für PvP. [Aufruf zum P
 
 Im November 2023 rief あすたん zu Einsendungen für den Aceserver-Fotowettbewerb auf und Hatto wurde als Jurymitglied genannt. Biwahoshi gehörte zu den Teilnehmern, die ein Werk einreichten. [Ankündigung des Fotowettbewerbs](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
-Am 7. November 2023 skizzierte &#12405;&#12359;&#12427;&#12398; AcrobatSniper, einen Wettbewerb mit Bögen und Doppelsprüngen. Im Entwurf war Master\_Yinfe für Kommentar und Kamera vorgesehen. Am 15. November entwarf &#12422;&#12426; ein Suchspiel, bei dem die Welt vorab zugänglich sein und die Spieler anhand eines Fotos einen Ort finden und melden sollten.
+Am 7. November 2023 skizzierte &#12405;&#12359;&#12427;&#12398; AcrobatSniper, einen Wettbewerb mit Bögen und Doppelsprüngen. Im Entwurf war Master\_Yinfe für Kommentar und Kamera vorgesehen. Am 15. November entwarf &#12422;&#12426; ein Suchspiel, bei dem die Welt vorab zugänglich sein und die Spieler anhand eines Fotos einen Ort finden und melden sollten. Im alten Thread sind auch eine Titelgrafik zu ACEGUESSR und eine Übersicht der richtigen Antworten erhalten.
 
 Im Winter 2023 suchte edamameRex_java nach Bauwerken für eine noch in Arbeit befindliche Karte für ein Fangspiel. In dieser Zeit wurde auch die Verschiebung von Aceserver auf der Flucht bekannt gegeben.
 

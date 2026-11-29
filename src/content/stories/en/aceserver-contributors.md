@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:37de55fe0141c9690ac28055edce969206df623e6009408f11ff5e76a36567f9
+sourceHash: sha256:9676a18833b11a22e039151d5b68c0377efcadd3d62dd6253f155523897528f3
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -121,6 +121,8 @@ In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori b
 
 In May 2022, キツネコ announced an alternative boat race using a course built by Hako_Otoko. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
+On August 3, 2022, &#12479;&#12465;&#12398;&#24237; asked players to suggest a name for the station next to the original spawn point and shared an in-game screenshot of the station. [Call for station names](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Station screenshot](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
 Ahead of the New Summer Festival on August 21, 2022, ゆり asked for stalls and activities. On August 15, ゆり reported setting up a place to store fireworks. On the day, ゆり confirmed the festival was going ahead and shared the program, which included fireworks, a preview of the promotional video, and closing events. [Festival-day announcement](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
 edamameRex_java (Edamame) announced a stall. Moon_666 also shared what would be available at their stall, including a gacha. After the festival, Yukke shared impressions and thanked ゆり, Edamame, and the stallholders. [Edamame’s stall announcement](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Moon_666’s stall announcement](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Post-festival impressions and thanks](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
@@ -197,7 +199,7 @@ On October 19, 2023, PillowKebap called for PvP testers. [Call for PvP testers](
 
 In November 2023, あすたん invited entries to the Aceserver Photo Contest and Hatto was named as a judge. Biwahoshi was among the people who entered work. [Photo contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
-On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a competition using bows and double jumps. The proposal listed Master\_Yinfe for commentary and camera work. On November 15, &#12422;&#12426; drafted a photo-based location hunt in which players would get early access to the world and report when they found a location shown in a clue.
+On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a competition using bows and double jumps. The proposal listed Master\_Yinfe for commentary and camera work. On November 15, &#12422;&#12426; drafted a photo-based location hunt in which players would get early access to the world and report when they found a location shown in a clue. The old thread also contains an ACEGUESSR title image and a score sheet tallying correct answers.
 
 In winter 2023, edamameRex_java invited players to submit builds for a tag game map still in development. Aceserver on the Run was also announced as postponed around that time.
 
