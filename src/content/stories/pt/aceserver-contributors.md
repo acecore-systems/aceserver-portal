@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:cd1ac998b83e2abeccb104c012b4529cb0b5da496d590935cf583f489665938d
+sourceHash: sha256:aa3d791c2da71cef30167bca54b56edcc50c0e548b2c22dca130106df081be25
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -63,6 +63,10 @@ Em 11 de maio de 2022, KOTA-SAN pediu sugestões de novos itens para acrescentar
 
 &#26666;&#24335;&#20250;&#31038;&#24093;&#29579; pediu um ovo gerador de jaguatirica. taibon0727 solicitou flechas de queda lenta com efeito prolongado, bafo de dragão e cobre. nnn_percent sugeriu cabeças de creeper e crânios de esqueleto para decoração. SPdari pediu um balde de neve fofa, brotos de ametista, um tridente e cabeças de criaturas. [Pedido de ovo de jaguatirica](https://discord.com/channels/737538781024092170/973722800294596608/973774824432341013) [Pedido de flechas de queda lenta e bafo de dragão](https://discord.com/channels/737538781024092170/973722800294596608/973785399505846282) [Pedido de cobre](https://discord.com/channels/737538781024092170/973722800294596608/973806665327599676) [Pedido de cabeças para decoração](https://discord.com/channels/737538781024092170/973722800294596608/973802086414315572) [Itens pedidos por SPdari](https://discord.com/channels/737538781024092170/973722800294596608/973872001750020106)
 
+Em 13 de maio de 2022, Braki mostrou a área de construção livre do grupo Eirin a alguém que procurava uma base. Braki explicou que era possível marcar um terreno disponível com uma placa e construir ali. [Apresentação da área do grupo Eirin](https://discord.com/channels/737538781024092170/737538781024092173/974614437484961792) [Relato sobre a visita aos terrenos disponíveis](https://discord.com/channels/737538781024092170/737538781024092173/974615024893050880)
+
+No dia seguinte, Braki pediu ajuda para juntar 20 pilhas de andesito para uma construção. [Pedido de ajuda para juntar andesito](https://discord.com/channels/737538781024092170/737538781024092173/974919246595391498)
+
 taka8621 lembrou que o cascalho podia ser obtido por meio de trocas com piglins. KOTA-SAN disse que a inclusão da maioria dos itens solicitados seria considerada, e はっ respondeu que as flechas que faltavam seriam adicionadas às trocas. [Como obter cascalho](https://discord.com/channels/737538781024092170/973722800294596608/973784342348328971) [Resposta de KOTA-SAN](https://discord.com/channels/737538781024092170/973722800294596608/973803543788134410) [Resposta de はっ](https://discord.com/channels/737538781024092170/973722800294596608/973929434266628097)
 
 Em janeiro de 2023, ゆり estruturou os preparativos, os testes de plugins e as etapas de construção para desenvolver um servidor de RPG. Em fevereiro, compartilhou os resultados dos testes de conexão.
@@ -121,6 +125,8 @@ Em abril de 2022, NCGpotechi preparou seis locais para consideração no concurs
 
 Em maio de 2022, キツネコ anunciou uma corrida alternativa de barcos em uma pista construída por Hako_Otoko. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
+Em 22 de maio de 2022, Edamame anunciou o fim de um evento e pediu que contassem as estrelas do Nether recolhidas. Depois, convidou os participantes para uma foto comemorativa. [Aviso da contagem de estrelas do Nether](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Convite para a foto](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
 A 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pediu sugestões de nome para a estação junto ao ponto de aparecimento original e partilhou uma imagem da estação captada no jogo. [Pedido de sugestões de nome](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Imagem da estação](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
 
 Em 9 de agosto de 2022, durante uma conversa sobre a preparação de uma máquina caça-níqueis, \_BE\_Minksecond87 relatou que cerca de duas pessoas se voluntariaram para ajudar no evento. [Relato sobre voluntários para o evento](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
@@ -152,6 +158,8 @@ No início de 2023, Taiyaki (taiyaki5190) anunciou como organizador o evento PvP
 Em fevereiro de 2023, ゆり propôs voltas de demonstração e corridas após a conclusão do Circuito Internacional do Império Sega.
 
 Em outubro de 2022, &#12422;&#12426; informou que a superfície de gelo de um circuito estava pronta e que a pista já havia sido testada. Em janeiro de 2023, Moon_666 sugeriu deixar as laterais da pista no mesmo nível para tornar a pilotagem mais técnica. Em fevereiro, &#12422;&#12426; apresentou o Império Sega e o Reino de &#12354;&#12377;&#12383;&#12435; como os principais patrocinadores de um circuito. [Relato do teste na pista](https://discord.com/channels/737538781024092170/779569416438415421/1031140077822300200) [Sugestão para a pista](https://discord.com/channels/737538781024092170/779569416438415421/1064057801447587932) [Anúncio dos patrocinadores](https://discord.com/channels/737538781024092170/779569416438415421/1078683022020333698)
+
+Em 29 de maio de 2022, ゆり (BM\_yurikun) anunciou dentro do jogo o início da gravação de um vídeo promocional. [Anúncio da gravação dentro do jogo](https://discord.com/channels/737538781024092170/737538781024092173/980433961069203476)
 
 Em agosto de 2022, ゆり pediu fotos do servidor antigo para um vídeo promocional em produção. Em março de 2023, Yukke pediu sugestões de lugares e construções para o vídeo promocional oficial. A 15 de março, Yukke também procurou voluntários para colaborar na gravação do vídeo promocional. [Pedido de fotos do servidor antigo](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Pedido de sugestões de locais para a gravação](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383) [Convite para colaborar na gravação](https://discord.com/channels/737538781024092170/1085549992875401306/1085550145560645752)
 
@@ -502,6 +510,8 @@ Em julho de 2022, Maro liderou a construção do lobby antigo e informou sua con
 Em 26 de julho de 2022, Moon\_666 informou que havia colocado um bloco de andaime no lobby para resgatar outro jogador.
 
 Em 2 de agosto de 2022, Yukke informou ter acrescentado uma bifurcação ao caminho que levava a uma farm de criaturas.
+
+Em 24 de julho de 2022, ゆり (BM\_yurikun) informou que a loja de materiais no jogo estava pronta. [Relato da conclusão da loja de materiais](https://discord.com/channels/737538781024092170/737538781024092173/1000754855935217694)
 
 Em 27 de julho de 2022, ゆり (BM\_yurikun) informou que criou um servidor no Discord para a loja de materiais. [Anúncio do Discord da loja de materiais](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 

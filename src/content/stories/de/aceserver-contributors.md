@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:cd1ac998b83e2abeccb104c012b4529cb0b5da496d590935cf583f489665938d
+sourceHash: sha256:aa3d791c2da71cef30167bca54b56edcc50c0e548b2c22dca130106df081be25
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -63,6 +63,10 @@ Am 11. Mai 2022 bat KOTA-SAN um Vorschläge für zusätzliche Handelswaren. [Auf
 
 &#26666;&#24335;&#20250;&#31038;&#24093;&#29579; wünschte sich ein Ozelot-Spawn-Ei. taibon0727 bat um Pfeile des sanften Falls mit verlängerter Wirkung, Drachenatem und Kupfer. nnn_percent schlug Creeperköpfe und Skelettschädel zur Dekoration vor. SPdari nannte einen Pulverschneeeimer, Amethystknospen, einen Dreizack und Mobköpfe. [Wunsch nach einem Ozelot-Spawn-Ei](https://discord.com/channels/737538781024092170/973722800294596608/973774824432341013) [Vorschlag für Pfeile des sanften Falls und Drachenatem](https://discord.com/channels/737538781024092170/973722800294596608/973785399505846282) [Vorschlag für Kupfer](https://discord.com/channels/737538781024092170/973722800294596608/973806665327599676) [Vorschlag für Köpfe zur Dekoration](https://discord.com/channels/737538781024092170/973722800294596608/973802086414315572) [Wünsche von SPdari](https://discord.com/channels/737538781024092170/973722800294596608/973872001750020106)
 
+Am 13. Mai 2022 zeigte Braki einer Person, die eine Basis suchte, das frei nutzbare Baugebiet der Eirin-Gruppe. Braki erklärte, dass man dort eine freie Fläche mit einem Schild markieren und bebauen konnte. [Vorstellung des Baugebiets der Eirin-Gruppe](https://discord.com/channels/737538781024092170/737538781024092173/974614437484961792) [Bericht über die gezeigten Bauflächen](https://discord.com/channels/737538781024092170/737538781024092173/974615024893050880)
+
+Am nächsten Tag bat Braki darum, 20 Stapel Andesit für ein Bauprojekt zu sammeln. [Bitte um Hilfe beim Sammeln von Andesit](https://discord.com/channels/737538781024092170/737538781024092173/974919246595391498)
+
 taka8621 wies darauf hin, dass sich Kies durch Tauschhandel mit Piglins beschaffen ließ. KOTA-SAN kündigte an, die meisten Wünsche wohlwollend zu prüfen. はっ antwortete, die fehlenden Pfeile würden zum Handelsangebot hinzugefügt. [Hinweis zur Beschaffung von Kies](https://discord.com/channels/737538781024092170/973722800294596608/973784342348328971) [Antwort von KOTA-SAN](https://discord.com/channels/737538781024092170/973722800294596608/973803543788134410) [Antwort von はっ](https://discord.com/channels/737538781024092170/973722800294596608/973929434266628097)
 
 Im Januar 2023 ordnete ゆり die Vorbereitungen, Plugin-Tests und Bauschritte für die Entwicklung eines RPG-Servers. Im Februar teilte ゆり die Ergebnisse der Verbindungstests.
@@ -121,6 +125,8 @@ Im April 2022 bereitete NCGpotechi sechs mögliche Standorte für den Bauwettbew
 
 Im Mai 2022 kündigte キツネコ ein alternatives Bootsrennen auf einer von Hako_Otoko gebauten Strecke an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
+Am 22. Mai 2022 gab Edamame das Ende eines Events bekannt und bat die Teilnehmenden, die gesammelten Nethersterne zu zählen. Anschließend lud Edamame zu einem Erinnerungsfoto ein. [Aufruf zum Zählen der Nethersterne](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Einladung zum Erinnerungsfoto](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
 Am 3. August 2022 bat &#12479;&#12465;&#12398;&#24237; um Namensvorschläge für den Bahnhof direkt neben dem ursprünglichen Spawnpunkt und zeigte ihn auf einem Screenshot aus dem Spiel. [Aufruf zu Namensvorschlägen](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Screenshot des Bahnhofs](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
 
 Am 9. August 2022 berichtete \_BE\_Minksecond87 bei der Vorbereitung eines Spielautomaten, dass sich etwa zwei Personen zur Betreuung des Events gemeldet hatten. [Bericht über Freiwillige für das Event](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
@@ -152,6 +158,8 @@ Anfang 2023 kündigte Taiyaki (taiyaki5190) als Veranstalter PvP in the Sky an u
 Im Februar 2023 schlug ゆり vor, nach der Fertigstellung der internationalen Rennstrecke des Sega-Imperiums Demonstrationsfahrten und Rennen zu veranstalten.
 
 Im Oktober 2022 meldete &#12422;&#12426;, dass die Eisfläche einer Rennstrecke fertig und die Testfahrt erfolgt war. Im Januar 2023 schlug Moon_666 vor, die Seiten der Strecke auf gleicher Höhe zu lassen, um das Fahren anspruchsvoller zu machen. Im Februar nannte &#12422;&#12426; das Sega-Imperium und das Königreich &#12354;&#12377;&#12383;&#12435; als Hauptsponsoren einer Rennstrecke. [Bericht zur Testfahrt](https://discord.com/channels/737538781024092170/779569416438415421/1031140077822300200) [Vorschlag zur Streckengestaltung](https://discord.com/channels/737538781024092170/779569416438415421/1064057801447587932) [Ankündigung der Sponsoren](https://discord.com/channels/737538781024092170/779569416438415421/1078683022020333698)
+
+Am 29. Mai 2022 kündigte ゆり (BM\_yurikun) im Spiel den Beginn der Aufnahmen für ein Werbevideo an. [Ankündigung der Aufnahmen im Spiel](https://discord.com/channels/737538781024092170/737538781024092173/980433961069203476)
 
 Im August 2022 bat ゆり um Bilder vom früheren Server für ein Werbevideo, das gerade entstand. Im März 2023 bat Yukke um Vorschläge für Orte und Bauwerke im offiziellen Werbevideo. Am 15. März suchte Yukke auch Helfer für die Dreharbeiten zum Vorstellungsvideo. [Aufruf für Bilder vom früheren Server](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Aufruf für Drehortvorschläge](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383) [Aufruf zur Mithilfe bei den PV-Dreharbeiten](https://discord.com/channels/737538781024092170/1085549992875401306/1085550145560645752)
 
@@ -502,6 +510,8 @@ Im Juli 2022 leitete Maro den Bau der früheren Lobby und meldete den Abschluss.
 Am 26. Juli 2022 meldete Moon\_666, einen Gerüstblock in der Lobby platziert zu haben, um einen anderen Teilnehmer zu retten.
 
 Am 2. August 2022 berichtete Yukke, eine Abzweigung auf dem Weg zu einer Monsterfarm angelegt zu haben.
+
+Am 24. Juli 2022 berichtete ゆり (BM\_yurikun), dass der Materialshop im Spiel fertig war. [Bericht über den fertigen Materialshop](https://discord.com/channels/737538781024092170/737538781024092173/1000754855935217694)
 
 Am 27. Juli 2022 berichtete ゆり (BM\_yurikun), einen Discord-Server für den Materialshop erstellt zu haben. [Ankündigung des Discord-Servers für den Materialshop](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:cd1ac998b83e2abeccb104c012b4529cb0b5da496d590935cf583f489665938d
+sourceHash: sha256:aa3d791c2da71cef30167bca54b56edcc50c0e548b2c22dca130106df081be25
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -63,6 +63,10 @@ On May 11, 2022, KOTA-SAN asked players what additional items they wanted availa
 
 &#26666;&#24335;&#20250;&#31038;&#24093;&#29579; requested an ocelot spawn egg. taibon0727 asked for extended-duration Arrows of Slow Falling, Dragon’s Breath, and copper. nnn_percent suggested creeper heads and skeleton skulls for decoration, and SPdari requested a powder snow bucket, amethyst buds, a trident, and mob heads. [Ocelot spawn egg request](https://discord.com/channels/737538781024092170/973722800294596608/973774824432341013) [Slow Falling arrows and Dragon’s Breath request](https://discord.com/channels/737538781024092170/973722800294596608/973785399505846282) [Copper request](https://discord.com/channels/737538781024092170/973722800294596608/973806665327599676) [Request for decorative heads](https://discord.com/channels/737538781024092170/973722800294596608/973802086414315572) [SPdari’s requests](https://discord.com/channels/737538781024092170/973722800294596608/973872001750020106)
 
+On May 13, 2022, Braki showed a player who was looking for a base around the Eirin Group’s open building area and explained that they could mark an available plot with a sign and build there. [Introduction to the Eirin Group’s area](https://discord.com/channels/737538781024092170/737538781024092173/974614437484961792) [Report on showing available plots](https://discord.com/channels/737538781024092170/737538781024092173/974615024893050880)
+
+The next day, Braki asked for help collecting 20 stacks of andesite for construction. [Request to gather andesite](https://discord.com/channels/737538781024092170/737538781024092173/974919246595391498)
+
 taka8621 pointed out that gravel could be obtained by bartering with piglins. KOTA-SAN said most of the requested items would be considered, and はっ replied that the missing arrows would be added to the trades. [How to obtain gravel](https://discord.com/channels/737538781024092170/973722800294596608/973784342348328971) [KOTA-SAN’s reply](https://discord.com/channels/737538781024092170/973722800294596608/973803543788134410) [はっ’s reply](https://discord.com/channels/737538781024092170/973722800294596608/973929434266628097)
 
 In January 2023, ゆり outlined the groundwork, plugin testing, and building steps for developing an RPG server. In February, ゆり shared the results of connection tests.
@@ -121,6 +125,8 @@ In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori b
 
 In May 2022, キツネコ announced an alternative boat race using a course built by Hako_Otoko. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
+On May 22, 2022, Edamame announced that an event had ended and asked players to count the Nether Stars they had collected. Edamame then invited them to a commemorative photo. [Call to count Nether Stars](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Invitation to the photo](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
 On August 3, 2022, &#12479;&#12465;&#12398;&#24237; asked players to suggest a name for the station next to the original spawn point and shared an in-game screenshot of the station. [Call for station names](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Station screenshot](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
 
 On August 9, 2022, while discussing preparations for a slot machine, \_BE\_Minksecond87 said that about two people had volunteered to help staff the event. [Report on event volunteers](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
@@ -152,6 +158,8 @@ In early 2023, Taiyaki (taiyaki5190) announced PvP in the Sky as its organizer a
 In February 2023, ゆり proposed demonstration runs and races once the Sega Empire International Circuit was complete.
 
 In October 2022, &#12422;&#12426; reported that the ice surface on a race circuit was finished and the course had been test-driven. In January 2023, Moon_666 suggested leaving the sides of the track level to make driving more technical. In February, &#12422;&#12426; named the Sega Empire and &#12354;&#12377;&#12383;&#12435; Kingdom as the main sponsors of a circuit. [Test-drive report](https://discord.com/channels/737538781024092170/779569416438415421/1031140077822300200) [Track design suggestion](https://discord.com/channels/737538781024092170/779569416438415421/1064057801447587932) [Sponsor announcement](https://discord.com/channels/737538781024092170/779569416438415421/1078683022020333698)
+
+On May 29, 2022, ゆり (BM\_yurikun) announced in game that filming for a promotional video was about to begin. [In-game filming announcement](https://discord.com/channels/737538781024092170/737538781024092173/980433961069203476)
 
 In August 2022, ゆり requested images from the old server for a promotional video in production. In March 2023, Yukke invited suggestions for places and buildings to feature in the official promotional video. On March 15, Yukke also invited players to help with the PV shoot. [Call for old server images](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Call for filming locations](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383) [Call for PV filming volunteers](https://discord.com/channels/737538781024092170/1085549992875401306/1085550145560645752)
 
@@ -502,6 +510,8 @@ In July 2022, Maro led construction of the former lobby and reported its complet
 On July 26, 2022, Moon\_666 reported placing a scaffolding block in the lobby to rescue another player.
 
 On August 2, 2022, Yukke reported adding a junction to the path leading to a mob farm.
+
+On July 24, 2022, ゆり (BM\_yurikun) reported that the in-game materials shop was complete. [Materials shop completion report](https://discord.com/channels/737538781024092170/737538781024092173/1000754855935217694)
 
 On July 27, 2022, ゆり (BM\_yurikun) reported creating a Discord server for the materials shop. [Materials shop Discord announcement](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 
