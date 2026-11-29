@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:11ddcbe7310ce5e95dbfabd0878a649352dce65be237d36f591de9fe9d372069
+sourceHash: sha256:b7b94c088b73d475560ea3d3cbf71dd891ee33b317875bf90adecd86939f249f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -459,7 +459,11 @@ Im Mai erklärte kuroneko229, dass damals jeder in der Entwicklungsstadt bauen k
 
 Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi no Mori und davon, zum Beginn des Projekts einen Baum gepflanzt zu haben. Im selben Monat berichtete KOTA-SAN auch, dass in Yasuragi no Mori eine Vorrichtung zur Herstellung unsichtbarer Gegenstandsrahmen gebaut worden war. Am 29. Oktober 2022 berichtete KOTA-SAN, eine Ausgabestelle für unsichtbare Gegenstandsrahmen eingerichtet zu haben.
 
-Am 16. Juli 2021 suchte shu8 Mitstreiter für ein im Kreativmodus begonnenes Bauvorhaben mit einer Fläche von 2.000 mal 2.000 Blöcken. [Aufruf zur Mithilfe am Bau](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760)
+Am 23. Mai 2021 suchte Hexia6164 Freiwillige für den Bau einer Baumfarm. [Aufruf zur Mithilfe beim Bau einer Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+
+Am 25. Juni 2021 kündigte yanyan E-Kore an, bei dem Spieler gemeinsam an einem Ort bauten. Am 2. Juli erklärte てぃあ, dass die Aktion nun Yasuragi no Mori hieß, und yanyan lud zur Teilnahme ein. [Ankündigung des gemeinsamen Bauens](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Umbenennung der Aktion](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Einladung zur Teilnahme](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
+
+Am 16. Juli 2021 suchte shu8 Mitstreiter für ein im Kreativmodus begonnenes Bauvorhaben mit einer Fläche von 2.000 mal 2.000 Blöcken. [Aufruf zur Mithilfe am Bau](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760) Am selben Tag bot てぃあ shu8 an, beim Bauen zu helfen, wenn es zeitlich passte. [Hilfsangebot für den Bau](https://discord.com/channels/737538781024092170/737538781024092173/865445408356827136)
 
 Am 3. August 2021 bat Sega um Hilfe beim Bau einer unterirdischen Baumfarm. [Bitte um Hilfe bei der unterirdischen Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
 
@@ -514,6 +518,8 @@ Yukke teilte zehn Screenshots, darunter Bauten und Selbstporträts im Spiel. Unt
 &#12384;&#12426; veröffentlichte Bilder aus der Umgebung von Ace Town, aus der alten Lobby und aus dem Gebiet des Eirin-Teams sowie von einem gemeinsamen Kampf gegen den Wither. Die Beiträge waren nach Orten oder Aktivitäten gruppiert. [Umgebung von Ace Town](https://discord.com/channels/737538781024092170/981561783707906118/982174866646106124) [Alte Lobby](https://discord.com/channels/737538781024092170/981561783707906118/982176359059181629) [Bilder des Eirin-Teams](https://discord.com/channels/737538781024092170/981561783707906118/982178105919701012) [Gemeinsamer Wither-Kampf](https://discord.com/channels/737538781024092170/981561783707906118/982176954478366780)
 
 Am 4. Juni 2022 teilte &#12414;&#12356;&#12369;&#12427; den Blick vom eigenen Haus, nachdem dort im FYG-Abschnitt der Gemeinschaftssiedlung das Spawnen von Monstern verhindert worden war. Am selben Tag kam ein Bild vom zweiten Stock des Handelshauses hinzu. Im Oktober 2024 steuerte &#12479;&#12465; Bilder von Straßen, einem Brunnen und Hochhäusern bei. [FYG nach der Sicherung gegen Monster-Spawns](https://discord.com/channels/737538781024092170/981561783707906118/982617540125675540) [Zweiter Stock des Handelshauses](https://discord.com/channels/737538781024092170/981561783707906118/982617100961067059) [Stadtbilder von Take](https://discord.com/channels/737538781024092170/981561783707906118/1291056986695401537)
+
+Am 22. Juni 2021 teilte てぃあ yanyan mit, dass das Serverteam dem Bau einer Mine beim June-Bride-Tor zugestimmt hatte. Am 9. Juli bot てぃあ an, bei der weiteren Arbeit an einer Mine zu helfen. [Abstimmung zum Standort der Mine](https://discord.com/channels/737538781024092170/737538781024092173/856852732844441620) [Hilfsangebot für eine Mine](https://discord.com/channels/737538781024092170/737538781024092173/862711033994543105) [Ergänzung zum Hilfsangebot](https://discord.com/channels/737538781024092170/737538781024092173/862711689086369832)
 
 Auf dem von Tomiryo geteilten Bild der Gemeinschaftsmine nennt ein Schild yanyan als Ersteller und trägt das Datum 24. Juni 2021. &#65425;&#65399;&#65438; teilte Bilder von einer offenen Grube und den Anbauflächen darin. [Schild an der Gemeinschaftsmine](https://discord.com/channels/737538781024092170/981561783707906118/981825742679732244) [Offene Grube und Anbauflächen](https://discord.com/channels/737538781024092170/981561783707906118/981564779074301962)
 

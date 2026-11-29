@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:11ddcbe7310ce5e95dbfabd0878a649352dce65be237d36f591de9fe9d372069
+sourceHash: sha256:b7b94c088b73d475560ea3d3cbf71dd891ee33b317875bf90adecd86939f249f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -459,7 +459,11 @@ In May, kuroneko229 announced that anyone could build in Development City at the
 
 In June 2021, KOTA-SAN reported the launch of the collaborative building project Yasuragi no Mori and said they had planted a tree to mark its start. That month, KOTA-SAN also reported that a device for making invisible item frames had been built at Yasuragi no Mori. On October 29, 2022, KOTA-SAN reported building a distribution station for invisible item frames.
 
-On July 16, 2021, shu8 invited others to join a 2,000-by-2,000 build already underway in Creative mode. [Call for help with the large build](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760)
+On May 23, 2021, Hexia6164 asked for volunteers to help build a tree farm. [Call for help building a tree farm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+
+On June 25, 2021, yanyan announced E-Kore, an event where players built together in one place. On July 2, てぃあ said the event had been renamed Yasuragi no Mori, and yanyan invited players to join. [Community build announcement](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Event name change](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitation to join](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
+
+On July 16, 2021, shu8 invited others to join a 2,000-by-2,000 build already underway in Creative mode. [Call for help with the large build](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760) That day, てぃあ offered to help shu8 build if time allowed. [Offer to help with construction](https://discord.com/channels/737538781024092170/737538781024092173/865445408356827136)
 
 On August 3, 2021, Sega asked for help building an underground tree farm. [Request for help with the underground tree farm](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
 
@@ -514,6 +518,8 @@ Yukke shared ten screenshots, including buildings and in-game selfies. The image
 &#12384;&#12426; posted pictures of the Ace Town area, the old lobby, the Eirin Team’s area, and a group Wither fight, grouping them by place or activity. [Around Ace Town](https://discord.com/channels/737538781024092170/981561783707906118/982174866646106124) [The old lobby](https://discord.com/channels/737538781024092170/981561783707906118/982176359059181629) [Eirin Team screenshots](https://discord.com/channels/737538781024092170/981561783707906118/982178105919701012) [Group Wither fight](https://discord.com/channels/737538781024092170/981561783707906118/982176954478366780)
 
 On June 4, 2022, &#12414;&#12356;&#12369;&#12427; shared a view from their house after making the FYG section of the shared housing area safe from mob spawns. The same day, they shared a picture of the trading hall’s second floor. In October 2024, &#12479;&#12465; contributed screenshots of streets, a fountain, and tall buildings to the thread. [FYG after spawn-proofing](https://discord.com/channels/737538781024092170/981561783707906118/982617540125675540) [Second floor of the trading hall](https://discord.com/channels/737538781024092170/981561783707906118/982617100961067059) [Town screenshots shared by Take](https://discord.com/channels/737538781024092170/981561783707906118/1291056986695401537)
+
+On June 22, 2021, てぃあ told yanyan that staff had approved building a mine near the June Bride gate. On July 9, てぃあ offered to help continue work on a mine. [Coordination of the mine location](https://discord.com/channels/737538781024092170/737538781024092173/856852732844441620) [Offer to help with a mine](https://discord.com/channels/737538781024092170/737538781024092173/862711033994543105) [Follow-up on the offer](https://discord.com/channels/737538781024092170/737538781024092173/862711689086369832)
 
 In a screenshot Tomiryo shared of the communal mine, a sign credits yanyan as its creator and bears the date June 24, 2021. &#65425;&#65399;&#65438; shared pictures of an open pit and the farm plots within the excavation. [Communal mine sign](https://discord.com/channels/737538781024092170/981561783707906118/981825742679732244) [Open pit and farm plots](https://discord.com/channels/737538781024092170/981561783707906118/981564779074301962)
 
