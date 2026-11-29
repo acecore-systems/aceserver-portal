@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:b66757268ae35626a82bea2fde239faf35473ff8182c8629a761367fc7a8f11b
+sourceHash: sha256:91728fc487cdbb6cd33ea997d1342c7e4291c25dc6c39700f2fb771499050928
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -128,6 +128,8 @@ Für das Neue Sommerfest am 21. August 2022 suchte ゆり nach Ständen und Prog
 edamameRex_java (Edamame) kündigte einen eigenen Stand an. Moon_666 stellte das Angebot am eigenen Stand vor, darunter ein Gacha. Nach dem Fest teilte Yukke Eindrücke und dankte ゆり, Edamame und den Standbetreibern. [Ankündigung von Edamames Stand](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Ankündigung von Moon_666s Stand](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Eindrücke und Dank nach dem Fest](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
 
 Im Oktober 2022 lud nuu\_mink zum Besuch des Casinos und der Bar von POCKET ACES CASINO ein. Am 30. Oktober kündigte nuu\_mink eine Halloween-Veranstaltung an, die in der Bar geplant war.
+
+Am 30. Oktober 2022 bat \_BE\_Minksecond87 die Spielenden, sich für ein Gruppenfoto im Spiel zu versammeln und hinzusetzen. [Einladung zum Gruppenfoto](https://discord.com/channels/737538781024092170/737538781024092173/1036282746298970192)
 
 Im November 2022 berichtete yanyan_fafnir, dass ゆり (Yū) auf Empfehlung von Sosuke die Rolle „Supporter“ übernommen hatte. [Bekanntgabe der Ernennung](https://discord.com/channels/737538781024092170/774152638450237460/1043527218191663114)
 
@@ -532,6 +534,8 @@ taibon0727 stellte Materialien wie Glas, einen Platz für Transportboote und ein
 Am 20. Oktober 2022 lud ジェスター Neulinge ein, sich um das frühere Haus im Spiel und Gegenstände als Geschenk zu bewerben. Am 23. Oktober meldete ジェスター, dass das Angebot ohne Bewerbungen beendet worden war. [Angebot für Neulinge](https://discord.com/channels/737538781024092170/779569416438415421/1032634176064725073) [Meldung zum Ende des Angebots](https://discord.com/channels/737538781024092170/779569416438415421/1033625009085743114)
 
 Am 29. Oktober 2022 meldete Moon\_666, dass mehrere Hütten für kurze Aufenthalte von neuen Spielern fertiggestellt waren. [Fertigstellung der Hütten](https://discord.com/channels/737538781024092170/779569416438415421/1035908871044210708)
+
+Am 5. November 2022 lud Sh31415 andere zum gemeinsamen Abbau ein, um eine neue Gemeinschaftsmine mit Seitenstollen auszuprobieren. [Einladung zum Test der Gemeinschaftsmine](https://discord.com/channels/737538781024092170/737538781024092173/1038400589022892062)
 
 Im November 2022 bat あすたん um Mithilfe beim Bau des Königreichs Asutan. [Aufruf zur Mithilfe beim Bau des Königreichs](https://discord.com/channels/737538781024092170/779569416438415421/1041014423223009372)
 

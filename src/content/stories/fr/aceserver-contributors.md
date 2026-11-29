@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:b66757268ae35626a82bea2fde239faf35473ff8182c8629a761367fc7a8f11b
+sourceHash: sha256:91728fc487cdbb6cd33ea997d1342c7e4291c25dc6c39700f2fb771499050928
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -128,6 +128,8 @@ En amont du Nouveau Festival d’été du 21 août 2022, ゆり a lancé un appe
 edamameRex_java (Edamame) a annoncé son stand. Moon_666 a présenté ce qui serait proposé à son stand, dont un gacha. Après le festival, Yukke a donné ses impressions et remercié ゆり, Edamame et les personnes qui tenaient les stands. [Annonce du stand d’Edamame](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Annonce du stand de Moon_666](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Impressions et remerciements après le festival](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
 
 En octobre 2022, nuu\_mink a invité les joueurs à visiter le casino et le bar de POCKET ACES CASINO. Le 30 octobre, nuu\_mink a annoncé une activité d’Halloween prévue au bar.
+
+Le 30 octobre 2022, \_BE\_Minksecond87 a invité les joueurs à se rassembler et à s’asseoir pour une photo de groupe en jeu. [Invitation à la photo de groupe](https://discord.com/channels/737538781024092170/737538781024092173/1036282746298970192)
 
 En novembre 2022, yanyan_fafnir a annoncé que ゆり (Yū) avait rejoint l’équipe de soutien sur la recommandation de Sosuke. [Annonce de la nomination](https://discord.com/channels/737538781024092170/774152638450237460/1043527218191663114)
 
@@ -532,6 +534,8 @@ taibon0727 a préparé des matériaux, dont du verre, un espace pour les bateaux
 Le 20 octobre 2022, ジェスター a invité les nouveaux joueurs à se porter candidats pour recevoir gratuitement son ancienne maison dans le jeu et des objets. Le 23 octobre, ジェスター a annoncé la clôture de cette offre sans candidature. [Annonce du don](https://discord.com/channels/737538781024092170/779569416438415421/1032634176064725073) [Annonce de clôture de l’offre](https://discord.com/channels/737538781024092170/779569416438415421/1033625009085743114)
 
 Le 29 octobre 2022, Moon\_666 a annoncé que plusieurs chalets destinés aux courts séjours des nouveaux joueurs étaient terminés. [Annonce de l’achèvement des chalets](https://discord.com/channels/737538781024092170/779569416438415421/1035908871044210708)
+
+Le 5 novembre 2022, Sh31415 a invité d’autres joueurs à miner ensemble pour essayer une nouvelle mine commune à galeries ramifiées. [Invitation à essayer la mine commune](https://discord.com/channels/737538781024092170/737538781024092173/1038400589022892062)
 
 En novembre 2022, あすたん a invité les joueurs à participer à la construction du royaume d’Asutan. [Appel à contribuer à la construction du royaume](https://discord.com/channels/737538781024092170/779569416438415421/1041014423223009372)
 
