@@ -161,7 +161,7 @@ export const festivalCredits = {
 
 interface RoadmapEntry {
   id: string
-  state: 'held' | 'announced' | 'proposals'
+  state: 'held' | 'mentioned' | 'proposals'
   date: string | null
   source: string
 }
@@ -176,7 +176,7 @@ export const roadmapEntries = [
   },
   {
     id: 'winterEvent',
-    state: 'announced',
+    state: 'mentioned',
     date: null,
     source:
       'https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160',
@@ -190,7 +190,7 @@ export const roadmapEntries = [
 ] as const satisfies readonly RoadmapEntry[]
 
 type RoadmapId = (typeof roadmapEntries)[number]['id']
-export const roadmapCheckedDate = '2026-11-21'
+export const roadmapCheckedDate = '2026-11-29'
 
 export interface ContributorStoryCopy {
   navigation: string
@@ -251,7 +251,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     },
     checkedDate: '{date}時点',
     unscheduled: '日程未発表',
-    status: { held: '開催済み', announced: '予告済み', proposals: '提案受付' },
+    status: { held: '開催済み', mentioned: '言及あり', proposals: '提案受付' },
     roadmapDetails: {
       trickOrRun: {
         title: 'Trick-or-run',
@@ -262,7 +262,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: '冬のイベント企画',
         description:
-          '11月の開催結果の報告で、次の冬の大型企画について案内がありました。',
+          '11月の開催結果の報告で、冬に大型企画を行う可能性に触れています。',
         link: '冬の企画に触れた報告',
       },
       conceptServer: {
@@ -318,7 +318,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     unscheduled: 'Date not announced',
     status: {
       held: 'Held',
-      announced: 'Announced',
+      mentioned: 'Mentioned',
       proposals: 'Open to proposals',
     },
     roadmapDetails: {
@@ -331,7 +331,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Winter event',
         description:
-          'The November results post mentioned a major winter event in the works.',
+          'The November results post mentioned the possibility of a major winter event.',
         link: 'Report mentioning the winter event',
       },
       conceptServer: {
@@ -374,7 +374,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     },
     checkedDate: '截至 {date}',
     unscheduled: '日期尚未公布',
-    status: { held: '已举办', announced: '已预告', proposals: '征集提案' },
+    status: { held: '已举办', mentioned: '已提及', proposals: '征集提案' },
     roadmapDetails: {
       trickOrRun: {
         title: 'Trick-or-run',
@@ -383,7 +383,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       },
       winterEvent: {
         title: '冬季活动',
-        description: '11 月发布的活动结果提到了正在筹划的冬季大型活动。',
+        description: '11 月发布的活动结果提到了举办冬季大型活动的可能性。',
         link: '提及冬季活动的公告',
       },
       conceptServer: {
@@ -442,7 +442,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     unscheduled: 'Fecha sin anunciar',
     status: {
       held: 'Celebrado',
-      announced: 'Anunciado',
+      mentioned: 'Mencionado',
       proposals: 'Se aceptan propuestas',
     },
     roadmapDetails: {
@@ -455,7 +455,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Evento de invierno',
         description:
-          'El informe de resultados de noviembre mencionó que se estaba preparando un gran evento de invierno.',
+          'El informe de resultados de noviembre mencionó la posibilidad de celebrar un gran evento de invierno.',
         link: 'Informe que menciona el evento de invierno',
       },
       conceptServer: {
@@ -515,7 +515,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     unscheduled: 'Data ainda não anunciada',
     status: {
       held: 'Realizado',
-      announced: 'Anunciado',
+      mentioned: 'Mencionado',
       proposals: 'Aberto a propostas',
     },
     roadmapDetails: {
@@ -528,7 +528,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Evento de inverno',
         description:
-          'A publicação de resultados de novembro mencionou um grande evento de inverno em preparação.',
+          'A publicação de resultados de novembro mencionou a possibilidade de realizar um grande evento de inverno.',
         link: 'Publicação que menciona o evento de inverno',
       },
       conceptServer: {
@@ -587,7 +587,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     unscheduled: 'Date non annoncée',
     status: {
       held: 'Terminé',
-      announced: 'Annoncé',
+      mentioned: 'Évoqué',
       proposals: 'Propositions ouvertes',
     },
     roadmapDetails: {
@@ -600,7 +600,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Événement d’hiver',
         description:
-          'La publication des résultats de novembre a évoqué un grand événement d’hiver en préparation.',
+          'La publication des résultats de novembre a évoqué la possibilité d’un grand événement d’hiver.',
         link: 'Compte rendu évoquant l’événement d’hiver',
       },
       conceptServer: {
@@ -651,7 +651,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     unscheduled: '일정 미발표',
     status: {
       held: '개최 완료',
-      announced: '개최 예고',
+      mentioned: '언급됨',
       proposals: '제안 접수',
     },
     roadmapDetails: {
@@ -663,7 +663,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: '겨울 이벤트',
         description:
-          '11월 결과 보고에서 다음 대규모 겨울 이벤트의 기획을 언급했습니다.',
+          '11월 결과 보고에서 대규모 겨울 이벤트를 열 가능성을 언급했습니다.',
         link: '겨울 이벤트가 언급된 보고',
       },
       conceptServer: {
@@ -722,7 +722,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     unscheduled: 'Termin noch offen',
     status: {
       held: 'Fand statt',
-      announced: 'Angekündigt',
+      mentioned: 'Erwähnt',
       proposals: 'Vorschläge willkommen',
     },
     roadmapDetails: {
@@ -735,7 +735,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Winterevent',
         description:
-          'Im Ergebnisbericht vom November wurde ein großes Winterevent in Aussicht gestellt.',
+          'Im Ergebnisbericht vom November wurde die Möglichkeit eines großen Winterevents erwähnt.',
         link: 'Bericht mit dem Hinweis auf das Winterevent',
       },
       conceptServer: {
@@ -792,7 +792,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     unscheduled: 'Дата пока не объявлена',
     status: {
       held: 'Состоялось',
-      announced: 'Анонсировано',
+      mentioned: 'Упомянуто',
       proposals: 'Приём предложений',
     },
     roadmapDetails: {
@@ -805,7 +805,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Зимнее событие',
         description:
-          'В ноябрьской публикации об итогах упоминалось крупное зимнее событие, которое готовят организаторы.',
+          'В ноябрьской публикации об итогах упоминалась возможность провести крупное зимнее событие.',
         link: 'Публикация с упоминанием зимнего события',
       },
       conceptServer: {
