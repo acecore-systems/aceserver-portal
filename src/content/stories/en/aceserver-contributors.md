@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:eac869c985c9a806e38f90d0211949066f00aca29d706cd1f47c7652973f40f0
+sourceHash: sha256:530893c557984cd354e5bcb0fb284f58f0ae715a5855f0c0180f74167fd7b172
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -122,6 +122,8 @@ On June 17, 2021, KOTA-SAN proposed a screenshot contest to mark the launch of a
 In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 by inviting listener messages and explaining the program and schedule. はっ also announced the next broadcast and its topic for listener messages.
 
 In autumn 2021, てぃあ prepared a spot for a Christmas display beside the town hall, built the tree, and invited people to help decorate. YM reported building a Christmas house.
+
+In April 2021, moko1128’s series about Ace Server was shared on Discord. It covered Suke Village and its library, the casino, a Western-style castle, and the residential area. [Suke Village and the library](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Casino episode](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Castle episode](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Residential area episode](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
 On November 24, 2021, Game\_Tokumei suggested holding a social event. [Social event proposal](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
 
@@ -243,6 +245,8 @@ For the 2023 Hatt Harvest Festival, taiyaki5190 shared the rules and schedule. T
 
 On October 19, 2023, PillowKebap called for PvP testers. [Call for PvP testers](https://discord.com/channels/737538781024092170/773171457487929344/1164527658013569135)
 
+On October 25, 2023, Take shared a trial video on Discord about renovations at TT-mae Station. [Post sharing the station renovation video](https://discord.com/channels/737538781024092170/773171457487929344/1166454075852853309)
+
 In November 2023, あすたん invited entries to the Aceserver Photo Contest and Hatto was named as a judge. Biwahoshi was among the people who entered work. [Photo contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a competition using bows and double jumps. The proposal listed Master\_Yinfe for commentary and camera work. On November 15, &#12422;&#12426; drafted a photo-based location hunt in which players would get early access to the world and report when they found a location shown in a clue. The old thread also contains an ACEGUESSR title image and a score sheet tallying correct answers.
@@ -352,6 +356,8 @@ From November to December 2025, sh invited people who had never played mahjong t
 On November 24, 2025, タケ invited suggestions for the year-end event’s name. &#12356;&#12396;&#12397;&#12371; proposed “&#24179;&#26041;&#25968;&#65;&#83;&#70;”, タケ proposed “&#12402;&#12425;&#12367;&#65;&#83;&#70;”, End&#12539;コッカー proposed “&#28783;&#12427;&#97;&#115;&#102;”, and sekisei proposed “&#12388;&#12367;&#12427;&#65;&#83;&#70;” on November 30. タケ announced the runoff on December 14. When it closed on December 15, “#&#12388;&#12367;&#12427;&#65;&#83;&#70;” had the most votes at 57%.
 
 Ahead of the end of 2025, Pluto announced Herobrine, a parkour event with nine stages.
+
+On January 1, 2025, sekisei relayed sh’s announcement about forming guilds for the new server and an event to build its lobby. [Call for guilds and lobby builders](https://discord.com/channels/737538781024092170/774152638450237460/1323677415083606047)
 
 On December 1, 2025, sekisei announced 15-minute slots for player-led activities at the winter event. Players could take part by proposing an activity, sharing organizational duties, or running an activity themselves. [Call for player-led winter activities](https://discord.com/channels/737538781024092170/774152638450237460/1445002550951809085)
 
@@ -743,7 +749,13 @@ In August 2021, KOTA-SAN compiled a list of useful commands for the plugins inst
 
 According to old Discord records, in August 2021 KOTA-SAN reported creating and launching Ace-kun, a bot that automatically sent instructions to newcomers in the lobby. In January 2022, KOTA-SAN reported restoring Ace-kun as one of the co-creators of Ace-kun and Kutya. In May, KOTA-SAN added automatic posting of a self-introduction template.
 
+On September 22, 2021, てぃあ directed a player to the map of shared facilities on Discord. izaiza28 said that instructions for linking to Discord were available beyond the gate. [Where to find the map](https://discord.com/channels/737538781024092170/737538781024092173/890244822416379955) [Discord linking guidance](https://discord.com/channels/737538781024092170/737538781024092173/890244174710980679)
+
 On September 26, 2021, てぃあ explained that linking with Discord was required to enter the world at the time and outlined the process starting with joining Discord. [Joining and linking with Discord at the time](https://discord.com/channels/737538781024092170/773171457487929344/891626480537325618)
+
+On September 26, 2021, ringoponn marked out the area to level and showed participants where building materials and food were stored. [Area to level](https://discord.com/channels/737538781024092170/737538781024092173/891455240858107914) [Building materials storage](https://discord.com/channels/737538781024092170/737538781024092173/891455432755925052) [Food storage](https://discord.com/channels/737538781024092170/737538781024092173/891455969203212368)
+
+On September 27, 2021, はっくん announced the start of filming a guide to Ace Server’s facilities and reported finishing the shoot that day. [Filming announcement](https://discord.com/channels/737538781024092170/737538781024092173/891902639858663485) [Report that filming was complete](https://discord.com/channels/737538781024092170/737538781024092173/891915535992881242)
 
 On October 1, 2021, KOTA-SAN said they could still pass questions along to the server team after stepping away from their role on it. [Notice about passing questions to the server team](https://discord.com/channels/737538781024092170/773171457487929344/893335023158173729)
 
@@ -757,9 +769,13 @@ On March 31, 2022, while testing an item in Azkaban, taibon852 reported that it 
 
 On April 21, 2022, &#12414;&#12356;&#12369;&#12427; proposed dividing responsibility for helping new players get oriented by time slot. KOTA-SAN suggested leaving that help up to players who volunteered.
 
+On November 21, 2021, while discussing replanting crops, てぃあ thanked \_BE\_FibroidBugle for helping. [Thanks for helping](https://discord.com/channels/737538781024092170/737538781024092173/911821558635442196) [Reply from the contributor](https://discord.com/channels/737538781024092170/737538781024092173/911821776495976448)
+
 On December 28, 2021, はっくん explained the role of the Discord account-linking bot to a player. The following day, はっくん offered to show a player where prepared building plots were available. [Explanation of the account-linking bot](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Offer to show the building plots](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
 
 On January 31, 2022, Hachi explained that materials were gathered in designated areas and offered to show where to go. [Explanation of material gathering areas](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Offer to show the location](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
+
+On February 5, 2022, mugishino shared the official video guide to Ace Server’s facilities for reference. The video description lists timestamps for the tree farm, mine, shared fields and other facilities. [Post sharing the official facilities guide](https://discord.com/channels/737538781024092170/773171457487929344/939372243635560458)
 
 On February 6, 2022, はっくん directed a player to guides on the official YouTube channel and explained where to find stone and wood. [Reference to the video guides](https://discord.com/channels/737538781024092170/737538781024092173/939767445479104532) [Where to find stone and wood](https://discord.com/channels/737538781024092170/737538781024092173/939767947608600666)
 
@@ -905,7 +921,7 @@ On October 26, 2023, Syake checked the wiki and reported being unable to find wh
 
 In December 2023, after winning a PvP competition, taiyaki5190 asked for ideas for new Azkaban items. Barrel2next proposed armor and a sword that would produce an effect when used together. nnn\_percent proposed a consumable item that would let players pass through blocks temporarily. [Call for item ideas](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Armor and sword proposal](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposal for an item that lets players pass through blocks](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
-In January 2024, あすたん opened a Discord server, the Ace Server Leaderboard Archive (ASLA), to collect records from Aceserver. They explained the participation rules and how to submit records. あすたん also posted lists covering mining, statistics, and ingots. キツネコ, Feruno, and Taiyaki sent statistics to the submissions channel, and Tabekirareta Potechi proposed candidates for records such as the first castle.
+In January 2024, あすたん opened a Discord server, the Ace Server Leaderboard Archive (ASLA), to collect records from Aceserver. They explained the participation rules and how to submit records. あすたん also posted lists covering mining, statistics, and ingots. キツネコ, Feruno, and Taiyaki sent statistics to the submissions channel, and Tabekirareta Potechi proposed candidates for records such as the first castle. [ASLA launch announcement](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
 
 On March 26, 2024, Mugi explained that supporters at the time helped the server team and guided newcomers. [Supporter responsibilities at the time](https://discord.com/channels/737538781024092170/773171457487929344/1222193389349372005)
 
@@ -950,6 +966,8 @@ In September 2025, sekisei outlined ideas for creating minigame rooms, joining t
 On September 12, 2025, Yukke shared a draft plan for in-game currency. It proposed using Ace Coins in the lobby and in minigames, among other places, and keeping the existing Grass Points on the Survival and Season Servers.
 
 On October 1, 2025, Pluto proposed adding a feature to the lobby that could reset player progress.
+
+On September 3, 2025, sekisei outlined the staff structure and explained that supporters helped run several categories. [Announcement about staff roles](https://discord.com/channels/737538781024092170/774152638450237460/1412728612972662936)
 
 On October 5, 2025, sekisei identified questions to clarify about the proposed server setup and currency system. These included how to check Ace Coins, how world data would be saved, and whether events could be held on the Main Server. [Questions about server setup and currency](https://discord.com/channels/737538781024092170/773171457487929344/1424077696555815053)
 
