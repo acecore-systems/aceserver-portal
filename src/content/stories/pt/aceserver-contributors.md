@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:9120dabd39a1d3e6db0387798aedd89943ec46345917b9b9dcbf5dfd9fff0215
+sourceHash: sha256:772541d38c19d91a7b7ad5f09e38ee672a93559e2b795f1a2f4465b8ab09b821
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -58,6 +58,12 @@ Como titular da A Yū (A-shō), ゆり (Yū) apresentou a venda de materiais e p
 Em 16 de janeiro de 2022, はっ perguntou na discussão sobre desenvolvimento de produtos que novos itens os jogadores queriam ver à venda no &#20844;&#30410;&#25152;. KOTA-SAN anotou as ideias de venda levantadas no bate-papo por voz. KOTA-SAN também indicou o açougue do hipódromo. Caruna pediu melancias para poções, e tanto sugeriu oferecer livros encantados com Infinidade e trocar netherrack por esmeraldas. [Pedido de sugestões para novos itens](https://discord.com/channels/737538781024092170/932084170392494080/932084170392494080) [Anotações das ideias de venda](https://discord.com/channels/737538781024092170/932084170392494080/932114105228206100) [Açougue do hipódromo](https://discord.com/channels/737538781024092170/932084170392494080/932224727060185139) [Sugestão de Caruna](https://discord.com/channels/737538781024092170/932084170392494080/932258447657955458) [Sugestão de livros com Infinidade](https://discord.com/channels/737538781024092170/932084170392494080/933396231147905096) [Troca proposta por tanto](https://discord.com/channels/737538781024092170/932084170392494080/935898978816524389)
 
 Em 2022, s1nan0sub divulgou as regras de uso da Vila Iroha e informou que o depósito compartilhado da Vila Inaba estava concluído.
+
+Entre o fim de março e abril de 2022, Braki (BURAKI03) informou que assumiu e concluiu a sede do grupo Eirin, uma recriação do Parlamento Húngaro. Segundo Braki, várias pessoas forneceram materiais e a construção levou cinco dias. [Construção e apoio com materiais](https://discord.com/channels/737538781024092170/737538781024092173/958295424182128640) [Relato da retomada da construção](https://discord.com/channels/737538781024092170/737538781024092173/960430678460219402) [Duração da obra](https://discord.com/channels/737538781024092170/737538781024092173/961862075884372008)
+
+Em 2 de abril de 2022, BURAKI03 informou que o armazém que Ringo estava construindo tinha sido concluído. [Relato da conclusão do armazém](https://discord.com/channels/737538781024092170/737538781024092173/959673127653232650)
+
+Em 9 de abril de 2022, Barrel2next se ofereceu para ajudar Doku com uma construção. [Oferta de ajuda na construção](https://discord.com/channels/737538781024092170/737538781024092173/962334483879718922)
 
 Em 26 de abril de 2022, Hagedokuro apresentou a parte na superfície da construção provisoriamente chamada de “Dosukebe-dō” e explicou que era permitido construir uma casa nas proximidades. [Apresentação da construção](https://discord.com/channels/737538781024092170/737538781024092173/968469671726702652) [Orientação sobre moradias](https://discord.com/channels/737538781024092170/737538781024092173/968470293171568651)
 
@@ -125,9 +131,15 @@ Em 18 de fevereiro de 2022, Kfemoka\_kfe escreveu um texto de divulgação do Ac
 
 Em 25 de fevereiro de 2022, Gui disse ter a impressão de que ícones feitos por voluntários haviam sido adotados em vários espaços relacionados ao Aceserver. [Lembrança sobre ícones feitos por voluntários](https://discord.com/channels/737538781024092170/773171457487929344/946673256465825843)
 
+Em 5 de março de 2022, YM1529 pediu que os participantes se reunissem com as estrelas do Nether e indicou onde tirar a foto comemorativa. [Local da foto](https://discord.com/channels/737538781024092170/737538781024092173/949567820822372372)
+
+Em 20 de março de 2022, taka8621 disse a Taibon que seria possível organizar um evento para reiniciar as torres de obsidiana. [Orientação sobre o evento](https://discord.com/channels/737538781024092170/737538781024092173/954935651785117726)
+
 Em abril de 2022, durante a preparação do segundo Ace Fest, KOTA-SAN indicou キツネコ e outras pessoas como responsáveis pela montagem do local e Mugi pela produção do vídeo de prévia. キツネコ informou que havia criado um novo gacha de poções.
 
 Em abril de 2022, NCGpotechi preparou seis locais para consideração no concurso de construção de Yasuragi no Mori, ligado ao segundo Ace Fest. Em maio, KOTA-SAN anunciou o cancelamento da votação. Em 15 de maio, YM informou que havia terminado sua própria construção e compartilhou uma foto.
+
+Em 11 de abril de 2022, Braki orientou os participantes do desafio do Wither a se reunir perto do sinalizador rosa. [Aviso sobre o ponto de encontro](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
 
 Em maio de 2022, キツネコ anunciou uma corrida alternativa de barcos em uma pista construída por Hako_Otoko. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
@@ -437,6 +449,8 @@ Em 20 de fevereiro de 2022, &#12414;&#12356;&#12369;&#12427; pediu ajuda para ni
 
 Em 1º de março de 2022, Tomiryo apresentou um plano para montar um dispositivo de preparo de poções perto da plantação comunitária. No dia 2, はっ concordou com a construção e indicou um dispositivo já existente como referência.
 
+Em 11 de março de 2022, quando amechan0 disse que reuniria materiais para uma construção, \_BE\_taibon0727 se ofereceu para ajudar a conseguir materiais e terreno. [Oferta de materiais](https://discord.com/channels/737538781024092170/737538781024092173/951653224417484821) [Oferta de ajuda com o terreno](https://discord.com/channels/737538781024092170/737538781024092173/951653369552986192)
+
 Em março de 2022, タケ pediu ajuda para nivelar o terreno onde seria feita uma arte no chão. Em 1º de abril, informou que a obra estava concluída e agradeceu a quem ajudou a nivelar o terreno ou forneceu materiais. [Pedido de ajuda para nivelar o terreno](https://discord.com/channels/737538781024092170/779569416438415421/957990944374927420) [Relato da conclusão da arte no chão](https://discord.com/channels/737538781024092170/779569416438415421/959368128943489085)
 
 Em 19 de março de 2022, foi divulgado o andamento da construção de &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;, e &#38609;&#12387;&#21306; disse que vinha ajudando aos poucos. Em 27 de março, após um pedido de ajuda para reparar ferramentas, Taibon contou que Buraki havia ajudado no trabalho. Em 4 de abril, Teiō se ofereceu para ajudar na escavação a céu aberto de Taibon, que depois agradeceu a colaboração. [Andamento da obra de Nishikino Sega](https://discord.com/channels/737538781024092170/779569416438415421/954708825829703720) [Ajuda de Zakku](https://discord.com/channels/737538781024092170/779569416438415421/954717365927571516) [Ajuda de Buraki](https://discord.com/channels/737538781024092170/779569416438415421/957575859303223297) [Oferta de ajuda de Teiō](https://discord.com/channels/737538781024092170/779569416438415421/960436243148185631) [Agradecimento de Taibon](https://discord.com/channels/737538781024092170/779569416438415421/960509732894933032)
@@ -712,6 +726,12 @@ Em 5 de março de 2022, \_BE\_NumberYapper propôs reorganizar o guia das instal
 Em 31 de março de 2022, durante o teste de um item em Azkaban, taibon852 informou que era preciso pó de blaze para usá-lo. Master_Yinfe observou que o item voltava a visão do jogador para um mob infernal e parecia funcionar a uma distância maior do que aquela em que a barra do chefe aparecia.
 
 Em 21 de abril de 2022, &#12414;&#12356;&#12369;&#12427; propôs organizar por faixas de horário a orientação aos novos jogadores. KOTA-SAN sugeriu deixar essa ajuda a cargo de quem se oferecesse.
+
+Em 21 de março de 2022, taka8621 propôs construir, acima do lobby, os rostos da equipe, dos apoiadores e dos jogadores regulares. [Proposta de rostos acima do lobby](https://discord.com/channels/737538781024092170/737538781024092173/955119435180564483)
+
+Em 17 de abril de 2022, Braki disse que tirou capturas de tela para relatar uma situação dentro do jogo a pedido de outro jogador. [Captura para o relato](https://discord.com/channels/737538781024092170/737538781024092173/965000339768082453) [Confirmação da captura](https://discord.com/channels/737538781024092170/737538781024092173/965000584115675226)
+
+Em 21 de abril de 2022, \_BE\_taibon0727 mostrou opções de moradia e o armazém compartilhado a um jogador que procurava onde morar e se ofereceu para ajudá-lo a reunir materiais. [Opções de moradia](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Oferta de ajuda com materiais](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Orientação sobre o armazém compartilhado](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
 Em 2 de maio de 2022, KOTA-SAN mostrou a Mutsuki\_WTR, que procurava materiais de construção, onde a lã estava guardada e informou que era de uso livre. [Orientação no depósito de lã](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
