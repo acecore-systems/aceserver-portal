@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:91728fc487cdbb6cd33ea997d1342c7e4291c25dc6c39700f2fb771499050928
+sourceHash: sha256:e788f192f26443e28a74f20501f87be54306b5e3f0bf622fff2a9b52c401f247
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -126,6 +126,8 @@ Le 3 août 2022, &#12479;&#12465;&#12398;&#24237; a demandé des idées de nom p
 En amont du Nouveau Festival d’été du 21 août 2022, ゆり a lancé un appel à propositions de stands et d’animations. Le 15 août, ゆり a indiqué avoir aménagé un lieu pour stocker les feux d’artifice. Le jour même, ゆり a annoncé la tenue du festival et présenté le programme, avec notamment des feux d’artifice, un aperçu de la vidéo promotionnelle et la clôture. [Annonce du jour du festival](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
 edamameRex_java (Edamame) a annoncé son stand. Moon_666 a présenté ce qui serait proposé à son stand, dont un gacha. Après le festival, Yukke a donné ses impressions et remercié ゆり, Edamame et les personnes qui tenaient les stands. [Annonce du stand d’Edamame](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Annonce du stand de Moon_666](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Impressions et remerciements après le festival](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
+
+Le 21 août 2022, \_BE\_taibon0727 a invité les joueurs à participer à une photo souvenir en jeu. [Invitation à la photo](https://discord.com/channels/737538781024092170/737538781024092173/1010903576312291428)
 
 En octobre 2022, nuu\_mink a invité les joueurs à visiter le casino et le bar de POCKET ACES CASINO. Le 30 octobre, nuu\_mink a annoncé une activité d’Halloween prévue au bar.
 
@@ -501,7 +503,11 @@ Le 2 août 2022, Yukke a indiqué avoir ajouté un embranchement au chemin qui m
 
 En août 2022, \_BE\_Kuten2021110 a commencé à délimiter avec de la terre le site de la place provisoirement appelée Ace et a demandé de l’aide pour la construction et la conception du stade. \_BE\_Kuten2021110 a aussi partagé un plan dessiné à la main montrant un parcours autour de la place, des écuries et un espace pour les stands. Cette personne a aussi préparé un premier plan d’écuries et partagé quatre captures d’écran montrant l’extérieur et l’intérieur. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) a montré une photo d’écuries comme référence et proposé un toit triangulaire en ardoise des abîmes. Le lendemain, \_BE\_Kuten2021110 a partagé une image de l’ossature que cette personne avait construite dans un monde de test.
 
-En août 2022, Yukke a indiqué dans l’ancien salon Discord de la ligue PvP que la salle d’attente était presque terminée. Le 15 août, KOTA-SAN a utilisé le même salon pour inviter les membres à donner leur avis sur la ligue PvP. Le 17 août, KOTA-SAN a annoncé avoir construit une arène souterraine. Le 24 août, ゆり a partagé quatre images de la scène du LuMiSIA Dome et expliqué comment la disposition des murs et des cactus modifiait les déplacements et la façon de jouer. Le 28 août, ゆり a annoncé la fin de l’aménagement des places en terrasse et partagé une photo montrant des rangées de sièges couverts.
+Le 18 août 2022, NCGpoteti a expliqué qu’une construction nécessitait beaucoup de matériaux en pierre. n0gisu a proposé de livrer régulièrement de la pierre. [Matériaux nécessaires](https://discord.com/channels/737538781024092170/737538781024092173/1009748865756434452) [Offre de fournir de la pierre](https://discord.com/channels/737538781024092170/737538781024092173/1009749480616230933)
+
+Le 21 août 2022, Moon\_666 a proposé d’ouvrir à tous une ferme à golems de fer construite par un joueur. [Proposition d’ouvrir la ferme](https://discord.com/channels/737538781024092170/737538781024092173/1010664191780196352)
+
+En août 2022, Yukke a indiqué dans l’ancien salon Discord de la ligue PvP que la salle d’attente était presque terminée. Le 15 août, KOTA-SAN a utilisé le même salon pour inviter les membres à donner leur avis sur la ligue PvP. Le 17 août, KOTA-SAN a annoncé avoir construit une arène souterraine. Le 24 août, ゆり a partagé quatre images de la scène du LuMiSIA Dome et expliqué comment la disposition des murs et des cactus modifiait les déplacements et la façon de jouer. Le 28 août, ゆり a annoncé la fin de l’aménagement des places en terrasse et partagé une photo montrant des rangées de sièges couverts. Le lendemain, le 29 août, ゆり (BM\_yurikun) a invité les joueurs à participer à un test dans le dôme. [Appel à participer au test](https://discord.com/channels/737538781024092170/737538781024092173/1013770485156298823)
 
 Le 16 septembre, &#12450;&#12510;&#12484; a indiqué avoir construit les structures de base de l’entrée, de la scène, de la salle d’attente des joueurs, des tribunes, de la cabine de commentaires et des couloirs. La décoration était la prochaine étape.
 
@@ -736,6 +742,8 @@ En août 2022, taka8621 a demandé des avis sur une proposition visant à proté
 En août 2022, taka8621 a partagé une version testée d’un plugin contre le sabotage qui limitait ce que les joueurs pouvaient placer dans le jeu. En août et en octobre, taka8621 a aussi partagé des informations sur d’autres plugins, notamment leur utilité.
 
 Le 21 août 2022, KOTA-SAN a écrit avoir personnellement convoqué une réunion de l’équipe du serveur. [Message sur la convocation de la réunion](https://discord.com/channels/737538781024092170/773171457487929344/1010637852788408320)
+
+Le 30 août 2022, Sh31415 a expliqué que les portails du monde principal et du Nether n’étaient pas alignés. Sh31415 a indiqué avoir installé un portail à l’emplacement correspondant pour vérifier sa destination. [Explication des emplacements](https://discord.com/channels/737538781024092170/737538781024092173/1014179070612877414) [Compte rendu de l’installation du portail de test](https://discord.com/channels/737538781024092170/737538781024092173/1014179245527945268)
 
 Le 5 septembre 2022, sh a proposé d’aider à rétablir l’ancien serveur et Azkaban si un coup de main était nécessaire. [Proposition d’aide au rétablissement](https://discord.com/channels/737538781024092170/773171457487929344/1016001002085818428)
 

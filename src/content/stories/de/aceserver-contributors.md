@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:91728fc487cdbb6cd33ea997d1342c7e4291c25dc6c39700f2fb771499050928
+sourceHash: sha256:e788f192f26443e28a74f20501f87be54306b5e3f0bf622fff2a9b52c401f247
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -126,6 +126,8 @@ Am 3. August 2022 bat &#12479;&#12465;&#12398;&#24237; um Namensvorschläge für
 Für das Neue Sommerfest am 21. August 2022 suchte ゆり nach Ständen und Programmpunkten. Am 15. August berichtete ゆり, einen Lagerplatz für das Feuerwerk eingerichtet zu haben. Am Veranstaltungstag kündigte ゆり die Durchführung an und stellte das Programm vor, darunter Feuerwerk, eine Vorschau des Werbevideos und der Abschluss. [Ankündigung am Festtag](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
 edamameRex_java (Edamame) kündigte einen eigenen Stand an. Moon_666 stellte das Angebot am eigenen Stand vor, darunter ein Gacha. Nach dem Fest teilte Yukke Eindrücke und dankte ゆり, Edamame und den Standbetreibern. [Ankündigung von Edamames Stand](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Ankündigung von Moon_666s Stand](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Eindrücke und Dank nach dem Fest](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
+
+Am 21. August 2022 lud \_BE\_taibon0727 im Spiel zu einem Erinnerungsfoto ein. [Einladung zum Erinnerungsfoto](https://discord.com/channels/737538781024092170/737538781024092173/1010903576312291428)
 
 Im Oktober 2022 lud nuu\_mink zum Besuch des Casinos und der Bar von POCKET ACES CASINO ein. Am 30. Oktober kündigte nuu\_mink eine Halloween-Veranstaltung an, die in der Bar geplant war.
 
@@ -501,7 +503,11 @@ Am 2. August 2022 berichtete Yukke, eine Abzweigung auf dem Weg zu einer Monster
 
 Im August 2022 begann \_BE\_Kuten2021110, das Gelände für den Platz mit dem Arbeitstitel Ace Plaza mit Erde abzustecken, und suchte Hilfe beim Bau und beim Entwurf des Stadions. Die Person teilte auch einen handgezeichneten Lageplan mit einer Strecke rund um den Platz, Pferdeställen und Platz für Verkaufsstände. Die Person erstellte außerdem einen vorläufigen Entwurf für die Ställe und teilte vier Screenshots von außen und innen. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) zeigte ein Foto von Ställen als Vorlage und schlug ein dreieckiges Dach aus Tiefenschiefer vor. Am nächsten Tag teilte \_BE\_Kuten2021110 ein Bild des eigenen Grundgerüsts aus einer Testwelt.
 
-Im August 2022 berichtete Yukke im damaligen Discord-Kanal der PvP-Liga, dass der Warteraum fast fertig war. Am 15. August bat KOTA-SAN im selben Kanal um Rückmeldungen zur PvP-Liga. Am 17. August berichtete KOTA-SAN, eine unterirdische Arena gebaut zu haben. Am 24. August teilte ゆり vier Bilder der Bühne im LuMiSIA Dome und erklärte, wie die Anordnung der Wände und Kakteen die Laufwege und die Spielweise veränderte. Am 28. August meldete ゆり, dass die Terrassenplätze fertig waren, und teilte ein Foto mit Reihen überdachter Sitzplätze.
+Am 18. August 2022 erklärte NCGpoteti, dass für ein Bauprojekt eine große Menge Stein benötigt wurde. n0gisu bot an, regelmäßig Stein zu liefern. [Benötigte Baumaterialien](https://discord.com/channels/737538781024092170/737538781024092173/1009748865756434452) [Angebot zur Steinlieferung](https://discord.com/channels/737538781024092170/737538781024092173/1009749480616230933)
+
+Am 21. August 2022 schlug Moon\_666 vor, eine von Spielern gebaute Eisengolemfarm für alle zu öffnen. [Vorschlag zur Öffnung der Farm](https://discord.com/channels/737538781024092170/737538781024092173/1010664191780196352)
+
+Im August 2022 berichtete Yukke im damaligen Discord-Kanal der PvP-Liga, dass der Warteraum fast fertig war. Am 15. August bat KOTA-SAN im selben Kanal um Rückmeldungen zur PvP-Liga. Am 17. August berichtete KOTA-SAN, eine unterirdische Arena gebaut zu haben. Am 24. August teilte ゆり vier Bilder der Bühne im LuMiSIA Dome und erklärte, wie die Anordnung der Wände und Kakteen die Laufwege und die Spielweise veränderte. Am 28. August meldete ゆり, dass die Terrassenplätze fertig waren, und teilte ein Foto mit Reihen überdachter Sitzplätze. Am darauffolgenden 29. August lud ゆり (BM\_yurikun) zum Testspielen im Dome ein. [Aufruf zum Testspielen](https://discord.com/channels/737538781024092170/737538781024092173/1013770485156298823)
 
 Am 16. September berichtete &#12450;&#12510;&#12484;, die Grundstrukturen für den Eingang, die Bühne, den Warteraum der Spieler, die Zuschauerplätze, die Kommentatorenkabine und die Gänge gebaut zu haben. Als Nächstes wollte &#12450;&#12510;&#12484; mit der Dekoration beginnen.
 
@@ -736,6 +742,8 @@ Im August 2022 bat taka8621 um Rückmeldungen zu einem Vorschlag, Gegenstände i
 Im August 2022 teilte taka8621 eine getestete Version eines Anti-Griefing-Plugins, das einschränkte, was Spieler im Spiel platzieren konnten. Im August und Oktober teilte taka8621 außerdem Informationen über andere Plugins und deren Zweck.
 
 Am 21. August 2022 schrieb KOTA-SAN, selbst eine Sitzung des Serverteams einberufen zu haben. [Beitrag zur Einberufung der Teamsitzung](https://discord.com/channels/737538781024092170/773171457487929344/1010637852788408320)
+
+Am 30. August 2022 erklärte Sh31415, dass die Portalpositionen in der Oberwelt und im Nether nicht zusammenpassten. Für einen Verbindungstest hatte Sh31415 an der entsprechenden Stelle ein Portal errichtet. [Erklärung der Portalpositionen](https://discord.com/channels/737538781024092170/737538781024092173/1014179070612877414) [Bericht zum Testportal](https://discord.com/channels/737538781024092170/737538781024092173/1014179245527945268)
 
 Am 5. September 2022 bot sh an, bei der Wiederherstellung des alten Servers und von Azkaban zu helfen, falls Unterstützung gebraucht würde. [Angebot, bei der Wiederherstellung zu helfen](https://discord.com/channels/737538781024092170/773171457487929344/1016001002085818428)
 

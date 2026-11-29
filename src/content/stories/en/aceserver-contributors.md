@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:91728fc487cdbb6cd33ea997d1342c7e4291c25dc6c39700f2fb771499050928
+sourceHash: sha256:e788f192f26443e28a74f20501f87be54306b5e3f0bf622fff2a9b52c401f247
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -126,6 +126,8 @@ On August 3, 2022, &#12479;&#12465;&#12398;&#24237; asked players to suggest a n
 Ahead of the New Summer Festival on August 21, 2022, ゆり asked for stalls and activities. On August 15, ゆり reported setting up a place to store fireworks. On the day, ゆり confirmed the festival was going ahead and shared the program, which included fireworks, a preview of the promotional video, and closing events. [Festival-day announcement](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
 edamameRex_java (Edamame) announced a stall. Moon_666 also shared what would be available at their stall, including a gacha. After the festival, Yukke shared impressions and thanked ゆり, Edamame, and the stallholders. [Edamame’s stall announcement](https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856) [Moon_666’s stall announcement](https://discord.com/channels/737538781024092170/779569416438415421/1010344489270923304) [Post-festival impressions and thanks](https://discord.com/channels/737538781024092170/779569416438415421/1010919818972631110)
+
+On August 21, 2022, \_BE\_taibon0727 invited players in game to join a commemorative photo. [Invitation to the photo](https://discord.com/channels/737538781024092170/737538781024092173/1010903576312291428)
 
 In October 2022, nuu\_mink invited players to visit the casino and bar at POCKET ACES CASINO. In an announcement on October 30, nuu\_mink outlined a Halloween event planned for the bar.
 
@@ -501,7 +503,11 @@ On August 2, 2022, Yukke reported adding a junction to the path leading to a mob
 
 In August 2022, \_BE\_Kuten2021110 began marking out the site for the project tentatively called Ace Plaza with dirt and asked for help with construction and stadium design. They also shared a hand-drawn layout showing a course around the plaza, horse stables, and space for stalls. They also made a preliminary design for the stables and shared four screenshots showing the exterior and interior. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) shared a photo of stables as a reference and suggested a triangular deepslate roof. The next day, \_BE\_Kuten2021110 shared an image of the framework they built in a test world.
 
-In August 2022, Yukke reported in the former PvP league Discord channel that the waiting room was nearly complete. On August 15, KOTA-SAN used the same channel to invite feedback on the PvP league. On August 17, KOTA-SAN reported building an underground arena. On August 24, ゆり shared four images of the stage at LuMiSIA Dome and explained how the placement of walls and cacti changed how players moved and played. On August 28, ゆり reported that the terrace seating was complete and shared a photo showing rows of covered seats.
+On August 18, 2022, NCGpoteti said a build needed a large quantity of stone materials. n0gisu offered to deliver stone regularly. [Materials needed](https://discord.com/channels/737538781024092170/737538781024092173/1009748865756434452) [Offer to supply stone](https://discord.com/channels/737538781024092170/737538781024092173/1009749480616230933)
+
+On August 21, 2022, Moon\_666 proposed opening a player-built iron golem farm to everyone. [Proposal to open the farm](https://discord.com/channels/737538781024092170/737538781024092173/1010664191780196352)
+
+In August 2022, Yukke reported in the former PvP league Discord channel that the waiting room was nearly complete. On August 15, KOTA-SAN used the same channel to invite feedback on the PvP league. On August 17, KOTA-SAN reported building an underground arena. On August 24, ゆり shared four images of the stage at LuMiSIA Dome and explained how the placement of walls and cacti changed how players moved and played. On August 28, ゆり reported that the terrace seating was complete and shared a photo showing rows of covered seats. The following day, on August 29, ゆり (BM\_yurikun) invited players to test the dome. [Call for playtesters](https://discord.com/channels/737538781024092170/737538781024092173/1013770485156298823)
 
 On September 16, &#12450;&#12510;&#12484; reported building the basic structures for the entrance, stage, players’ waiting room, spectator seats, commentary booth, and corridors, with decoration to follow.
 
@@ -736,6 +742,8 @@ In August 2022, taka8621 asked for feedback on a proposal to protect items store
 In August 2022, taka8621 shared a tested version of an anti-griefing plugin that limited what players could place in the game. In August and October, taka8621 also shared information about other plugins, including what they were for.
 
 On August 21, 2022, KOTA-SAN wrote that they had called a meeting of the server team themselves. [Post about calling the server team meeting](https://discord.com/channels/737538781024092170/773171457487929344/1010637852788408320)
+
+On August 30, 2022, Sh31415 explained that the Overworld and Nether portal positions did not line up and reported placing a portal at the corresponding position to test where it would lead. [Explanation of the portal positions](https://discord.com/channels/737538781024092170/737538781024092173/1014179070612877414) [Test portal setup report](https://discord.com/channels/737538781024092170/737538781024092173/1014179245527945268)
 
 On September 5, 2022, sh offered to help with restoring the old server and Azkaban if anyone needed a hand. [Offer to help with restoration](https://discord.com/channels/737538781024092170/773171457487929344/1016001002085818428)
 
