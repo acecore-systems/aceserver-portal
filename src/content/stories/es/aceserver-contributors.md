@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
+sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -152,6 +152,8 @@ En agosto de 2022, ゆり pidió fotos del servidor antiguo para un video promoc
 Entre las propuestas, taiyaki5190 sugirió el castillo de Sega, Edamame (edamameRex_java) la segunda base de Ibaraki Overwatchers y nnn_percent el castillo n de estilo chino. [Lugares propuestos para la filmación](https://discord.com/channels/737538781024092170/1085549186449154168)
 
 En marzo de 2023, ゆり invitó a participar en la filmación de un video de presentación y explicó el orden de grabación de ciudades y mundos. [Publicación original](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
+
+El 21 de marzo, Yuri (BM\_yurikun) anunció en el juego que estaba a punto de empezar la grabación del vídeo promocional. [Anuncio de la grabación en el juego](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
 
 El plan que ゆり preparó el 12 de marzo de 2023 incluía una propuesta de recorrido de grabación por lugares como la estación del distrito central, el ayuntamiento y el mercado.
 

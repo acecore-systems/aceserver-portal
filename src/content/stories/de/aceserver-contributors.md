@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
+sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -152,6 +152,8 @@ Im August 2022 bat ゆり um Bilder vom früheren Server für ein Werbevideo, da
 Zu den Vorschlägen gehörten die von taiyaki5190 genannte Sega-Burg, der von Edamame (edamameRex_java) genannte zweite Stützpunkt der Ibaraki Overwatchers und die von nnn_percent genannte Burg n im chinesischen Stil. [Vorgeschlagene Drehorte](https://discord.com/channels/737538781024092170/1085549186449154168)
 
 Im März 2023 lud ゆり zur Aufnahme eines Servervorstellungsvideos ein und erläuterte die Reihenfolge der Aufnahmen von Städten und Welten. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
+
+Am 21. März kündigte Yuri (BM\_yurikun) im Spiel an, dass die Dreharbeiten am Werbevideo gleich beginnen würden. [Ankündigung der Dreharbeiten im Spiel](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
 
 Der Plan, den ゆり am 12. März 2023 erstellte, enthielt eine vorgeschlagene Reihenfolge für Aufnahmen am Bahnhof im zentralen Bezirk, am Rathaus, am Markt und an weiteren Orten.
 

@@ -63,6 +63,46 @@ export const contributorProfiles = [
     playerName: 'edamameRex_java',
     image: '/uploads/contributors/edamamerex_java.png',
   },
+  {
+    id: 'dungeonFloors',
+    name: 'Moon_666',
+    month: '2023-05',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1103975924241813525',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Moon_666.png
+    playerName: 'Moon_666',
+    image: '/uploads/contributors/moon_666.png',
+  },
+  {
+    id: 'monorailLoop',
+    name: 'タケ',
+    month: '2023-07',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Take_no_niwa.png
+    playerName: 'Take_no_niwa',
+    image: '/uploads/contributors/take_no_niwa.png',
+  },
+  {
+    id: 'pvpRecruitment',
+    name: 'いぬねこ',
+    month: '2023-07',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1124916858911477760',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/inuneko7777.png
+    playerName: 'inuneko7777',
+    image: '/uploads/contributors/inuneko7777.png',
+  },
+  {
+    id: 'potatoChallenge',
+    name: 'BURAKI_UTALOVE_',
+    month: '2023-09',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/BURAKI_UTALOVE_.png
+    playerName: 'BURAKI_UTALOVE_',
+    image: '/uploads/contributors/buraki_utalove.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -144,6 +184,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     announceLink: 'Discordの告知',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      dungeonFloors:
+        'ダンジョンを共同制作し、階ごとに担当を分けていたことを伝えました。',
+      monorailLoop: 'エースモノレール1号線の環状化を報告しました。',
+      pvpRecruitment: '賞品のあるPvP大会の選手をゲーム内で募りました。',
+      potatoChallenge:
+        'エースフェスで、じゃがいもをいくつ集められるか試す企画を実施しました。',
       chatBridge: 'MinecraftとDiscordのチャットをつなぐ仕組みを作りました。',
       raceAnnounce: '代替のボートレースを告知し、使用する会場を案内しました。',
       discordRoles: 'トラブルやサーバー停止の連絡用Discordロールを作りました。',
@@ -192,6 +238,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     announceLink: 'Discord announcement',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      dungeonFloors:
+        'Explained how contributors divided dungeon construction between floors.',
+      monorailLoop:
+        'Reported that Ace Monorail Line 1 had been completed as a loop.',
+      pvpRecruitment:
+        'Invited players in-game to enter a PvP tournament with prizes.',
+      potatoChallenge: 'Ran a potato-collecting challenge during Ace Fest.',
       chatBridge: 'Built the system that links in-game chat to Discord.',
       raceAnnounce:
         'Announced the alternate boat race and introduced its venue.',
@@ -247,6 +300,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     announceLink: 'Discord 公告',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      dungeonFloors: '介绍了多人合作建造地下城并按楼层分工的做法。',
+      monorailLoop: '报告 Ace 单轨列车 1 号线已连成环线。',
+      pvpRecruitment: '在游戏内为设有奖品的 PvP 比赛招募选手。',
+      potatoChallenge: '在 Ace Fest 期间举办了土豆收集挑战。',
       chatBridge: '制作了连接游戏内聊天与 Discord 的系统。',
       raceAnnounce: '发布了替代赛艇比赛的公告，并介绍了比赛场地。',
       discordRoles: '创建了用于通报故障和服务器停机的 Discord 身份组。',
@@ -291,6 +348,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      dungeonFloors:
+        'Explicó cómo se repartió por pisos la construcción conjunta de una mazmorra.',
+      monorailLoop:
+        'Anunció que la línea 1 del monorraíl Ace se había completado como línea circular.',
+      pvpRecruitment:
+        'Reclutó en el juego a participantes para un torneo PvP con premios.',
+      potatoChallenge:
+        'Organizó un reto de recoger patatas durante el Ace Fest.',
       chatBridge: 'Creó el sistema que conecta el chat del juego con Discord.',
       raceAnnounce:
         'Anunció la carrera de botes alternativa y presentó su recinto.',
@@ -348,6 +413,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      dungeonFloors:
+        'Explicou como foi dividido por pisos o trabalho de construção de uma masmorra.',
+      monorailLoop:
+        'Anunciou que a linha 1 do Monocarril Ace tinha sido concluída como linha circular.',
+      pvpRecruitment:
+        'Convidou jogadores no jogo para um torneio PvP com prémios.',
+      potatoChallenge:
+        'Realizou um desafio de apanhar batatas durante o Ace Fest.',
       chatBridge: 'Criou o sistema que conecta o chat do jogo ao Discord.',
       raceAnnounce:
         'Anunciou a corrida alternativa de barcos e apresentou a pista.',
@@ -405,6 +478,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      dungeonFloors:
+        'A expliqué comment les personnes qui construisaient un donjon s’étaient réparti les étages.',
+      monorailLoop:
+        'A annoncé l’achèvement de la ligne 1 du monorail Ace sous forme de boucle.',
+      pvpRecruitment:
+        'A invité les joueurs en jeu à participer à un tournoi PvP doté de prix.',
+      potatoChallenge:
+        'A organisé un défi de récolte de pommes de terre pendant l’Ace Fest.',
       chatBridge: 'A créé le système qui relie le chat du jeu à Discord.',
       raceAnnounce:
         'A annoncé la course de bateaux de remplacement et présenté son parcours.',
@@ -460,6 +541,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     announceLink: 'Discord 공지',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      dungeonFloors:
+        '여러 사람이 던전을 공동 제작하며 층마다 담당을 나눴다고 설명했습니다.',
+      monorailLoop: '에이스 모노레일 1호선이 순환선으로 완성됐다고 알렸습니다.',
+      pvpRecruitment:
+        '상품이 있는 PvP 대회의 참가자를 게임 안에서 모집했습니다.',
+      potatoChallenge: '에이스 페스티벌에서 감자 모으기 행사를 진행했습니다.',
       chatBridge: '게임 안의 채팅과 Discord를 연동하는 시스템을 만들었습니다.',
       raceAnnounce: '대체 보트 경주를 공지하고 경기장을 안내했습니다.',
       discordRoles: '문제나 서버 중단을 알리는 Discord 역할을 만들었습니다.',
@@ -512,6 +599,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      dungeonFloors:
+        'Erklärte, wie sich die Mitwirkenden beim Bau eines Dungeons die Stockwerke aufteilten.',
+      monorailLoop:
+        'Meldete den Abschluss der Ace-Monorail-Linie 1 als Ringlinie.',
+      pvpRecruitment:
+        'Suchte im Spiel Teilnehmende für ein PvP-Turnier mit Preisen.',
+      potatoChallenge:
+        'Veranstaltete beim Ace Fest eine Aktion zum Kartoffelsammeln.',
       chatBridge:
         'Entwickelte das System, das den Spielchat mit Discord verbindet.',
       raceAnnounce:
@@ -569,6 +664,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      dungeonFloors:
+        'Рассказал о том, как участники строительства подземелья распределили между собой этажи.',
+      monorailLoop:
+        'Сообщил, что первую линию монорельса Ace замкнули в кольцо.',
+      pvpRecruitment: 'Пригласил игроков на PvP-турнир с призами.',
+      potatoChallenge: 'Провёл на Ace Fest испытание по сбору картофеля.',
       chatBridge: 'Создал систему, которая связывает игровой чат с Discord.',
       raceAnnounce:
         'Объявил об альтернативной гонке на лодках и представил трассу.',

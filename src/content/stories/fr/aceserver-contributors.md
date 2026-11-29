@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
+sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -152,6 +152,8 @@ En août 2022, ゆり a demandé des images de l’ancien serveur pour une vidé
 Parmi les propositions, taiyaki5190 a suggéré le château de Sega, Edamame (edamameRex_java) la deuxième base des Ibaraki Overwatchers et nnn_percent le château n, de style chinois. [Lieux de tournage proposés](https://discord.com/channels/737538781024092170/1085549186449154168)
 
 En mars 2023, ゆり a invité les joueurs à participer au tournage d’une vidéo de présentation et a indiqué l’ordre de tournage des villes et des mondes. [Message d’origine](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
+
+Le 21 mars, Yuri (BM\_yurikun) a annoncé en jeu que le tournage de la vidéo promotionnelle allait commencer. [Annonce du tournage en jeu](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
 
 Le plan préparé par ゆり le 12 mars 2023 prévoyait un itinéraire de tournage passant notamment par la gare du quartier central, l’hôtel de ville et le marché.
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
+sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -152,6 +152,8 @@ Em agosto de 2022, ゆり pediu fotos do servidor antigo para um vídeo promocio
 Entre as sugestões, taiyaki5190 indicou o Castelo de Sega, Edamame (edamameRex_java) indicou a segunda base dos Ibaraki Overwatchers e nnn_percent indicou o castelo n, em estilo chinês. [Locais sugeridos para a gravação](https://discord.com/channels/737538781024092170/1085549186449154168)
 
 Em março de 2023, ゆり convidou participantes para a gravação de um vídeo de apresentação e explicou a ordem de filmagem das cidades e dos mundos. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
+
+A 21 de março, Yuri (BM\_yurikun) anunciou no jogo que as filmagens do vídeo promocional estavam prestes a começar. [Anúncio das filmagens no jogo](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
 
 O plano que ゆり preparou em 12 de março de 2023 incluía uma proposta de roteiro de filmagem pela estação do distrito central, a prefeitura, o mercado e outros locais.
 

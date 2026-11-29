@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
+sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -152,6 +152,8 @@ In August 2022, ゆり requested images from the old server for a promotional vi
 Among the suggestions, taiyaki5190 proposed Sega Castle, Edamame (edamameRex_java) proposed the Ibaraki Overwatchers’ second base, and nnn_percent proposed the Chinese-style n Castle. [Suggested filming locations](https://discord.com/channels/737538781024092170/1085549186449154168)
 
 In March 2023, ゆり invited people to join filming for a server introduction video and shared the order for filming towns and worlds. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
+
+On March 21, Yuri (BM\_yurikun) announced in-game that filming for the promotional video was about to start. [In-game filming announcement](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
 
 The plan ゆり put together on March 12, 2023 included a proposed filming route through locations such as the central district’s station, city hall, and market.
 

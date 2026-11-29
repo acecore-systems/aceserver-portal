@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
+sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -152,6 +152,8 @@ edamameRex_java(Edamame)는 부스 운영을 알렸고 Moon_666도 부스에서 
 후보로 taiyaki5190은 세가성을, 에다마메(edamameRex_java)는 이바라키 오버워처스의 두 번째 거점을, nnn_percent는 중국풍 n성을 제안했습니다. [촬영 장소 후보 제안](https://discord.com/channels/737538781024092170/1085549186449154168)
 
 2023년 3월, ゆり는 서버 소개 영상 촬영 참가자를 모집하고 마을과 월드의 촬영 순서를 안내했습니다. [원문](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
+
+3월 21일에는 Yuri(BM\_yurikun)가 게임에서 홍보 영상 촬영을 시작한다고 알렸습니다. [게임 내 촬영 시작 안내](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
 
 ゆり가 2023년 3월 12일에 정리한 계획에는 중앙 구역의 역과 시청, 시장 등을 둘러보는 촬영 순서가 담겨 있었습니다.
 

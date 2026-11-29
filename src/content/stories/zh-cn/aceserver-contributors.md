@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
+sourceHash: sha256:a7744f726c011b8c338f4ca10e9158c3cf1bd8b279bb0db4ff786986865bf9ce
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -152,6 +152,8 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 在这些建议中，taiyaki5190提名了濑贺城，枝豆（edamameRex_java）提名了茨城守望者的第二基地，nnn_percent提名了中式风格的 n 城。 [拍摄地点的提议](https://discord.com/channels/737538781024092170/1085549186449154168)
 
 2023年3月，ゆり邀请大家参与服务器介绍视频的拍摄，并说明了城镇与世界的拍摄顺序。 [原帖](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
+
+3月21日，Yuri（BM\_yurikun）在游戏内宣布宣传视频即将开始拍摄。 [游戏内拍摄公告](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
 
 ゆり在2023年3月12日整理的计划中提出了拍摄路线，涵盖中央区的车站、市政厅、市场等地点。
 
