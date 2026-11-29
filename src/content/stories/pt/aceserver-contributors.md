@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa3d791c2da71cef30167bca54b56edcc50c0e548b2c22dca130106df081be25
+sourceHash: sha256:9120dabd39a1d3e6db0387798aedd89943ec46345917b9b9dcbf5dfd9fff0215
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -58,6 +58,12 @@ Como titular da A Yū (A-shō), ゆり (Yū) apresentou a venda de materiais e p
 Em 16 de janeiro de 2022, はっ perguntou na discussão sobre desenvolvimento de produtos que novos itens os jogadores queriam ver à venda no &#20844;&#30410;&#25152;. KOTA-SAN anotou as ideias de venda levantadas no bate-papo por voz. KOTA-SAN também indicou o açougue do hipódromo. Caruna pediu melancias para poções, e tanto sugeriu oferecer livros encantados com Infinidade e trocar netherrack por esmeraldas. [Pedido de sugestões para novos itens](https://discord.com/channels/737538781024092170/932084170392494080/932084170392494080) [Anotações das ideias de venda](https://discord.com/channels/737538781024092170/932084170392494080/932114105228206100) [Açougue do hipódromo](https://discord.com/channels/737538781024092170/932084170392494080/932224727060185139) [Sugestão de Caruna](https://discord.com/channels/737538781024092170/932084170392494080/932258447657955458) [Sugestão de livros com Infinidade](https://discord.com/channels/737538781024092170/932084170392494080/933396231147905096) [Troca proposta por tanto](https://discord.com/channels/737538781024092170/932084170392494080/935898978816524389)
 
 Em 2022, s1nan0sub divulgou as regras de uso da Vila Iroha e informou que o depósito compartilhado da Vila Inaba estava concluído.
+
+Em 26 de abril de 2022, Hagedokuro apresentou a parte na superfície da construção provisoriamente chamada de “Dosukebe-dō” e explicou que era permitido construir uma casa nas proximidades. [Apresentação da construção](https://discord.com/channels/737538781024092170/737538781024092173/968469671726702652) [Orientação sobre moradias](https://discord.com/channels/737538781024092170/737538781024092173/968470293171568651)
+
+Em 2 de maio de 2022, \_BE\_taiki200514 chamou os integrantes do grupo Eirin encarregados da construção do bosque de bambu. taka8621 pediu que aguardassem antes de construir. [Coordenação do bosque de bambu](https://discord.com/channels/737538781024092170/737538781024092173/970674545193275402) [Orientação sobre o início da construção](https://discord.com/channels/737538781024092170/737538781024092173/970674760444960810)
+
+No dia seguinte, &#12496;&#12523;&#12469;&#12511;&#12467;&#37218;&#37240; avisou à equipe de Eientei que o mundo usado para o projeto tinha sido compartilhado novamente. [Aviso de que o mundo de projeto foi compartilhado novamente](https://discord.com/channels/737538781024092170/737538781024092173/970724018653102181)
 
 Em 11 de maio de 2022, KOTA-SAN pediu sugestões de novos itens para acrescentar às trocas. [Pedido de sugestões de itens para troca](https://discord.com/channels/737538781024092170/973722800294596608/973722800294596608)
 
@@ -706,6 +712,14 @@ Em 5 de março de 2022, \_BE\_NumberYapper propôs reorganizar o guia das instal
 Em 31 de março de 2022, durante o teste de um item em Azkaban, taibon852 informou que era preciso pó de blaze para usá-lo. Master_Yinfe observou que o item voltava a visão do jogador para um mob infernal e parecia funcionar a uma distância maior do que aquela em que a barra do chefe aparecia.
 
 Em 21 de abril de 2022, &#12414;&#12356;&#12369;&#12427; propôs organizar por faixas de horário a orientação aos novos jogadores. KOTA-SAN sugeriu deixar essa ajuda a cargo de quem se oferecesse.
+
+Em 2 de maio de 2022, KOTA-SAN mostrou a Mutsuki\_WTR, que procurava materiais de construção, onde a lã estava guardada e informou que era de uso livre. [Orientação no depósito de lã](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
+
+Em 4 de maio de 2022, KOTA-SAN informou que havia corrigido o mapa do mundo e desativado o chat pelo mapa. [Relato da correção do mapa](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Relato da mudança no chat do mapa](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
+
+Em 4 e 7 de maio de 2022, Braki mostrou os terrenos onde era possível construir no conjunto habitacional comum e indicou apartamentos já disponíveis. [Orientação sobre terrenos disponíveis](https://discord.com/channels/737538781024092170/737538781024092173/971079185000968236) [Orientação sobre apartamentos](https://discord.com/channels/737538781024092170/737538781024092173/972433257666850846)
+
+Em 6 de maio de 2022, Braki lembrou que はっ já havia mostrado onde ficava a fazenda de discos musicais. Na mesma conversa, Moon\_666 explicou como a fazenda funcionava. [Lembrança da ajuda de はっ](https://discord.com/channels/737538781024092170/737538781024092173/972048488617615410) [Explicação do funcionamento da fazenda](https://discord.com/channels/737538781024092170/737538781024092173/972048063600410675)
 
 Em 9 de maio de 2022, KOTA-SAN expressou a opinião de que fazer parte da equipe do servidor, ter a função de apoiador ou ser participante regular não criava, por si só, a obrigação de contribuir. [Comentário sobre funções e contribuições](https://discord.com/channels/737538781024092170/773171457487929344/972983565832843334)
 

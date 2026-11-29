@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa3d791c2da71cef30167bca54b56edcc50c0e548b2c22dca130106df081be25
+sourceHash: sha256:9120dabd39a1d3e6db0387798aedd89943ec46345917b9b9dcbf5dfd9fff0215
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -58,6 +58,12 @@ As owner of A Yū (A-shō), ゆり (Yū) described the sale of materials and cal
 On January 16, 2022, はっ asked in the product development thread what new items players wanted &#20844;&#30410;&#25152; to sell. KOTA-SAN took notes on the sales ideas raised in voice chat. KOTA-SAN also pointed players to the butcher at the racecourse. Caruna asked for melons to make potions, and tanto suggested offering Infinity enchanted books and an exchange of netherrack for emeralds. [Call for suggestions for new items](https://discord.com/channels/737538781024092170/932084170392494080/932084170392494080) [Notes on the sales ideas](https://discord.com/channels/737538781024092170/932084170392494080/932114105228206100) [Racecourse butcher](https://discord.com/channels/737538781024092170/932084170392494080/932224727060185139) [Caruna’s suggestion](https://discord.com/channels/737538781024092170/932084170392494080/932258447657955458) [Suggestion for Infinity books](https://discord.com/channels/737538781024092170/932084170392494080/933396231147905096) [tanto’s proposed trade](https://discord.com/channels/737538781024092170/932084170392494080/935898978816524389)
 
 In 2022, s1nan0sub shared the rules for using Iroha Village and reported that Inaba Village’s shared storage facility was complete.
+
+On April 26, 2022, Hagedokuro introduced the surface area of the build provisionally called “Dosukebe-dō” and told a player they could build a house nearby if they liked the area. [Introduction to the build](https://discord.com/channels/737538781024092170/737538781024092173/968469671726702652) [Housing guidance](https://discord.com/channels/737538781024092170/737538781024092173/968470293171568651)
+
+On May 2, 2022, \_BE\_taiki200514 called out to the Eirin Group members working on a bamboo grove build, and taka8621 asked them to hold off on building. [Bamboo grove coordination](https://discord.com/channels/737538781024092170/737538781024092173/970674545193275402) [Guidance on when to build](https://discord.com/channels/737538781024092170/737538781024092173/970674760444960810)
+
+The next day, &#12496;&#12523;&#12469;&#12511;&#12467;&#37218;&#37240; told the Eientei building team that the design world had been shared again. [Notice that the design world was shared again](https://discord.com/channels/737538781024092170/737538781024092173/970724018653102181)
 
 On May 11, 2022, KOTA-SAN asked players what additional items they wanted available for trading. [Call for trading item suggestions](https://discord.com/channels/737538781024092170/973722800294596608/973722800294596608)
 
@@ -706,6 +712,14 @@ On March 5, 2022, \_BE\_NumberYapper proposed reorganizing the guide to shared f
 On March 31, 2022, while testing an item in Azkaban, taibon852 reported that it required blaze powder. Master_Yinfe found that it turned the player’s view toward an Infernal Mob and seemed to work from farther away than the distance at which the boss bar appeared.
 
 On April 21, 2022, &#12414;&#12356;&#12369;&#12427; proposed dividing responsibility for helping new players get oriented by time slot. KOTA-SAN suggested leaving that help up to players who volunteered.
+
+On May 2, 2022, KOTA-SAN showed Mutsuki\_WTR, who was looking for building materials, where wool was stored and said it was free to use. [Guidance at the wool storage area](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
+
+On May 4, 2022, KOTA-SAN reported fixing the world map and disabling chat through the map. [Map fix report](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Map chat change report](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
+
+On May 4 and 7, 2022, Braki showed players where they could build in the shared housing district and pointed out existing apartments. [Guidance on available plots](https://discord.com/channels/737538781024092170/737538781024092173/971079185000968236) [Apartment guidance](https://discord.com/channels/737538781024092170/737538781024092173/972433257666850846)
+
+On May 6, 2022, Braki recalled that はっ had previously shown them where the music disc farm was. In the same discussion, Moon\_666 explained how the farm worked. [Recollection of はっ’s help](https://discord.com/channels/737538781024092170/737538781024092173/972048488617615410) [Explanation of how the farm worked](https://discord.com/channels/737538781024092170/737538781024092173/972048063600410675)
 
 On May 9, 2022, KOTA-SAN expressed the view that serving on the server team or holding the Supporter or Regular role did not by itself obligate anyone to contribute. [Comment on roles and contributions](https://discord.com/channels/737538781024092170/773171457487929344/972983565832843334)
 

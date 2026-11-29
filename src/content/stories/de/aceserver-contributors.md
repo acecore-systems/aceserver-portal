@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa3d791c2da71cef30167bca54b56edcc50c0e548b2c22dca130106df081be25
+sourceHash: sha256:9120dabd39a1d3e6db0387798aedd89943ec46345917b9b9dcbf5dfd9fff0215
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -58,6 +58,12 @@ Als Inhaber von A Yū (A-shō) informierte ゆり (Yū) über den Verkauf von Ma
 Am 16. Januar 2022 fragte はっ im Thread zur Produktentwicklung, welche neuen Waren sich die Spieler für das Angebot von &#20844;&#30410;&#25152; wünschten. KOTA-SAN hielt die Verkaufsvorschläge aus dem Sprachchat schriftlich fest. KOTA-SAN wies außerdem auf den Fleischerladen an der Rennbahn hin. Caruna wünschte sich Melonen für Tränke. tanto schlug verzauberte Bücher mit Unendlichkeit und einen Tausch von Netherrack gegen Smaragde vor. [Aufruf zu Vorschlägen für neue Waren](https://discord.com/channels/737538781024092170/932084170392494080/932084170392494080) [Notizen zu den Verkaufsvorschlägen](https://discord.com/channels/737538781024092170/932084170392494080/932114105228206100) [Fleischerladen an der Rennbahn](https://discord.com/channels/737538781024092170/932084170392494080/932224727060185139) [Carunas Vorschlag](https://discord.com/channels/737538781024092170/932084170392494080/932258447657955458) [Vorschlag für Bücher mit Unendlichkeit](https://discord.com/channels/737538781024092170/932084170392494080/933396231147905096) [tantos Tauschvorschlag](https://discord.com/channels/737538781024092170/932084170392494080/935898978816524389)
 
 2022 stellte s1nan0sub die Nutzungsregeln für das Dorf Iroha vor und berichtete, dass das gemeinsame Lager des Dorfes Inaba fertiggestellt war.
+
+Am 26. April 2022 stellte Hagedokuro den oberirdischen Bereich des vorläufig „Dosukebe-dō“ genannten Bauwerks vor. Wer die Gegend mochte, konnte in der Nähe ein Haus bauen. [Vorstellung des Bauwerks](https://discord.com/channels/737538781024092170/737538781024092173/968469671726702652) [Hinweis zum Hausbau](https://discord.com/channels/737538781024092170/737538781024092173/968470293171568651)
+
+Am 2. Mai 2022 sprach \_BE\_taiki200514 die Mitglieder der Eirin-Gruppe an, die am Bambushain bauten. taka8621 bat sie, mit dem Bau zu warten. [Abstimmung zum Bambushain](https://discord.com/channels/737538781024092170/737538781024092173/970674545193275402) [Hinweis zum Baubeginn](https://discord.com/channels/737538781024092170/737538781024092173/970674760444960810)
+
+Am nächsten Tag teilte &#12496;&#12523;&#12469;&#12511;&#12467;&#37218;&#37240; dem Eientei-Bauteam mit, dass die Planungswelt erneut bereitgestellt worden war. [Hinweis zur erneuten Bereitstellung der Planungswelt](https://discord.com/channels/737538781024092170/737538781024092173/970724018653102181)
 
 Am 11. Mai 2022 bat KOTA-SAN um Vorschläge für zusätzliche Handelswaren. [Aufruf zu Vorschlägen für Handelswaren](https://discord.com/channels/737538781024092170/973722800294596608/973722800294596608)
 
@@ -706,6 +712,14 @@ Am 5. März 2022 schlug \_BE\_NumberYapper vor, den Leitfaden für die frei zug�
 Am 31. März 2022 berichtete taibon852 beim Test eines Gegenstands in Azkaban, dass man dafür Lohenstaub benötigte. Master_Yinfe stellte fest, dass der Gegenstand den Blick des Spielers in Richtung eines Infernal Mobs lenkte und offenbar aus größerer Entfernung wirkte, als die Bossleiste angezeigt wurde.
 
 Am 21. April 2022 schlug &#12414;&#12356;&#12369;&#12427; vor, die Betreuung neuer Spieler auf Zeitfenster aufzuteilen. KOTA-SAN wollte es der Eigeninitiative der Teilnehmenden überlassen, ob sie bei der Orientierung halfen.
+
+Am 2. Mai 2022 zeigte KOTA-SAN Mutsuki\_WTR auf der Suche nach Baumaterial das Wolllager und erklärte, dass die Wolle frei verwendet werden konnte. [Hinweis am Wolllager](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
+
+Am 4. Mai 2022 berichtete KOTA-SAN, die Weltkarte korrigiert und den Chat über die Karte deaktiviert zu haben. [Bericht zur Kartenkorrektur](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Bericht zum Karten-Chat](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
+
+Am 4. und 7. Mai 2022 zeigte Braki freie Baugrundstücke und vorhandene Wohnungen in der Gemeinschaftssiedlung. [Hinweis zu freien Grundstücken](https://discord.com/channels/737538781024092170/737538781024092173/971079185000968236) [Wohnungshinweis](https://discord.com/channels/737538781024092170/737538781024092173/972433257666850846)
+
+Am 6. Mai 2022 erinnerte sich Braki daran, dass はっ zuvor den Standort der Schallplattenfarm gezeigt hatte. Im selben Gespräch erklärte Moon\_666 die Funktionsweise der Anlage. [Rückblick auf die Hilfe von はっ](https://discord.com/channels/737538781024092170/737538781024092173/972048488617615410) [Erklärung der Anlage](https://discord.com/channels/737538781024092170/737538781024092173/972048063600410675)
 
 Am 9. Mai 2022 äußerte KOTA-SAN die Ansicht, dass die Zugehörigkeit zum Serverteam oder die Rolle als Supporter oder Stammspieler allein niemanden dazu verpflichtete, etwas beizutragen. [Aussage zu Rollen und Beiträgen](https://discord.com/channels/737538781024092170/773171457487929344/972983565832843334)
 
