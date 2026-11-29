@@ -163,6 +163,26 @@ export const contributorProfiles = [
     playerName: 'moko1128',
     image: '/uploads/contributors/moko1128.png',
   },
+  {
+    id: 'workGroup',
+    name: 'bamoshi4869',
+    month: '2021-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'bamoshi4869',
+    image: '/uploads/contributors/bamoshi4869.png',
+  },
+  {
+    id: 'netherTracks',
+    name: 'shoooou',
+    month: '2020-11',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'shoooou',
+    image: '/uploads/contributors/shoooou.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -244,6 +264,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      workGroup: '作業部を運営し、一緒に作業する人を募りました。',
+      netherTracks:
+        'ネザーの線路を敷くため、建設会社のメンバーに協力を呼びかけました。',
       publicWorksGuide:
         '公共事業部の街灯と共用施設の整備をゲーム内で案内しました。',
       filmingSample: '参考動画を共有し、影を付けた撮影を提案しました。',
@@ -306,6 +329,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      workGroup: 'Ran the Work Group and invited players to join.',
+      netherTracks:
+        'Asked members of the construction company to help lay Nether tracks.',
       publicWorksGuide:
         'Introduced the Public Works Department’s streetlights and shared facilities in-game.',
       filmingSample:
@@ -379,6 +405,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      workGroup: '负责运营作业部，并邀请玩家加入共同工作。',
+      netherTracks: '向建设公司的成员招募帮手，一起铺设下界铁轨。',
       publicWorksGuide: '在游戏内介绍了公共事业部的路灯和共用设施建设。',
       filmingSample: '分享了参考视频，并建议开启阴影效果拍摄。',
       parkArchive: '用图片记录了游乐园周边以及下界的轨道和传送门。',
@@ -433,6 +461,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      workGroup:
+        'Dirigió el Grupo de Trabajo e invitó a otros jugadores a unirse.',
+      netherTracks:
+        'Pidió a los miembros de la constructora que ayudaran a tender vías en el Nether.',
       publicWorksGuide:
         'Presentó en el juego el alumbrado y las instalaciones compartidas del Departamento de Obras Públicas.',
       filmingSample:
@@ -510,6 +542,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      workGroup:
+        'Coordenou o Grupo de Trabalho e convidou jogadores a participar.',
+      netherTracks:
+        'Pediu aos integrantes da construtora ajuda para instalar trilhos no Nether.',
       publicWorksGuide:
         'Apresentou no jogo a iluminação das ruas e as instalações compartilhadas do Departamento de Obras Públicas.',
       filmingSample:
@@ -587,6 +623,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      workGroup:
+        "A dirigé l'équipe de travaux et invité des joueurs à la rejoindre.",
+      netherTracks:
+        "A demandé aux membres de l'entreprise de construction d'aider à poser des voies dans le Nether.",
       publicWorksGuide:
         'A présenté en jeu les lampadaires et les installations communes du service des travaux publics.',
       filmingSample:
@@ -662,6 +702,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      workGroup: '작업부를 운영하고 함께 작업할 플레이어를 모집했습니다.',
+      netherTracks:
+        '건설 회사 멤버들에게 네더 선로를 놓는 데 도움을 요청했습니다.',
       publicWorksGuide:
         '게임에서 공공사업부의 가로등과 공용 시설 정비 활동을 소개했습니다.',
       filmingSample:
@@ -730,6 +773,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      workGroup: 'Leitete die Arbeitsgruppe und lud Spieler zur Mitarbeit ein.',
+      netherTracks:
+        'Bat Mitglieder der Baufirma, beim Verlegen von Gleisen im Nether zu helfen.',
       publicWorksGuide:
         'Stellte im Spiel die Straßenbeleuchtung und Gemeinschaftseinrichtungen der Abteilung für öffentliche Arbeiten vor.',
       filmingSample:
@@ -806,6 +852,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      workGroup:
+        'Руководил рабочей группой и приглашал игроков присоединиться.',
+      netherTracks:
+        'Попросил участников строительной компании помочь проложить рельсы в Нижнем мире.',
       publicWorksGuide:
         'Рассказал в игре о фонарях и общих объектах, которыми занимался отдел общественных работ.',
       filmingSample:
