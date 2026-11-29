@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e788f192f26443e28a74f20501f87be54306b5e3f0bf622fff2a9b52c401f247
+sourceHash: sha256:cd1ac998b83e2abeccb104c012b4529cb0b5da496d590935cf583f489665938d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -122,6 +122,8 @@ In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori b
 In May 2022, キツネコ announced an alternative boat race using a course built by Hako_Otoko. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 On August 3, 2022, &#12479;&#12465;&#12398;&#24237; asked players to suggest a name for the station next to the original spawn point and shared an in-game screenshot of the station. [Call for station names](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Station screenshot](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+On August 9, 2022, while discussing preparations for a slot machine, \_BE\_Minksecond87 said that about two people had volunteered to help staff the event. [Report on event volunteers](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 
 Ahead of the New Summer Festival on August 21, 2022, ゆり asked for stalls and activities. On August 15, ゆり reported setting up a place to store fireworks. On the day, ゆり confirmed the festival was going ahead and shared the program, which included fireworks, a preview of the promotional video, and closing events. [Festival-day announcement](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
@@ -500,6 +502,10 @@ In July 2022, Maro led construction of the former lobby and reported its complet
 On July 26, 2022, Moon\_666 reported placing a scaffolding block in the lobby to rescue another player.
 
 On August 2, 2022, Yukke reported adding a junction to the path leading to a mob farm.
+
+On July 27, 2022, ゆり (BM\_yurikun) reported creating a Discord server for the materials shop. [Materials shop Discord announcement](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
+
+On July 28, 2022, BURAKI03 asked for fences to mark the boundaries of a building site. [Request for fences at a building site](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
 In August 2022, \_BE\_Kuten2021110 began marking out the site for the project tentatively called Ace Plaza with dirt and asked for help with construction and stadium design. They also shared a hand-drawn layout showing a course around the plaza, horse stables, and space for stalls. They also made a preliminary design for the stables and shared four screenshots showing the exterior and interior. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) shared a photo of stables as a reference and suggested a triangular deepslate roof. The next day, \_BE\_Kuten2021110 shared an image of the framework they built in a test world.
 

@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e788f192f26443e28a74f20501f87be54306b5e3f0bf622fff2a9b52c401f247
+sourceHash: sha256:cd1ac998b83e2abeccb104c012b4529cb0b5da496d590935cf583f489665938d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -122,6 +122,8 @@ En abril de 2022, NCGpotechi preparó seis posibles emplazamientos para el concu
 En mayo de 2022, キツネコ anunció una carrera de barcos alternativa en un circuito construido por Hako_Otoko. [Publicación original](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 El 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pidió propuestas de nombre para la estación junto al punto de aparición original y compartió una captura de la estación dentro del juego. [Convocatoria para nombrar la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Captura de la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+El 9 de agosto de 2022, durante la preparación de una máquina tragaperras, \_BE\_Minksecond87 comentó que unas dos personas se habían ofrecido como voluntarias para atender el evento. [Informe sobre el voluntariado del evento](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 
 Antes del Nuevo Festival de Verano del 21 de agosto de 2022, ゆり pidió propuestas para puestos y actividades. El 15 de agosto, ゆり informó de que había preparado un lugar para guardar los fuegos artificiales. El día del festival, confirmó que se celebraría y compartió el programa, que incluía fuegos artificiales, un adelanto del video promocional y la clausura. [Anuncio del día del festival](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
@@ -500,6 +502,10 @@ En julio de 2022, Maro dirigió la construcción del antiguo vestíbulo y anunci
 El 26 de julio de 2022, Moon\_666 informó de que había colocado un bloque de andamio en el vestíbulo para rescatar a otro jugador.
 
 El 2 de agosto de 2022, Yukke informó que había añadido una bifurcación al camino hacia una granja de criaturas.
+
+El 27 de julio de 2022, ゆり (BM\_yurikun) informó que había creado un servidor de Discord para la tienda de materiales. [Anuncio del Discord de la tienda de materiales](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
+
+El 28 de julio de 2022, BURAKI03 pidió colocar vallas para delimitar una zona de construcción. [Solicitud de vallas para la zona de construcción](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
 En agosto de 2022, \_BE\_Kuten2021110 empezó a marcar con tierra el perímetro del terreno previsto para la plaza provisionalmente llamada Ace e invitó a colaborar en la construcción y el diseño del estadio. También compartió un plano a mano alzada con un circuito alrededor de la plaza, establos para caballos y un espacio para puestos. También preparó un diseño preliminar para los establos y compartió cuatro capturas que mostraban el exterior y el interior. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) mostró una foto de unos establos como referencia y propuso un tejado triangular de pizarra profunda. Al día siguiente, \_BE\_Kuten2021110 compartió una imagen de la estructura que había construido en un mundo de pruebas.
 

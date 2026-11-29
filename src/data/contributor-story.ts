@@ -103,6 +103,46 @@ export const contributorProfiles = [
     playerName: 'BURAKI_UTALOVE_',
     image: '/uploads/contributors/buraki_utalove.png',
   },
+  {
+    id: 'parkArchive',
+    name: 'SPdari',
+    month: '2022-06',
+    source:
+      'https://discord.com/channels/737538781024092170/981561783707906118/982174520121110560',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'SPdari',
+    image: '/uploads/contributors/spdari.png',
+  },
+  {
+    id: 'filmingMap',
+    name: 'nnn_percent',
+    month: '2023-03',
+    source:
+      'https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'nnn_percent',
+    image: '/uploads/contributors/nnn_percent.png',
+  },
+  {
+    id: 'stoneSupply',
+    name: 'n0gisu',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1009749480616230933',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'n0gisu',
+    image: '/uploads/contributors/n0gisu.png',
+  },
+  {
+    id: 'stoneNeeds',
+    name: 'NCGpoteti',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1009748865756434452',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'NCGpoteti',
+    image: '/uploads/contributors/ncgpoteti.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -184,6 +224,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      parkArchive:
+        '遊園地周辺の地図や、ネザーの線路・ゲートを写真で記録しました。',
+      filmingMap: 'PV撮影に備えて、n城周辺の足場や木の位置を地図に示しました。',
+      stoneSupply: '建築のために石材を定期的に届けると申し出ました。',
+      stoneNeeds: '建築のために石系の素材が大量に必要だと伝えました。',
       dungeonFloors:
         'ダンジョンを共同制作し、階ごとに担当を分けていたことを伝えました。',
       monorailLoop: 'エースモノレール1号線の環状化を報告しました。',
@@ -238,6 +283,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      parkArchive:
+        'Shared images documenting the area around the amusement park, along with Nether tracks and portals.',
+      filmingMap:
+        'Marked scaffolding and trees around n Castle on a map to prepare for filming the promotional video.',
+      stoneSupply: 'Offered to deliver stone regularly for a build.',
+      stoneNeeds:
+        'Explained that a build needed a large quantity of stone materials.',
       dungeonFloors:
         'Explained how contributors divided dungeon construction between floors.',
       monorailLoop:
@@ -300,6 +352,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      parkArchive: '用图片记录了游乐园周边以及下界的轨道和传送门。',
+      filmingMap: '为宣传片拍摄做准备，在地图上标出了 n 城周边的脚手架和树木。',
+      stoneSupply: '提出定期为建设工程送来石料。',
+      stoneNeeds: '说明建筑工程需要大量石质建材。',
       dungeonFloors: '介绍了多人合作建造地下城并按楼层分工的做法。',
       monorailLoop: '报告 Ace 单轨列车 1 号线已连成环线。',
       pvpRecruitment: '在游戏内为设有奖品的 PvP 比赛招募选手。',
@@ -348,6 +404,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      parkArchive:
+        'Documentó con imágenes el entorno del parque de atracciones y las vías y portales del Nether.',
+      filmingMap:
+        'Marcó en un mapa los andamios y árboles alrededor del castillo n para preparar la grabación del vídeo promocional.',
+      stoneSupply:
+        'Se ofreció a entregar piedra con regularidad para una construcción.',
+      stoneNeeds:
+        'Explicó que una construcción necesitaba muchos materiales de piedra.',
       dungeonFloors:
         'Explicó cómo se repartió por pisos la construcción conjunta de una mazmorra.',
       monorailLoop:
@@ -413,6 +477,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      parkArchive:
+        'Registrou em imagens os arredores do parque de diversões e os trilhos e portais do Nether.',
+      filmingMap:
+        'Marcou no mapa os andaimes e as árvores ao redor do castelo n para preparar a gravação do vídeo promocional.',
+      stoneSupply:
+        'Ofereceu-se para entregar pedra regularmente para uma construção.',
+      stoneNeeds:
+        'Explicou que uma construção precisava de bastante material de pedra.',
       dungeonFloors:
         'Explicou como foi dividido por pisos o trabalho de construção de uma masmorra.',
       monorailLoop:
@@ -478,6 +550,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      parkArchive:
+        'A documenté en images les environs du parc d’attractions ainsi que des rails et des portails du Nether.',
+      filmingMap:
+        'A indiqué sur une carte les échafaudages et les arbres autour du château n en vue du tournage de la vidéo promotionnelle.',
+      stoneSupply:
+        'A proposé de livrer régulièrement de la pierre pour une construction.',
+      stoneNeeds:
+        'A expliqué qu’une construction nécessitait beaucoup de matériaux en pierre.',
       dungeonFloors:
         'A expliqué comment les personnes qui construisaient un donjon s’étaient réparti les étages.',
       monorailLoop:
@@ -541,6 +621,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      parkArchive:
+        '놀이공원 주변과 네더의 철도 및 포털을 이미지로 기록했습니다.',
+      filmingMap:
+        '홍보 영상 촬영을 준비하며 n성 주변의 발판과 나무 위치를 지도에 표시했습니다.',
+      stoneSupply: '건축을 위해 돌을 정기적으로 가져다주겠다고 제안했습니다.',
+      stoneNeeds: '건축에 석재가 많이 필요하다고 설명했습니다.',
       dungeonFloors:
         '여러 사람이 던전을 공동 제작하며 층마다 담당을 나눴다고 설명했습니다.',
       monorailLoop: '에이스 모노레일 1호선이 순환선으로 완성됐다고 알렸습니다.',
@@ -599,6 +685,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      parkArchive:
+        'Dokumentierte die Umgebung des Vergnügungsparks sowie Schienen und Portale im Nether mit Bildern.',
+      filmingMap:
+        'Markierte für die Dreharbeiten zum Werbevideo Gerüste und Bäume rund um n Castle auf einer Karte.',
+      stoneSupply: 'Bot an, regelmäßig Stein für ein Bauprojekt zu liefern.',
+      stoneNeeds:
+        'Erklärte, dass für ein Bauprojekt eine große Menge Stein benötigt wurde.',
       dungeonFloors:
         'Erklärte, wie sich die Mitwirkenden beim Bau eines Dungeons die Stockwerke aufteilten.',
       monorailLoop:
@@ -664,6 +757,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      parkArchive:
+        'Запечатлел на изображениях окрестности парка аттракционов, рельсы и порталы в Нижнем мире.',
+      filmingMap:
+        'При подготовке к съёмкам проморолика отметил на карте строительные леса и деревья вокруг замка n.',
+      stoneSupply: 'Предложил регулярно поставлять камень для стройки.',
+      stoneNeeds:
+        'Объяснил, что для стройки требовалось много каменных материалов.',
       dungeonFloors:
         'Рассказал о том, как участники строительства подземелья распределили между собой этажи.',
       monorailLoop:

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e788f192f26443e28a74f20501f87be54306b5e3f0bf622fff2a9b52c401f247
+sourceHash: sha256:cd1ac998b83e2abeccb104c012b4529cb0b5da496d590935cf583f489665938d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -122,6 +122,8 @@ Im April 2022 bereitete NCGpotechi sechs mögliche Standorte für den Bauwettbew
 Im Mai 2022 kündigte キツネコ ein alternatives Bootsrennen auf einer von Hako_Otoko gebauten Strecke an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 Am 3. August 2022 bat &#12479;&#12465;&#12398;&#24237; um Namensvorschläge für den Bahnhof direkt neben dem ursprünglichen Spawnpunkt und zeigte ihn auf einem Screenshot aus dem Spiel. [Aufruf zu Namensvorschlägen](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Screenshot des Bahnhofs](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+Am 9. August 2022 berichtete \_BE\_Minksecond87 bei der Vorbereitung eines Spielautomaten, dass sich etwa zwei Personen zur Betreuung des Events gemeldet hatten. [Bericht über Freiwillige für das Event](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 
 Für das Neue Sommerfest am 21. August 2022 suchte ゆり nach Ständen und Programmpunkten. Am 15. August berichtete ゆり, einen Lagerplatz für das Feuerwerk eingerichtet zu haben. Am Veranstaltungstag kündigte ゆり die Durchführung an und stellte das Programm vor, darunter Feuerwerk, eine Vorschau des Werbevideos und der Abschluss. [Ankündigung am Festtag](https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610)
 
@@ -500,6 +502,10 @@ Im Juli 2022 leitete Maro den Bau der früheren Lobby und meldete den Abschluss.
 Am 26. Juli 2022 meldete Moon\_666, einen Gerüstblock in der Lobby platziert zu haben, um einen anderen Teilnehmer zu retten.
 
 Am 2. August 2022 berichtete Yukke, eine Abzweigung auf dem Weg zu einer Monsterfarm angelegt zu haben.
+
+Am 27. Juli 2022 berichtete ゆり (BM\_yurikun), einen Discord-Server für den Materialshop erstellt zu haben. [Ankündigung des Discord-Servers für den Materialshop](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
+
+Am 28. Juli 2022 bat BURAKI03 darum, das Baugelände mit Zäunen zu markieren. [Bitte um Zäune für das Baugelände](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
 Im August 2022 begann \_BE\_Kuten2021110, das Gelände für den Platz mit dem Arbeitstitel Ace Plaza mit Erde abzustecken, und suchte Hilfe beim Bau und beim Entwurf des Stadions. Die Person teilte auch einen handgezeichneten Lageplan mit einer Strecke rund um den Platz, Pferdeställen und Platz für Verkaufsstände. Die Person erstellte außerdem einen vorläufigen Entwurf für die Ställe und teilte vier Screenshots von außen und innen. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) zeigte ein Foto von Ställen als Vorlage und schlug ein dreieckiges Dach aus Tiefenschiefer vor. Am nächsten Tag teilte \_BE\_Kuten2021110 ein Bild des eigenen Grundgerüsts aus einer Testwelt.
 
