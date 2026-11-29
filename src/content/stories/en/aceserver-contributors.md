@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:b7b94c088b73d475560ea3d3cbf71dd891ee33b317875bf90adecd86939f249f
+sourceHash: sha256:3cbf55c71712498a9bdb29e6bcd3aeb5f1eab866ed462e1ae3607bd4c710a154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -123,7 +123,11 @@ In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 b
 
 In autumn 2021, てぃあ prepared a spot for a Christmas display beside the town hall, built the tree, and invited people to help decorate. YM reported building a Christmas house.
 
+On April 1, 2021, KITUNEKO0605 showed players the casino and art museum in-game and introduced a castle built by a player who specialized in building. [Casino tour](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Art museum tour](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Castle introduction](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+
 In April 2021, moko1128’s series about Ace Server was shared on Discord. It covered Suke Village and its library, the casino, a Western-style castle, and the residential area. [Suke Village and the library](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Casino episode](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Castle episode](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Residential area episode](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+
+On April 17, 2021, moko1128 shared earlier footage as a reference and suggested filming with shadows enabled. [Request to review the sample](https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416) [Sharing the sample](https://discord.com/channels/737538781024092170/737538781024092173/832669585807245371) [Suggestion to film with shadows](https://discord.com/channels/737538781024092170/737538781024092173/832670744764874815)
 
 On August 19, 2021, while preparing for the summer festival, yanyan proposed a mini-event in which players would compete for points at a shooting gallery. [Shooting gallery mini-event proposal](https://discord.com/channels/737538781024092170/737538781024092173/877824190718312498)
 
@@ -459,6 +463,8 @@ In May, kuroneko229 announced that anyone could build in Development City at the
 
 In June 2021, KOTA-SAN reported the launch of the collaborative building project Yasuragi no Mori and said they had planted a tree to mark its start. That month, KOTA-SAN also reported that a device for making invisible item frames had been built at Yasuragi no Mori. On October 29, 2022, KOTA-SAN reported building a distribution station for invisible item frames.
 
+On March 24, 2021, Jagdsolid said they had built an iron golem farm after the earlier farm installed by staff was discontinued. They also told players that iron was available in Suke Village. [Building the iron golem farm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Where to get iron in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
+
 On May 23, 2021, Hexia6164 asked for volunteers to help build a tree farm. [Call for help building a tree farm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 
 On June 25, 2021, yanyan announced E-Kore, an event where players built together in one place. On July 2, てぃあ said the event had been renamed Yasuragi no Mori, and yanyan invited players to join. [Community build announcement](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Event name change](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitation to join](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
@@ -764,6 +770,8 @@ On September 3, 2021, てぃあ explained that the guidance for new players had 
 In August 2021, KOTA-SAN compiled a list of useful commands for the plugins installed at the time.
 
 According to old Discord records, in August 2021 KOTA-SAN reported creating and launching Ace-kun, a bot that automatically sent instructions to newcomers in the lobby. In January 2022, KOTA-SAN reported restoring Ace-kun as one of the co-creators of Ace-kun and Kutya. In May, KOTA-SAN added automatic posting of a self-introduction template.
+
+On May 1, 2021, MKOTA\_SAN explained in-game how the server handled explosion damage to blocks and skipping the night by sleeping at the time. [Explanation of block damage](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Explanation of how to skip the night](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
 
 On August 5, 2021, Masa Sub outlined how to show new players around City Hall, the trading post, the tree farm and other facilities. The guide included a reminder to replant in shared fields and tree farms. [Facility tour instructions for new players](https://discord.com/channels/737538781024092170/737538781024092173/872791921418993704)
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b7b94c088b73d475560ea3d3cbf71dd891ee33b317875bf90adecd86939f249f
+sourceHash: sha256:3cbf55c71712498a9bdb29e6bcd3aeb5f1eab866ed462e1ae3607bd4c710a154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -123,7 +123,11 @@ Nos registros do antigo canal do Discord da E-ha Radio, KOTA-SAN apoiou o progra
 
 No outono de 2021, てぃあ preparou um espaço ao lado da prefeitura para as decorações de Natal, construiu a árvore e convidou pessoas a ajudar na decoração. YM informou que havia construído uma casa de Natal.
 
+Em 1º de abril de 2021, KITUNEKO0605 mostrou o cassino e o museu de arte no jogo e apresentou um castelo construído por um jogador dedicado à construção. [Visita ao cassino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visita ao museu de arte](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Apresentação do castelo](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+
 Em abril de 2021, a série de moko1128 sobre o Ace Server foi compartilhada no Discord. Ela mostrou a Vila Suke e sua biblioteca, o cassino, um castelo em estilo ocidental e a área residencial. [Vila Suke e biblioteca](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Episódio sobre o cassino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Episódio sobre o castelo](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Episódio sobre a área residencial](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+
+Em 17 de abril de 2021, moko1128 compartilhou uma gravação anterior como referência e sugeriu filmar com as sombras ativadas. [Pedido de avaliação da amostra](https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416) [Compartilhamento da amostra](https://discord.com/channels/737538781024092170/737538781024092173/832669585807245371) [Sugestão de gravar com sombras](https://discord.com/channels/737538781024092170/737538781024092173/832670744764874815)
 
 Em 19 de agosto de 2021, durante os preparativos do festival de verão, yanyan propôs um minievento em que os jogadores disputariam pontos em uma barraca de tiro. [Proposta de competição na barraca de tiro](https://discord.com/channels/737538781024092170/737538781024092173/877824190718312498)
 
@@ -459,6 +463,8 @@ Em maio, kuroneko229 informou que, na época, qualquer pessoa podia construir na
 
 Em junho de 2021, KOTA-SAN anunciou o início do projeto de construção coletiva Yasuragi no Mori e contou que havia plantado uma árvore para marcar o começo. No mesmo mês, também informou que um dispositivo para fazer molduras invisíveis havia sido construído em Yasuragi no Mori. Em 29 de outubro de 2022, KOTA-SAN informou que havia construído um ponto de distribuição de molduras invisíveis.
 
+Em 24 de março de 2021, Jagdsolid explicou que construiu uma fazenda de golens de ferro após o fechamento da antiga fazenda da equipe do servidor. Também informou que era possível conseguir ferro na Vila Suke. [Construção da fazenda de golens de ferro](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Onde conseguir ferro na Vila Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
+
 Em 23 de maio de 2021, Hexia6164 pediu voluntários para ajudar a construir uma fazenda de árvores. [Pedido de ajuda para construir uma fazenda de árvores](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 
 Em 25 de junho de 2021, yanyan anunciou E-Kore, um evento em que os jogadores construíam juntos no mesmo local. Em 2 de julho, てぃあ informou que o evento havia mudado de nome para Yasuragi no Mori, e yanyan convidou os jogadores a participar. [Anúncio da construção coletiva](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Mudança de nome do evento](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Convite para participar](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
@@ -764,6 +770,8 @@ Em 3 de setembro de 2021, てぃあ explicou que o guia para novos jogadores rec
 Em agosto de 2021, KOTA-SAN reuniu comandos úteis dos plugins instalados na época.
 
 Segundo os registros do antigo canal do Discord, em agosto de 2021 KOTA-SAN informou que havia criado e colocado em funcionamento o Ace-kun, um bot que enviava orientações automaticamente a quem acabava de entrar no lobby. Em janeiro de 2022, como um dos criadores de Ace-kun e Kutya, KOTA-SAN informou que havia restaurado o Ace-kun. Em maio, adicionou a publicação automática de um modelo de apresentação pessoal.
+
+Em 1º de maio de 2021, MKOTA\_SAN explicou no jogo como funcionavam, na época, os danos de explosões a blocos e a possibilidade de pular a noite dormindo. [Explicação sobre danos a blocos](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Explicação de como pular a noite](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
 
 Em 5 de agosto de 2021, Masa Sub resumiu como apresentar a prefeitura, o posto comercial, a plantação e outras instalações a novos jogadores. As instruções também lembravam que era preciso replantar nas hortas e plantações compartilhadas. [Roteiro de visita para novos jogadores](https://discord.com/channels/737538781024092170/737538781024092173/872791921418993704)
 

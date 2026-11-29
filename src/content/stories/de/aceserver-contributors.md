@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:b7b94c088b73d475560ea3d3cbf71dd891ee33b317875bf90adecd86939f249f
+sourceHash: sha256:3cbf55c71712498a9bdb29e6bcd3aeb5f1eab866ed462e1ae3607bd4c710a154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -123,7 +123,11 @@ Laut den Aufzeichnungen aus dem früheren Discord-Kanal von E-ha Radio unterstü
 
 Im Herbst 2021 richtete てぃあ neben dem Rathaus einen Platz für Weihnachtsschmuck ein, baute den Baum und lud zum Schmücken ein. YM berichtete, ein Weihnachtshaus gebaut zu haben.
 
+Am 1. April 2021 zeigte KITUNEKO0605 im Spiel das Casino und das Kunstmuseum und stellte ein Schloss vor, das ein auf Bauprojekte spezialisierter Spieler errichtet hatte. [Führung durch das Casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Führung durch das Kunstmuseum](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Vorstellung des Schlosses](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+
 Im April 2021 wurde moko1128s Reihe über Ace Server auf Discord geteilt. Sie zeigte Suke Village und die Bibliothek, das Casino, ein Schloss im westlichen Stil und das Wohngebiet. [Suke Village und Bibliothek](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Folge zum Casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Folge zum Schloss](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Folge zum Wohngebiet](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+
+Am 17. April 2021 teilte moko1128 frühere Aufnahmen als Vorlage und schlug vor, mit aktivierten Schatten zu filmen. [Bitte um Sichtung der Beispielaufnahme](https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416) [Freigabe der Beispielaufnahme](https://discord.com/channels/737538781024092170/737538781024092173/832669585807245371) [Vorschlag für Aufnahmen mit Schatten](https://discord.com/channels/737538781024092170/737538781024092173/832670744764874815)
 
 Am 19. August 2021 schlug yanyan bei den Vorbereitungen für das Sommerfest ein Minievent vor, bei dem Spielende an einer Schießbude Punkte sammeln konnten. [Vorschlag für ein Schießbuden-Minievent](https://discord.com/channels/737538781024092170/737538781024092173/877824190718312498)
 
@@ -459,6 +463,8 @@ Im Mai erklärte kuroneko229, dass damals jeder in der Entwicklungsstadt bauen k
 
 Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi no Mori und davon, zum Beginn des Projekts einen Baum gepflanzt zu haben. Im selben Monat berichtete KOTA-SAN auch, dass in Yasuragi no Mori eine Vorrichtung zur Herstellung unsichtbarer Gegenstandsrahmen gebaut worden war. Am 29. Oktober 2022 berichtete KOTA-SAN, eine Ausgabestelle für unsichtbare Gegenstandsrahmen eingerichtet zu haben.
 
+Am 24. März 2021 erklärte Jagdsolid, nach der Stilllegung der früheren Eisengolemfarm des Serverteams selbst eine gebaut zu haben. Außerdem wies Jagdsolid darauf hin, dass es auch in Suke Village Eisen gab. [Bau der Eisengolemfarm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Eisen in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
+
 Am 23. Mai 2021 suchte Hexia6164 Freiwillige für den Bau einer Baumfarm. [Aufruf zur Mithilfe beim Bau einer Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 
 Am 25. Juni 2021 kündigte yanyan E-Kore an, bei dem Spieler gemeinsam an einem Ort bauten. Am 2. Juli erklärte てぃあ, dass die Aktion nun Yasuragi no Mori hieß, und yanyan lud zur Teilnahme ein. [Ankündigung des gemeinsamen Bauens](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Umbenennung der Aktion](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Einladung zur Teilnahme](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
@@ -764,6 +770,8 @@ Am 3. September 2021 erklärte てぃあ, neuen Spielern in der Einführung gera
 Im August 2021 stellte KOTA-SAN nützliche Befehle für die damals installierten Plugins zusammen.
 
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal berichtete KOTA-SAN im August 2021, den Bot Ace-kun erstellt und in Betrieb genommen zu haben. Der Bot schickte neuen Teilnehmern in der Lobby automatisch eine Anleitung. Im Januar 2022 meldete KOTA-SAN als einer der Mitentwickler von Ace-kun und Kutya, dass Ace-kun wieder lief. Im Mai ergänzte KOTA-SAN die automatische Veröffentlichung einer Vorlage für die persönliche Vorstellung.
+
+Am 1. Mai 2021 erklärte MKOTA\_SAN im Spiel, wie der Server damals Blockschäden durch Explosionen und das Überspringen der Nacht durch Schlafen handhabte. [Erklärung zu Blockschäden](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Erklärung zum Überspringen der Nacht](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
 
 Am 5. August 2021 hielt Masa Sub fest, wie man neuen Spielenden das Rathaus, den Handelsposten, die Baumfarm und weitere Einrichtungen zeigte. Die Anleitung erinnerte auch daran, auf Gemeinschaftsfeldern und in Baumfarmen nachzupflanzen. [Anleitung zur Führung für neue Spielende](https://discord.com/channels/737538781024092170/737538781024092173/872791921418993704)
 
