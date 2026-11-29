@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:530893c557984cd354e5bcb0fb284f58f0ae715a5855f0c0180f74167fd7b172
+sourceHash: sha256:11ddcbe7310ce5e95dbfabd0878a649352dce65be237d36f591de9fe9d372069
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -124,6 +124,10 @@ In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 b
 In autumn 2021, てぃあ prepared a spot for a Christmas display beside the town hall, built the tree, and invited people to help decorate. YM reported building a Christmas house.
 
 In April 2021, moko1128’s series about Ace Server was shared on Discord. It covered Suke Village and its library, the casino, a Western-style castle, and the residential area. [Suke Village and the library](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Casino episode](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Castle episode](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Residential area episode](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+
+On August 19, 2021, while preparing for the summer festival, yanyan proposed a mini-event in which players would compete for points at a shooting gallery. [Shooting gallery mini-event proposal](https://discord.com/channels/737538781024092170/737538781024092173/877824190718312498)
+
+On August 30, 2021, Sega discussed preparing stalls for the empire’s festival and said the plan was to announce it so players outside the empire could visit as well. [Stall preparations](https://discord.com/channels/737538781024092170/737538781024092173/881765369528860682) [Plan to invite players outside the empire](https://discord.com/channels/737538781024092170/737538781024092173/881766836365049906)
 
 On November 24, 2021, Game\_Tokumei suggested holding a social event. [Social event proposal](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
 
@@ -457,6 +461,12 @@ In June 2021, KOTA-SAN reported the launch of the collaborative building project
 
 On July 16, 2021, shu8 invited others to join a 2,000-by-2,000 build already underway in Creative mode. [Call for help with the large build](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760)
 
+On August 3, 2021, Sega asked for help building an underground tree farm. [Request for help with the underground tree farm](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
+
+On August 25, 2021, ringoponn asked Suzu to help gather materials for a tree farm. [Request to gather tree farm materials](https://discord.com/channels/737538781024092170/737538781024092173/880025621185581077)
+
+On September 12, 2021, はっくん cited earlier work records identifying Akkarīn as the player who had placed torches and leveled the land. [Record of torch placement and land leveling](https://discord.com/channels/737538781024092170/737538781024092173/886625640411988049)
+
 On October 22, 2021, taiyaki5190 asked whether a guide to the residential district they had built could be posted on the bulletin board.
 
 On September 12, 2021, JagdFeind(jp) said renovation had begun on the elevated mob farm in Suke Village and invited suggestions for block choices and designs for its spawning and water collection floors. [Call for mob farm designs](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
@@ -748,6 +758,14 @@ On September 3, 2021, てぃあ explained that the guidance for new players had 
 In August 2021, KOTA-SAN compiled a list of useful commands for the plugins installed at the time.
 
 According to old Discord records, in August 2021 KOTA-SAN reported creating and launching Ace-kun, a bot that automatically sent instructions to newcomers in the lobby. In January 2022, KOTA-SAN reported restoring Ace-kun as one of the co-creators of Ace-kun and Kutya. In May, KOTA-SAN added automatic posting of a self-introduction template.
+
+On August 5, 2021, Masa Sub outlined how to show new players around City Hall, the trading post, the tree farm and other facilities. The guide included a reminder to replant in shared fields and tree farms. [Facility tour instructions for new players](https://discord.com/channels/737538781024092170/737538781024092173/872791921418993704)
+
+On August 8, 2021, yanyan offered to show builds by Sega Empire members and mentioned an underground mine. [Build tour and mention of the mine](https://discord.com/channels/737538781024092170/737538781024092173/873752223618842664)
+
+On August 10, 2021, てぃあ explained that whoever noticed a new player helped guide them, while Sōsuke and Kota worked on the bot. sya_ri proposed using a plugin that could detect first-time players to automate the welcome guidance. [How new players were guided](https://discord.com/channels/737538781024092170/737538781024092173/874468944226967574) [Who worked on the bot](https://discord.com/channels/737538781024092170/737538781024092173/874469209147588631) [Proposal to automate guidance](https://discord.com/channels/737538781024092170/737538781024092173/874516224946610216)
+
+On August 16, 2021, KOTA-SAN told players a bot was being tested. In the same conversation, izaiza28 described it as a test of Kucha’s automated guidance. [Bot test notice](https://discord.com/channels/737538781024092170/737538781024092173/876648987896188939) [Reference to Kucha’s automated guidance](https://discord.com/channels/737538781024092170/737538781024092173/876649034935324712)
 
 On September 22, 2021, てぃあ directed a player to the map of shared facilities on Discord. izaiza28 said that instructions for linking to Discord were available beyond the gate. [Where to find the map](https://discord.com/channels/737538781024092170/737538781024092173/890244822416379955) [Discord linking guidance](https://discord.com/channels/737538781024092170/737538781024092173/890244174710980679)
 

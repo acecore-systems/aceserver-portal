@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:530893c557984cd354e5bcb0fb284f58f0ae715a5855f0c0180f74167fd7b172
+sourceHash: sha256:11ddcbe7310ce5e95dbfabd0878a649352dce65be237d36f591de9fe9d372069
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -124,6 +124,10 @@ Laut den Aufzeichnungen aus dem früheren Discord-Kanal von E-ha Radio unterstü
 Im Herbst 2021 richtete てぃあ neben dem Rathaus einen Platz für Weihnachtsschmuck ein, baute den Baum und lud zum Schmücken ein. YM berichtete, ein Weihnachtshaus gebaut zu haben.
 
 Im April 2021 wurde moko1128s Reihe über Ace Server auf Discord geteilt. Sie zeigte Suke Village und die Bibliothek, das Casino, ein Schloss im westlichen Stil und das Wohngebiet. [Suke Village und Bibliothek](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Folge zum Casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Folge zum Schloss](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Folge zum Wohngebiet](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+
+Am 19. August 2021 schlug yanyan bei den Vorbereitungen für das Sommerfest ein Minievent vor, bei dem Spielende an einer Schießbude Punkte sammeln konnten. [Vorschlag für ein Schießbuden-Minievent](https://discord.com/channels/737538781024092170/737538781024092173/877824190718312498)
+
+Am 30. August 2021 sprach Sega über die Standvorbereitungen für das Fest des Imperiums. Eine Ankündigung sollte auch Spielenden außerhalb des Imperiums den Besuch ermöglichen. [Vorbereitung der Stände](https://discord.com/channels/737538781024092170/737538781024092173/881765369528860682) [Geplante Einladung an Gäste außerhalb des Imperiums](https://discord.com/channels/737538781024092170/737538781024092173/881766836365049906)
 
 Am 24. November 2021 schlug Game\_Tokumei vor, ein Treffen zum Austausch zu veranstalten. [Vorschlag für ein Treffen zum Austausch](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
 
@@ -457,6 +461,12 @@ Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi 
 
 Am 16. Juli 2021 suchte shu8 Mitstreiter für ein im Kreativmodus begonnenes Bauvorhaben mit einer Fläche von 2.000 mal 2.000 Blöcken. [Aufruf zur Mithilfe am Bau](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760)
 
+Am 3. August 2021 bat Sega um Hilfe beim Bau einer unterirdischen Baumfarm. [Bitte um Hilfe bei der unterirdischen Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
+
+Am 25. August 2021 bat ringoponn Suzu um Hilfe beim Sammeln von Material für eine Baumfarm. [Bitte um Material für die Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/880025621185581077)
+
+Am 12. September 2021 verwies はっくん auf frühere Arbeitsaufzeichnungen, laut denen Akkarīn Fackeln aufgestellt und das Gelände eingeebnet hatte. [Aufzeichnungen zu Fackeln und Einebnung](https://discord.com/channels/737538781024092170/737538781024092173/886625640411988049)
+
 Am 22. Oktober 2021 fragte taiyaki5190, ob ein Wegweiser für das selbst gebaute Wohnviertel am Schwarzen Brett veröffentlicht werden könnte.
 
 Am 12. September 2021 meldete JagdFeind(jp), dass der Umbau der erhöhten Monsterfarm im Dorf Suke begonnen hatte, und bat um Vorschläge für Blöcke und die Gestaltung der Spawn- und Sammelbereiche mit Wasser. [Aufruf zur Gestaltung der Monsterfarm](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
@@ -748,6 +758,14 @@ Am 3. September 2021 erklärte てぃあ, neuen Spielern in der Einführung gera
 Im August 2021 stellte KOTA-SAN nützliche Befehle für die damals installierten Plugins zusammen.
 
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal berichtete KOTA-SAN im August 2021, den Bot Ace-kun erstellt und in Betrieb genommen zu haben. Der Bot schickte neuen Teilnehmern in der Lobby automatisch eine Anleitung. Im Januar 2022 meldete KOTA-SAN als einer der Mitentwickler von Ace-kun und Kutya, dass Ace-kun wieder lief. Im Mai ergänzte KOTA-SAN die automatische Veröffentlichung einer Vorlage für die persönliche Vorstellung.
+
+Am 5. August 2021 hielt Masa Sub fest, wie man neuen Spielenden das Rathaus, den Handelsposten, die Baumfarm und weitere Einrichtungen zeigte. Die Anleitung erinnerte auch daran, auf Gemeinschaftsfeldern und in Baumfarmen nachzupflanzen. [Anleitung zur Führung für neue Spielende](https://discord.com/channels/737538781024092170/737538781024092173/872791921418993704)
+
+Am 8. August 2021 bot yanyan eine Führung zu Bauwerken der Mitglieder des Sega-Imperiums an und erwähnte die unterirdische Mine. [Führung zu Bauwerken und Mine](https://discord.com/channels/737538781024092170/737538781024092173/873752223618842664)
+
+Am 10. August 2021 erklärte てぃあ, dass neue Spielende von denjenigen begrüßt wurden, die sie bemerkten, während Sōsuke und Kota am Bot arbeiteten. sya_ri schlug ein Plugin vor, das erstmals beitretende Spielende erkennen und die Einführung automatisieren sollte. [Einführung für neue Spielende](https://discord.com/channels/737538781024092170/737538781024092173/874468944226967574) [Mitwirkende am Bot](https://discord.com/channels/737538781024092170/737538781024092173/874469209147588631) [Vorschlag zur Automatisierung](https://discord.com/channels/737538781024092170/737538781024092173/874516224946610216)
+
+Am 16. August 2021 teilte KOTA-SAN mit, dass ein Bot getestet wurde. Im selben Gespräch bezeichnete izaiza28 dies als Test der automatischen Einführung durch Kucha. [Hinweis zum Bot-Test](https://discord.com/channels/737538781024092170/737538781024092173/876648987896188939) [Hinweis auf Kuchas automatische Einführung](https://discord.com/channels/737538781024092170/737538781024092173/876649034935324712)
 
 Am 22. September 2021 verwies てぃあ auf die Karte der Gemeinschaftseinrichtungen in Discord. izaiza28 erklärte, dass hinter dem Tor eine Anleitung zur Verknüpfung mit Discord zu finden war. [Hinweis zur Karte](https://discord.com/channels/737538781024092170/737538781024092173/890244822416379955) [Anleitung zur Discord-Verknüpfung](https://discord.com/channels/737538781024092170/737538781024092173/890244174710980679)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:530893c557984cd354e5bcb0fb284f58f0ae715a5855f0c0180f74167fd7b172
+sourceHash: sha256:11ddcbe7310ce5e95dbfabd0878a649352dce65be237d36f591de9fe9d372069
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -124,6 +124,10 @@ Dans les archives de l’ancien salon Discord d’E-ha Radio, KOTA-SAN a soutenu
 À l’automne 2021, てぃあ a aménagé un espace pour les décorations de Noël à côté de l’hôtel de ville, construit le sapin et invité les joueurs à participer à la décoration. YM a annoncé avoir construit une maison de Noël.
 
 En avril 2021, la série de moko1128 sur Ace Server a été partagée sur Discord. Elle présentait le village Suke et sa bibliothèque, le casino, un château de style occidental et le quartier résidentiel. [Village Suke et bibliothèque](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Épisode sur le casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Épisode sur le château](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Épisode sur le quartier résidentiel](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+
+Le 19 août 2021, pendant la préparation de la fête d’été, yanyan a proposé un mini-événement où les joueurs marqueraient des points dans un stand de tir. [Proposition de mini-événement de tir](https://discord.com/channels/737538781024092170/737538781024092173/877824190718312498)
+
+Le 30 août 2021, Sega a parlé de préparer les stands de la fête de l’empire et annoncé son intention d’inviter aussi les joueurs qui n’en faisaient pas partie. [Préparation des stands](https://discord.com/channels/737538781024092170/737538781024092173/881765369528860682) [Projet d’inviter des joueurs extérieurs à l’empire](https://discord.com/channels/737538781024092170/737538781024092173/881766836365049906)
 
 Le 24 novembre 2021, Game\_Tokumei a proposé d’organiser une rencontre entre participants. [Proposition de rencontre entre participants](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
 
@@ -457,6 +461,12 @@ En juin 2021, KOTA-SAN a signalé le démarrage du projet de construction collec
 
 Le 16 juillet 2021, shu8 a recherché des personnes pour participer à une construction de 2 000 blocs sur 2 000 déjà commencée en mode Créatif. [Appel à l’aide pour la construction](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760)
 
+Le 3 août 2021, Sega a demandé de l’aide pour construire une plantation souterraine. [Demande d’aide pour la plantation souterraine](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
+
+Le 25 août 2021, ringoponn a demandé à Suzu de l’aider à rassembler des matériaux pour une plantation. [Demande de matériaux pour la plantation](https://discord.com/channels/737538781024092170/737538781024092173/880025621185581077)
+
+Le 12 septembre 2021, はっくん s’est appuyé sur des relevés antérieurs pour indiquer qu’Akkarīn avait posé des torches et nivelé le terrain. [Relevé de la pose de torches et du nivellement](https://discord.com/channels/737538781024092170/737538781024092173/886625640411988049)
+
 Le 22 octobre 2021, taiyaki5190 a demandé s’il était possible de publier sur le tableau d’affichage un guide du quartier résidentiel qu’avait construit taiyaki5190.
 
 Le 12 septembre 2021, JagdFeind(jp) a annoncé le début de la rénovation de la ferme à monstres surélevée du village de Suke et a sollicité des idées de blocs et d’aménagement pour les étages d’apparition et de collecte par l’eau. [Appel à idées pour la ferme à monstres](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
@@ -748,6 +758,14 @@ Le 3 septembre 2021, てぃあ a expliqué que le guide invitait les nouveaux jo
 En août 2021, KOTA-SAN a recensé des commandes utiles des plugins installés à l’époque.
 
 D’après les archives de l’ancien salon Discord, en août 2021, KOTA-SAN a indiqué avoir créé et mis en service Ace-kun, un bot qui envoyait automatiquement des consignes aux personnes qui venaient de rejoindre le hall. En janvier 2022, KOTA-SAN, l’un des créateurs d’Ace-kun et de Kutya, a annoncé la remise en service d’Ace-kun. En mai, KOTA-SAN a ajouté la publication automatique d’un modèle de présentation personnelle.
+
+Le 5 août 2021, Masa Sub a résumé comment faire visiter la mairie, le comptoir commercial, la plantation et d’autres installations aux nouveaux joueurs. Le guide rappelait aussi de replanter dans les champs et les plantations partagés. [Consignes de visite pour les nouveaux joueurs](https://discord.com/channels/737538781024092170/737538781024092173/872791921418993704)
+
+Le 8 août 2021, yanyan a proposé de montrer les constructions des membres de l’Empire Sega et évoqué la mine souterraine. [Visite des constructions et mention de la mine](https://discord.com/channels/737538781024092170/737538781024092173/873752223618842664)
+
+Le 10 août 2021, てぃあ a expliqué que les personnes qui remarquaient l’arrivée de nouveaux joueurs les guidaient, tandis que Sōsuke et Kota développaient le bot. sya_ri a proposé d’automatiser l’accueil avec un module capable de reconnaître une première connexion. [Accueil des nouveaux joueurs](https://discord.com/channels/737538781024092170/737538781024092173/874468944226967574) [Développement du bot](https://discord.com/channels/737538781024092170/737538781024092173/874469209147588631) [Proposition d’automatiser l’accueil](https://discord.com/channels/737538781024092170/737538781024092173/874516224946610216)
+
+Le 16 août 2021, KOTA-SAN a annoncé qu’un bot était en cours de test. Dans le même échange, izaiza28 a parlé d’un test de l’accueil automatique de Kucha. [Annonce du test du bot](https://discord.com/channels/737538781024092170/737538781024092173/876648987896188939) [Mention de l’accueil automatique de Kucha](https://discord.com/channels/737538781024092170/737538781024092173/876649034935324712)
 
 Le 22 septembre 2021, てぃあ a indiqué où trouver la carte des installations communes sur Discord. izaiza28 a expliqué que les instructions de liaison avec Discord se trouvaient au-delà du portail. [Où trouver la carte](https://discord.com/channels/737538781024092170/737538781024092173/890244822416379955) [Instructions de liaison avec Discord](https://discord.com/channels/737538781024092170/737538781024092173/890244174710980679)
 
