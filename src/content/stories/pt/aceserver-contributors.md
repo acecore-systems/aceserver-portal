@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:772541d38c19d91a7b7ad5f09e38ee672a93559e2b795f1a2f4465b8ab09b821
+sourceHash: sha256:47bdbd09f036d18d5f316ec1266b7ffcf4833fdb3d42e355df345cfe8491a823
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -145,6 +145,8 @@ Em maio de 2022, キツネコ anunciou uma corrida alternativa de barcos em uma 
 
 Em 22 de maio de 2022, Edamame anunciou o fim de um evento e pediu que contassem as estrelas do Nether recolhidas. Depois, convidou os participantes para uma foto comemorativa. [Aviso da contagem de estrelas do Nether](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Convite para a foto](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
 
+Em 22 de julho de 2022, Take compartilhou no Discord um vídeo dos fogos do festival Iroha e de outras cenas. [Vídeo do festival Iroha](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
+
 A 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pediu sugestões de nome para a estação junto ao ponto de aparecimento original e partilhou uma imagem da estação captada no jogo. [Pedido de sugestões de nome](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Imagem da estação](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
 
 Em 9 de agosto de 2022, durante uma conversa sobre a preparação de uma máquina caça-níqueis, \_BE\_Minksecond87 relatou que cerca de duas pessoas se voluntariaram para ajudar no evento. [Relato sobre voluntários para o evento](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
@@ -194,6 +196,8 @@ Em 21 de março de 2023, あすたん preparou um espaço para conversar sobre a
 Para o Ace Fest Offline na primavera de 2023, Gui publicou os anúncios oficiais e はっ explicou onde quem não pudesse ir ao local poderia participar online. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Anúncio sobre a participação](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 
 Em 8 de abril de 2023, `Rina''` convidou as pessoas a participar do encontro presencial de primavera no canal Refeitório Ace da época. [Convite para o encontro de primavera](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
+
+Em abril de 2023, ゆり e Inuneko compartilharam no Discord o vídeo promocional oficial da segunda temporada do Ace Server. [Publicação de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publicação de Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
 
 Em março de 2023, Yukke explicou como reservar lugares VIP para assistir e quais benefícios estavam incluídos. Em abril, num tópico arquivado do mural, entoYamKalRZO64 comentou os traçados propostos e indicou qual se parecia mais com um circuito e qual se destacava pelo formato incomum. entoYamKalRZO64 compartilhou dez traçados desenhados sobre um mapa do terreno, além de um mapa-base para desenhar outras propostas. [Orientações sobre os lugares VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comentário sobre um traçado proposto](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Mapa-base para novos traçados](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comentário sobre um traçado incomum](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091)
 
@@ -249,7 +253,7 @@ O anúncio da virada de 2023 para 2024 apresentou a equipe da Ace Monorail Take 
 
 Em 1º de janeiro de 2024, タケ informou que a celebração da virada havia terminado e que amuletos haviam sido distribuídos. [Relato da celebração da virada](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
-Em 4 de fevereiro de 2024, ゆり informou que havia composto a música-tema oficial do Aceserver. Explicou que a versão era curta e sugeriu abrir uma chamada para letras. No mesmo dia, compartilhou uma versão provisória intitulada «ACE&#12394;&#20882;&#38522;». [Relato sobre a composição da música-tema](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Observação sobre a versão provisória](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072)
+Em 4 de fevereiro de 2024, ゆり informou que havia composto a música-tema oficial do Aceserver. Explicou que a versão era curta e sugeriu abrir uma chamada para letras. No mesmo dia, compartilhou uma versão provisória intitulada «ACE&#12394;&#20882;&#38522;». [Relato sobre a composição da música-tema](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Observação sobre a versão provisória](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Publicação que compartilhou “ACE na Bōken”](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 A 29 de dezembro de 2023, Take\_no\_niwa anunciou a conclusão de uma obra de arte em mapa. A 7 de fevereiro de 2024, yoshi\_game mostrou uma obra feita com um mapa do jogo. [Conclusão anunciada por Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Arte em mapa de yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
 
@@ -355,6 +359,8 @@ Para o concurso de servidores temáticos no outono de 2025, sekisei preparou um 
 
 Outras propostas incluíram Maldito Mythic e ATM, de Mugi, os robôs de 山田, Vamos de trem Ace, de タケ, Defenda a cidade de Maikura, de &#12454;&#12455;&#12531;&#12486;&#12451; (Hosttech255), o combate de alta dificuldade contra o dragão do End, de Moon\_666, as construções sazonais de sekisei e o Servidor ao capricho do chef, de sh.
 
+Em 15 de janeiro de 2026, Timu compartilhou um vídeo de Ace Server gravado em 18 de novembro do ano anterior. A descrição lista Timu, Taimu e Ukuroshi, com Ghost como convidado, e credita a edição a Timu. [Publicação e créditos do vídeo](https://discord.com/channels/737538781024092170/882222021617012756/1461056285238886442)
+
 Em 17 de janeiro de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; explicou como usar o modelo de propostas e demonstrar apoio com reações no canal do Discord para propostas de servidores temáticos. [Modelo de propostas e guia de reações](https://discord.com/channels/737538781024092170/1461900550768562206/1461900938460663880)
 
 - Em 20 de janeiro, End&#12539;コッカー propôs «Nc2», reunindo moeda, comércio e território. [Proposta original](https://discord.com/channels/737538781024092170/1461900550768562206/1463071683639509026)
@@ -448,6 +454,14 @@ Em 30 de janeiro de 2022, \_BE\_kurenohachi disse que tinha pessoas dispostas a 
 Em 20 de fevereiro de 2022, &#12414;&#12356;&#12369;&#12427; pediu ajuda para nivelar o terreno para um labirinto. [Pedido de ajuda para preparar o terreno do labirinto](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 
 Em 1º de março de 2022, Tomiryo apresentou um plano para montar um dispositivo de preparo de poções perto da plantação comunitária. No dia 2, はっ concordou com a construção e indicou um dispositivo já existente como referência.
+
+Em 13 de fevereiro de 2022, \_BE\_GoblinSlayer agradeceu a ne1ne1 dentro do jogo por fornecer materiais. [Agradecimento pelos materiais](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
+
+Em 14 de fevereiro de 2022, \_BE\_FibroidBugle relatou que instalou um portal na área Fuguta do conjunto habitacional comum e conversou sobre como deixá-lo seguro para uso. [Relato da instalação do portal de Fuguta](https://discord.com/channels/737538781024092170/737538781024092173/942692127442350111)
+
+Em 21 de fevereiro de 2022, Maikeru (\_BE\_Maikeltanaka) apresentou um plano para construir um labirinto de acácia e pediu ajuda com a coleta de toras. [Plano de construção do labirinto](https://discord.com/channels/737538781024092170/737538781024092173/945285971824480287) [Pedido de ajuda para coletar toras](https://discord.com/channels/737538781024092170/737538781024092173/945285793075839016)
+
+Em 5 de março de 2022, はっくん explicou que a equipe de trabalho criou uma construção de quartzo, principalmente com a participação de BAMOSI e KITUNEKO. [Créditos da construção de quartzo](https://discord.com/channels/737538781024092170/737538781024092173/949468723327152148)
 
 Em 11 de março de 2022, quando amechan0 disse que reuniria materiais para uma construção, \_BE\_taibon0727 se ofereceu para ajudar a conseguir materiais e terreno. [Oferta de materiais](https://discord.com/channels/737538781024092170/737538781024092173/951653224417484821) [Oferta de ajuda com o terreno](https://discord.com/channels/737538781024092170/737538781024092173/951653369552986192)
 
@@ -726,6 +740,14 @@ Em 5 de março de 2022, \_BE\_NumberYapper propôs reorganizar o guia das instal
 Em 31 de março de 2022, durante o teste de um item em Azkaban, taibon852 informou que era preciso pó de blaze para usá-lo. Master_Yinfe observou que o item voltava a visão do jogador para um mob infernal e parecia funcionar a uma distância maior do que aquela em que a barra do chefe aparecia.
 
 Em 21 de abril de 2022, &#12414;&#12356;&#12369;&#12427; propôs organizar por faixas de horário a orientação aos novos jogadores. KOTA-SAN sugeriu deixar essa ajuda a cargo de quem se oferecesse.
+
+Em 9 de fevereiro de 2022, はっくん informou que havia entregado a Sega cerca de dez caixas de shulker cheias de pedra no dia anterior. [Relato da entrega de pedra](https://discord.com/channels/737538781024092170/737538781024092173/940896670760198165)
+
+Em 10 de fevereiro de 2022, Hachi (\_BE\_kurenohachi) propôs incluir capturas de tela nas instruções para orientar novos jogadores. [Proposta de guias com capturas de tela](https://discord.com/channels/737538781024092170/737538781024092173/941287799615795250)
+
+Em 14 de fevereiro de 2022, Maikeru explicou que quem construísse uma casa no conjunto habitacional comum podia usar materiais das minas e plantações coletivas de árvores. [Orientação para obter materiais](https://discord.com/channels/737538781024092170/737538781024092173/942740823542476810)
+
+Em 27 de fevereiro de 2022, Braki (BURAKI03) apresentou o mural dos jogadores, onde era possível consultar anúncios de recrutamento e eventos e escrever nos espaços livres. [Apresentação do mural](https://discord.com/channels/737538781024092170/737538781024092173/947364889876365382) [Como publicar no mural](https://discord.com/channels/737538781024092170/737538781024092173/947365434238312528)
 
 Em 21 de março de 2022, taka8621 propôs construir, acima do lobby, os rostos da equipe, dos apoiadores e dos jogadores regulares. [Proposta de rostos acima do lobby](https://discord.com/channels/737538781024092170/737538781024092173/955119435180564483)
 
