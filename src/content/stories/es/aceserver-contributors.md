@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:5197589b4b92674c02a6add38120548aa63ab7115f0654ce8c127fb2fb706900
+sourceHash: sha256:deeb29c6bf1538bf173180e1e41f8da0bfad3588a1e0c61dc0c66288cf32e588
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -173,9 +173,13 @@ En julio de 2023, Inuneko anunció un evento de PvP y después informó de que d
 
 En 2023, End&#12539;コッカー informó de la preparación de un evento de RPG y comunicó su aplazamiento. En 2024, End&#12539;コッカー anunció la beta de RPG «Recuerdos alterados» y Pluto aportó comentarios tras participar en las pruebas preliminares.
 
+El 2 de julio de 2023, inuneko7777 buscó en el juego participantes para un torneo PvP previsto para el día 15 y anunció que habría premios. [Convocatoria del torneo PvP](https://discord.com/channels/737538781024092170/737538781024092173/1124916858911477760)
+
 En julio de 2023, タケ anunció que Ace Monorail ya tenía logotipo y pidió propuestas de nombres para las estaciones de la línea 1. [Anuncio del logotipo y convocatoria de nombres](https://discord.com/channels/737538781024092170/779569416438415421/1124669241182920714)
 
 En el verano de 2023, タケ anunció el festival del primer aniversario organizado por la compañía Ace Monorail Take y agradeció la colaboración en la ampliación de la línea. En 2024, también anunció el festival del segundo aniversario organizado por la compañía.
+
+El 6 de agosto de 2023 se explicó en el juego que la estación del Coliseo de Ibaraki había tenido un nombre provisional que significaba «Frente al Coliseo». La estación cambió de nombre después de que el coliseo recibiera el suyo durante un evento PvP la noche de la inauguración. [Presentación de la estación](https://discord.com/channels/737538781024092170/737538781024092173/1137704934440185857) [Cambio de nombre de la estación](https://discord.com/channels/737538781024092170/737538781024092173/1137705264452206682)
 
 En el informe del 7 de agosto de 2023 sobre el festival del primer aniversario de la apertura de Ace Monorail, タケ dio las gracias a los visitantes BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239 y mallosan_52, y a sekisei0077 por patrocinar el evento. El informe citó una torre aérea de criaturas, una granja de blazes y una granja de asaltos como fuentes de materiales. [Informe del festival del primer aniversario](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 
@@ -186,6 +190,8 @@ El 23 de julio de 2023, タケ anunció que la línea 1 del Monorraíl Ace se ha
 El 16 de agosto de 2023, ゆり preguntó a quién le interesaba una partida personalizada de Apex Legends. Mugi pidió que reaccionara quien tuviera interés en Rainbow Six Siege (R6S), y PillowKebap hizo lo mismo para League of Legends. [Sondeo de interés en Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Sondeo de interés en Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Sondeo de interés en League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
 El 28 de agosto de 2023, al hablar sobre la política del servidor, Yukke propuso dar prioridad a proteger las construcciones de los jugadores junto con conservar el mundo.
+
+El 7 de septiembre de 2023, BURAKI\_UTALOVE\_ recordó que había organizado durante el Ace Fest un reto para ver cuántas patatas podían recoger los jugadores. [Recuerdo del reto de las patatas](https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897)
 
 El 25 de septiembre de 2023, Pluto compartió la versión 2.0 del mapa de Minecraft Only Up y publicó ese mismo día la versión 2.1 con correcciones de errores. Al día siguiente, Pluto compartió la versión 2.2 con cambios en el recorrido y la versión 2.3 con ajustes de dificultad. Las descargas de las versiones 2.1 a 2.3 incluían los datos del mundo en el formato de Java Edition.
 
@@ -552,6 +558,8 @@ El 13 de marzo de 2023, Yukke anunció que la granja de esqueletos del Wither es
 En mayo de 2023, edamameRex_java pidió ayuda para construir la Catedral Central. En julio, End Cocker buscó ayuda para las construcciones del grupo de RPG y ofreció plantillas de herrería y otros objetos a quienes colaboraran. En julio de 2024, &#12422;&#12426; pidió ayuda para construir una ciudad junto al castillo. [Convocatoria de la Catedral Central](https://discord.com/channels/737538781024092170/779569416438415421/1110479305760329738) [Convocatoria del grupo de RPG](https://discord.com/channels/737538781024092170/779569416438415421/1128980475218772008) [Ayuda para construir la ciudad](https://discord.com/channels/737538781024092170/779569416438415421/1262210786621784064)
 
 El 31 de marzo de 2023, sh31415 contó que estaba construyendo una mazmorra junto con Asterisk, taibon, Nanashi, Yukke y MOON, y pidió ayuda para excavar una zona de 100 por 100. [Proyecto de la mazmorra y solicitud de ayuda](https://discord.com/channels/737538781024092170/779569416438415421/1091317917146153030)
+
+El 5 de mayo de 2023, Moon\_666 explicó que varias personas construían una mazmorra y que se habían repartido los pisos. [Reparto de tareas en la mazmorra](https://discord.com/channels/737538781024092170/737538781024092173/1103975924241813525)
 
 En abril de 2023, あすたん explicó qué información se pedía entonces para solicitar permiso para grandes construcciones, y ゆり compartió una plantilla de solicitud. ゆり también presentó el plan de hacer un túnel en el tramo del Circuito Internacional del Reino de Kuwa que atravesaba una montaña.
 
