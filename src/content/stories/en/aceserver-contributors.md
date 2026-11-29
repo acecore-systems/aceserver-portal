@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:47bdbd09f036d18d5f316ec1266b7ffcf4833fdb3d42e355df345cfe8491a823
+sourceHash: sha256:eac869c985c9a806e38f90d0211949066f00aca29d706cd1f47c7652973f40f0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -140,6 +140,8 @@ In April 2022, during preparations for the second Ace Fest, KOTA-SAN named キ�
 In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori building contest associated with the second Ace Fest. In May, KOTA-SAN announced that voting had been canceled. On May 15, YM reported completing their own build and shared a photo of it.
 
 On April 11, 2022, Braki told participants in the Wither challenge to gather at the pink beacon. [Meeting point announcement](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
+
+On April 19, 2022, Gui announced that Ace Server had been accepted into the official Discord Partner Program. [Discord Partner announcement](https://discord.com/channels/737538781024092170/774152638450237460/965797412927062097)
 
 In May 2022, キツネコ announced an alternative boat race using a course built by Hako_Otoko. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
@@ -281,6 +283,8 @@ On August 17, 2024, Pluto suggested inviting people to form teams for the fishin
 
 The festival staffing schedule named Ohagi for running tag and preparing commands and other setup, and miin for troubleshooting support at the item hunt and fishing tournament. It also listed sekisei for switching servers between activities throughout the festival and assisting with tag and underwater PvP, and sh for running and preparing underwater PvP. On October 4, 2024, sh31415 told participants where to collect their summer festival prizes.
 
+On December 7, 2024, Take shared the plans for the year-end Tsunagu ASF event and invited the community to help make it happen. [Tsunagu ASF event plans](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
+
 タケ made the poster for Ace Summer Festival in 2024. For the year-end “つなぐASF” event, taibon helped with the New Year countdown device. タケ reported the end of the full program in January 2025. [Poster announcement](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Countdown announcement](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Closing report](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
 
 In September 2024, Yukke asked Aceserver Photography Club members to suggest locations and showed them where to post their album entries. On September 27, taibon852 posted photos and articles about the lobby, town hall, and POCKET ACES CASINO.
@@ -330,6 +334,8 @@ In October 2025, while preparing for Aceserver News Desk, sekisei reported that 
 On October 18, 2025, End&#12539;コッカー shared a chart comparing several Minecraft servers by how close they were to vanilla gameplay and how much freedom players had in choosing how to play. They used it to consider where Aceserver fit at the time.
 
 On October 6, 2025, sekisei recalled flying around the world in Spectator Mode to capture footage for an Aceserver promotional video. On October 19, sh31415 reported playtesting a competition where players collect candy.
+
+On October 18, 2025, cokk announced an autumn festival with a challenge for everyone to team up and defeat a boss. [Autumn festival announcement](https://discord.com/channels/737538781024092170/774152638450237460/1429097663189749941)
 
 On October 26, 2025, End&#12539;コッカー thanked the people who helped with Halloween Town and the event. [Halloween Town and event acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1432012641571704905)
 
@@ -454,6 +460,14 @@ On January 30, 2022, \_BE\_kurenohachi said people had offered to help and share
 On February 20, 2022, &#12414;&#12356;&#12369;&#12427; asked for help leveling the ground for a maze. [Call for help preparing the maze site](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 
 On March 1, 2022, Tomiryo outlined a plan for a potion-brewing contraption near the shared farm. On March 2, はっ agreed to the build and pointed to an existing contraption as a reference.
+
+On December 31, 2021, Caruna asked how to make a staircase in the Underground Empire stand out. YM suggested matching it to the main build and offered to help once construction began. [Discussion about the stairs](https://discord.com/channels/737538781024092170/737538781024092173/926297571465523221) [Offer to help build](https://discord.com/channels/737538781024092170/737538781024092173/926298768209506324)
+
+On January 28, 2022, while reporting progress on spawn-proofing, \_BE\_InboardRex33 said materials from Teio had been a great help. [Thanks for the materials](https://discord.com/channels/737538781024092170/737538781024092173/936290065959776327)
+
+On February 1, 2022, Dari (\_BE\_dari00821) asked the amusement park team for help preparing a Nether portal. In the same exchange, \_BE\_GoblinSlayer gave directions to the connecting passage. [Call to the amusement park team](https://discord.com/channels/737538781024092170/737538781024092173/937985623485214800) [Request for help with the portal](https://discord.com/channels/737538781024092170/737538781024092173/937985681437913128) [Directions to the passage](https://discord.com/channels/737538781024092170/737538781024092173/937985346115891221)
+
+On February 3, 2022, \_BE\_GoblinSlayer reported that Volta and Dari had leveled land for the amusement park. \_BE\_MAME2551 offered to help with the project. [Help with land preparation](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Offer to help with the park](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
 
 On February 13, 2022, \_BE\_GoblinSlayer thanked ne1ne1 in game for supplying materials. [Thanks for providing materials](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
 
@@ -703,6 +717,8 @@ On August 11, 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; reported exploring
 
 On September 17, 2026, タケ announced that the Aceserver Revitalization Committee had started redeveloping the central part of the old Century site. タケ also reported that several volunteers had made progress clearing the area. [Start of the old Century site redevelopment](https://discord.com/channels/737538781024092170/1437442902547759125/1550005135311110154)
 
+That day, Take also reported on construction at the Ace Server Elementary School. Take introduced the committee’s work on End development and the rail network and invited others to help. [School construction update](https://discord.com/channels/737538781024092170/1437442902547759125/1550004983808786523) [Call for committee volunteers](https://discord.com/channels/737538781024092170/1437442902547759125/1550005331445157890)
+
 On September 28, 2026, あすたん considered adding fishing to the MMO under development. That same day, あすたん reported implementing fishing during a discussion about preparing the Content Server beta. That day, they also shared a screenshot from an in-game fishing test. On October 3, they announced the Content Server open beta test in the official Discord announcements and said players could try Duel, a one-on-one PvP mode, and Fishing. [Content Server open beta announcement (test ended)](https://discord.com/channels/737538781024092170/774152638450237460/1555731149119164427)
 
 On October 31, 2026, タケ announced that a new cactus farm had been installed on the survival server and that anyone could use it at the time. [New cactus farm announcement](https://discord.com/channels/737538781024092170/1437442902547759125/1565747261575790592)
@@ -740,6 +756,12 @@ On March 5, 2022, \_BE\_NumberYapper proposed reorganizing the guide to shared f
 On March 31, 2022, while testing an item in Azkaban, taibon852 reported that it required blaze powder. Master_Yinfe found that it turned the player’s view toward an Infernal Mob and seemed to work from farther away than the distance at which the boss bar appeared.
 
 On April 21, 2022, &#12414;&#12356;&#12369;&#12427; proposed dividing responsibility for helping new players get oriented by time slot. KOTA-SAN suggested leaving that help up to players who volunteered.
+
+On December 28, 2021, はっくん explained the role of the Discord account-linking bot to a player. The following day, はっくん offered to show a player where prepared building plots were available. [Explanation of the account-linking bot](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Offer to show the building plots](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
+
+On January 31, 2022, Hachi explained that materials were gathered in designated areas and offered to show where to go. [Explanation of material gathering areas](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Offer to show the location](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
+
+On February 6, 2022, はっくん directed a player to guides on the official YouTube channel and explained where to find stone and wood. [Reference to the video guides](https://discord.com/channels/737538781024092170/737538781024092173/939767445479104532) [Where to find stone and wood](https://discord.com/channels/737538781024092170/737538781024092173/939767947608600666)
 
 On February 9, 2022, はっくん said that about ten shulker boxes of stone had been delivered to Sega the day before. [Stone delivery report](https://discord.com/channels/737538781024092170/737538781024092173/940896670760198165)
 
