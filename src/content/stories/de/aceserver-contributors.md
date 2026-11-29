@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
+sourceHash: sha256:2b93ad36d7b82b9fdf1b8e4c915e87951f0a442530f08fdc9d68671816720c63
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -20,6 +20,8 @@ Vom frühen Wiki über die Planung von Events bis zur Chat-Verknüpfung. Wir bli
 Im November 2020 schlug てぃあ einen Wettbewerb für den Bau von Wohnhäusern auf vorbereiteten Grundstücken vor, mit einem Thema und einer Abstimmung. Im Dezember berichtete てぃあ, einen Kanal für Anträge zum Eisenbahnbau eingerichtet zu haben.
 
 Am 19. November 2020 wies Mugi darauf hin, dass Dorfbewohner ohne Nacht nicht schlafen könnten und Eisengolemfarmen dadurch ausfallen würden. Auch die Handelsangebote der Dorfbewohner würden sich dann nicht mehr auffüllen. Gui nahm den Hinweis auf. Am nächsten Tag beantwortete Gui eine Frage zur Einrichtung des Servers und erklärte, dass der Mehrspielermodus auf einem gemieteten Server lief.
+
+Am 8. Dezember 2020 meldete eine Benachrichtigung den Neustart der zuvor gestoppten Welt. Gui kündigte die Wiedereröffnung und eine Veranstaltung für betroffene Spieler an. [Meldung zum Neustart der Welt](https://discord.com/channels/737538781024092170/737538781024092173/785462010485276672) [Guis Ankündigung der Wiedereröffnung und Veranstaltung](https://discord.com/channels/737538781024092170/737538781024092173/785462604797706251)
 
 Im Dezember 2020 koordinierte てぃあ den frühen Eisenbahnbau und erklärte, wie Bauvorhaben zu dieser Zeit im Voraus anzumelden waren. [Ankündigung zum Eisenbahnbau](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
@@ -447,6 +449,8 @@ Im Dezember 2020 berichtete bamoshi4869 in der damaligen Arbeitsgruppe, dass am 
 
 Am 29. Dezember desselben Jahres berichtete bamoshi4869, dass bei einem separaten Projekt die Entwässerung eines Ozeanmonuments abgeschlossen war. Die Liste der Beteiligten nannte &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; und &#12371;&#12383;. Im selben Bericht bedankte sich bamoshi4869 auch bei dem neu hinzugekommenen Mitglied &#12371;&#12383; für die Hilfe. [Bericht der Arbeitsgruppe über die Entwässerung](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+Am 30. Dezember 2020 berichtete Jagdsolid, als Ersatz für eine vom Serverteam entfernte Anlage ein Eisenwerk gebaut zu haben, das sich abschalten ließ. [Baubericht zum Eisenwerk](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Art der Anlage](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Hinweis zum Abschalten des Eisenwerks](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
+
 Am 14. Januar 2021 suchte KOTA-SAN Helfer für die Bauprojekte des Tourismusverbands von Ace Server. KITUNEKO0605 antwortete, dass er dabei aushelfen könne. [Aufruf zur Mithilfe beim Tourismusverband](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Antwort von KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
 Am 19. Januar 2021 schlug AristOf\_bird vor, die im Bau befindliche Yokai-Gasse so zu gestalten, dass Besucher beim Rundgang Bücher finden und Geschichten lesen konnten. Dafür wurden Gruselgeschichten gesucht. [Entwurf für die Yokai-Gasse](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idee zur Büchersuche beim Rundgang](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Aufruf für Gruselgeschichten](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
@@ -782,6 +786,8 @@ Am 3. September 2021 erklärte てぃあ, neuen Spielern in der Einführung gera
 Im August 2021 stellte KOTA-SAN nützliche Befehle für die damals installierten Plugins zusammen.
 
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal berichtete KOTA-SAN im August 2021, den Bot Ace-kun erstellt und in Betrieb genommen zu haben. Der Bot schickte neuen Teilnehmern in der Lobby automatisch eine Anleitung. Im Januar 2022 meldete KOTA-SAN als einer der Mitentwickler von Ace-kun und Kutya, dass Ace-kun wieder lief. Im Mai ergänzte KOTA-SAN die automatische Veröffentlichung einer Vorlage für die persönliche Vorstellung.
+
+Am 28. Dezember 2020 fragte azu000, ob Spieler beim Fund eines Spinnen-Spawners eine Farm bauen dürften. はっくん erklärte, dass das damals erlaubt war. Im selben Gespräch bot bamoshi4869 Henapon an, eine Lohenfarm zu erklären. [Frage zu Spinnen-Spawnern](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Antwort von はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Angebot, die Lohenfarm zu erklären](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
 
 Am 28. Februar 2021 erklärte Jagdsolid im Spiel, dass die Abteilung für öffentliche Arbeiten Straßenbeleuchtung und Gemeinschaftseinrichtungen betreute. Zu den Aufgaben der Arbeitsgruppe gehörten der Abbau von Netherfestungen und der Bau von Farmen. [Vorstellung der Abteilung für öffentliche Arbeiten](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Vorstellung der Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 

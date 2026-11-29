@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
+sourceHash: sha256:2b93ad36d7b82b9fdf1b8e4c915e87951f0a442530f08fdc9d68671816720c63
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -20,6 +20,8 @@ Desde la primera Wiki hasta la organización de eventos y la conexión de chats,
 En noviembre de 2020, てぃあ propuso un concurso de construcción de viviendas en un recinto dividido en parcelas, con tema y votación. En diciembre, informó de la creación de un canal para solicitar permiso para construir vías ferroviarias.
 
 El 19 de noviembre de 2020, Mugi advirtió que, sin noche, los aldeanos no podrían dormir, las granjas de gólems de hierro dejarían de funcionar y los aldeanos de las salas de comercio no repondrían sus ofertas. Gui respondió al aviso. Al día siguiente, cuando un jugador preguntó cómo se había montado el servidor, Gui explicó que el multijugador funcionaba en un servidor alquilado.
+
+El 8 de diciembre de 2020, una notificación indicó que el mundo que había estado detenido volvía a estar en línea. Gui anunció la reapertura y un evento para los jugadores afectados. [Aviso de inicio del mundo](https://discord.com/channels/737538781024092170/737538781024092173/785462010485276672) [Anuncio de Gui sobre la reapertura y el evento](https://discord.com/channels/737538781024092170/737538781024092173/785462604797706251)
 
 En diciembre de 2020, てぃあ coordinó las primeras obras del ferrocarril y explicó el trámite que se pedía realizar antes de construir en aquella época. [Anuncio de la construcción ferroviaria](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
@@ -447,6 +449,8 @@ En diciembre de 2020, bamoshi4869 informó en el antiguo grupo de trabajo de que
 
 El 29 de diciembre de ese año, bamoshi4869 informó de que había terminado el drenaje de un monumento oceánico en otro proyecto. En la lista de participantes figuraban &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; y &#12371;&#12383;. En el mismo informe, bamoshi4869 también agradeció la ayuda de &#12371;&#12383;, que se acababa de incorporar al grupo. [Informe del grupo sobre el drenaje](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+El 30 de diciembre de 2020, Jagdsolid informó que había construido una instalación de hierro en sustitución de un mecanismo que había retirado el equipo del servidor y explicó que podía detenerse. [Informe de construcción de la instalación de hierro](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Tipo de instalación](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Explicación de cómo se podía detener la instalación](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
+
 El 14 de enero de 2021, KOTA-SAN pidió ayuda con las construcciones de la Asociación de Turismo de Ace Server. KITUNEKO0605 respondió que podía echar una mano. [Petición de ayuda de la Asociación de Turismo](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Respuesta de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
 El 19 de enero de 2021, AristOf\_bird propuso que los visitantes del Callejón Yokai, aún en construcción, encontraran libros y leyeran historias mientras paseaban. Invitó a otros jugadores a escribir relatos de miedo para el recorrido. [Propuesta del Callejón Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea para encontrar libros durante el paseo](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convocatoria de relatos de miedo](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
@@ -782,6 +786,8 @@ El 3 de septiembre de 2021, てぃあ explicó que en la guía para nuevos jugad
 En agosto de 2021, KOTA-SAN recopiló comandos útiles de los plugins que estaban instalados en ese momento.
 
 Según los registros del antiguo canal de Discord, en agosto de 2021 KOTA-SAN informó de que había creado y puesto en marcha Ace-kun, un bot que enviaba instrucciones automáticamente a quienes acababan de entrar en el vestíbulo. En enero de 2022, como uno de los creadores de Ace-kun y Kutya, KOTA-SAN anunció el restablecimiento de Ace-kun. En mayo, añadió la publicación automática de una plantilla de presentación personal.
+
+El 28 de diciembre de 2020, azu000 preguntó si se podía construir una granja al encontrar un generador de arañas. はっくん respondió que en aquella época estaba permitido. En la misma conversación, bamoshi4869 se ofreció a explicarle a Henapon una granja de blazes. [Pregunta sobre el generador de arañas](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Respuesta de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Oferta de explicar la granja de blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
 
 El 28 de febrero de 2021, Jagdsolid explicó en el juego que el Departamento de Obras Públicas se encargaba del alumbrado y de las instalaciones compartidas. El Grupo de Trabajo asumía tareas como desmantelar fortalezas del Nether y construir granjas. [Presentación del Departamento de Obras Públicas](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Presentación del Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 

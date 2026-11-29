@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
+sourceHash: sha256:2b93ad36d7b82b9fdf1b8e4c915e87951f0a442530f08fdc9d68671816720c63
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -20,6 +20,8 @@ From the early Wiki to planning events and linking chats, these are some of the 
 In November 2020, てぃあ proposed a themed home-building contest with voting at a venue laid out in plots. In December, てぃあ reported creating a channel for railway construction applications.
 
 On November 19, 2020, Mugi pointed out that without nighttime, villagers could not sleep, which would stop iron golem farms from working. Mugi also warned that villagers at trading halls would stop restocking. Gui acknowledged the report. The next day, when a player asked how the server had been set up, Gui explained that multiplayer was hosted on a rented server.
+
+On December 8, 2020, a notification showed that the stopped world had come back online. Gui announced the reopening and an event for affected players. [World startup notification](https://discord.com/channels/737538781024092170/737538781024092173/785462010485276672) [Gui’s reopening and event announcement](https://discord.com/channels/737538781024092170/737538781024092173/785462604797706251)
 
 In December 2020, てぃあ coordinated early railway construction and explained the application process builders were asked to follow at the time. [Railway construction announcement](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
@@ -447,6 +449,8 @@ In December 2020, bamoshi4869 reported in the former work group that mountain cl
 
 On December 29 that year, bamoshi4869 reported that a separate project to drain an ocean monument was complete. It listed &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462;, and &#12371;&#12383; as participants. In the same report, bamoshi4869 also thanked newcomer &#12371;&#12383; for helping. [Work group’s drainage report](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+On December 30, 2020, Jagdsolid reported building an ironworks to replace a device staff had removed and explained that it could be switched off. [Ironworks construction report](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Type of facility](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Explanation of how the ironworks could be stopped](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
+
 On January 14, 2021, KOTA-SAN invited players to help with Ace Server Tourism Association builds. KITUNEKO0605 replied that they could help out. [Call for help with Tourism Association builds](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [KITUNEKO0605’s reply](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
 On January 19, 2021, AristOf\_bird proposed turning the Yokai Alley build into a place where visitors could find books and read stories as they walked. They invited others to write ghost stories for it. [Yokai Alley proposal](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea for finding books on the walk](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Call for ghost stories](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
@@ -782,6 +786,8 @@ On September 3, 2021, てぃあ explained that the guidance for new players had 
 In August 2021, KOTA-SAN compiled a list of useful commands for the plugins installed at the time.
 
 According to old Discord records, in August 2021 KOTA-SAN reported creating and launching Ace-kun, a bot that automatically sent instructions to newcomers in the lobby. In January 2022, KOTA-SAN reported restoring Ace-kun as one of the co-creators of Ace-kun and Kutya. In May, KOTA-SAN added automatic posting of a self-introduction template.
+
+On December 28, 2020, azu000 asked whether players could build a farm if they found a spider spawner. はっくん said it was allowed at the time. In the same exchange, bamoshi4869 offered to teach Henapon about a blaze farm. [Question about spider spawners](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [はっくん’s reply](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Offer to explain the blaze farm](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
 
 On February 28, 2021, Jagdsolid explained in-game that the Public Works Department took care of streetlights and shared facilities, while the Work Group took on jobs such as dismantling Nether fortresses and building farms. [Public Works Department overview](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Work Group overview](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
