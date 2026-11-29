@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:0276136a013ad5ec69f00bd7a7349a077ecbbf471ad1a6ba2f1e2247c3136544
+sourceHash: sha256:37de55fe0141c9690ac28055edce969206df623e6009408f11ff5e76a36567f9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -145,7 +145,7 @@ In February 2023, ゆり proposed demonstration runs and races once the Sega Emp
 
 In October 2022, &#12422;&#12426; reported that the ice surface on a race circuit was finished and the course had been test-driven. In January 2023, Moon_666 suggested leaving the sides of the track level to make driving more technical. In February, &#12422;&#12426; named the Sega Empire and &#12354;&#12377;&#12383;&#12435; Kingdom as the main sponsors of a circuit. [Test-drive report](https://discord.com/channels/737538781024092170/779569416438415421/1031140077822300200) [Track design suggestion](https://discord.com/channels/737538781024092170/779569416438415421/1064057801447587932) [Sponsor announcement](https://discord.com/channels/737538781024092170/779569416438415421/1078683022020333698)
 
-In August 2022, ゆり requested images from the old server for a promotional video in production. In March 2023, Yukke invited suggestions for places and buildings to feature in the official promotional video. [Call for old server images](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Call for filming locations](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383)
+In August 2022, ゆり requested images from the old server for a promotional video in production. In March 2023, Yukke invited suggestions for places and buildings to feature in the official promotional video. On March 15, Yukke also invited players to help with the PV shoot. [Call for old server images](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Call for filming locations](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383) [Call for PV filming volunteers](https://discord.com/channels/737538781024092170/1085549992875401306/1085550145560645752)
 
 Among the suggestions, taiyaki5190 proposed Sega Castle, Edamame (edamameRex_java) proposed the Ibaraki Overwatchers’ second base, and nnn_percent proposed the Chinese-style n Castle. [Suggested filming locations](https://discord.com/channels/737538781024092170/1085549186449154168)
 
@@ -183,6 +183,8 @@ On July 23, 2023, タケ reported that Ace Monorail Line 1 was complete as a loo
 
 On August 16, 2023, ゆり asked who was interested in a custom Apex Legends match. Mugi invited people interested in Rainbow Six Siege (R6S) to react, and PillowKebap did the same for League of Legends. [Apex Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Rainbow Six Siege interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [League of Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
+On August 28, 2023, during a discussion about server policy, Yukke proposed making the protection of players’ builds a priority alongside preserving the world itself.
+
 On September 25, 2023, Pluto shared version 2.0 of the Minecraft map Only Up and released version 2.1 with bug fixes the same day. The following day, Pluto shared version 2.2 with changes to the route and version 2.3 with changes to the difficulty. The downloads for versions 2.1 through 2.3 included world data in the Java Edition format.
 
 On August 7, 2024, タケ reported that the second anniversary festival’s full program had concluded. The tour unveiled new station signage and introduced the Jiyūgaoka Line’s new station and extension. [Second anniversary festival report](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
@@ -194,6 +196,8 @@ For the 2023 Hatt Harvest Festival, taiyaki5190 shared the rules and schedule. T
 On October 19, 2023, PillowKebap called for PvP testers. [Call for PvP testers](https://discord.com/channels/737538781024092170/773171457487929344/1164527658013569135)
 
 In November 2023, あすたん invited entries to the Aceserver Photo Contest and Hatto was named as a judge. Biwahoshi was among the people who entered work. [Photo contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
+
+On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a competition using bows and double jumps. The proposal listed Master\_Yinfe for commentary and camera work. On November 15, &#12422;&#12426; drafted a photo-based location hunt in which players would get early access to the world and report when they found a location shown in a clue.
 
 In winter 2023, edamameRex_java invited players to submit builds for a tag game map still in development. Aceserver on the Run was also announced as postponed around that time.
 
@@ -212,6 +216,8 @@ In spring 2024, sekisei announced the start time and contact details for Ace Gue
 In April 2024, ゆり announced an E-ha Radio episode with “Master” and “Yuri-kun” listed in the lead credits. The August special was announced with appearances by コタ and はっ. KOTA-SAN reported setting up a fishing pond and announced that the stream scheduled for that day had been called off.
 
 On June 10, 2024, KOTA-SAN announced plans for Ace Fest and asked for input on what activities to include. [Ace Fest planning discussion](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
+
+On June 24, 2024, &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; suggested inviting players to submit in-game screenshots and having someone on rotation post them to social media. The proposal also suggested having staff and supporters take screenshots.
 
 On July 14, 2024, タケ recommended a large, detailed downloadable world to set the mood for an event and mentioned “&#20304;&#23665;&#30476;” as a map that might work for hide-and-seek. On August 4, タケ reported on event preparations and decoration in a separate post. [Downloadable world suggestion](https://discord.com/channels/737538781024092170/773171457487929344/1262046391820353576) [Event preparation and decoration report](https://discord.com/channels/737538781024092170/773171457487929344/1269342768443031552)
 
@@ -498,6 +504,8 @@ On September 4, 2022, NCGpotechi reported that the castle’s exterior was compl
 On September 11, 2022, taka8621 proposed unlocking the End gateways by defeating the Ender Dragon repeatedly, with about 20 defeats as a target, then moving on to building on the End’s main island and making an Enderman farm.
 
 On October 3, 2022, yanyan proposed switching to the new lobby when the resource server opened. Gui replied that the timing made sense if the conditions could be confirmed.
+
+On September 17, 2022, taka8621 outlined options for who could build shulker farms on the main server, including an option for both players and staff to build them, and asked for views on game balance.
 
 From October 2022 to January 2023, players worked on draining an ocean monument and building a guardian facility while also excavating for a wither skeleton facility. According to the old Discord work records, taka8621 opened a project channel. Moon_666 organized the drainage and excavation, replenished materials, and worked in an assigned area. Yukke called for help with the excavation and prepared a route to the fortress. [Call for Nether excavation volunteers](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 

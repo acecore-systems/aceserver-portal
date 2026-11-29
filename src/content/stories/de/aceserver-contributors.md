@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:0276136a013ad5ec69f00bd7a7349a077ecbbf471ad1a6ba2f1e2247c3136544
+sourceHash: sha256:37de55fe0141c9690ac28055edce969206df623e6009408f11ff5e76a36567f9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -145,7 +145,7 @@ Im Februar 2023 schlug ゆり vor, nach der Fertigstellung der internationalen R
 
 Im Oktober 2022 meldete &#12422;&#12426;, dass die Eisfläche einer Rennstrecke fertig und die Testfahrt erfolgt war. Im Januar 2023 schlug Moon_666 vor, die Seiten der Strecke auf gleicher Höhe zu lassen, um das Fahren anspruchsvoller zu machen. Im Februar nannte &#12422;&#12426; das Sega-Imperium und das Königreich &#12354;&#12377;&#12383;&#12435; als Hauptsponsoren einer Rennstrecke. [Bericht zur Testfahrt](https://discord.com/channels/737538781024092170/779569416438415421/1031140077822300200) [Vorschlag zur Streckengestaltung](https://discord.com/channels/737538781024092170/779569416438415421/1064057801447587932) [Ankündigung der Sponsoren](https://discord.com/channels/737538781024092170/779569416438415421/1078683022020333698)
 
-Im August 2022 bat ゆり um Bilder vom früheren Server für ein Werbevideo, das gerade entstand. Im März 2023 bat Yukke um Vorschläge für Orte und Bauwerke im offiziellen Werbevideo. [Aufruf für Bilder vom früheren Server](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Aufruf für Drehortvorschläge](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383)
+Im August 2022 bat ゆり um Bilder vom früheren Server für ein Werbevideo, das gerade entstand. Im März 2023 bat Yukke um Vorschläge für Orte und Bauwerke im offiziellen Werbevideo. Am 15. März suchte Yukke auch Helfer für die Dreharbeiten zum Vorstellungsvideo. [Aufruf für Bilder vom früheren Server](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Aufruf für Drehortvorschläge](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383) [Aufruf zur Mithilfe bei den PV-Dreharbeiten](https://discord.com/channels/737538781024092170/1085549992875401306/1085550145560645752)
 
 Zu den Vorschlägen gehörten die von taiyaki5190 genannte Sega-Burg, der von Edamame (edamameRex_java) genannte zweite Stützpunkt der Ibaraki Overwatchers und die von nnn_percent genannte Burg n im chinesischen Stil. [Vorgeschlagene Drehorte](https://discord.com/channels/737538781024092170/1085549186449154168)
 
@@ -183,6 +183,8 @@ Am 23. Juli 2023 meldete タケ, dass die Linie 1 der Ace Monorail als Ringlinie
 
 Am 16. August 2023 suchte ゆり nach Interessierten für eine benutzerdefinierte Partie in Apex Legends. Mugi bat Interessierte an Rainbow Six Siege (R6S) um eine Reaktion, und PillowKebap tat dasselbe für League of Legends. [Interessenabfrage für Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Interessenabfrage für Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Interessenabfrage für League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
+Am 28. August 2023 regte Yukke bei einer Diskussion über die Serverregeln an, neben dem Erhalt der Welt auch den Schutz der Bauwerke der Spieler als Priorität zu behandeln.
+
 Am 25. September 2023 teilte Pluto Version 2.0 der Minecraft-Karte Only Up und veröffentlichte noch am selben Tag Version 2.1 mit Fehlerkorrekturen. Am folgenden Tag teilte Pluto Version 2.2 mit Änderungen an der Route und Version 2.3 mit Änderungen am Schwierigkeitsgrad. Die Downloads für die Versionen 2.1 bis 2.3 enthielten Weltdaten im Format der Java Edition.
 
 Am 7. August 2024 meldete タケ den Abschluss des gesamten Programms zum zweiten Jubiläumsfest. Die Tour stellte die neue Stationsbeschilderung sowie den neuen Bahnhof und die Verlängerung der Jiyūgaoka-Linie vor. [Bericht zum zweiten Jubiläumsfest](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
@@ -194,6 +196,8 @@ Für das Hatt-Erntefest 2023 stellte taiyaki5190 Regeln und Zeitplan vor. Der ge
 Am 19. Oktober 2023 suchte PillowKebap nach Testspielern für PvP. [Aufruf zum PvP-Test](https://discord.com/channels/737538781024092170/773171457487929344/1164527658013569135)
 
 Im November 2023 rief あすたん zu Einsendungen für den Aceserver-Fotowettbewerb auf und Hatto wurde als Jurymitglied genannt. Biwahoshi gehörte zu den Teilnehmern, die ein Werk einreichten. [Ankündigung des Fotowettbewerbs](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
+
+Am 7. November 2023 skizzierte &#12405;&#12359;&#12427;&#12398; AcrobatSniper, einen Wettbewerb mit Bögen und Doppelsprüngen. Im Entwurf war Master\_Yinfe für Kommentar und Kamera vorgesehen. Am 15. November entwarf &#12422;&#12426; ein Suchspiel, bei dem die Welt vorab zugänglich sein und die Spieler anhand eines Fotos einen Ort finden und melden sollten.
 
 Im Winter 2023 suchte edamameRex_java nach Bauwerken für eine noch in Arbeit befindliche Karte für ein Fangspiel. In dieser Zeit wurde auch die Verschiebung von Aceserver auf der Flucht bekannt gegeben.
 
@@ -212,6 +216,8 @@ Im Frühjahr 2024 teilte sekisei die Startzeit und die Kontaktstelle für Ace Gu
 Im April 2024 kündigte ゆり eine Folge von E-ha Radio mit Master und Yuri-kun in der angekündigten Hauptbesetzung an. Für die Sondersendung im August wurden Auftritte von コタ und はっ angekündigt. KOTA-SAN berichtete, einen Angelteich vorbereitet zu haben, und sagte den für diesen Tag geplanten Stream ab.
 
 Am 10. Juni 2024 teilte KOTA-SAN mit, dass das Ace Fest geplant war, und bat um Ideen für das Programm. [Planung und Programmideen für das Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
+
+Am 24. Juni 2024 regte &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; an, Screenshots der Spieler zu sammeln und sie abwechselnd in sozialen Medien zu veröffentlichen. Als weitere Möglichkeit sah der Vorschlag vor, dass das Serverteam und Unterstützer Screenshots aufnehmen.
 
 Am 14. Juli 2024 empfahl タケ eine große, detailliert gestaltete Welt zum Herunterladen, um eine passende Atmosphäre für eine Veranstaltung zu schaffen. Als mögliches Beispiel für ein Versteckspiel nannte タケ „&#20304;&#23665;&#30476;“. Am 4. August berichtete タケ in einem anderen Beitrag über Vorbereitungen und Dekoration für eine Veranstaltung. [Vorschlag für eine Welt zum Herunterladen](https://discord.com/channels/737538781024092170/773171457487929344/1262046391820353576) [Bericht über Vorbereitungen und Dekoration](https://discord.com/channels/737538781024092170/773171457487929344/1269342768443031552)
 
@@ -498,6 +504,8 @@ Am 4. September 2022 berichtete NCGpotechi, dass das Äußere der Burg fertigges
 Am 11. September 2022 schlug taka8621 vor, den Enderdrachen wiederholt zu besiegen und so die Endtransitportale freizuschalten. Als Richtwert nannte taka8621 rund 20 Siege. Anschließend sollte auf der Hauptinsel im Ende gebaut und eine Enderman-Farm eingerichtet werden.
 
 Am 3. Oktober 2022 schlug yanyan vor, den Wechsel zur neuen Lobby mit der Eröffnung des Ressourcenservers zu verbinden. Gui antwortete, dass sich derselbe Zeitpunkt anbiete, sofern sich die Voraussetzungen bestätigen ließen.
+
+Am 17. September 2022 stellte taka8621 Möglichkeiten dazu vor, wer Shulker-Farmen auf dem Hauptserver bauen darf, darunter eine Variante für Spieler und das Serverteam, und bat um Meinungen zur Spielbalance.
 
 Von Oktober 2022 bis Januar 2023 arbeiteten Spieler daran, ein Ozeanmonument trockenzulegen und eine Anlage für Wächter zu errichten. Parallel liefen Ausgrabungen für eine Anlage für Witherskelette. Den Aufzeichnungen aus dem früheren Discord-Kanal zufolge eröffnete taka8621 einen Arbeitskanal. Moon_666 organisierte die Entwässerung und die Ausgrabungen, füllte Materialvorräte auf und arbeitete in einem zugeteilten Bereich. Yukke bat um Hilfe bei den Ausgrabungen und richtete einen Weg zur Festung ein. [Aufruf zur Mithilfe bei den Ausgrabungen im Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 

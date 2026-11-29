@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:0276136a013ad5ec69f00bd7a7349a077ecbbf471ad1a6ba2f1e2247c3136544
+sourceHash: sha256:37de55fe0141c9690ac28055edce969206df623e6009408f11ff5e76a36567f9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -145,7 +145,7 @@ En febrero de 2023, ゆり propuso organizar vueltas de exhibición y carreras u
 
 En octubre de 2022, &#12422;&#12426; informó de que se había terminado la superficie de hielo de un circuito y de que ya se había hecho una prueba de conducción. En enero de 2023, Moon_666 propuso dejar los bordes de la pista a la misma altura para hacer la conducción más técnica. En febrero, &#12422;&#12426; nombró al Imperio Sega y al Reino de &#12354;&#12377;&#12383;&#12435; como patrocinadores principales de un circuito. [Informe de la prueba de conducción](https://discord.com/channels/737538781024092170/779569416438415421/1031140077822300200) [Propuesta para el trazado](https://discord.com/channels/737538781024092170/779569416438415421/1064057801447587932) [Anuncio de patrocinadores](https://discord.com/channels/737538781024092170/779569416438415421/1078683022020333698)
 
-En agosto de 2022, ゆり pidió fotos del servidor antiguo para un video promocional en producción. En marzo de 2023, Yukke pidió sugerencias de lugares y edificios para el video promocional oficial. [Convocatoria de fotos del servidor antiguo](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Convocatoria de lugares para la filmación](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383)
+En agosto de 2022, ゆり pidió fotos del servidor antiguo para un video promocional en producción. En marzo de 2023, Yukke pidió sugerencias de lugares y edificios para el video promocional oficial. El 15 de marzo, Yukke también pidió voluntarios para colaborar en el rodaje del vídeo promocional. [Convocatoria de fotos del servidor antiguo](https://discord.com/channels/737538781024092170/779569416438415421/1008524402922639390) [Convocatoria de lugares para la filmación](https://discord.com/channels/737538781024092170/779569416438415421/1085549170905059383) [Convocatoria para colaborar en el rodaje](https://discord.com/channels/737538781024092170/1085549992875401306/1085550145560645752)
 
 Entre las propuestas, taiyaki5190 sugirió el castillo de Sega, Edamame (edamameRex_java) la segunda base de Ibaraki Overwatchers y nnn_percent el castillo n de estilo chino. [Lugares propuestos para la filmación](https://discord.com/channels/737538781024092170/1085549186449154168)
 
@@ -183,6 +183,8 @@ El 23 de julio de 2023, タケ anunció que la línea 1 del Monorraíl Ace se ha
 
 El 16 de agosto de 2023, ゆり preguntó a quién le interesaba una partida personalizada de Apex Legends. Mugi pidió que reaccionara quien tuviera interés en Rainbow Six Siege (R6S), y PillowKebap hizo lo mismo para League of Legends. [Sondeo de interés en Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Sondeo de interés en Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Sondeo de interés en League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
+El 28 de agosto de 2023, al hablar sobre la política del servidor, Yukke propuso dar prioridad a proteger las construcciones de los jugadores junto con conservar el mundo.
+
 El 25 de septiembre de 2023, Pluto compartió la versión 2.0 del mapa de Minecraft Only Up y publicó ese mismo día la versión 2.1 con correcciones de errores. Al día siguiente, Pluto compartió la versión 2.2 con cambios en el recorrido y la versión 2.3 con ajustes de dificultad. Las descargas de las versiones 2.1 a 2.3 incluían los datos del mundo en el formato de Java Edition.
 
 El 7 de agosto de 2024, タケ informó de que había concluido todo el programa del festival del segundo aniversario. En el recorrido se presentaron la nueva señalización de estaciones, la nueva estación y el tramo de ampliación de la línea Jiyūgaoka. [Informe del festival del segundo aniversario](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
@@ -194,6 +196,8 @@ Para el Festival de la Cosecha de Hatt de 2023, taiyaki5190 publicó las reglas 
 El 19 de octubre de 2023, PillowKebap buscó personas para probar el PvP. [Convocatoria para probar el PvP](https://discord.com/channels/737538781024092170/773171457487929344/1164527658013569135)
 
 En noviembre de 2023, あすたん abrió la convocatoria del concurso de fotografía de Aceserver y Hatto fue anunciado como jurado. Biwahoshi estuvo entre quienes presentaron obras. [Anuncio del concurso de fotografía](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
+
+El 7 de noviembre de 2023, &#12405;&#12359;&#12427;&#12398; presentó la propuesta de AcrobatSniper, una competición con arcos y saltos dobles. En la propuesta figuraba Master\_Yinfe para la narración y la cámara. El 15 de noviembre, &#12422;&#12426; diseñó una búsqueda de lugares a partir de fotos, con acceso anticipado al mundo y un aviso al encontrar el lugar de cada pista.
 
 En el invierno de 2023, edamameRex_java pidió construcciones para un mapa de un juego de persecución que se estaba preparando. Por esas fechas también se anunció el aplazamiento de Aceserver a la fuga.
 
@@ -212,6 +216,8 @@ En la primavera de 2024, sekisei anunció la hora de inicio y el contacto de Ace
 En abril de 2024, ゆり anunció un episodio de E-ha Radio con Master y Yuri-kun en los créditos principales. Para el especial de agosto se anunció la participación de コタ y はっ. KOTA-SAN informó de que había preparado un estanque de pesca y anunció la cancelación de la transmisión prevista para aquel día.
 
 El 10 de junio de 2024, KOTA-SAN anunció que se planeaba celebrar el Ace Fest y pidió ideas para las actividades. [Consulta sobre la programación del Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
+
+El 24 de junio de 2024, &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; propuso pedir a los jugadores capturas del juego y turnarse para publicarlas en las redes sociales. También planteó que el equipo y los colaboradores tomaran las capturas.
 
 El 14 de julio de 2024, タケ recomendó un mundo descargable amplio y detallado para ambientar un evento y puso «&#20304;&#23665;&#30476;» como ejemplo que podría servir para jugar al escondite. El 4 de agosto, タケ informó en otra publicación sobre los preparativos y la decoración de un evento. [Propuesta de un mundo descargable](https://discord.com/channels/737538781024092170/773171457487929344/1262046391820353576) [Informe de los preparativos y la decoración](https://discord.com/channels/737538781024092170/773171457487929344/1269342768443031552)
 
@@ -498,6 +504,8 @@ El 4 de septiembre de 2022, NCGpotechi informó de que el exterior del castillo 
 El 11 de septiembre de 2022, taka8621 propuso desbloquear los portales de enlace del End derrotando repetidamente al Dragón del End, con unas 20 victorias como objetivo, y después pasar a construir en la isla principal del End y montar una granja de enderman.
 
 El 3 de octubre de 2022, yanyan propuso hacer coincidir el cambio al nuevo vestíbulo con la apertura del servidor de recursos. Gui respondió que le parecía buen momento si se podían confirmar las condiciones.
+
+El 17 de septiembre de 2022, taka8621 planteó opciones sobre quién podría construir granjas de shulkers en el servidor principal, incluida una en la que pudieran hacerlo tanto los jugadores como el equipo, y pidió opiniones sobre el equilibrio del juego.
 
 Entre octubre de 2022 y enero de 2023, varios jugadores drenaron un monumento oceánico, trabajaron en una instalación para guardianes y excavaron en paralelo para otra de esqueletos del Wither. Según los registros del antiguo canal de Discord, taka8621 abrió un canal de trabajo. Moon_666 organizó el drenaje y la excavación, repuso materiales y trabajó en una zona asignada. Yukke pidió ayuda con la excavación y preparó un paso hacia la fortaleza. [Convocatoria para excavar en el Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 
