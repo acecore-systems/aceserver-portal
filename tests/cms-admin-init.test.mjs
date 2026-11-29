@@ -2,11 +2,24 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { test } from 'node:test'
 import vm from 'node:vm'
+import { parse } from 'yaml'
 
 const source = await readFile(
   new URL('../public/admin/init.js', import.meta.url),
   'utf8',
 )
+
+test('CMS のログアウト先から Acecore Account の管理画面入口に戻れる', async () => {
+  const admin = new URL('../public/admin/', import.meta.url)
+  const config = parse(await readFile(new URL('config.yml', admin), 'utf8'))
+  assert.equal(config.logout_redirect_url, '/admin/signed-out/')
+  const page = await readFile(new URL('signed-out/index.html', admin), 'utf8')
+  assert.match(
+    page,
+    /<a href="\/admin\/">Acecore Account で管理画面に戻る<\/a>/,
+  )
+  assert.doesNotMatch(page, /<(?:script|form)\b/i)
+})
 
 async function runAdminInit(response) {
   const appended = []
