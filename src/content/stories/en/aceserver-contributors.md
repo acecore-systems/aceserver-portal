@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
+sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -447,6 +447,12 @@ In December 2020, bamoshi4869 reported in the former work group that mountain cl
 
 On December 29 that year, bamoshi4869 reported that a separate project to drain an ocean monument was complete. It listed &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462;, and &#12371;&#12383; as participants. In the same report, bamoshi4869 also thanked newcomer &#12371;&#12383; for helping. [Work group’s drainage report](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+On January 14, 2021, KOTA-SAN invited players to help with Ace Server Tourism Association builds. KITUNEKO0605 replied that they could help out. [Call for help with Tourism Association builds](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [KITUNEKO0605’s reply](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
+
+On January 19, 2021, AristOf\_bird proposed turning the Yokai Alley build into a place where visitors could find books and read stories as they walked. They invited others to write ghost stories for it. [Yokai Alley proposal](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea for finding books on the walk](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Call for ghost stories](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+
+On February 13, 2021, bamoshi4869 said they ran the Work Group and invited anyone who wanted to work alongside other players to join. [Invitation to the Work Group](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
 In January 2021, bamoshi4869 announced a plan to dismantle a Nether fortress. That month, yizu\_TrPf prototyped a house with mechanical contraptions in Creative mode and also gathered materials.
 
 In February 2021, Jagdsolid reported that a drowned farm was complete. ninopan1122 reported making Coffin Dance with note blocks.
@@ -464,6 +470,8 @@ On July 7, 2021, KOTA-SAN answered a question about the lobby stadium, explainin
 In May, kuroneko229 announced that anyone could build in Development City at the time.
 
 In June 2021, KOTA-SAN reported the launch of the collaborative building project Yasuragi no Mori and said they had planted a tree to mark its start. That month, KOTA-SAN also reported that a device for making invisible item frames had been built at Yasuragi no Mori. On October 29, 2022, KOTA-SAN reported building a distribution station for invisible item frames.
+
+On February 11, 2021, はっくん offered to join the Kisaragi Station build and provide materials. [Offer to join the Kisaragi Station build](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Offer to provide materials](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 On February 28, 2021, Hako_Otoko asked Henapon to help maintain the Nether ice road toward the first fortress and explained how to match the existing design. [Request for help with the ice road](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Road section](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Guidance on matching the existing road](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 

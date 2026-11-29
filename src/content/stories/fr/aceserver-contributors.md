@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
+sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -447,6 +447,12 @@ En décembre 2020, bamoshi4869 a indiqué dans l’ancien groupe de travaux que 
 
 Le 29 décembre de la même année, bamoshi4869 a signalé que l’assèchement d’un monument océanique avait été achevé dans le cadre d’un autre chantier. La liste des participants mentionnait &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; et &#12371;&#12383;. Dans le même compte rendu, bamoshi4869 a aussi remercié &#12371;&#12383;, qui venait de rejoindre le groupe, pour son aide. [Compte rendu de l’assèchement](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+Le 14 janvier 2021, KOTA-SAN a invité les joueurs à aider aux constructions de l'association de tourisme d'Ace Server. KITUNEKO0605 a répondu pouvoir donner un coup de main. [Appel à l'aide pour les constructions de l'association](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Réponse de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
+
+Le 19 janvier 2021, AristOf\_bird a proposé que les visiteurs de la ruelle des yōkai, encore en construction, puissent trouver des livres et lire des histoires en chemin. AristOf\_bird a invité les autres joueurs à écrire des histoires effrayantes pour le parcours. [Projet de la ruelle des yōkai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idée de chercher des livres en chemin](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Appel aux histoires effrayantes](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+
+Le 13 février 2021, bamoshi4869 a expliqué diriger l'équipe de travaux et a invité les personnes souhaitant travailler avec d'autres joueurs à la rejoindre. [Invitation à rejoindre l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
 En janvier 2021, bamoshi4869 a préparé et annoncé le démantèlement d’une forteresse du Nether. Le même mois, yizu\_TrPf a réalisé en mode Créatif un prototype de maison à mécanismes et a également réuni des matériaux.
 
 En février 2021, Jagdsolid a signalé que la ferme à noyés était terminée. ninopan1122 a annoncé avoir recréé la Danse du cercueil avec des blocs musicaux.
@@ -464,6 +470,8 @@ Le 7 juillet 2021, KOTA-SAN a répondu à une question sur le stade du lobby. Il
 En mai, kuroneko229 a indiqué qu’à l’époque, tout le monde pouvait construire dans la Ville en développement.
 
 En juin 2021, KOTA-SAN a signalé le démarrage du projet de construction collective Yasuragi no Mori et indiqué avoir planté un arbre pour marquer le début des travaux. Le même mois, KOTA-SAN a aussi signalé qu’un dispositif pour fabriquer des cadres invisibles avait été construit à Yasuragi no Mori. Le 29 octobre 2022, KOTA-SAN a annoncé avoir construit un point de distribution de cadres invisibles.
+
+Le 11 février 2021, はっくん a proposé de participer à la construction de la gare Kisaragi et de fournir des matériaux. [Proposition de participer à la construction de la gare Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Proposition de fournir des matériaux](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Le 28 février 2021, Hako_Otoko a demandé à Henapon de l'aider à aménager la route de glace vers la première forteresse du Nether et lui a expliqué de reprendre le modèle de la route existante. [Demande d'aide pour la route de glace](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tronçon de la route](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Consigne pour suivre le modèle existant](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 

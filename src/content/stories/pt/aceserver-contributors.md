@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
+sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -447,6 +447,12 @@ Em dezembro de 2020, bamoshi4869 informou no antigo grupo de trabalho que houve 
 
 Em 29 de dezembro daquele ano, bamoshi4869 informou que a drenagem de um monumento oceânico em outro projeto estava concluída. Na lista de participantes constavam &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; e &#12371;&#12383;. No mesmo relatório, bamoshi4869 também agradeceu a ajuda de &#12371;&#12383;, que acabara de entrar no grupo. [Relatório do grupo sobre a drenagem](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+Em 14 de janeiro de 2021, KOTA-SAN convidou jogadores a ajudar nas construções da Associação de Turismo do Ace Server. KITUNEKO0605 respondeu que podia ajudar. [Pedido de ajuda para as construções da Associação de Turismo](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Resposta de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
+
+Em 19 de janeiro de 2021, AristOf\_bird propôs que os visitantes do Beco Yokai, ainda em construção, encontrassem livros e lessem histórias pelo caminho. Também convidou outros jogadores a escrever histórias de terror para o local. [Proposta para o Beco Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Ideia de encontrar livros pelo caminho](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convite para escrever histórias de terror](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+
+Em 13 de fevereiro de 2021, bamoshi4869 explicou que coordenava o Grupo de Trabalho e convidou quem quisesse trabalhar junto com outros jogadores a participar. [Convite para o Grupo de Trabalho](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
 Em janeiro de 2021, bamoshi4869 planejou e anunciou a desmontagem de uma fortaleza do Nether. No mesmo mês, yizu\_TrPf fez um protótipo de uma casa com mecanismos no modo Criativo e também reuniu materiais.
 
 Em fevereiro de 2021, Jagdsolid informou que a fazenda de afogados estava concluída. ninopan1122 informou que havia reproduzido a Dança do Caixão com blocos musicais.
@@ -464,6 +470,8 @@ Em 7 de julho de 2021, KOTA-SAN respondeu a uma pergunta sobre o estádio do lob
 Em maio, kuroneko229 informou que, na época, qualquer pessoa podia construir na Cidade em Desenvolvimento.
 
 Em junho de 2021, KOTA-SAN anunciou o início do projeto de construção coletiva Yasuragi no Mori e contou que havia plantado uma árvore para marcar o começo. No mesmo mês, também informou que um dispositivo para fazer molduras invisíveis havia sido construído em Yasuragi no Mori. Em 29 de outubro de 2022, KOTA-SAN informou que havia construído um ponto de distribuição de molduras invisíveis.
+
+Em 11 de fevereiro de 2021, はっくん se ofereceu para participar da construção da estação Kisaragi e fornecer materiais. [Oferta para colaborar na estação Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Oferta de fornecer materiais](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Em 28 de fevereiro de 2021, Hako_Otoko pediu ajuda a Henapon para preparar a estrada de gelo do Nether em direção à primeira fortaleza e orientou a seguir o padrão da via existente. [Pedido de ajuda para a estrada de gelo](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Trecho da estrada](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Orientação sobre o padrão existente](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 

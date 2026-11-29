@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
+sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -447,6 +447,12 @@ En diciembre de 2020, bamoshi4869 informó en el antiguo grupo de trabajo de que
 
 El 29 de diciembre de ese año, bamoshi4869 informó de que había terminado el drenaje de un monumento oceánico en otro proyecto. En la lista de participantes figuraban &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; y &#12371;&#12383;. En el mismo informe, bamoshi4869 también agradeció la ayuda de &#12371;&#12383;, que se acababa de incorporar al grupo. [Informe del grupo sobre el drenaje](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+El 14 de enero de 2021, KOTA-SAN pidió ayuda con las construcciones de la Asociación de Turismo de Ace Server. KITUNEKO0605 respondió que podía echar una mano. [Petición de ayuda de la Asociación de Turismo](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Respuesta de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
+
+El 19 de enero de 2021, AristOf\_bird propuso que los visitantes del Callejón Yokai, aún en construcción, encontraran libros y leyeran historias mientras paseaban. Invitó a otros jugadores a escribir relatos de miedo para el recorrido. [Propuesta del Callejón Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea para encontrar libros durante el paseo](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convocatoria de relatos de miedo](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+
+El 13 de febrero de 2021, bamoshi4869 explicó que dirigía el Grupo de Trabajo e invitó a participar a quienes quisieran colaborar con otros jugadores. [Invitación al Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
 En enero de 2021, bamoshi4869 planificó y anunció el desmantelamiento de una fortaleza del Nether. Ese mes, yizu\_TrPf hizo un prototipo de una casa con mecanismos en modo creativo y también reunió materiales.
 
 En febrero de 2021, Jagdsolid informó de que la granja de ahogados estaba terminada. ninopan1122 informó de que había recreado el Baile del ataúd con bloques musicales.
@@ -464,6 +470,8 @@ El 7 de julio de 2021, KOTA-SAN respondió a una pregunta sobre el estadio del v
 En mayo, kuroneko229 anunció que en aquel momento cualquiera podía construir en la Ciudad de Desarrollo.
 
 En junio de 2021, KOTA-SAN informó del inicio del proyecto de construcción colaborativa Yasuragi no Mori y contó que había plantado un árbol para marcar el comienzo. Ese mismo mes también informó de que en Yasuragi no Mori se había construido un dispositivo para fabricar marcos invisibles para objetos. El 29 de octubre de 2022, KOTA-SAN informó de que había construido un punto de distribución de marcos invisibles para objetos.
+
+El 11 de febrero de 2021, はっくん se ofreció a colaborar en la construcción de la estación Kisaragi y aportar materiales. [Oferta para colaborar en la estación Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Oferta de aportar materiales](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 El 28 de febrero de 2021, Hako_Otoko le pidió a Henapon ayuda para acondicionar el camino de hielo hacia la primera fortaleza del Nether y explicó que debía seguir el diseño existente. [Petición de ayuda para el camino de hielo](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tramo del camino](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Indicaciones para seguir el diseño existente](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 

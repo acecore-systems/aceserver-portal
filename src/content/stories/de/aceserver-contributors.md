@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:8d84359195cfb61b93f7ddfec516e69b85456ef70f2f430a6bc10f0c9bb329a4
+sourceHash: sha256:33093ee8b6c8c498e95dac353e7bfa964ceb5389a6137997f7008b7f72285930
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -447,6 +447,12 @@ Im Dezember 2020 berichtete bamoshi4869 in der damaligen Arbeitsgruppe, dass am 
 
 Am 29. Dezember desselben Jahres berichtete bamoshi4869, dass bei einem separaten Projekt die Entwässerung eines Ozeanmonuments abgeschlossen war. Die Liste der Beteiligten nannte &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; und &#12371;&#12383;. Im selben Bericht bedankte sich bamoshi4869 auch bei dem neu hinzugekommenen Mitglied &#12371;&#12383; für die Hilfe. [Bericht der Arbeitsgruppe über die Entwässerung](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+Am 14. Januar 2021 suchte KOTA-SAN Helfer für die Bauprojekte des Tourismusverbands von Ace Server. KITUNEKO0605 antwortete, dass er dabei aushelfen könne. [Aufruf zur Mithilfe beim Tourismusverband](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Antwort von KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
+
+Am 19. Januar 2021 schlug AristOf\_bird vor, die im Bau befindliche Yokai-Gasse so zu gestalten, dass Besucher beim Rundgang Bücher finden und Geschichten lesen konnten. Dafür wurden Gruselgeschichten gesucht. [Entwurf für die Yokai-Gasse](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idee zur Büchersuche beim Rundgang](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Aufruf für Gruselgeschichten](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+
+Am 13. Februar 2021 erklärte bamoshi4869, die Arbeitsgruppe zu leiten, und lud alle ein, die sich an gemeinsamen Arbeiten beteiligen wollten. [Einladung zur Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
 Im Januar 2021 kündigte bamoshi4869 an, eine Netherfestung abbauen zu wollen. Im selben Monat entwarf yizu\_TrPf im Kreativmodus einen Prototyp für ein Haus mit Mechanismen und sammelte auch Materialien.
 
 Im Februar 2021 berichtete Jagdsolid, dass eine Ertrunkenenfarm fertig war. ninopan1122 berichtete, den Sargtanz mit Notenblöcken nachgebaut zu haben.
@@ -464,6 +470,8 @@ Am 7. Juli 2021 beantwortete KOTA-SAN eine Frage zum Stadion in der Lobby. KOTA-
 Im Mai erklärte kuroneko229, dass damals jeder in der Entwicklungsstadt bauen konnte.
 
 Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi no Mori und davon, zum Beginn des Projekts einen Baum gepflanzt zu haben. Im selben Monat berichtete KOTA-SAN auch, dass in Yasuragi no Mori eine Vorrichtung zur Herstellung unsichtbarer Gegenstandsrahmen gebaut worden war. Am 29. Oktober 2022 berichtete KOTA-SAN, eine Ausgabestelle für unsichtbare Gegenstandsrahmen eingerichtet zu haben.
+
+Am 11. Februar 2021 bot はっくん an, beim Bau des Bahnhofs Kisaragi mitzuhelfen und Material bereitzustellen. [Angebot zur Mitarbeit am Bahnhof Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Angebot, Material bereitzustellen](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Am 28. Februar 2021 bat Hako_Otoko Henapon um Mithilfe am Eisweg zur ersten Netherfestung und erklärte, dass der neue Abschnitt zum vorhandenen Weg passen sollte. [Bitte um Mithilfe am Eisweg](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Abschnitt des Eiswegs](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Hinweis zum bestehenden Weg](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 
