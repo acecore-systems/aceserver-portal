@@ -2,23 +2,6 @@
   "version": 1,
   "samples": [
     {
-      "observedAt": "2026-11-03T03:20:06.077Z",
-      "discord": {
-        "members": 1481,
-        "online": 114
-      },
-      "worlds": {
-        "main": 1,
-        "resource": 0,
-        "rpg": 0,
-        "lobby": 0,
-        "rpg-sub": 0,
-        "season-a": 0,
-        "season-a-c": 0,
-        "event": 0
-      }
-    },
-    {
       "observedAt": "2026-11-04T03:19:34.611Z",
       "discord": {
         "members": 1482,
@@ -516,6 +499,23 @@
       "discord": {
         "members": 1497,
         "online": 96
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-04T03:22:07.251Z",
+      "discord": {
+        "members": 1497,
+        "online": 92
       },
       "worlds": {
         "main": 0,
