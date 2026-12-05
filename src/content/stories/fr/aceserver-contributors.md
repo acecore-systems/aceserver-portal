@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
+sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -39,7 +39,7 @@ Le 5 décembre 2020, Youlinji12 a évoqué l’idée de construire un musée des
 
 En décembre 2020, てぃあ a annoncé l’ouverture d’un premier Wiki contenant les règles. [Message d’origine](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
-En janvier 2021, Gui a présenté deux groupes. L’association touristique d’Aceserver, menée par KotaMizuno, construisait des lieux à visiter. Between Tower, mené par Master_Yinfe, se consacrait surtout au pixel art. L’annonce citait aussi 6nuts, \_Dont_Stop\_, none_violet, taisa68 et Flare1011 parmi les premiers participants. [Présentation des groupes](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+En janvier 2021, Gui a présenté deux groupes. L’association touristique d’Aceserver, menée par KotaMizuno, proposait de construire des attractions comme des aquariums et des parcs d’attractions. Between Tower, mené par Master_Yinfe, se consacrait surtout au pixel art. L’annonce citait aussi 6nuts, \_Dont_Stop\_, none_violet, taisa68 et Flare1011 parmi les premiers participants. [Présentation des groupes](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
 
 Dans les comptes rendus de l’ancien salon Discord de Between Tower, PillowKebap a annoncé en janvier 2021 l’achèvement de la première création en pixel art, « L’Apiculteur », puis en août celui de la deuxième, composée d’environ 65 000 blocs. PillowKebap a remercié les personnes qui avaient collecté et placé les matériaux. dont_stop a présenté le troisième projet au nom du groupe. En 2022, izaiza a fourni des blocs d’argile. En mars, naop5 et Ivalaidea sont devenus membres à part entière en reconnaissance de leurs contributions. En avril, PillowKebap a annoncé le début d’une exposition de créations sur cartes au musée.
 
@@ -623,7 +623,7 @@ Le 28 janvier 2022, en parlant de la prévention de l’apparition des monstres,
 
 Le 1er février 2022, Dari (\_BE\_dari00821) a demandé à l’équipe du parc d’attractions de l’aider à aménager un portail du Nether. Dans le même échange, \_BE\_GoblinSlayer a indiqué le chemin du passage de liaison. [Appel à l’équipe du parc](https://discord.com/channels/737538781024092170/737538781024092173/937985623485214800) [Demande d’aide pour le portail](https://discord.com/channels/737538781024092170/737538781024092173/937985681437913128) [Itinéraire vers le passage](https://discord.com/channels/737538781024092170/737538781024092173/937985346115891221)
 
-Le 3 février 2022, \_BE\_GoblinSlayer a indiqué que Volta et Dari avaient nivelé le terrain du parc d’attractions. \_BE\_MAME2551 a proposé son aide pour le projet. [Aide à la préparation du terrain](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Offre d’aide pour le parc](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
+Le 3 février 2022, \_BE\_GoblinSlayer a indiqué que Volta et Dari avaient nivelé le terrain du parc d’attractions. Dari a signalé qu’un coffre du parc contenait de la terre. \_BE\_MAME2551 a proposé son aide pour le projet. [Aide à la préparation du terrain](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Emplacement de la terre dans le parc](https://discord.com/channels/737538781024092170/737538781024092173/938705242520965181) [Offre d’aide pour le parc](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
 
 Le 13 février 2022, \_BE\_GoblinSlayer a remercié ne1ne1 en jeu pour avoir fourni des matériaux. [Remerciements pour les matériaux](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
 

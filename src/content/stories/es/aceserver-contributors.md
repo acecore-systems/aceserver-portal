@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
+sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -39,7 +39,7 @@ El 5 de diciembre de 2020, Youlinji12 planteó la idea de construir un museo de 
 
 En diciembre de 2020, てぃあ anunció la apertura de una wiki inicial con las reglas. [Publicación original](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
-En enero de 2021, Gui presentó a dos grupos. La Asociación de Turismo de Aceserver, encabezada por KotaMizuno, construía lugares para visitar. Between Tower, dirigida por Master_Yinfe, se centraba en el arte de píxeles. El anuncio también nombró a 6nuts, \_Dont_Stop\_, none_violet, taisa68 y Flare1011 como participantes iniciales. [Anuncio de los grupos](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+En enero de 2021, Gui presentó a dos grupos. La Asociación de Turismo de Aceserver, encabezada por KotaMizuno, proponía construir atractivos como acuarios y parques de atracciones. Between Tower, dirigida por Master_Yinfe, se centraba en el arte de píxeles. El anuncio también nombró a 6nuts, \_Dont_Stop\_, none_violet, taisa68 y Flare1011 como participantes iniciales. [Anuncio de los grupos](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
 
 En los informes de Between Tower del antiguo canal de Discord, PillowKebap anunció en enero de 2021 la finalización de la primera obra de arte de píxeles, «Apicultor». En agosto anunció la segunda, de unos 65 000 bloques, y agradeció la ayuda para reunir y colocar materiales. dont_stop informó en nombre del grupo sobre el tercer proyecto. En 2022, izaiza aportó bloques de arcilla y, en marzo, naop5 e Ivalaidea pasaron a ser miembros oficiales en reconocimiento a sus contribuciones. En abril, PillowKebap anunció que el museo había empezado a exponer arte en mapas.
 
@@ -623,7 +623,7 @@ El 28 de enero de 2022, al informar de sus avances para evitar la aparición de 
 
 El 1 de febrero de 2022, Dari (\_BE\_dari00821) pidió al equipo del parque de atracciones ayuda para preparar un portal del Nether. En la misma conversación, \_BE\_GoblinSlayer indicó cómo llegar al pasadizo de conexión. [Aviso al equipo del parque](https://discord.com/channels/737538781024092170/737538781024092173/937985623485214800) [Solicitud de ayuda con el portal](https://discord.com/channels/737538781024092170/737538781024092173/937985681437913128) [Indicaciones para llegar al pasadizo](https://discord.com/channels/737538781024092170/737538781024092173/937985346115891221)
 
-El 3 de febrero de 2022, \_BE\_GoblinSlayer informó que Volta y Dari habían nivelado el terreno del parque de atracciones. \_BE\_MAME2551 se ofreció a ayudar con el proyecto. [Ayuda para preparar el terreno](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Oferta de ayuda para el parque](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
+El 3 de febrero de 2022, \_BE\_GoblinSlayer informó que Volta y Dari habían nivelado el terreno del parque de atracciones. Dari indicó que había un cofre con tierra en el parque. \_BE\_MAME2551 se ofreció a ayudar con el proyecto. [Ayuda para preparar el terreno](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Dónde encontrar tierra para el parque](https://discord.com/channels/737538781024092170/737538781024092173/938705242520965181) [Oferta de ayuda para el parque](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
 
 El 13 de febrero de 2022, \_BE\_GoblinSlayer agradeció a ne1ne1 dentro del juego por aportar materiales. [Agradecimiento por los materiales](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
 

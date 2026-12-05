@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
+sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -39,7 +39,7 @@ Am 5. Dezember 2020 brachte Youlinji12 die Idee eines Vogelmuseums auf, falls di
 
 Im Dezember 2020 kündigte てぃあ die Veröffentlichung eines frühen Wikis mit den Regeln an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
-Im Januar 2021 stellte Gui zwei Gruppen vor. Der Tourismusverein von Aceserver unter KotaMizuno baute Sehenswürdigkeiten, und Between Tower unter Master_Yinfe konzentrierte sich auf Pixelkunst. In der Ankündigung wurden auch 6nuts, \_Dont_Stop\_, none_violet, taisa68 und Flare1011 als frühe Beteiligte genannt. [Vorstellung der Gruppen](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+Im Januar 2021 stellte Gui zwei Gruppen vor. Der Tourismusverein von Aceserver unter KotaMizuno wollte Attraktionen wie Aquarien und Freizeitparks bauen, und Between Tower unter Master_Yinfe konzentrierte sich auf Pixelkunst. In der Ankündigung wurden auch 6nuts, \_Dont_Stop\_, none_violet, taisa68 und Flare1011 als frühe Beteiligte genannt. [Vorstellung der Gruppen](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
 
 Laut den Berichten aus dem früheren Discord-Kanal von Between Tower meldete PillowKebap im Januar 2021 die Fertigstellung des ersten Pixelkunstwerks „Imker“ und im August die des zweiten Werks aus rund 65 000 Blöcken. PillowKebap dankte den Helfern, die Material gesammelt und platziert hatten. dont_stop berichtete stellvertretend für die Gruppe über das dritte Projekt. 2022 steuerte izaiza Tonblöcke bei. Im März wurden naop5 und Ivalaidea in Anerkennung ihrer Beiträge offizielle Mitglieder. Im April meldete PillowKebap den Beginn einer Ausstellung von Kartenkunst im Museum.
 
@@ -623,7 +623,7 @@ Am 28. Januar 2022 berichtete \_BE\_InboardRex33 über den Schutz vor erscheinen
 
 Am 1. Februar 2022 bat Dari (\_BE\_dari00821) das Freizeitparkteam um Hilfe beim Netherportal. Im selben Gespräch erklärte \_BE\_GoblinSlayer den Weg zum Verbindungsgang. [Aufruf an das Freizeitparkteam](https://discord.com/channels/737538781024092170/737538781024092173/937985623485214800) [Bitte um Hilfe am Portal](https://discord.com/channels/737538781024092170/737538781024092173/937985681437913128) [Weg zum Verbindungsgang](https://discord.com/channels/737538781024092170/737538781024092173/937985346115891221)
 
-Am 3. Februar 2022 berichtete \_BE\_GoblinSlayer, dass Volta und Dari das Gelände für den Freizeitpark eingeebnet hatten. \_BE\_MAME2551 bot Hilfe beim Projekt an. [Hilfe bei der Geländevorbereitung](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Angebot zur Mithilfe am Park](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
+Am 3. Februar 2022 berichtete \_BE\_GoblinSlayer, dass Volta und Dari das Gelände für den Freizeitpark eingeebnet hatten. Dari wies darauf hin, dass in einer Truhe im Park Erde lag. \_BE\_MAME2551 bot Hilfe beim Projekt an. [Hilfe bei der Geländevorbereitung](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Hinweis zur Erde im Park](https://discord.com/channels/737538781024092170/737538781024092173/938705242520965181) [Angebot zur Mithilfe am Park](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
 
 Am 13. Februar 2022 bedankte sich \_BE\_GoblinSlayer im Spiel bei ne1ne1 für die bereitgestellten Materialien. [Dank für die Materialien](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
 

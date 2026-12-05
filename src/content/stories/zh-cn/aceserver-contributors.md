@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
+sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -39,7 +39,7 @@ imageAlt: 2026 年 10 月在公开地图上截取的 Aceserver 主世界街景
 
 2020年12月，てぃあ宣布收录规则的初期Wiki上线。 [原帖](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
-2021 年 1 月，Gui 介绍了两个小组。KotaMizuno 带领的 Aceserver 观光协会着手建造景点，Master_Yinfe 带领的 Between Tower 则以像素画为主。公告还列出了早期参与者 6nuts、\_Dont_Stop\_、none_violet、taisa68 和 Flare1011。 [社群小组介绍](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+2021 年 1 月，Gui 介绍了两个小组。KotaMizuno 带领的 Aceserver 观光协会计划建造水族馆、游乐园等景点，Master_Yinfe 带领的 Between Tower 则以像素画为主。公告还列出了早期参与者 6nuts、\_Dont_Stop\_、none_violet、taisa68 和 Flare1011。 [社群小组介绍](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
 
 Between Tower 的旧 Discord 活动报告记载，PillowKebap 于 2021 年 1 月宣布首幅像素画《养蜂人》完工，8 月宣布约用了 6.5 万方块的第二幅作品完工，并对收集和放置材料的协助表示感谢。第三次活动由 dont_stop 代为报告。2022 年，izaiza 提供了黏土块，naop5 和 Ivalaidea 因参与贡献于 3 月正式加入。4 月，PillowKebap 宣布博物馆开始展出地图画。
 
@@ -623,7 +623,7 @@ Merutak 发布了对阵表、中途比分和最终结果。最终对阵表显示
 
 2022 年 2 月 1 日，Dari（\_BE\_dari00821）请游乐园组协助整备下界传送门。\_BE\_GoblinSlayer 在同一次交流中说明了通往联络通道的路线。 [向游乐园组发出的通知](https://discord.com/channels/737538781024092170/737538781024092173/937985623485214800) [传送门整备协助请求](https://discord.com/channels/737538781024092170/737538781024092173/937985681437913128) [联络通道路线上指引](https://discord.com/channels/737538781024092170/737538781024092173/937985346115891221)
 
-2022 年 2 月 3 日，\_BE\_GoblinSlayer 说 Volta 和 Dari 为游乐园平整了土地。\_BE\_MAME2551 表示愿意帮忙建设游乐园。 [场地平整协助](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [协助建设游乐园的提议](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
+2022 年 2 月 3 日，\_BE\_GoblinSlayer 说 Volta 和 Dari 为游乐园平整了土地。Dari 告诉大家游乐园里有一个装着泥土的箱子。\_BE\_MAME2551 表示愿意帮忙建设游乐园。 [场地平整协助](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [游乐园的泥土存放处](https://discord.com/channels/737538781024092170/737538781024092173/938705242520965181) [协助建设游乐园的提议](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
 
 2022 年 2 月 13 日，\_BE\_GoblinSlayer 在游戏中感谢 ne1ne1 提供材料。 [对材料支援的感谢](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
+sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -39,7 +39,7 @@ On December 5, 2020, Youlinji12 floated the idea of building a bird museum if th
 
 In December 2020, てぃあ announced the launch of an early Wiki containing the rules. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
-In January 2021, Gui introduced two groups. The Aceserver Tourism Association, led by KotaMizuno, built places to visit, while Master_Yinfe’s Between Tower focused on pixel art. The announcement also named 6nuts, \_Dont_Stop\_, none_violet, taisa68, and Flare1011 as early participants. [Community group announcement](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+In January 2021, Gui introduced two groups. The Aceserver Tourism Association, led by KotaMizuno, aimed to build attractions such as aquariums and amusement parks, while Master_Yinfe’s Between Tower focused on pixel art. The announcement also named 6nuts, \_Dont_Stop\_, none_violet, taisa68, and Flare1011 as early participants. [Community group announcement](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
 
 In Between Tower’s old Discord reports, PillowKebap announced the completion of the first pixel artwork, “Beekeeper,” in January 2021 and a second work of about 65,000 blocks in August. PillowKebap thanked the people who gathered and placed materials. dont_stop reported on the third project on the group’s behalf. In 2022, izaiza contributed clay blocks, and in March naop5 and Ivalaidea became official members in recognition of their contributions. In April, PillowKebap announced the opening of a map art display at the museum.
 
@@ -623,7 +623,7 @@ On January 28, 2022, while reporting progress on spawn-proofing, \_BE\_InboardRe
 
 On February 1, 2022, Dari (\_BE\_dari00821) asked the amusement park team for help preparing a Nether portal. In the same exchange, \_BE\_GoblinSlayer gave directions to the connecting passage. [Call to the amusement park team](https://discord.com/channels/737538781024092170/737538781024092173/937985623485214800) [Request for help with the portal](https://discord.com/channels/737538781024092170/737538781024092173/937985681437913128) [Directions to the passage](https://discord.com/channels/737538781024092170/737538781024092173/937985346115891221)
 
-On February 3, 2022, \_BE\_GoblinSlayer reported that Volta and Dari had leveled land for the amusement park. \_BE\_MAME2551 offered to help with the project. [Help with land preparation](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Offer to help with the park](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
+On February 3, 2022, \_BE\_GoblinSlayer reported that Volta and Dari had leveled land for the amusement park. Dari pointed out that a chest at the park held dirt. \_BE\_MAME2551 offered to help with the project. [Help with land preparation](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Where to find dirt for the park](https://discord.com/channels/737538781024092170/737538781024092173/938705242520965181) [Offer to help with the park](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
 
 On February 13, 2022, \_BE\_GoblinSlayer thanked ne1ne1 in game for supplying materials. [Thanks for providing materials](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
 

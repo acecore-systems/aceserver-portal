@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
+sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -39,7 +39,7 @@ Em 5 de dezembro de 2020, Youlinji12 sugeriu criar um museu de aves caso a quant
 
 Em dezembro de 2020, てぃあ anunciou a abertura de uma Wiki inicial com as regras. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
-Em janeiro de 2021, Gui apresentou dois grupos. A Associação de Turismo do Aceserver, liderada por KotaMizuno, construía pontos turísticos, e o Between Tower, liderado por Master_Yinfe, se dedicava à arte em pixels. O anúncio também citou 6nuts, \_Dont_Stop\_, none_violet, taisa68 e Flare1011 entre os primeiros participantes. [Anúncio dos grupos](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+Em janeiro de 2021, Gui apresentou dois grupos. A Associação de Turismo do Aceserver, liderada por KotaMizuno, tinha como objetivo construir atrações como aquários e parques de diversões, e o Between Tower, liderado por Master_Yinfe, se dedicava à arte em pixels. O anúncio também citou 6nuts, \_Dont_Stop\_, none_violet, taisa68 e Flare1011 entre os primeiros participantes. [Anúncio dos grupos](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
 
 Nos registros do antigo canal do Between Tower no Discord, PillowKebap anunciou em janeiro de 2021 a conclusão da primeira obra em pixels, “Apicultor”, e, em agosto, a segunda, com cerca de 65 mil blocos. Agradeceu a ajuda de quem reuniu e colocou os materiais. dont_stop relatou o terceiro projeto em nome do grupo. Em 2022, izaiza forneceu blocos de argila, e em março naop5 e Ivalaidea se tornaram membros oficiais em reconhecimento a suas contribuições. Em abril, PillowKebap anunciou a abertura de uma exposição de arte em mapas no museu.
 
@@ -623,7 +623,7 @@ Em 28 de janeiro de 2022, ao relatar o trabalho para evitar o surgimento de mons
 
 Em 1º de fevereiro de 2022, Dari (\_BE\_dari00821) pediu ajuda à equipe do parque de diversões para preparar um portal do Nether. Na mesma conversa, \_BE\_GoblinSlayer explicou como chegar à passagem de ligação. [Aviso à equipe do parque](https://discord.com/channels/737538781024092170/737538781024092173/937985623485214800) [Pedido de ajuda com o portal](https://discord.com/channels/737538781024092170/737538781024092173/937985681437913128) [Orientação para chegar à passagem](https://discord.com/channels/737538781024092170/737538781024092173/937985346115891221)
 
-Em 3 de fevereiro de 2022, \_BE\_GoblinSlayer relatou que Volta e Dari haviam nivelado o terreno do parque de diversões. \_BE\_MAME2551 se ofereceu para ajudar no projeto. [Ajuda com a preparação do terreno](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Oferta de ajuda no parque](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
+Em 3 de fevereiro de 2022, \_BE\_GoblinSlayer relatou que Volta e Dari haviam nivelado o terreno do parque de diversões. Dari avisou que havia um baú com terra no parque. \_BE\_MAME2551 se ofereceu para ajudar no projeto. [Ajuda com a preparação do terreno](https://discord.com/channels/737538781024092170/737538781024092173/938705512202108948) [Onde encontrar terra no parque](https://discord.com/channels/737538781024092170/737538781024092173/938705242520965181) [Oferta de ajuda no parque](https://discord.com/channels/737538781024092170/737538781024092173/938705730935095308)
 
 Em 13 de fevereiro de 2022, \_BE\_GoblinSlayer agradeceu a ne1ne1 dentro do jogo por fornecer materiais. [Agradecimento pelos materiais](https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504)
 
