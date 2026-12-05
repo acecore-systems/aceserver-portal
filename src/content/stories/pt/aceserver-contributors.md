@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:47db66c9cc3a822b43784224fd8e5b2867b1f73ea9b0c364d476f7425b52be2e
+sourceHash: sha256:69d7b29d7b7ecae6f09eba5527db31c2add25a0200fffeffc880e695f0a7ea30
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -194,6 +194,8 @@ Em abril de 2022, durante a preparação do segundo Ace Fest, KOTA-SAN indicou �
 Em abril de 2022, NCGpotechi preparou seis locais para consideração no concurso de construção de Yasuragi no Mori, ligado ao segundo Ace Fest. Em maio, KOTA-SAN anunciou o cancelamento da votação. Em 15 de maio, YM informou que havia terminado sua própria construção e compartilhou uma foto.
 
 Em 6 de abril de 2022, Dari compartilhou uma captura de uma rua ladeada por construções. Na mesma conversa, Buraki disse que também havia feito uma captura. [Captura da rua compartilhada por Dari](https://discord.com/channels/737538781024092170/737538781024092173/961162390244851732) [Comentário de Buraki sobre a captura](https://discord.com/channels/737538781024092170/737538781024092173/961162424600395817)
+
+Dari já havia compartilhado a mesma imagem da rua no chat geral no dia anterior, 5 de abril. [Publicação da imagem em 5 de abril](https://discord.com/channels/737538781024092170/773171457487929344/960708784345448448)
 
 Em 11 de abril de 2022, Braki orientou os participantes do desafio do Wither a se reunir perto do sinalizador rosa. [Aviso sobre o ponto de encontro](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
 
@@ -747,6 +749,8 @@ Yukke compartilhou dez capturas, incluindo construções e autorretratos no jogo
 
 &#12384;&#12426; publicou fotos dos arredores de Ace Town, do lobby antigo, da área da equipe Eirin e de uma luta em grupo contra o Wither, organizadas por local ou atividade. [Arredores de Ace Town](https://discord.com/channels/737538781024092170/981561783707906118/982174866646106124) [Lobby antigo](https://discord.com/channels/737538781024092170/981561783707906118/982176359059181629) [Capturas da equipe Eirin](https://discord.com/channels/737538781024092170/981561783707906118/982178105919701012) [Luta em grupo contra o Wither](https://discord.com/channels/737538781024092170/981561783707906118/982176954478366780)
 
+Em 5 de março de 2022, Dari contou no chat geral que um grupo de seis pessoas havia derrotado 11 Withers. Em 4 de abril, Dari colocou mais bigornas no centro de trocas e convidou os jogadores a usá-las. [Relato da batalha contra os Withers](https://discord.com/channels/737538781024092170/773171457487929344/949573439746879508) [Aviso sobre as bigornas do centro de trocas](https://discord.com/channels/737538781024092170/773171457487929344/960433986591658035)
+
 Em 4 de junho de 2022, &#12414;&#12356;&#12369;&#12427; compartilhou a vista de casa depois de impedir o surgimento de monstros no setor FYG do conjunto habitacional comunitário. No mesmo dia, compartilhou uma imagem do segundo andar do local de comércio. Em outubro de 2024, &#12479;&#12465; acrescentou ao tópico imagens de ruas, uma fonte e prédios altos. [FYG após impedir o surgimento de monstros](https://discord.com/channels/737538781024092170/981561783707906118/982617540125675540) [Segundo andar do local de comércio](https://discord.com/channels/737538781024092170/981561783707906118/982617100961067059) [Imagens da cidade compartilhadas por Take](https://discord.com/channels/737538781024092170/981561783707906118/1291056986695401537)
 
 Em 22 de junho de 2021, てぃあ informou a yanyan que a equipe havia autorizado a construção de uma mina perto do portal June Bride. Em 9 de julho, てぃあ se ofereceu para ajudar a continuar as obras em uma mina. [Coordenação do local da mina](https://discord.com/channels/737538781024092170/737538781024092173/856852732844441620) [Oferta de ajuda em uma mina](https://discord.com/channels/737538781024092170/737538781024092173/862711033994543105) [Continuação da oferta](https://discord.com/channels/737538781024092170/737538781024092173/862711689086369832)
@@ -768,6 +772,8 @@ taiyaki5190 também compartilhou uma imagem de quando trouxe vacogumelos com &#1
 &#12384;&#12426; também compartilhou imagens externas e internas do local de comércio de Eirin-tai no modo criativo e de uma enxada exposta sobre pedra como oferenda ao Reino de Kuwa. [Local de comércio no modo criativo](https://discord.com/channels/737538781024092170/981561783707906118/982180365861003324) [Oferenda ao Reino de Kuwa](https://discord.com/channels/737538781024092170/981561783707906118/982181587208769547)
 
 &#12384;&#12426; também compartilhou uma imagem de uma loja de conveniência recriada no prédio de &#31481;&#26360;&#25151;. Em outra publicação, intitulada “FamilyMart”, uma placa interna traz a assinatura de Hako_Otoko. &#12414;&#12356;&#12369;&#12427; mostrou como ficou o terreno depois do aterro, e Moon\_666 compartilhou imagens dos mapas da Superfície, do End e do Nether após a destruição. [Loja no prédio](https://discord.com/channels/737538781024092170/981561783707906118/982180642286616626) [Placa dentro da loja](https://discord.com/channels/737538781024092170/981561783707906118/982175162705252382) [Foto depois do aterro](https://discord.com/channels/737538781024092170/981561783707906118/982616635158442045) [Mapa da Superfície](https://discord.com/channels/737538781024092170/981561783707906118/982170908720496690) [Mapas do End e do Nether](https://discord.com/channels/737538781024092170/981561783707906118/982183198253527120)
+
+Em 20 de abril de 2022, Dari também compartilhou no chat geral uma imagem da loja no prédio Takeshobo e comentou que havia um efeito sonoro ao entrar. Em 4 de junho, Moon\_666 compartilhou ali o mapa do mundo principal e informou que houve danos perto do desenho no chão ao norte. [Imagem da loja e som de entrada](https://discord.com/channels/737538781024092170/773171457487929344/966244398117560340) [Mapa do mundo principal e relato dos danos](https://discord.com/channels/737538781024092170/773171457487929344/982547160568586280)
 
 Em junho de 2022, yanyan_fafnir explicou as regras para participar do concurso de ilhas flutuantes que deu origem à construção do antigo lobby e como os projetos seriam apresentados para avaliação. O anúncio indicou que はっ e membros com cargo de apoiador ou superior fariam parte do júri. [Regras de inscrição](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Anúncio da sessão de avaliação](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
 
@@ -1144,6 +1150,8 @@ YM sugeriu abrir um espaço para receber opiniões sobre o resultado da reunião
 &#12356;&#12396;&#12397;&#12371; e KOTA-SAN compartilharam fotos de portais torii. NCGpotechi apresentou como referência uma construção de madeira e pedra no Minecraft. [Foto de referência de Inuneko](https://discord.com/channels/737538781024092170/982599800375623740/982606024265596958) [Foto de referência de KOTA-SAN](https://discord.com/channels/737538781024092170/982599800375623740/982611313811390484) [Exemplo de construção de NCGpotechi](https://discord.com/channels/737538781024092170/982599800375623740/982626931876958228)
 
 YM esboçou um projeto com ilhas flutuantes e áreas na superfície, no subsolo e debaixo d’água. &#12422;&#12426; desenhou uma torre que colocava um aquário, o Chamomile e outros elementos em andares distintos. &#12479;&#12465; reuniu parte das ideias em cinco esboços e depois compartilhou um desenho revisado com uma ligação vertical entre uma ilha flutuante e o subsolo. [Projeto integrado de YM](https://discord.com/channels/737538781024092170/982599800375623740/982610491480358943) [Desenho da torre de Yuri](https://discord.com/channels/737538781024092170/982599800375623740/982613773254811658) [Cinco esboços de Take](https://discord.com/channels/737538781024092170/982599800375623740/982614311694385152) [Desenho revisado de Take](https://discord.com/channels/737538781024092170/982599800375623740/982627482018652290)
+
+Em 4 de junho, Take publicou no chat geral imagens mostrando como as propostas foram combinadas, para que quem não participou da reunião sobre o lobby pudesse ver o resultado. [Resumo da reunião sobre o lobby](https://discord.com/channels/737538781024092170/773171457487929344/982642028863160350)
 
 Em 25 e 26 de junho de 2022, yanyan_fafnir consultou os jogadores por meio de uma enquete dos apoiadores sobre abrir temporariamente o mundo de testes Azkaban como área de jogo. taibon0727 explicou que a ideia se parecia com uma versão de demonstração, e sh observou que a abertura aos jogadores também serviria como teste. taka8621 propôs um espaço onde fosse possível experimentar construções e circuitos sem fazer um pedido prévio.
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:47db66c9cc3a822b43784224fd8e5b2867b1f73ea9b0c364d476f7425b52be2e
+sourceHash: sha256:69d7b29d7b7ecae6f09eba5527db31c2add25a0200fffeffc880e695f0a7ea30
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -194,6 +194,8 @@ In April 2022, during preparations for the second Ace Fest, KOTA-SAN named キ�
 In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori building contest associated with the second Ace Fest. In May, KOTA-SAN announced that voting had been canceled. On May 15, YM reported completing their own build and shared a photo of it.
 
 On April 6, 2022, Dari shared an in-game screenshot of a street lined with buildings. In the same exchange, Buraki said they had taken a screenshot too. [Street screenshot shared by Dari](https://discord.com/channels/737538781024092170/737538781024092173/961162390244851732) [Buraki’s comment on taking a screenshot](https://discord.com/channels/737538781024092170/737538781024092173/961162424600395817)
+
+Dari had shared the same street image in general chat the previous day, April 5. [April 5 photo post](https://discord.com/channels/737538781024092170/773171457487929344/960708784345448448)
 
 On April 11, 2022, Braki told participants in the Wither challenge to gather at the pink beacon. [Meeting point announcement](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
 
@@ -747,6 +749,8 @@ Yukke shared ten screenshots, including buildings and in-game selfies. The image
 
 &#12384;&#12426; posted pictures of the Ace Town area, the old lobby, the Eirin Team’s area, and a group Wither fight, grouping them by place or activity. [Around Ace Town](https://discord.com/channels/737538781024092170/981561783707906118/982174866646106124) [The old lobby](https://discord.com/channels/737538781024092170/981561783707906118/982176359059181629) [Eirin Team screenshots](https://discord.com/channels/737538781024092170/981561783707906118/982178105919701012) [Group Wither fight](https://discord.com/channels/737538781024092170/981561783707906118/982176954478366780)
 
+On March 5, 2022, Dari reported in general chat that a group of six had defeated 11 Withers. On April 4, Dari added more anvils at the trading hall and invited players to use them. [Wither fight report](https://discord.com/channels/737538781024092170/773171457487929344/949573439746879508) [Trading hall anvil notice](https://discord.com/channels/737538781024092170/773171457487929344/960433986591658035)
+
 On June 4, 2022, &#12414;&#12356;&#12369;&#12427; shared a view from their house after making the FYG section of the shared housing area safe from mob spawns. The same day, they shared a picture of the trading hall’s second floor. In October 2024, &#12479;&#12465; contributed screenshots of streets, a fountain, and tall buildings to the thread. [FYG after spawn-proofing](https://discord.com/channels/737538781024092170/981561783707906118/982617540125675540) [Second floor of the trading hall](https://discord.com/channels/737538781024092170/981561783707906118/982617100961067059) [Town screenshots shared by Take](https://discord.com/channels/737538781024092170/981561783707906118/1291056986695401537)
 
 On June 22, 2021, てぃあ told yanyan that staff had approved building a mine near the June Bride gate. On July 9, てぃあ offered to help continue work on a mine. [Coordination of the mine location](https://discord.com/channels/737538781024092170/737538781024092173/856852732844441620) [Offer to help with a mine](https://discord.com/channels/737538781024092170/737538781024092173/862711033994543105) [Follow-up on the offer](https://discord.com/channels/737538781024092170/737538781024092173/862711689086369832)
@@ -768,6 +772,8 @@ taiyaki5190 also shared a screenshot from bringing back mooshrooms with &#12399;
 &#12384;&#12426; also shared exterior and interior views of the Eirin-tai trading hall in Creative mode and a screenshot of a hoe displayed on stone as an offering to the Kuwa Kingdom. [Trading hall in Creative mode](https://discord.com/channels/737538781024092170/981561783707906118/982180365861003324) [Offering to the Kuwa Kingdom](https://discord.com/channels/737538781024092170/981561783707906118/982181587208769547)
 
 &#12384;&#12426; also shared a picture of a convenience-store build in the &#31481;&#26360;&#25151; building. In a separate post titled “FamilyMart,” an indoor sign bears Hako_Otoko’s signature. &#12414;&#12356;&#12369;&#12427; shared a view after land reclamation, and Moon\_666 shared map screenshots of the Overworld, the End, and the Nether after the griefing. [Shop in the building](https://discord.com/channels/737538781024092170/981561783707906118/982180642286616626) [Sign inside the shop](https://discord.com/channels/737538781024092170/981561783707906118/982175162705252382) [Land reclamation picture](https://discord.com/channels/737538781024092170/981561783707906118/982616635158442045) [Overworld map](https://discord.com/channels/737538781024092170/981561783707906118/982170908720496690) [End and Nether maps](https://discord.com/channels/737538781024092170/981561783707906118/982183198253527120)
+
+On April 20, 2022, Dari also shared an image of the shop in the Takeshobo building in general chat, pointing out that a sound played when players entered. On June 4, Moon\_666 shared the Overworld map there and reported damage near the northern ground mural. [Shop image and entrance sound](https://discord.com/channels/737538781024092170/773171457487929344/966244398117560340) [Overworld map and damage report](https://discord.com/channels/737538781024092170/773171457487929344/982547160568586280)
 
 In June 2022, yanyan_fafnir explained how to enter the floating-island contest that led to work on the former lobby and how entries would be presented at judging. The announcement named はっ and members with the supporter role or above as judges. [Contest entry rules](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Judging session announcement](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
 
@@ -1144,6 +1150,8 @@ YM suggested making room for feedback on the meeting’s outcome and rotating lo
 &#12356;&#12396;&#12397;&#12371; and KOTA-SAN shared photographs of torii gates, and NCGpotechi offered a Minecraft screenshot of a timber-and-stone building as a reference. [Reference photo from Inuneko](https://discord.com/channels/737538781024092170/982599800375623740/982606024265596958) [Reference photo from KOTA-SAN](https://discord.com/channels/737538781024092170/982599800375623740/982611313811390484) [Building reference from NCGpotechi](https://discord.com/channels/737538781024092170/982599800375623740/982626931876958228)
 
 YM sketched a layout combining floating islands with areas on the ground, underground, and underwater. &#12422;&#12426; drew a tower with features such as an aquarium and the Chamomile on separate levels. &#12479;&#12465; turned some of the meeting’s ideas into five sketches and later shared a revised diagram with a vertical connection between a floating island and the underground. [YM’s combined layout](https://discord.com/channels/737538781024092170/982599800375623740/982610491480358943) [Yuri’s tower diagram](https://discord.com/channels/737538781024092170/982599800375623740/982613773254811658) [Take’s five sketches](https://discord.com/channels/737538781024092170/982599800375623740/982614311694385152) [Take’s revised diagram](https://discord.com/channels/737538781024092170/982599800375623740/982627482018652290)
+
+On June 4, Take posted images in general chat showing how the proposals had been combined, so people who missed the lobby meeting could see the result. [Lobby meeting recap in general chat](https://discord.com/channels/737538781024092170/773171457487929344/982642028863160350)
 
 On June 25 and 26, 2022, yanyan_fafnir asked players to weigh in through a supporter survey on opening the test world Azkaban as a temporary play area. taibon0727 described the idea as something like a demo, and sh pointed out that opening it to players could double as a test. taka8621 suggested a place where players could try building and experimenting with circuits without applying first.
 
