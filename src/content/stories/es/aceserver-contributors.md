@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:da854ce1123600393566442053acbdc815c9519c5e8b57cac0ed3d0f1f0258a8
+sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -456,6 +456,8 @@ En diciembre de 2020, bamoshi4869 invitó a colaborar en la nivelación de terre
 En diciembre de 2020, bamoshi4869 informó en el antiguo grupo de trabajo de que los días 24 y 25 de diciembre se trabajó en el rebaje de la montaña y en la excavación a cielo abierto. Según el informe, la excavación a cielo abierto se completó hasta la cota 5. En el informe figuraban como participantes &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531; y &#12504;&#12490;&#12509;&#12531;.
 
 El 29 de diciembre de ese año, bamoshi4869 informó de que había terminado el drenaje de un monumento oceánico en otro proyecto. En la lista de participantes figuraban &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; y &#12371;&#12383;. En el mismo informe, bamoshi4869 también agradeció la ayuda de &#12371;&#12383;, que se acababa de incorporar al grupo. [Informe del grupo sobre el drenaje](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+El 14 de diciembre de 2020, se compartió en el chat del juego una imagen del portal del End en una sala de madera. Al responder a un comentario sobre la construcción en madera, sousuke3018 explicó que había remodelado esa parte del camino hacia el End. [Foto del portal del End](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Comentario sobre la construcción en madera](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Informe de la remodelación de sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 El 30 de diciembre de 2020, Jagdsolid informó que había construido una instalación de hierro en sustitución de un mecanismo que había retirado el equipo del servidor y explicó que podía detenerse. [Informe de construcción de la instalación de hierro](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Tipo de instalación](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Explicación de cómo se podía detener la instalación](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:da854ce1123600393566442053acbdc815c9519c5e8b57cac0ed3d0f1f0258a8
+sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -456,6 +456,8 @@ Em dezembro de 2020, bamoshi4869 convidou jogadores para ajudar na preparação 
 Em dezembro de 2020, bamoshi4869 informou no antigo grupo de trabalho que houve desmonte da montanha e escavação a céu aberto nos dias 24 e 25 de dezembro, e que a escavação foi concluída até a cota 5. O relatório listou &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531; e &#12504;&#12490;&#12509;&#12531; como participantes.
 
 Em 29 de dezembro daquele ano, bamoshi4869 informou que a drenagem de um monumento oceânico em outro projeto estava concluída. Na lista de participantes constavam &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; e &#12371;&#12383;. No mesmo relatório, bamoshi4869 também agradeceu a ajuda de &#12371;&#12383;, que acabara de entrar no grupo. [Relatório do grupo sobre a drenagem](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+Em 14 de dezembro de 2020, uma imagem do portal do End em uma sala de madeira foi compartilhada no chat do jogo. Ao responder a um comentário sobre a construção em madeira, sousuke3018 contou que havia reformado aquela parte do caminho para o End. [Foto do portal do End](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Comentário sobre a construção em madeira](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Relato da reforma de sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 Em 30 de dezembro de 2020, Jagdsolid informou ter construído uma instalação de produção de ferro para substituir um mecanismo retirado pela equipe do servidor e explicou que era possível desativá-la. [Relato da construção da instalação de ferro](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Tipo de instalação](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Explicação de que a instalação podia ser desativada](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:da854ce1123600393566442053acbdc815c9519c5e8b57cac0ed3d0f1f0258a8
+sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -456,6 +456,8 @@ En décembre 2020, bamoshi4869 a invité les joueurs à aider au nivellement des
 En décembre 2020, bamoshi4869 a indiqué dans l’ancien groupe de travaux que des travaux d’arasement de la montagne et d’excavation à ciel ouvert avaient eu lieu les 24 et 25 décembre. Le compte rendu précise que l’excavation à ciel ouvert avait été menée à terme jusqu’à l’altitude 5. Le compte rendu cite &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531; et &#12504;&#12490;&#12509;&#12531; parmi les participants.
 
 Le 29 décembre de la même année, bamoshi4869 a signalé que l’assèchement d’un monument océanique avait été achevé dans le cadre d’un autre chantier. La liste des participants mentionnait &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; et &#12371;&#12383;. Dans le même compte rendu, bamoshi4869 a aussi remercié &#12371;&#12383;, qui venait de rejoindre le groupe, pour son aide. [Compte rendu de l’assèchement](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+Le 14 décembre 2020, une image du portail de l'End dans une salle en bois a été partagée dans le chat du jeu. En réponse à un commentaire sur le décor en bois, sousuke3018 a expliqué avoir réaménagé cette partie du chemin vers l'End. [Photo du portail de l'End](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Commentaire sur le décor en bois](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Compte rendu des travaux de sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 Le 30 décembre 2020, Jagdsolid a annoncé avoir construit une installation de production de fer en remplacement d'un dispositif retiré par l'équipe et précisé qu'elle pouvait être arrêtée. [Annonce de la construction de l'installation](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Type d'installation](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Précision sur l'arrêt de l'installation](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
 

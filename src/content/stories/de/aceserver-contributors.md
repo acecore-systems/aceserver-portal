@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:da854ce1123600393566442053acbdc815c9519c5e8b57cac0ed3d0f1f0258a8
+sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -456,6 +456,8 @@ Im Dezember 2020 suchte bamoshi4869 Freiwillige für die Geländevorbereitung un
 Im Dezember 2020 berichtete bamoshi4869 in der damaligen Arbeitsgruppe, dass am 24. und 25. Dezember Arbeiten am Abtrag eines Berges und an einer Aushebung im Tagebau stattfanden. Dem Bericht zufolge war die Aushebung im Tagebau bis auf Höhe 5 abgeschlossen. Als Beteiligte wurden &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531; und &#12504;&#12490;&#12509;&#12531; genannt.
 
 Am 29. Dezember desselben Jahres berichtete bamoshi4869, dass bei einem separaten Projekt die Entwässerung eines Ozeanmonuments abgeschlossen war. Die Liste der Beteiligten nannte &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; und &#12371;&#12383;. Im selben Bericht bedankte sich bamoshi4869 auch bei dem neu hinzugekommenen Mitglied &#12371;&#12383; für die Hilfe. [Bericht der Arbeitsgruppe über die Entwässerung](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+Am 14. Dezember 2020 wurde im Spielchat ein Bild des Endportals in einem Holzraum geteilt. Als das Holzdesign zur Sprache kam, erklärte sousuke3018, diesen Teil des Weges ins Ende umgebaut zu haben. [Foto des Endportals](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Kommentar zum Holzdesign](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Umbau von sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 Am 30. Dezember 2020 berichtete Jagdsolid, als Ersatz für eine vom Serverteam entfernte Anlage ein Eisenwerk gebaut zu haben, das sich abschalten ließ. [Baubericht zum Eisenwerk](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Art der Anlage](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Hinweis zum Abschalten des Eisenwerks](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:da854ce1123600393566442053acbdc815c9519c5e8b57cac0ed3d0f1f0258a8
+sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-11-29T00:00:00+09:00
 tags:
@@ -456,6 +456,8 @@ In December 2020, bamoshi4869 invited players to help with land clearing and oth
 In December 2020, bamoshi4869 reported in the former work group that mountain clearing and open-pit excavation took place on December 24 and 25, and that the open-pit excavation was complete down to elevation 5. The report listed &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531;, and &#12504;&#12490;&#12509;&#12531; as participants.
 
 On December 29 that year, bamoshi4869 reported that a separate project to drain an ocean monument was complete. It listed &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462;, and &#12371;&#12383; as participants. In the same report, bamoshi4869 also thanked newcomer &#12371;&#12383; for helping. [Work group’s drainage report](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+On December 14, 2020, a picture of the End portal in a wooden room was shared in the in-game chat. In response to a comment about the woodwork, sousuke3018 said they had remodeled that part of the route to the End. [Photo of the End portal](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Comment on the woodwork](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [sousuke3018’s renovation report](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 On December 30, 2020, Jagdsolid reported building an ironworks to replace a device staff had removed and explained that it could be switched off. [Ironworks construction report](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Type of facility](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Explanation of how the ironworks could be stopped](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
 
