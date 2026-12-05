@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
+sourceHash: sha256:66e7b325ba08d3947cefbf39295e872aae7e1a37aae2aa669ad26016bc3ba510
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -575,6 +575,8 @@ Ein weiterer Beitrag vom selben Tag meldete den Bau einer neuen Baumfarm, weil d
 
 Am 25. Juni 2021 kündigte yanyan E-Kore an, bei dem Spieler gemeinsam an einem Ort bauten. Am 2. Juli erklärte てぃあ, dass die Aktion nun Yasuragi no Mori hieß, und yanyan lud zur Teilnahme ein. [Ankündigung des gemeinsamen Bauens](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Umbenennung der Aktion](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Einladung zur Teilnahme](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
+Am 1. Juli 2021 teilte Yuki Screenshots eines großen Baums und seiner Umgebung bei verschiedenem Licht, darunter auch bei Nacht. Tia bedankte sich für die Bilder. [Der große Baum und seine Umgebung](https://discord.com/channels/737538781024092170/737538781024092173/860041983002804234) [Ansicht bei tief stehender Sonne](https://discord.com/channels/737538781024092170/737538781024092173/860045088901431306) [Nachtansicht](https://discord.com/channels/737538781024092170/737538781024092173/860045026499100772) [Tias Dank](https://discord.com/channels/737538781024092170/737538781024092173/860042409731424296)
+
 Am 16. Juli 2021 suchte shu8 Mitstreiter für ein im Kreativmodus begonnenes Bauvorhaben mit einer Fläche von 2.000 mal 2.000 Blöcken. [Aufruf zur Mithilfe am Bau](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760) Am selben Tag bot てぃあ shu8 an, beim Bauen zu helfen, wenn es zeitlich passte. [Hilfsangebot für den Bau](https://discord.com/channels/737538781024092170/737538781024092173/865445408356827136)
 
 Am 3. August 2021 bat Sega um Hilfe beim Bau einer unterirdischen Baumfarm. [Bitte um Hilfe bei der unterirdischen Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
@@ -897,6 +899,8 @@ Am 16. Januar 2021 bot akarin3050 im Spielchat an, einen Skin zu erstellen. [Ang
 
 Am 2. Februar 2021 erklärte &#12464;&#12452;gui\_\_\_ im Spielchat &#12400;&#12418;&#12375;, wie sich der Kopf eines Spielers per Befehl anhand des Benutzernamens abrufen lässt. [Hilfe zum Befehl im Spiel](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
+Am 2. August 2021 fragte ein Spieler, warum ein Skin nicht angezeigt wurde. haru3776 teilte im Spielchat ein Skin-Bild. [Frage zum nicht angezeigten Skin](https://discord.com/channels/737538781024092170/737538781024092173/871647553387634709) [Von haru3776 geteiltes Skin-Bild](https://discord.com/channels/737538781024092170/737538781024092173/871648212279242772)
+
 Am 28. Februar 2021 erklärte Jagdsolid im Spiel, dass die Abteilung für öffentliche Arbeiten Straßenbeleuchtung und Gemeinschaftseinrichtungen betreute. Zu den Aufgaben der Arbeitsgruppe gehörten der Abbau von Netherfestungen und der Bau von Farmen. [Vorstellung der Abteilung für öffentliche Arbeiten](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Vorstellung der Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
 Am 1. Mai 2021 erklärte MKOTA\_SAN im Spiel, wie der Server damals Blockschäden durch Explosionen und das Überspringen der Nacht durch Schlafen handhabte. [Erklärung zu Blockschäden](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Erklärung zum Überspringen der Nacht](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
@@ -1136,6 +1140,8 @@ Am 1. Oktober 2025 schlug Pluto eine Funktion in der Lobby vor, mit der sich der
 Am 3. September 2025 stellte sekisei die Teamstruktur vor und erklärte, dass Unterstützer in mehreren Kategorien mitarbeiten. [Ankündigung zur Teamstruktur](https://discord.com/channels/737538781024092170/774152638450237460/1412728612972662936)
 
 Am 5. Oktober 2025 nannte sekisei offene Fragen zum geplanten Serveraufbau und Währungssystem. Zu klären war, wie man Ace Coins einsehen und Weltdaten speichern könnte und ob Veranstaltungen auf dem Hauptserver möglich wären. [Offene Fragen zu Serveraufbau und Währung](https://discord.com/channels/737538781024092170/773171457487929344/1424077696555815053)
+
+Am 2. Oktober 2025 zeigte Take\_no\_niwa, dass die Lebenspunkte der Spieler nun als Herzen angezeigt wurden, und wies auf den Signalton bei der Zugannäherung am Bahnhof &#26628;&#38920; hin. Am 4. November teilte Take\_no\_niwa die damalige Spielerliste. Am 12. November meldete sekisei mit einem Screenshot einen unerwarteten Eintrag in der Liste der verbundenen Spieler. [Überprüfung der Herzenanzeige](https://discord.com/channels/737538781024092170/737538781024092173/1422981834949660704) [Signalton am Bahnhof &#26628;&#38920;](https://discord.com/channels/737538781024092170/737538781024092173/1422982496118771844) [Damals angezeigte Spielerliste](https://discord.com/channels/737538781024092170/737538781024092173/1435168103838384168) [Meldung zur Liste der verbundenen Spieler](https://discord.com/channels/737538781024092170/737538781024092173/1437971338374676573)
 
 Am 6. und am 27. Oktober 2025 berichtete あすたん, eine Möglichkeit eingerichtet zu haben, die Minispieleinstellungen auf dem Bildschirm zu bündeln und einzusehen.
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
+sourceHash: sha256:66e7b325ba08d3947cefbf39295e872aae7e1a37aae2aa669ad26016bc3ba510
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -575,6 +575,8 @@ Outra publicação daquele dia informou que uma nova fazenda de árvores foi con
 
 Em 25 de junho de 2021, yanyan anunciou E-Kore, um evento em que os jogadores construíam juntos no mesmo local. Em 2 de julho, てぃあ informou que o evento havia mudado de nome para Yasuragi no Mori, e yanyan convidou os jogadores a participar. [Anúncio da construção coletiva](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Mudança de nome do evento](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Convite para participar](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
+Em 1º de julho de 2021, Yuki compartilhou imagens de uma árvore grande e de seus arredores sob luzes diferentes, inclusive à noite. Tia agradeceu a Yuki por compartilhar as capturas. [A árvore e seus arredores](https://discord.com/channels/737538781024092170/737538781024092173/860041983002804234) [Vista com o sol baixo](https://discord.com/channels/737538781024092170/737538781024092173/860045088901431306) [Vista noturna](https://discord.com/channels/737538781024092170/737538781024092173/860045026499100772) [Agradecimento de Tia](https://discord.com/channels/737538781024092170/737538781024092173/860042409731424296)
+
 Em 16 de julho de 2021, shu8 procurou pessoas para ajudar em uma construção de 2.000 por 2.000 blocos que já estava em andamento no modo criativo. [Recrutamento para a construção](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760) No mesmo dia, てぃあ se ofereceu para ajudar shu8 na construção se tivesse tempo. [Oferta de ajuda na construção](https://discord.com/channels/737538781024092170/737538781024092173/865445408356827136)
 
 Em 3 de agosto de 2021, Sega pediu ajuda para construir uma plantação subterrânea de árvores. [Pedido de ajuda para a plantação subterrânea](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
@@ -897,6 +899,8 @@ Em 16 de janeiro de 2021, akarin3050 se ofereceu no bate-papo do jogo para fazer
 
 Em 2 de fevereiro de 2021, &#12464;&#12452;gui\_\_\_ explicou a &#12400;&#12418;&#12375; no bate-papo do jogo como escrever um comando para obter a cabeça de um jogador pelo nome de usuário. [Ajuda com o comando no jogo](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
+Em 2 de agosto de 2021, um jogador perguntou por que uma skin não aparecia, e haru3776 compartilhou uma imagem de skin no bate-papo do jogo. [Pergunta sobre a skin que não aparecia](https://discord.com/channels/737538781024092170/737538781024092173/871647553387634709) [Imagem de skin compartilhada por haru3776](https://discord.com/channels/737538781024092170/737538781024092173/871648212279242772)
+
 Em 28 de fevereiro de 2021, Jagdsolid explicou no jogo que o Departamento de Obras Públicas cuidava da iluminação das ruas e das instalações compartilhadas. O Grupo de Trabalho realizava tarefas como desmontar fortalezas do Nether e construir fazendas. [Apresentação do Departamento de Obras Públicas](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Apresentação do Grupo de Trabalho](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
 Em 1º de maio de 2021, MKOTA\_SAN explicou no jogo como funcionavam, na época, os danos de explosões a blocos e a possibilidade de pular a noite dormindo. [Explicação sobre danos a blocos](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Explicação de como pular a noite](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
@@ -1136,6 +1140,8 @@ Em 1º de outubro de 2025, Pluto propôs adicionar ao lobby um recurso para rede
 Em 3 de setembro de 2025, sekisei apresentou a estrutura da equipe e explicou que os apoiadores ajudavam a administrar várias categorias. [Anúncio sobre a estrutura da equipe](https://discord.com/channels/737538781024092170/774152638450237460/1412728612972662936)
 
 Em 5 de outubro de 2025, sekisei apontou questões a esclarecer sobre a proposta de estrutura dos servidores e de moeda. Entre elas estavam como consultar os Ace Coins, como salvar os dados dos mundos e se seria possível realizar eventos no servidor principal. [Questões sobre a estrutura dos servidores e a moeda](https://discord.com/channels/737538781024092170/773171457487929344/1424077696555815053)
+
+Em 2 de outubro de 2025, Take\_no\_niwa mostrou que a vida dos jogadores já aparecia em corações e informou que a estação &#26628;&#38920; também tinha um som de aproximação de trem. Em 4 de novembro, compartilhou a lista de jogadores tal como aparecia na época. Em 12 de novembro, sekisei relatou com uma captura uma entrada inesperada na lista de jogadores conectados. [Verificação dos corações](https://discord.com/channels/737538781024092170/737538781024092173/1422981834949660704) [Som de aproximação na estação &#26628;&#38920;](https://discord.com/channels/737538781024092170/737538781024092173/1422982496118771844) [Lista de jogadores da época](https://discord.com/channels/737538781024092170/737538781024092173/1435168103838384168) [Relato sobre a lista de jogadores conectados](https://discord.com/channels/737538781024092170/737538781024092173/1437971338374676573)
 
 Em 6 e 27 de outubro de 2025, あすたん informou que havia preparado um sistema para reunir e conferir as configurações dos minijogos na tela.
 

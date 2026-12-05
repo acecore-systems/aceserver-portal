@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
+sourceHash: sha256:66e7b325ba08d3947cefbf39295e872aae7e1a37aae2aa669ad26016bc3ba510
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -575,6 +575,8 @@ Another post that day reported that a new tree farm had been built because lag m
 
 On June 25, 2021, yanyan announced E-Kore, an event where players built together in one place. On July 2, てぃあ said the event had been renamed Yasuragi no Mori, and yanyan invited players to join. [Community build announcement](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Event name change](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitation to join](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
+On July 1, 2021, Yuki shared screenshots of a large tree and its surroundings in different light, including at night. Tia thanked Yuki for sharing the screenshots. [The large tree and its surroundings](https://discord.com/channels/737538781024092170/737538781024092173/860041983002804234) [View with the sun low](https://discord.com/channels/737538781024092170/737538781024092173/860045088901431306) [Night view](https://discord.com/channels/737538781024092170/737538781024092173/860045026499100772) [Tia’s thanks](https://discord.com/channels/737538781024092170/737538781024092173/860042409731424296)
+
 On July 16, 2021, shu8 invited others to join a 2,000-by-2,000 build already underway in Creative mode. [Call for help with the large build](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760) That day, てぃあ offered to help shu8 build if time allowed. [Offer to help with construction](https://discord.com/channels/737538781024092170/737538781024092173/865445408356827136)
 
 On August 3, 2021, Sega asked for help building an underground tree farm. [Request for help with the underground tree farm](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
@@ -897,6 +899,8 @@ On January 16, 2021, akarin3050 offered in the in-game chat to make a skin. [Off
 
 On February 2, 2021, &#12464;&#12452;gui\_\_\_ showed &#12400;&#12418;&#12375; in the in-game chat how to write a command to get a player head by username. [In-game command help](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
+On August 2, 2021, a player asked why a skin was not appearing, and haru3776 shared a skin image in the in-game chat. [Question about the missing skin](https://discord.com/channels/737538781024092170/737538781024092173/871647553387634709) [Skin image shared by haru3776](https://discord.com/channels/737538781024092170/737538781024092173/871648212279242772)
+
 On February 28, 2021, Jagdsolid explained in-game that the Public Works Department took care of streetlights and shared facilities, while the Work Group took on jobs such as dismantling Nether fortresses and building farms. [Public Works Department overview](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Work Group overview](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
 On May 1, 2021, MKOTA\_SAN explained in-game how the server handled explosion damage to blocks and skipping the night by sleeping at the time. [Explanation of block damage](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Explanation of how to skip the night](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
@@ -1136,6 +1140,8 @@ On October 1, 2025, Pluto proposed adding a feature to the lobby that could rese
 On September 3, 2025, sekisei outlined the staff structure and explained that supporters helped run several categories. [Announcement about staff roles](https://discord.com/channels/737538781024092170/774152638450237460/1412728612972662936)
 
 On October 5, 2025, sekisei identified questions to clarify about the proposed server setup and currency system. These included how to check Ace Coins, how world data would be saved, and whether events could be held on the Main Server. [Questions about server setup and currency](https://discord.com/channels/737538781024092170/773171457487929344/1424077696555815053)
+
+On October 2, 2025, Take\_no\_niwa showed that player health was now displayed as hearts and noted that &#26628;&#38920; Station also had a train approach sound. On November 4, Take\_no\_niwa shared the player list as it appeared at the time. On November 12, sekisei reported an unexpected entry in the online player list and included a screenshot. [Check of the heart display](https://discord.com/channels/737538781024092170/737538781024092173/1422981834949660704) [Train approach sound at &#26628;&#38920; Station](https://discord.com/channels/737538781024092170/737538781024092173/1422982496118771844) [Player list at the time](https://discord.com/channels/737538781024092170/737538781024092173/1435168103838384168) [Report about the online player list](https://discord.com/channels/737538781024092170/737538781024092173/1437971338374676573)
 
 On October 6 and 27, 2025, あすたん reported setting up a way to review the minigame settings together on screen.
 

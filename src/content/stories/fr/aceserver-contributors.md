@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
+sourceHash: sha256:66e7b325ba08d3947cefbf39295e872aae7e1a37aae2aa669ad26016bc3ba510
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -575,6 +575,8 @@ Un autre message publié le même jour annonçait la création d’une nouvelle 
 
 Le 25 juin 2021, yanyan a annoncé E-Kore, un événement où les joueurs construisaient ensemble au même endroit. Le 2 juillet, てぃあ a indiqué que l'événement avait été renommé Yasuragi no Mori et yanyan a invité les joueurs à participer. [Annonce du projet de construction collective](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Changement de nom de l'événement](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitation à participer](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
+Le 1er juillet 2021, Yuki a partagé des captures d’un grand arbre et de ses alentours sous différentes lumières, dont une de nuit. Tia a remercié Yuki d’avoir partagé ces images. [Le grand arbre et ses alentours](https://discord.com/channels/737538781024092170/737538781024092173/860041983002804234) [Vue avec le soleil bas](https://discord.com/channels/737538781024092170/737538781024092173/860045088901431306) [Vue de nuit](https://discord.com/channels/737538781024092170/737538781024092173/860045026499100772) [Remerciements de Tia](https://discord.com/channels/737538781024092170/737538781024092173/860042409731424296)
+
 Le 16 juillet 2021, shu8 a recherché des personnes pour participer à une construction de 2 000 blocs sur 2 000 déjà commencée en mode Créatif. [Appel à l’aide pour la construction](https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760) Ce jour-là, てぃあ a proposé à shu8 de l'aider à construire si son emploi du temps le lui permettait. [Proposition d'aide à la construction](https://discord.com/channels/737538781024092170/737538781024092173/865445408356827136)
 
 Le 3 août 2021, Sega a demandé de l’aide pour construire une plantation souterraine. [Demande d’aide pour la plantation souterraine](https://discord.com/channels/737538781024092170/737538781024092173/872074871759310858)
@@ -897,6 +899,8 @@ Le 16 janvier 2021, akarin3050 a proposé dans le chat du jeu de créer un skin.
 
 Le 2 février 2021, &#12464;&#12452;gui\_\_\_ a expliqué à &#12400;&#12418;&#12375; dans le chat du jeu comment écrire une commande pour obtenir une tête de joueur à partir de son nom d’utilisateur. [Aide sur la commande dans le jeu](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
+Le 2 août 2021, un joueur a demandé pourquoi un skin ne s’affichait pas, et haru3776 a partagé une image de skin dans le chat du jeu. [Question sur le skin qui ne s’affichait pas](https://discord.com/channels/737538781024092170/737538781024092173/871647553387634709) [Image de skin partagée par haru3776](https://discord.com/channels/737538781024092170/737538781024092173/871648212279242772)
+
 Le 28 février 2021, Jagdsolid a expliqué en jeu que le service des travaux publics s'occupait des lampadaires et des installations communes. L'équipe de travaux menait notamment des chantiers de démantèlement de forteresses du Nether et de construction de fermes. [Présentation du service des travaux publics](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Présentation de l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
 Le 1er mai 2021, MKOTA\_SAN a expliqué en jeu le fonctionnement à l'époque de la destruction des blocs par les explosions et du passage de la nuit en dormant. [Explication sur la destruction des blocs](https://discord.com/channels/737538781024092170/737538781024092173/837878605798834177) [Explication sur le passage de la nuit](https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136)
@@ -1136,6 +1140,8 @@ Le 1er octobre 2025, Pluto a proposé d’ajouter au hall une fonction permettan
 Le 3 septembre 2025, sekisei a présenté l’organisation de l’équipe et expliqué que les soutiens participaient à la gestion de plusieurs catégories. [Annonce sur l’organisation de l’équipe](https://discord.com/channels/737538781024092170/774152638450237460/1412728612972662936)
 
 Le 5 octobre 2025, sekisei a relevé plusieurs points à clarifier dans la proposition sur l’organisation des serveurs et la monnaie. Ces points portaient sur la consultation des Ace Coins, la manière d’enregistrer les données des mondes et la possibilité d’organiser des événements sur le serveur principal. [Points à clarifier sur les serveurs et la monnaie](https://discord.com/channels/737538781024092170/773171457487929344/1424077696555815053)
+
+Le 2 octobre 2025, Take\_no\_niwa a montré que la santé des joueurs s’affichait désormais sous forme de cœurs et a signalé que la gare de &#26628;&#38920; disposait aussi d’un signal sonore à l’approche d’un train. Le 4 novembre, Take\_no\_niwa a partagé la liste des joueurs telle qu’elle apparaissait alors. Le 12 novembre, sekisei a signalé, capture à l’appui, une entrée inattendue dans la liste des joueurs connectés. [Vérification de l’affichage des cœurs](https://discord.com/channels/737538781024092170/737538781024092173/1422981834949660704) [Signal sonore à la gare de &#26628;&#38920;](https://discord.com/channels/737538781024092170/737538781024092173/1422982496118771844) [Liste des joueurs de l’époque](https://discord.com/channels/737538781024092170/737538781024092173/1435168103838384168) [Signalement concernant la liste des joueurs connectés](https://discord.com/channels/737538781024092170/737538781024092173/1437971338374676573)
 
 Les 6 et 27 octobre 2025, あすたん a signalé avoir mis en place un moyen de regrouper et de consulter les réglages des mini-jeux à l’écran.
 
