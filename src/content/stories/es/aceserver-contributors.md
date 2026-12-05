@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:778b113ed5d8a8296380b9bba847cf9b8a927d2e94d925caa5b69dd99e0246f2
+sourceHash: sha256:5a334f6095eb4496bcc509cbe11b0da8dcc6784ba616d682e5e62deb2d1b4121
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -366,6 +366,10 @@ En la publicación de la versión 3.0, Pluto anunció que el mundo incluía un p
 En la primavera de 2024, sekisei anunció la hora de inicio y el contacto de Ace Guesser v2. En verano, Pluto anunció un evento de parkour.
 
 En abril de 2024, ゆり anunció un episodio de E-ha Radio con Master y Yuri-kun en los créditos principales. Para el especial de agosto se anunció la participación de コタ y はっ. KOTA-SAN informó de que había preparado un estanque de pesca y anunció la cancelación de la transmisión prevista para aquel día.
+
+El canal oficial de YouTube conserva grabaciones públicas de Aha Radio del 27 de mayo, el 24 de junio y el 10 de diciembre de 2023. El título del programa de mayo menciona a Hatt, el de junio trata sobre jugadores habituales de Minecraft y el de diciembre repasa el año. [Noche de luna con Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Programa sobre jugadores habituales de Minecraft](https://www.youtube.com/watch?v=nylh_mzyxsw) [Repaso del año](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+
+Entre las grabaciones públicas de 2024 están el programa del 7 de abril sobre novedades, el especial de verano del 15 de agosto y la segunda entrega de «Espiral de la muerte», del 26 de diciembre. El título oficial del 15 de agosto atribuye la presentación a Tsukigami Yuri. [Programa del 7 de abril](https://www.youtube.com/watch?v=PaSuid2P5oY) [Especial de verano presentado por Tsukigami Yuri](https://www.youtube.com/watch?v=yxiBkBJzX50) [Espiral de la muerte, segunda entrega](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
 El 25 de mayo de 2024, sh31415 contó en el chat del juego que había nivelado terreno para que otros jugadores pudieran instalarse allí. [Informe sobre la preparación del terreno](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
 

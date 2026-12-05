@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:778b113ed5d8a8296380b9bba847cf9b8a927d2e94d925caa5b69dd99e0246f2
+sourceHash: sha256:5a334f6095eb4496bcc509cbe11b0da8dcc6784ba616d682e5e62deb2d1b4121
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -366,6 +366,10 @@ Im Beitrag zu Version 3.0 teilte Pluto mit, dass ein Ressourcenpaket für die We
 Im Frühjahr 2024 teilte sekisei die Startzeit und die Kontaktstelle für Ace Guesser v2 mit. Im Sommer kündigte Pluto ein Parkour-Event an.
 
 Im April 2024 kündigte ゆり eine Folge von E-ha Radio mit Master und Yuri-kun in der angekündigten Hauptbesetzung an. Für die Sondersendung im August wurden Auftritte von コタ und はっ angekündigt. KOTA-SAN berichtete, einen Angelteich vorbereitet zu haben, und sagte den für diesen Tag geplanten Stream ab.
+
+Der offizielle YouTube-Kanal stellt Aufzeichnungen von Aha Radio vom 27. Mai, 24. Juni und 10. Dezember 2023 öffentlich bereit. Im Titel der Mai-Ausgabe wird Hatt genannt. Im Juni ging es um besonders engagierte Minecraft-Spieler, im Dezember um einen Jahresrückblick. [Mondschein-Ausgabe mit Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Ausgabe über engagierte Minecraft-Spieler](https://www.youtube.com/watch?v=nylh_mzyxsw) [Jahresrückblick](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+
+Zu den öffentlichen Aufzeichnungen von 2024 gehören die Ausgabe über Neues vom 7. April, die Sommerausgabe vom 15. August und die zweite Ausgabe von „Todesspirale“ vom 26. Dezember. Der offizielle Titel der Sendung vom 15. August nennt Tsukigami Yuri als Moderation. [Ausgabe vom 7. April](https://www.youtube.com/watch?v=PaSuid2P5oY) [Sommerausgabe mit der Moderation von Tsukigami Yuri](https://www.youtube.com/watch?v=yxiBkBJzX50) [Todesspirale, zweite Ausgabe](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
 Am 25. Mai 2024 berichtete sh31415 im Spielchat, Gelände eingeebnet zu haben, damit sich andere dort ansiedeln konnten. [Bericht über die Vorbereitung des Geländes](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
 

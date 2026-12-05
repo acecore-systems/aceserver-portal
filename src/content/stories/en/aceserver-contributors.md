@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:778b113ed5d8a8296380b9bba847cf9b8a927d2e94d925caa5b69dd99e0246f2
+sourceHash: sha256:5a334f6095eb4496bcc509cbe11b0da8dcc6784ba616d682e5e62deb2d1b4121
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -366,6 +366,10 @@ In the version 3.0 post, Pluto said that a resource pack was included for the wo
 In spring 2024, sekisei announced the start time and contact details for Ace Guesser v2. In summer, Pluto announced a parkour event.
 
 In April 2024, ゆり announced an E-ha Radio episode with “Master” and “Yuri-kun” listed in the lead credits. The August special was announced with appearances by コタ and はっ. KOTA-SAN reported setting up a fishing pond and announced that the stream scheduled for that day had been called off.
+
+The official YouTube channel has public recordings of Aha Radio episodes from May 27, June 24, and December 10, 2023. The May episode title names Hatt, the June episode focuses on dedicated Minecraft players, and the December episode looks back on the year. [Moonlit episode with Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Episode on dedicated Minecraft players](https://www.youtube.com/watch?v=nylh_mzyxsw) [Year-in-review episode](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+
+The 2024 public recordings include the April 7 episode on something new, the August 15 summer episode, and the second “Spiral of Death” episode on December 26. The official title names Tsukigami Yuri as the presenter of the August 15 broadcast. [April 7 episode](https://www.youtube.com/watch?v=PaSuid2P5oY) [Summer episode presented by Tsukigami Yuri](https://www.youtube.com/watch?v=yxiBkBJzX50) [Spiral of Death, second episode](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
 On May 25, 2024, sh31415 said in the in-game chat that they had leveled land so others could settle there. [Report on preparing land for settlement](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
 
