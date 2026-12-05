@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:6e5cc2d2aaeef79c98bd0e88c7ba7647431c7675000ea2152489102a59ad66de
+sourceHash: sha256:d59a007d55a2e549fc49bc4b58aa255548f0360a9393e1d529609a547745bc1c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -288,6 +288,8 @@ Am 25. September 2023 teilte Pluto Version 2.0 der Minecraft-Karte Only Up und v
 Am 7. August 2024 meldete タケ den Abschluss des gesamten Programms zum zweiten Jubiläumsfest. Die Tour stellte die neue Stationsbeschilderung sowie den neuen Bahnhof und die Verlängerung der Jiyūgaoka-Linie vor. [Bericht zum zweiten Jubiläumsfest](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
 Das Video „&#26032;A&#39894;PV&#25913;&#35330;&#29256;“ vom 9. Oktober 2023 ist auf dem YouTube-Kanal unter dem Namen ゆり als nicht gelistet gekennzeichnet. Im früheren Discord ist ebenfalls ein Eintrag dazu erhalten. Das Video zeigt Ace Town, das Rathaus, das frühere Sega-Reich und den westlich geprägten Bezirk von Eirin-tai. Am Ende sind Gruppenbilder und eine Karte der alten Welt zu sehen. Bei einigen Gruppenfotos und der Karte am Ende wird die Website von Aceserver als Bildquelle eingeblendet.
+
+Im Abspann stehen Buraki und Yuri (&#24736;) für den Schnitt, Yuri (&#24736;) für die Aufnahmen, Sousuke und Buraki für die technische Anleitung sowie Sega, take, Edamame und Hatsu für die Unterstützung. Das Video dankt auch dem Serverteam und den Supportern für ihre Mithilfe. Als Fotobeiträge zur Galerie der alten Welt werden Sega, take, Buraki und Edamame genannt. [Videobeitrag im Discord-Archiv](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
 Für das Hatt-Erntefest 2023 stellte taiyaki5190 Regeln und Zeitplan vor. Der geplante Termin wurde vom 15. auf den 29. Oktober verschoben. Am 28. Oktober kündigte Taiyaki das Fest für den folgenden Tag an und erläuterte die Teilnahme. Beiträge nach dem Fest enthalten Hinweise zu den Teilnahmebelohnungen und Eindrücke von Teilnehmern. [Ankündigung des neuen Termins](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Ankündigung zur Teilnahme](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
