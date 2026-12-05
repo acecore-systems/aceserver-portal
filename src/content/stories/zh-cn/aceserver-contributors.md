@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:13b9219b056ebb0f3acc0d5622f392f764b35d01096b3acd352f306d08a6a7be
+sourceHash: sha256:db89d54482a8eb6157edd4e8e54f3588fbf332b35650d59dd13bb9f697fac0e4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -379,7 +379,7 @@ Take no Niwa 在当时的公告里记录了 2022 年 8 月 6 日服务器中央�
 
 2023 年 6 月，Yukke 从固定成员中为 Aha Radio 招募嘉宾，Asutan 公告经抽签选出 &#26907;。同年 12 月，Asutan 为冬季活动的节目征集听众来信。2024 年 4 月，Yuri 同时征集听众来信和嘉宾。 [Yukke 的嘉宾征集](https://discord.com/channels/737538781024092170/774152638450237460/1116344730209505321) [Asutan 公告嘉宾人选](https://discord.com/channels/737538781024092170/774152638450237460/1120271842758885396) [冬季活动的听众来信征集](https://discord.com/channels/737538781024092170/774152638450237460/1181865848269455403) [Yuri 征集来信和嘉宾](https://discord.com/channels/737538781024092170/774152638450237460/1225077172406845532)
 
-官方 YouTube 频道公开了 2023 年 5 月 27 日、6 月 24 日和 12 月 10 日的 Aha Radio 录像。5 月那一期的标题提到了 Hatt，6 月那一期的主题是 Minecraft 核心玩家，12 月那一期回顾了当年的活动。 6 月的节目由 Master 和 Yukke 主持。12 月的节目开场时，Hatt 作为出演者做了自我介绍。 [Hatt 的月夜节目](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Minecraft 核心玩家篇](https://www.youtube.com/watch?v=nylh_mzyxsw) [年度回顾篇](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+官方 YouTube 频道公开了 2023 年 5 月 27 日、6 月 24 日和 12 月 10 日的 Aha Radio 录像。5 月那一期由 Yuri 主持，Hatt 和 Mink（\_BE\_Minksecond87）担任嘉宾。6 月那一期由 Master 和 Yukke 主持，Momiji 担任嘉宾。12 月那一期，Hatt 以出演者身份自我介绍，Yuri 则介绍自己负责摄像。 [Hatt 的月夜节目](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Minecraft 核心玩家篇](https://www.youtube.com/watch?v=nylh_mzyxsw) [年度回顾篇](https://www.youtube.com/watch?v=6qTAqXaM9l8)
 
 2024 年公开的录像包括 4 月 7 日的新主题篇、8 月 15 日的夏日篇，以及 12 月 26 日的《死亡螺旋》第二期。8 月 15 日的官方直播标题注明月神悠莉为主持人。 4 月 7 日的节目由月神悠莉主持。Inuneko 和自称 Master 的一位支持者作为嘉宾参加。 [4 月 7 日节目](https://www.youtube.com/watch?v=PaSuid2P5oY) [月神悠莉主持的夏日篇](https://www.youtube.com/watch?v=yxiBkBJzX50) [《死亡螺旋》第二期](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
@@ -402,6 +402,8 @@ Take no Niwa 在当时的公告里记录了 2022 年 8 月 6 日服务器中央�
 2024年7月25日，Take no Niwa分享了写有「瑠魅市（Rumishi）」的站牌图片。在另一项铁路规划讨论中，\_BE\_Vandalism303提出从地下通往地面的车站方案。Take no Niwa在地图上画出两个方案，并表示将以第二个方案为基础推进。 [瑠魅市站牌](https://discord.com/channels/737538781024092170/737538781024092173/1265718693636214897) [标有去向的站牌](https://discord.com/channels/737538781024092170/737538781024092173/1265718469048008807) [从地下通往地面的车站方案](https://discord.com/channels/737538781024092170/737538781024092173/1265747339843207169) [地图上的两个方案](https://discord.com/channels/737538781024092170/737538781024092173/1265749533435101367) [以第二个方案为基础的决定](https://discord.com/channels/737538781024092170/737538781024092173/1265750915949006939)
 
 2024年8月2日，momiji9823 在游戏聊天中说自己加入了活动团队。8月15日筹备夏祭时，有消息说明 Ohagi 将在 PvP 进行期间协助准备烟花，miin2000 也表示愿意帮忙。 [加入活动团队](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [烟花准备分工](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [miin2000 提出协助](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
+
+sh31415 发布了 8 月 15 日夏祭的举办公告。当天，miin2000 向 Yuri 报告前三排烟花已准备好，并和 usualparrot 确认第四排的大型烟花。官方直播拍到了燃放前的这段交流。miin2000 感谢 usualparrot 的协助，也在游戏聊天中介绍了 Take 制作的夏祭皮肤。 [夏祭公告](https://discord.com/channels/737538781024092170/774152638450237460/1272941342510546964) [烟花准备进度](https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566) [大型烟花准备确认](https://discord.com/channels/737538781024092170/737538781024092173/1273607258609287251) [向 usualparrot 致谢](https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140) [夏祭皮肤制作说明](https://discord.com/channels/737538781024092170/737538781024092173/1273619022654607371)
 
 在 2024 年 8 月 17 日的夏日祭中，sekisei 介绍了钓鱼比赛的规则和分组，并宣布比赛开始。sh 介绍了超级寻物比赛的企划和参加方式，次日分享了官方直播的视频。 当时的筹备记录中，sh 提到跳蚤市场的建筑由 Ohagi 建造。 はっ介绍了最小抽象化传话游戏的流程和分组。 [最小抽象化传话游戏官方直播](https://www.youtube.com/live/Fy27JdYPero)
 
