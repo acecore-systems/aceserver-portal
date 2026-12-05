@@ -2,9 +2,9 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
+sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-11-29T00:00:00+09:00
+lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -172,6 +172,8 @@ El 22 de mayo de 2022, Edamame anunció el final de un evento y pidió contar la
 El 22 de julio de 2022, Take compartió en Discord un vídeo con los fuegos artificiales del festival Iroha y otras escenas. [Vídeo del festival Iroha](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
 El 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pidió propuestas de nombre para la estación junto al punto de aparición original y compartió una captura de la estación dentro del juego. [Convocatoria para nombrar la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Captura de la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+Entre las propuestas figuraban «Estación Mokuzen», de taibon0727, «A (Ace) Station», de Amatsu, y «fast the Take», de Nishikino Sega. Amatsu también propuso un nombre que ayudara a los pasajeros a situar la estación. Take no Niwa anunció «Estación Central del Servidor» como nombre provisional hasta que se tomara una decisión. [Propuesta de Estación Mokuzen](https://discord.com/channels/737538781024092170/1004373419359486072/1004530606782292050) [Propuesta de A Station](https://discord.com/channels/737538781024092170/1004373419359486072/1004618246739206156) [Propuesta de fast the Take](https://discord.com/channels/737538781024092170/1004373419359486072/1004758881999794256) [Juego de palabras del nombre](https://discord.com/channels/737538781024092170/1004373419359486072/1004987327313084458) [Propuesta de un nombre que refleje la ubicación](https://discord.com/channels/737538781024092170/1004373419359486072/1004989529846976595) [Nombre provisional de Estación Central del Servidor](https://discord.com/channels/737538781024092170/1004373419359486072/1005331746352545802)
 
 El 9 de agosto de 2022, durante la preparación de una máquina tragaperras, \_BE\_Minksecond87 comentó que unas dos personas se habían ofrecido como voluntarias para atender el evento. [Informe sobre el voluntariado del evento](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 

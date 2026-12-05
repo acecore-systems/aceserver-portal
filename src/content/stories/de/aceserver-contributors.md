@@ -2,9 +2,9 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
+sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-11-29T00:00:00+09:00
+lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -172,6 +172,8 @@ Am 22. Mai 2022 gab Edamame das Ende eines Events bekannt und bat die Teilnehmen
 Am 22. Juli 2022 teilte Take auf Discord ein Video mit dem Feuerwerk und weiteren Aufnahmen vom Iroha-Fest. [Videobeitrag zum Iroha-Fest](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
 Am 3. August 2022 bat &#12479;&#12465;&#12398;&#24237; um Namensvorschläge für den Bahnhof direkt neben dem ursprünglichen Spawnpunkt und zeigte ihn auf einem Screenshot aus dem Spiel. [Aufruf zu Namensvorschlägen](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Screenshot des Bahnhofs](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+Vorgeschlagen wurden unter anderem „Bahnhof Mokuzen“ von taibon0727, „A (Ace) Station“ von Amatsu und „fast the Take“ von Nishikino Sega. Amatsu schlug außerdem einen Namen vor, der Reisenden eine Vorstellung von der Lage des Bahnhofs vermittelt. Take no Niwa kündigte „Server-Hauptbahnhof“ als vorläufigen Namen bis zur Entscheidung an. [Vorschlag Bahnhof Mokuzen](https://discord.com/channels/737538781024092170/1004373419359486072/1004530606782292050) [Vorschlag A Station](https://discord.com/channels/737538781024092170/1004373419359486072/1004618246739206156) [Vorschlag fast the Take](https://discord.com/channels/737538781024092170/1004373419359486072/1004758881999794256) [Wortspiel hinter dem Namen](https://discord.com/channels/737538781024092170/1004373419359486072/1004987327313084458) [Vorschlag für einen Namen mit Ortsbezug](https://discord.com/channels/737538781024092170/1004373419359486072/1004989529846976595) [Vorläufiger Name Server-Hauptbahnhof](https://discord.com/channels/737538781024092170/1004373419359486072/1005331746352545802)
 
 Am 9. August 2022 berichtete \_BE\_Minksecond87 bei der Vorbereitung eines Spielautomaten, dass sich etwa zwei Personen zur Betreuung des Events gemeldet hatten. [Bericht über Freiwillige für das Event](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 

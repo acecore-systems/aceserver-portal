@@ -2,9 +2,9 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
+sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-11-29T00:00:00+09:00
+lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -172,6 +172,8 @@ Em 22 de maio de 2022, Edamame anunciou o fim de um evento e pediu que contassem
 Em 22 de julho de 2022, Take compartilhou no Discord um vídeo dos fogos do festival Iroha e de outras cenas. [Vídeo do festival Iroha](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
 A 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pediu sugestões de nome para a estação junto ao ponto de aparecimento original e partilhou uma imagem da estação captada no jogo. [Pedido de sugestões de nome](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Imagem da estação](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+Entre as sugestões estavam “Estação Mokuzen”, de taibon0727, “A (Ace) Station”, de Amatsu, e “fast the Take”, de Nishikino Sega. Amatsu também sugeriu um nome que ajudasse os passageiros a identificar a localização da estação. Take no Niwa anunciou “Estação Central do Servidor” como nome provisório até a decisão. [Sugestão de Estação Mokuzen](https://discord.com/channels/737538781024092170/1004373419359486072/1004530606782292050) [Sugestão de A Station](https://discord.com/channels/737538781024092170/1004373419359486072/1004618246739206156) [Sugestão de fast the Take](https://discord.com/channels/737538781024092170/1004373419359486072/1004758881999794256) [Jogo de palavras no nome](https://discord.com/channels/737538781024092170/1004373419359486072/1004987327313084458) [Proposta de um nome que indique a localização](https://discord.com/channels/737538781024092170/1004373419359486072/1004989529846976595) [Nome provisório de Estação Central do Servidor](https://discord.com/channels/737538781024092170/1004373419359486072/1005331746352545802)
 
 Em 9 de agosto de 2022, durante uma conversa sobre a preparação de uma máquina caça-níqueis, \_BE\_Minksecond87 relatou que cerca de duas pessoas se voluntariaram para ajudar no evento. [Relato sobre voluntários para o evento](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 

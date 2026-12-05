@@ -2,9 +2,9 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
+sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-11-29T00:00:00+09:00
+lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -172,6 +172,8 @@ Le 22 mai 2022, Edamame a annoncé la fin d’un événement et demandé aux jou
 Le 22 juillet 2022, Take a partagé sur Discord une vidéo du feu d’artifice du festival Iroha et d’autres scènes. [Vidéo du festival Iroha](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
 Le 3 août 2022, &#12479;&#12465;&#12398;&#24237; a demandé des idées de nom pour la gare située juste à côté du point d’apparition d’origine et en a partagé une capture d’écran prise dans le jeu. [Appel à propositions de nom](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Capture d’écran de la gare](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+Parmi les noms proposés figuraient « gare de Mokuzen » par taibon0727, « A (Ace) Station » par Amatsu et « fast the Take » par Nishikino Sega. Amatsu a aussi suggéré un nom qui donnerait une idée de l’emplacement de la gare. Take no Niwa a annoncé « Gare centrale du serveur » comme nom provisoire en attendant la décision. [Proposition de gare de Mokuzen](https://discord.com/channels/737538781024092170/1004373419359486072/1004530606782292050) [Proposition de A Station](https://discord.com/channels/737538781024092170/1004373419359486072/1004618246739206156) [Proposition de fast the Take](https://discord.com/channels/737538781024092170/1004373419359486072/1004758881999794256) [Jeu de mots derrière le nom](https://discord.com/channels/737538781024092170/1004373419359486072/1004987327313084458) [Proposition d’un nom évoquant l’emplacement](https://discord.com/channels/737538781024092170/1004373419359486072/1004989529846976595) [Nom provisoire de la Gare centrale du serveur](https://discord.com/channels/737538781024092170/1004373419359486072/1005331746352545802)
 
 Le 9 août 2022, lors d’une discussion sur la préparation d’une machine à sous, \_BE\_Minksecond87 a signalé qu’environ deux personnes s’étaient portées volontaires pour aider pendant l’événement. [Compte rendu sur les volontaires](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 

@@ -2,9 +2,9 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:22a062139c8d72cc1f4a3ecd937e3ecf7693cf2834fbdea5e345600b2ae60224
+sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-11-29T00:00:00+09:00
+lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -172,6 +172,8 @@ On May 22, 2022, Edamame announced that an event had ended and asked players to 
 On July 22, 2022, Take shared a video on Discord documenting the Iroha Festival fireworks and other scenes. [Iroha Festival video post](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
 On August 3, 2022, &#12479;&#12465;&#12398;&#24237; asked players to suggest a name for the station next to the original spawn point and shared an in-game screenshot of the station. [Call for station names](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Station screenshot](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+Station name suggestions included “Mokuzen Station” from taibon0727, “A (Ace) Station” from Amatsu, and “fast the Take” from Nishikino Sega. Amatsu also suggested choosing a name that would give riders a sense of the location. Take no Niwa announced “Server Central Station” as a temporary name while a decision was pending. [Mokuzen Station suggestion](https://discord.com/channels/737538781024092170/1004373419359486072/1004530606782292050) [A Station suggestion](https://discord.com/channels/737538781024092170/1004373419359486072/1004618246739206156) [fast the Take suggestion](https://discord.com/channels/737538781024092170/1004373419359486072/1004758881999794256) [Wordplay behind the name](https://discord.com/channels/737538781024092170/1004373419359486072/1004987327313084458) [Suggestion for a name that reflects the location](https://discord.com/channels/737538781024092170/1004373419359486072/1004989529846976595) [Temporary Server Central Station name](https://discord.com/channels/737538781024092170/1004373419359486072/1005331746352545802)
 
 On August 9, 2022, while discussing preparations for a slot machine, \_BE\_Minksecond87 said that about two people had volunteered to help staff the event. [Report on event volunteers](https://discord.com/channels/737538781024092170/737538781024092173/1006417583660093440)
 
