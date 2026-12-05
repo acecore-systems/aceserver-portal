@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9f79ce71a39f385e62e59da54118f9f72b42f54b81e9e1fc8b087a15b7d4467
+sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -876,6 +876,8 @@ In August 2021, KOTA-SAN compiled a list of useful commands for the plugins inst
 According to old Discord records, in August 2021 KOTA-SAN reported creating and launching Ace-kun, a bot that automatically sent instructions to newcomers in the lobby. In January 2022, KOTA-SAN reported restoring Ace-kun as one of the co-creators of Ace-kun and Kutya. In May, KOTA-SAN added automatic posting of a self-introduction template.
 
 On December 28, 2020, azu000 asked whether players could build a farm if they found a spider spawner. はっくん said it was allowed at the time. In the same exchange, bamoshi4869 offered to teach Henapon about a blaze farm. [Question about spider spawners](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [はっくん’s reply](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Offer to explain the blaze farm](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+On February 2, 2021, &#12464;&#12452;gui\_\_\_ showed &#12400;&#12418;&#12375; in the in-game chat how to write a command to get a player head by username. [In-game command help](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 On February 28, 2021, Jagdsolid explained in-game that the Public Works Department took care of streetlights and shared facilities, while the Work Group took on jobs such as dismantling Nether fortresses and building farms. [Public Works Department overview](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Work Group overview](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 

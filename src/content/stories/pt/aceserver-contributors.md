@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9f79ce71a39f385e62e59da54118f9f72b42f54b81e9e1fc8b087a15b7d4467
+sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -876,6 +876,8 @@ Em agosto de 2021, KOTA-SAN reuniu comandos úteis dos plugins instalados na ép
 Segundo os registros do antigo canal do Discord, em agosto de 2021 KOTA-SAN informou que havia criado e colocado em funcionamento o Ace-kun, um bot que enviava orientações automaticamente a quem acabava de entrar no lobby. Em janeiro de 2022, como um dos criadores de Ace-kun e Kutya, KOTA-SAN informou que havia restaurado o Ace-kun. Em maio, adicionou a publicação automática de um modelo de apresentação pessoal.
 
 Em 28 de dezembro de 2020, azu000 perguntou se era permitido fazer uma fazenda ao encontrar um gerador de aranhas. はっくん respondeu que isso era permitido na época. Na mesma conversa, bamoshi4869 se ofereceu para explicar uma fazenda de blazes a Henapon. [Pergunta sobre o gerador de aranhas](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Resposta de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Oferta de explicar a fazenda de blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+Em 2 de fevereiro de 2021, &#12464;&#12452;gui\_\_\_ explicou a &#12400;&#12418;&#12375; no bate-papo do jogo como escrever um comando para obter a cabeça de um jogador pelo nome de usuário. [Ajuda com o comando no jogo](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 Em 28 de fevereiro de 2021, Jagdsolid explicou no jogo que o Departamento de Obras Públicas cuidava da iluminação das ruas e das instalações compartilhadas. O Grupo de Trabalho realizava tarefas como desmontar fortalezas do Nether e construir fazendas. [Apresentação do Departamento de Obras Públicas](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Apresentação do Grupo de Trabalho](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 

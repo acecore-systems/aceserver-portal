@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9f79ce71a39f385e62e59da54118f9f72b42f54b81e9e1fc8b087a15b7d4467
+sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -876,6 +876,8 @@ En août 2021, KOTA-SAN a recensé des commandes utiles des plugins installés �
 D’après les archives de l’ancien salon Discord, en août 2021, KOTA-SAN a indiqué avoir créé et mis en service Ace-kun, un bot qui envoyait automatiquement des consignes aux personnes qui venaient de rejoindre le hall. En janvier 2022, KOTA-SAN, l’un des créateurs d’Ace-kun et de Kutya, a annoncé la remise en service d’Ace-kun. En mai, KOTA-SAN a ajouté la publication automatique d’un modèle de présentation personnelle.
 
 Le 28 décembre 2020, azu000 a demandé s'il était permis de construire une ferme en trouvant un générateur d'araignées. はっくん a répondu que c'était autorisé à l'époque. Dans le même échange, bamoshi4869 a proposé d'expliquer une ferme à blazes à Henapon. [Question sur le générateur d'araignées](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Réponse de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Proposition d'expliquer la ferme à blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+Le 2 février 2021, &#12464;&#12452;gui\_\_\_ a expliqué à &#12400;&#12418;&#12375; dans le chat du jeu comment écrire une commande pour obtenir une tête de joueur à partir de son nom d’utilisateur. [Aide sur la commande dans le jeu](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 Le 28 février 2021, Jagdsolid a expliqué en jeu que le service des travaux publics s'occupait des lampadaires et des installations communes. L'équipe de travaux menait notamment des chantiers de démantèlement de forteresses du Nether et de construction de fermes. [Présentation du service des travaux publics](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Présentation de l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 

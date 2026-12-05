@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9f79ce71a39f385e62e59da54118f9f72b42f54b81e9e1fc8b087a15b7d4467
+sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -876,6 +876,8 @@ En agosto de 2021, KOTA-SAN recopiló comandos útiles de los plugins que estaba
 Según los registros del antiguo canal de Discord, en agosto de 2021 KOTA-SAN informó de que había creado y puesto en marcha Ace-kun, un bot que enviaba instrucciones automáticamente a quienes acababan de entrar en el vestíbulo. En enero de 2022, como uno de los creadores de Ace-kun y Kutya, KOTA-SAN anunció el restablecimiento de Ace-kun. En mayo, añadió la publicación automática de una plantilla de presentación personal.
 
 El 28 de diciembre de 2020, azu000 preguntó si se podía construir una granja al encontrar un generador de arañas. はっくん respondió que en aquella época estaba permitido. En la misma conversación, bamoshi4869 se ofreció a explicarle a Henapon una granja de blazes. [Pregunta sobre el generador de arañas](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Respuesta de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Oferta de explicar la granja de blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+El 2 de febrero de 2021, &#12464;&#12452;gui\_\_\_ explicó a &#12400;&#12418;&#12375; en el chat del juego cómo escribir un comando para obtener la cabeza de un jugador indicando su nombre de usuario. [Ayuda con el comando en el juego](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 El 28 de febrero de 2021, Jagdsolid explicó en el juego que el Departamento de Obras Públicas se encargaba del alumbrado y de las instalaciones compartidas. El Grupo de Trabajo asumía tareas como desmantelar fortalezas del Nether y construir granjas. [Presentación del Departamento de Obras Públicas](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Presentación del Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 

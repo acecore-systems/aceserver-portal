@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9f79ce71a39f385e62e59da54118f9f72b42f54b81e9e1fc8b087a15b7d4467
+sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -876,6 +876,8 @@ Im August 2021 stellte KOTA-SAN nützliche Befehle für die damals installierten
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal berichtete KOTA-SAN im August 2021, den Bot Ace-kun erstellt und in Betrieb genommen zu haben. Der Bot schickte neuen Teilnehmern in der Lobby automatisch eine Anleitung. Im Januar 2022 meldete KOTA-SAN als einer der Mitentwickler von Ace-kun und Kutya, dass Ace-kun wieder lief. Im Mai ergänzte KOTA-SAN die automatische Veröffentlichung einer Vorlage für die persönliche Vorstellung.
 
 Am 28. Dezember 2020 fragte azu000, ob Spieler beim Fund eines Spinnen-Spawners eine Farm bauen dürften. はっくん erklärte, dass das damals erlaubt war. Im selben Gespräch bot bamoshi4869 Henapon an, eine Lohenfarm zu erklären. [Frage zu Spinnen-Spawnern](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Antwort von はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Angebot, die Lohenfarm zu erklären](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+Am 2. Februar 2021 erklärte &#12464;&#12452;gui\_\_\_ im Spielchat &#12400;&#12418;&#12375;, wie sich der Kopf eines Spielers per Befehl anhand des Benutzernamens abrufen lässt. [Hilfe zum Befehl im Spiel](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 Am 28. Februar 2021 erklärte Jagdsolid im Spiel, dass die Abteilung für öffentliche Arbeiten Straßenbeleuchtung und Gemeinschaftseinrichtungen betreute. Zu den Aufgaben der Arbeitsgruppe gehörten der Abbau von Netherfestungen und der Bau von Farmen. [Vorstellung der Abteilung für öffentliche Arbeiten](https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060) [Vorstellung der Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/815230055110148116)
 
