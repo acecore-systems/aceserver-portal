@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:5a334f6095eb4496bcc509cbe11b0da8dcc6784ba616d682e5e62deb2d1b4121
+sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -367,9 +367,9 @@ Take no Niwa는 2022년 8월 6일 서버 중앙역에서 콜로세움 앞역까�
 
 2024년 4월, ゆり는 주연 명단에 Master와 Yuri-kun을 올린 E-ha Radio 회차를 예고했습니다. 같은 해 8월 특별 방송에는 コタ와 はっ가 출연할 예정이라고 안내됐습니다. KOTA-SAN은 낚시터를 마련했다고 알리고 그날 예정된 방송을 취소한다고 공지했습니다.
 
-공식 YouTube 채널에는 2023년 5월 27일, 6월 24일, 12월 10일의 에하 라디오 녹화본이 공개되어 있습니다. 5월 방송 제목에는 하트가 등장하고, 6월 방송은 Minecraft 열성 플레이어를, 12월 방송은 한 해의 활동을 다뤘습니다. [하트와 함께한 달밤 방송](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Minecraft 열성 플레이어 편](https://www.youtube.com/watch?v=nylh_mzyxsw) [한 해를 돌아보는 방송](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+공식 YouTube 채널에는 2023년 5월 27일, 6월 24일, 12월 10일의 에하 라디오 녹화본이 공개되어 있습니다. 5월 방송 제목에는 하트가 등장하고, 6월 방송은 Minecraft 열성 플레이어를, 12월 방송은 한 해의 활동을 다뤘습니다. 6월 방송은 Master와 Yukke가 진행했습니다. 12월 방송에서 Hatt는 시작 부분에 출연자로 자기소개를 했습니다. [하트와 함께한 달밤 방송](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Minecraft 열성 플레이어 편](https://www.youtube.com/watch?v=nylh_mzyxsw) [한 해를 돌아보는 방송](https://www.youtube.com/watch?v=6qTAqXaM9l8)
 
-2024년 공개 녹화본으로는 4월 7일의 새 주제 편, 8월 15일의 여름 편, 12월 26일의 ‘죽음의 나선’ 두 번째 편이 있습니다. 8월 15일 공식 방송 제목에는 츠키가미 유리가 진행자로 표시되어 있습니다. [4월 7일 방송](https://www.youtube.com/watch?v=PaSuid2P5oY) [츠키가미 유리가 진행한 여름 방송](https://www.youtube.com/watch?v=yxiBkBJzX50) [죽음의 나선, 두 번째 편](https://www.youtube.com/watch?v=QMjySvHdpWw)
+2024년 공개 녹화본으로는 4월 7일의 새 주제 편, 8월 15일의 여름 편, 12월 26일의 ‘죽음의 나선’ 두 번째 편이 있습니다. 8월 15일 공식 방송 제목에는 츠키가미 유리가 진행자로 표시되어 있습니다. 4월 7일 방송은 쓰키가미 유리가 진행했습니다. Inuneko와 Master라고 자신을 소개한 서포터가 게스트로 출연했습니다. [4월 7일 방송](https://www.youtube.com/watch?v=PaSuid2P5oY) [츠키가미 유리가 진행한 여름 방송](https://www.youtube.com/watch?v=yxiBkBJzX50) [죽음의 나선, 두 번째 편](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
 2024년 5월 25일, sh31415는 다른 참가자들이 거주할 수 있도록 땅을 평탄화했다고 게임 내에서 전했습니다. [거주를 위한 땅 고르기 보고](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
 

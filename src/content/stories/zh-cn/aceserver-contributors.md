@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:5a334f6095eb4496bcc509cbe11b0da8dcc6784ba616d682e5e62deb2d1b4121
+sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -367,9 +367,9 @@ Take no Niwa 在当时的公告里记录了 2022 年 8 月 6 日服务器中央�
 
 2024 年 4 月，ゆり 预告了一期 E-ha Radio 节目，主演名单列有 Master 和 Yuri-kun。同年 8 月的特别节目预告由 コタ 和 はっ 出演。KOTA-SAN 报告已准备好钓鱼池，并通知取消当天的直播。
 
-官方 YouTube 频道公开了 2023 年 5 月 27 日、6 月 24 日和 12 月 10 日的 Aha Radio 录像。5 月那一期的标题提到了 Hatt，6 月那一期的主题是 Minecraft 核心玩家，12 月那一期回顾了当年的活动。 [Hatt 的月夜节目](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Minecraft 核心玩家篇](https://www.youtube.com/watch?v=nylh_mzyxsw) [年度回顾篇](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+官方 YouTube 频道公开了 2023 年 5 月 27 日、6 月 24 日和 12 月 10 日的 Aha Radio 录像。5 月那一期的标题提到了 Hatt，6 月那一期的主题是 Minecraft 核心玩家，12 月那一期回顾了当年的活动。 6 月的节目由 Master 和 Yukke 主持。12 月的节目开场时，Hatt 作为出演者做了自我介绍。 [Hatt 的月夜节目](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Minecraft 核心玩家篇](https://www.youtube.com/watch?v=nylh_mzyxsw) [年度回顾篇](https://www.youtube.com/watch?v=6qTAqXaM9l8)
 
-2024 年公开的录像包括 4 月 7 日的新主题篇、8 月 15 日的夏日篇，以及 12 月 26 日的《死亡螺旋》第二期。8 月 15 日的官方直播标题注明月神悠莉为主持人。 [4 月 7 日节目](https://www.youtube.com/watch?v=PaSuid2P5oY) [月神悠莉主持的夏日篇](https://www.youtube.com/watch?v=yxiBkBJzX50) [《死亡螺旋》第二期](https://www.youtube.com/watch?v=QMjySvHdpWw)
+2024 年公开的录像包括 4 月 7 日的新主题篇、8 月 15 日的夏日篇，以及 12 月 26 日的《死亡螺旋》第二期。8 月 15 日的官方直播标题注明月神悠莉为主持人。 4 月 7 日的节目由月神悠莉主持。Inuneko 和自称 Master 的一位支持者作为嘉宾参加。 [4 月 7 日节目](https://www.youtube.com/watch?v=PaSuid2P5oY) [月神悠莉主持的夏日篇](https://www.youtube.com/watch?v=yxiBkBJzX50) [《死亡螺旋》第二期](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
 2024年5月25日，sh31415在游戏内表示，自己已平整了一块土地，方便其他玩家在那里定居。 [为玩家居住而平整土地的报告](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
 

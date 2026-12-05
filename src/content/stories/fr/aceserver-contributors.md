@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:5a334f6095eb4496bcc509cbe11b0da8dcc6784ba616d682e5e62deb2d1b4121
+sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -367,9 +367,9 @@ Au printemps 2024, sekisei a annoncé l’heure de début d’Ace Guesser v2 et 
 
 En avril 2024, ゆり a annoncé un épisode d’E-ha Radio dont la distribution principale indiquait Master et Yuri-kun. La participation de コタ et はっ a été annoncée pour l’émission spéciale d’août. KOTA-SAN a indiqué avoir aménagé un étang de pêche et annoncé l’annulation de la diffusion prévue ce jour-là.
 
-La chaîne YouTube officielle propose les enregistrements publics d’Aha Radio du 27 mai, du 24 juin et du 10 décembre 2023. Le titre de mai mentionne Hatt, l’émission de juin porte sur les joueurs assidus de Minecraft et celle de décembre revient sur l’année. [Soirée au clair de lune avec Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Émission sur les joueurs assidus de Minecraft](https://www.youtube.com/watch?v=nylh_mzyxsw) [Bilan de l’année](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+La chaîne YouTube officielle propose les enregistrements publics d’Aha Radio du 27 mai, du 24 juin et du 10 décembre 2023. Le titre de mai mentionne Hatt, l’émission de juin porte sur les joueurs assidus de Minecraft et celle de décembre revient sur l’année. Master et Yukke ont animé l’émission de juin. Hatt s’est présenté comme participant au début de l’émission de décembre. [Soirée au clair de lune avec Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Émission sur les joueurs assidus de Minecraft](https://www.youtube.com/watch?v=nylh_mzyxsw) [Bilan de l’année](https://www.youtube.com/watch?v=6qTAqXaM9l8)
 
-Parmi les enregistrements publics de 2024 figurent l’émission du 7 avril consacrée aux nouveautés, celle du 15 août sur l’été et le deuxième volet de « Spirale de la mort », diffusé le 26 décembre. Le titre officiel de l’émission du 15 août indique que Tsukigami Yuri assurait la présentation. [Émission du 7 avril](https://www.youtube.com/watch?v=PaSuid2P5oY) [Émission estivale présentée par Tsukigami Yuri](https://www.youtube.com/watch?v=yxiBkBJzX50) [Spirale de la mort, deuxième volet](https://www.youtube.com/watch?v=QMjySvHdpWw)
+Parmi les enregistrements publics de 2024 figurent l’émission du 7 avril consacrée aux nouveautés, celle du 15 août sur l’été et le deuxième volet de « Spirale de la mort », diffusé le 26 décembre. Le titre officiel de l’émission du 15 août indique que Tsukigami Yuri assurait la présentation. Tsukigami Yuri a animé l’émission du 7 avril, avec Inuneko et un membre de l’équipe de soutien qui s’est présenté sous le nom de Master parmi les invités. [Émission du 7 avril](https://www.youtube.com/watch?v=PaSuid2P5oY) [Émission estivale présentée par Tsukigami Yuri](https://www.youtube.com/watch?v=yxiBkBJzX50) [Spirale de la mort, deuxième volet](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
 Le 25 mai 2024, sh31415 a indiqué dans le chat du jeu avoir nivelé un terrain pour que d’autres personnes puissent s’y installer. [Compte rendu de la préparation du terrain](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
 

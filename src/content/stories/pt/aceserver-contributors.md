@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:5a334f6095eb4496bcc509cbe11b0da8dcc6784ba616d682e5e62deb2d1b4121
+sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -367,9 +367,9 @@ Na primavera de 2024, sekisei informou o horário de início e o contato do Ace 
 
 Em abril de 2024, ゆり anunciou um episódio da E-ha Radio com Master e Yuri-kun no elenco principal divulgado. Para o especial de agosto, foi anunciada a participação de コタ e はっ. KOTA-SAN informou que havia preparado um lago para pesca e anunciou o cancelamento da transmissão prevista para aquele dia.
 
-O canal oficial do YouTube tem gravações públicas da Aha Radio de 27 de maio, 24 de junho e 10 de dezembro de 2023. O título do programa de maio menciona Hatt, o de junho aborda jogadores dedicados de Minecraft, e o de dezembro relembra o ano. [Programa ao luar com Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Programa sobre jogadores dedicados de Minecraft](https://www.youtube.com/watch?v=nylh_mzyxsw) [Retrospectiva do ano](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+O canal oficial do YouTube tem gravações públicas da Aha Radio de 27 de maio, 24 de junho e 10 de dezembro de 2023. O título do programa de maio menciona Hatt, o de junho aborda jogadores dedicados de Minecraft, e o de dezembro relembra o ano. Master e Yukke apresentaram o episódio de junho. No início do episódio de dezembro, Hatt se apresentou como participante. [Programa ao luar com Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Programa sobre jogadores dedicados de Minecraft](https://www.youtube.com/watch?v=nylh_mzyxsw) [Retrospectiva do ano](https://www.youtube.com/watch?v=6qTAqXaM9l8)
 
-As gravações públicas de 2024 incluem o programa sobre novidades de 7 de abril, o especial de verão de 15 de agosto e a segunda edição de “Espiral da Morte”, de 26 de dezembro. O título oficial da transmissão de 15 de agosto identifica Tsukigami Yuri na apresentação. [Programa de 7 de abril](https://www.youtube.com/watch?v=PaSuid2P5oY) [Especial de verão apresentado por Tsukigami Yuri](https://www.youtube.com/watch?v=yxiBkBJzX50) [Espiral da Morte, segunda edição](https://www.youtube.com/watch?v=QMjySvHdpWw)
+As gravações públicas de 2024 incluem o programa sobre novidades de 7 de abril, o especial de verão de 15 de agosto e a segunda edição de “Espiral da Morte”, de 26 de dezembro. O título oficial da transmissão de 15 de agosto identifica Tsukigami Yuri na apresentação. Tsukigami Yuri apresentou o episódio de 7 de abril. Inuneko e um colaborador que se apresentou como Master participaram como convidados. [Programa de 7 de abril](https://www.youtube.com/watch?v=PaSuid2P5oY) [Especial de verão apresentado por Tsukigami Yuri](https://www.youtube.com/watch?v=yxiBkBJzX50) [Espiral da Morte, segunda edição](https://www.youtube.com/watch?v=QMjySvHdpWw)
 
 Em 25 de maio de 2024, sh31415 contou no chat do jogo que havia nivelado um terreno para que outras pessoas pudessem morar no local. [Registro da preparação do terreno](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
 
