@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:8521ca8f9cfc4221a2734aff258dcc813ee257aeff7dc0a742ac976a1b6bee6f
+sourceHash: sha256:e9f79ce71a39f385e62e59da54118f9f72b42f54b81e9e1fc8b087a15b7d4467
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -175,6 +175,8 @@ In April 2022, during preparations for the second Ace Fest, KOTA-SAN named キ�
 
 In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori building contest associated with the second Ace Fest. In May, KOTA-SAN announced that voting had been canceled. On May 15, YM reported completing their own build and shared a photo of it.
 
+On April 6, 2022, Dari shared an in-game screenshot of a street lined with buildings. In the same exchange, Buraki said they had taken a screenshot too. [Street screenshot shared by Dari](https://discord.com/channels/737538781024092170/737538781024092173/961162390244851732) [Buraki’s comment on taking a screenshot](https://discord.com/channels/737538781024092170/737538781024092173/961162424600395817)
+
 On April 11, 2022, Braki told participants in the Wither challenge to gather at the pink beacon. [Meeting point announcement](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
 
 On April 16, 2022, taka8621 shared three pages from an in-game book explaining how to order at the Kisaragi Shop fireworks booth. The pages listed fireworks sets, custom orders with a choice of colors and shapes, and a crossbow for launching them. [Fireworks sets](https://discord.com/channels/737538781024092170/737538781024092173/964754099616747520) [Custom colors and shapes](https://discord.com/channels/737538781024092170/737538781024092173/964754150543998976) [Crossbow for launching fireworks](https://discord.com/channels/737538781024092170/737538781024092173/964754188993187840)
@@ -188,6 +190,8 @@ On May 22, 2022, Edamame announced that an event had ended and asked players to 
 On July 22, 2022, Take shared a video on Discord documenting the Iroha Festival fireworks and other scenes. [Iroha Festival video post](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
 On August 3, 2022, &#12479;&#12465;&#12398;&#24237; asked players to suggest a name for the station next to the original spawn point and shared an in-game screenshot of the station. [Call for station names](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Station screenshot](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+On August 4, 2022, Take no Niwa shared an in-game aerial screenshot of a circular arena and its waterfront surroundings. [Aerial view of the arena and surroundings](https://discord.com/channels/737538781024092170/737538781024092173/1004564718251430022)
 
 Station name suggestions included “Mokuzen Station” from taibon0727, “A (Ace) Station” from Amatsu, and “fast the Take” from Nishikino Sega. Amatsu also suggested choosing a name that would give riders a sense of the location. Take no Niwa announced “Server Central Station” as a temporary name while a decision was pending. [Mokuzen Station suggestion](https://discord.com/channels/737538781024092170/1004373419359486072/1004530606782292050) [A Station suggestion](https://discord.com/channels/737538781024092170/1004373419359486072/1004618246739206156) [fast the Take suggestion](https://discord.com/channels/737538781024092170/1004373419359486072/1004758881999794256) [Wordplay behind the name](https://discord.com/channels/737538781024092170/1004373419359486072/1004987327313084458) [Suggestion for a name that reflects the location](https://discord.com/channels/737538781024092170/1004373419359486072/1004989529846976595) [Temporary Server Central Station name](https://discord.com/channels/737538781024092170/1004373419359486072/1005331746352545802)
 
@@ -269,6 +273,8 @@ On July 23, 2023, タケ reported that Ace Monorail Line 1 was complete as a loo
 
 On August 16, 2023, ゆり asked who was interested in a custom Apex Legends match. Mugi invited people interested in Rainbow Six Siege (R6S) to react, and PillowKebap did the same for League of Legends. [Apex Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Rainbow Six Siege interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [League of Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
+On August 25, 2023, &#26570; offered to help with mining and other tasks when online and able to pitch in. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details about mining and other tasks](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
+
 On August 28, 2023, during a discussion about server policy, Yukke proposed making the protection of players’ builds a priority alongside preserving the world itself.
 
 On September 7, 2023, BURAKI\_UTALOVE\_ recalled organizing and running a challenge during Ace Fest to see how many potatoes players could collect. [Potato-collecting challenge](https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897)
@@ -298,6 +304,8 @@ In winter 2023, edamameRex_java invited players to submit builds for a tag game 
 For the 2023–2024 New Year event, the Ace Monorail Take Company team (Take no Niwa, sekisei, and Shino) was named as organizer, with support from Taibon (\_BE_taibon0727), あすたん, and the Aceserver team. タケ shared the event website and reported fixing a stamp in the stamp rally. A postponement was also announced for Aguesser vol2 around that time.
 
 On December 30, 2023, Take no Niwa shared an Ace Monorail route map and directed passengers to Line 2 on the second-floor platform. The service was to skip Tokai Station. [Route map and boarding instructions](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
+
+On December 30, 2023, edamameRex_java said they planned to hide New Year’s gifts for players to find and asked what they would like. Take no Niwa shared a screenshot of players gathered in the game that evening. [Plans for the New Year’s gift hunt](https://discord.com/channels/737538781024092170/737538781024092173/1190647732600328192) [Screenshot of the players gathered in-game](https://discord.com/channels/737538781024092170/737538781024092173/1190647991229497405)
 
 On January 1, 2024, タケ reported that the New Year’s celebration had ended and that good-luck charms had been handed out. [New Year celebration report](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 

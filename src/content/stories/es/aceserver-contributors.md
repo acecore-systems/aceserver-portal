@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:8521ca8f9cfc4221a2734aff258dcc813ee257aeff7dc0a742ac976a1b6bee6f
+sourceHash: sha256:e9f79ce71a39f385e62e59da54118f9f72b42f54b81e9e1fc8b087a15b7d4467
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -175,6 +175,8 @@ En abril de 2022, durante la preparación del segundo Ace Fest, KOTA-SAN indicó
 
 En abril de 2022, NCGpotechi preparó seis posibles emplazamientos para el concurso de construcción de Yasuragi no Mori asociado al segundo Ace Fest. En mayo, KOTA-SAN anunció que se cancelaba la votación. El 15 de mayo, YM informó que había terminado su propia construcción y compartió una foto.
 
+El 6 de abril de 2022, Dari compartió una captura de una calle bordeada de edificios. En la misma conversación, Buraki dijo que también había tomado una captura. [Captura de la calle compartida por Dari](https://discord.com/channels/737538781024092170/737538781024092173/961162390244851732) [Comentario de Buraki sobre la captura](https://discord.com/channels/737538781024092170/737538781024092173/961162424600395817)
+
 El 11 de abril de 2022, Braki indicó a los participantes del desafío del Wither que se reunieran en el faro rosa. [Anuncio del punto de encuentro](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
 
 El 16 de abril de 2022, taka8621 compartió tres páginas de un libro del juego con instrucciones para hacer pedidos en el puesto de fuegos artificiales de la tienda Kisaragi. Las páginas presentaban lotes, pedidos con colores y formas a elegir, y una ballesta para lanzar los fuegos. [Lotes de fuegos artificiales](https://discord.com/channels/737538781024092170/737538781024092173/964754099616747520) [Colores y formas a elegir](https://discord.com/channels/737538781024092170/737538781024092173/964754150543998976) [Ballesta para lanzar fuegos artificiales](https://discord.com/channels/737538781024092170/737538781024092173/964754188993187840)
@@ -188,6 +190,8 @@ El 22 de mayo de 2022, Edamame anunció el final de un evento y pidió contar la
 El 22 de julio de 2022, Take compartió en Discord un vídeo con los fuegos artificiales del festival Iroha y otras escenas. [Vídeo del festival Iroha](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
 El 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pidió propuestas de nombre para la estación junto al punto de aparición original y compartió una captura de la estación dentro del juego. [Convocatoria para nombrar la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Captura de la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
+
+El 4 de agosto de 2022, Take no Niwa compartió una captura aérea del recinto circular junto al agua y sus alrededores. [Vista aérea del recinto y sus alrededores](https://discord.com/channels/737538781024092170/737538781024092173/1004564718251430022)
 
 Entre las propuestas figuraban «Estación Mokuzen», de taibon0727, «A (Ace) Station», de Amatsu, y «fast the Take», de Nishikino Sega. Amatsu también propuso un nombre que ayudara a los pasajeros a situar la estación. Take no Niwa anunció «Estación Central del Servidor» como nombre provisional hasta que se tomara una decisión. [Propuesta de Estación Mokuzen](https://discord.com/channels/737538781024092170/1004373419359486072/1004530606782292050) [Propuesta de A Station](https://discord.com/channels/737538781024092170/1004373419359486072/1004618246739206156) [Propuesta de fast the Take](https://discord.com/channels/737538781024092170/1004373419359486072/1004758881999794256) [Juego de palabras del nombre](https://discord.com/channels/737538781024092170/1004373419359486072/1004987327313084458) [Propuesta de un nombre que refleje la ubicación](https://discord.com/channels/737538781024092170/1004373419359486072/1004989529846976595) [Nombre provisional de Estación Central del Servidor](https://discord.com/channels/737538781024092170/1004373419359486072/1005331746352545802)
 
@@ -269,6 +273,8 @@ El 23 de julio de 2023, タケ anunció que la línea 1 del Monorraíl Ace se ha
 
 El 16 de agosto de 2023, ゆり preguntó a quién le interesaba una partida personalizada de Apex Legends. Mugi pidió que reaccionara quien tuviera interés en Rainbow Six Siege (R6S), y PillowKebap hizo lo mismo para League of Legends. [Sondeo de interés en Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Sondeo de interés en Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Sondeo de interés en League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
+El 25 de agosto de 2023, &#26570; se ofreció a ayudar con la minería y otras tareas que pudiera hacer mientras estuviera en línea. [Oferta de ayuda](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Detalles sobre la minería y otras tareas](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
+
 El 28 de agosto de 2023, al hablar sobre la política del servidor, Yukke propuso dar prioridad a proteger las construcciones de los jugadores junto con conservar el mundo.
 
 El 7 de septiembre de 2023, BURAKI\_UTALOVE\_ recordó que había organizado durante el Ace Fest un reto para ver cuántas patatas podían recoger los jugadores. [Recuerdo del reto de las patatas](https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897)
@@ -298,6 +304,8 @@ En el invierno de 2023, edamameRex_java pidió construcciones para un mapa de un
 El anuncio de fin de año 2023–2024 presentó como organizador al equipo de Ace Monorail Take (Take no Niwa, sekisei y Shino), con la colaboración de Taibon (\_BE_taibon0727), あすたん y el equipo de Aceserver. タケ compartió el sitio del evento e informó de que había corregido un sello del recorrido. En ese periodo también se anunció el aplazamiento de Aguesser vol2.
 
 El 30 de diciembre de 2023, Take no Niwa compartió un plano del monorraíl Ace e indicó que se tomara la línea 2 en el andén del segundo piso. El servicio pasaría por la estación Tokai sin detenerse. [Plano e indicaciones para tomar el monorraíl](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
+
+El 30 de diciembre de 2023, edamameRex_java dijo que planeaba esconder regalos de Año Nuevo para que los jugadores los encontraran y preguntó qué les gustaría recibir. Take no Niwa compartió una captura de los jugadores reunidos en el juego aquella noche. [Planes para la búsqueda de regalos](https://discord.com/channels/737538781024092170/737538781024092173/1190647732600328192) [Captura de los jugadores reunidos](https://discord.com/channels/737538781024092170/737538781024092173/1190647991229497405)
 
 El 1 de enero de 2024, タケ informó de que había terminado la celebración de Año Nuevo y de que se habían repartido amuletos. [Informe de la celebración de Año Nuevo](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
