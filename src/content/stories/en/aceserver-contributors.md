@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
+sourceHash: sha256:019b77923ac6d27b13933c80f67640b80e42febd2939851a3241ae6d797f715a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -462,6 +462,8 @@ On December 29 that year, bamoshi4869 reported that a separate project to drain 
 On December 14, 2020, a picture of the End portal in a wooden room was shared in the in-game chat. In response to a comment about the woodwork, sousuke3018 said they had remodeled that part of the route to the End. [Photo of the End portal](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Comment on the woodwork](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [sousuke3018’s renovation report](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 On December 30, 2020, Jagdsolid reported building an ironworks to replace a device staff had removed and explained that it could be switched off. [Ironworks construction report](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Type of facility](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Explanation of how the ironworks could be stopped](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
+
+On January 6 and 7, 2021, &#26666;&#24335;&#20250;&#31038;&#24093;&#29579; shared screenshots of a lit floor and a row of furnaces in the Nether. That night, they also shared two views of a large piece of pixel art in the mesa under different lighting. On January 9, they shared a scene of players fishing in the rain. [Lights in the Nether](https://discord.com/channels/737538781024092170/737538781024092173/796390285789757462) [Row of furnaces in the Nether](https://discord.com/channels/737538781024092170/737538781024092173/796390579059032124) [Reference to the mesa pixel art](https://discord.com/channels/737538781024092170/737538781024092173/796398363602845697) [Pixel art in dim light](https://discord.com/channels/737538781024092170/737538781024092173/796398728155234325) [Pixel art in brighter light](https://discord.com/channels/737538781024092170/737538781024092173/796398749860888587) [Players fishing in the rain](https://discord.com/channels/737538781024092170/737538781024092173/797167963861024818)
 
 On January 14, 2021, KOTA-SAN invited players to help with Ace Server Tourism Association builds. KITUNEKO0605 replied that they could help out. [Call for help with Tourism Association builds](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [KITUNEKO0605’s reply](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 

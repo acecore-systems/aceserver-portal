@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
+sourceHash: sha256:019b77923ac6d27b13933c80f67640b80e42febd2939851a3241ae6d797f715a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -462,6 +462,8 @@ El 29 de diciembre de ese año, bamoshi4869 informó de que había terminado el 
 El 14 de diciembre de 2020, se compartió en el chat del juego una imagen del portal del End en una sala de madera. Al responder a un comentario sobre la construcción en madera, sousuke3018 explicó que había remodelado esa parte del camino hacia el End. [Foto del portal del End](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Comentario sobre la construcción en madera](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Informe de la remodelación de sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 El 30 de diciembre de 2020, Jagdsolid informó que había construido una instalación de hierro en sustitución de un mecanismo que había retirado el equipo del servidor y explicó que podía detenerse. [Informe de construcción de la instalación de hierro](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Tipo de instalación](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Explicación de cómo se podía detener la instalación](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
+
+El 6 y el 7 de enero de 2021, &#26666;&#24335;&#20250;&#31038;&#24093;&#29579; compartió capturas de un suelo iluminado y una fila de hornos en el Nether. Esa noche también compartió dos vistas, con distinta iluminación, de un gran mosaico de píxeles en la meseta. El 9 de enero compartió una escena de jugadores pescando bajo la lluvia. [Luces en el Nether](https://discord.com/channels/737538781024092170/737538781024092173/796390285789757462) [Fila de hornos en el Nether](https://discord.com/channels/737538781024092170/737538781024092173/796390579059032124) [Mención del mosaico de la meseta](https://discord.com/channels/737538781024092170/737538781024092173/796398363602845697) [Mosaico con poca luz](https://discord.com/channels/737538781024092170/737538781024092173/796398728155234325) [Mosaico con más luz](https://discord.com/channels/737538781024092170/737538781024092173/796398749860888587) [Jugadores pescando bajo la lluvia](https://discord.com/channels/737538781024092170/737538781024092173/797167963861024818)
 
 El 14 de enero de 2021, KOTA-SAN pidió ayuda con las construcciones de la Asociación de Turismo de Ace Server. KITUNEKO0605 respondió que podía echar una mano. [Petición de ayuda de la Asociación de Turismo](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Respuesta de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 

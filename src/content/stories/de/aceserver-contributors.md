@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:f93116366f81d6f3d42f503fed7610aa4945f54b64e17f76d2160f4e939a6415
+sourceHash: sha256:019b77923ac6d27b13933c80f67640b80e42febd2939851a3241ae6d797f715a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -462,6 +462,8 @@ Am 29. Dezember desselben Jahres berichtete bamoshi4869, dass bei einem separate
 Am 14. Dezember 2020 wurde im Spielchat ein Bild des Endportals in einem Holzraum geteilt. Als das Holzdesign zur Sprache kam, erklärte sousuke3018, diesen Teil des Weges ins Ende umgebaut zu haben. [Foto des Endportals](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Kommentar zum Holzdesign](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Umbau von sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
 Am 30. Dezember 2020 berichtete Jagdsolid, als Ersatz für eine vom Serverteam entfernte Anlage ein Eisenwerk gebaut zu haben, das sich abschalten ließ. [Baubericht zum Eisenwerk](https://discord.com/channels/737538781024092170/737538781024092173/793399004334391326) [Art der Anlage](https://discord.com/channels/737538781024092170/737538781024092173/793399135885066240) [Hinweis zum Abschalten des Eisenwerks](https://discord.com/channels/737538781024092170/737538781024092173/793399864213241866)
+
+Am 6. und 7. Januar 2021 teilte &#26666;&#24335;&#20250;&#31038;&#24093;&#29579; Screenshots von einem beleuchteten Boden und einer Reihe von Öfen im Nether. In derselben Nacht folgten zwei Aufnahmen eines großen Pixelkunstwerks in der Mesa bei unterschiedlicher Beleuchtung. Am 9. Januar teilte die Person eine Szene, in der Spieler im Regen angelten. [Beleuchtung im Nether](https://discord.com/channels/737538781024092170/737538781024092173/796390285789757462) [Ofenreihe im Nether](https://discord.com/channels/737538781024092170/737538781024092173/796390579059032124) [Hinweis auf das Pixelkunstwerk in der Mesa](https://discord.com/channels/737538781024092170/737538781024092173/796398363602845697) [Pixelkunst bei schwachem Licht](https://discord.com/channels/737538781024092170/737538781024092173/796398728155234325) [Pixelkunst bei hellerem Licht](https://discord.com/channels/737538781024092170/737538781024092173/796398749860888587) [Spieler beim Angeln im Regen](https://discord.com/channels/737538781024092170/737538781024092173/797167963861024818)
 
 Am 14. Januar 2021 suchte KOTA-SAN Helfer für die Bauprojekte des Tourismusverbands von Ace Server. KITUNEKO0605 antwortete, dass er dabei aushelfen könne. [Aufruf zur Mithilfe beim Tourismusverband](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Antwort von KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
