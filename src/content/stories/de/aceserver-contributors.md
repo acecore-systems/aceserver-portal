@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
+sourceHash: sha256:dd9da2d3e33bd675131c816212ec6ed4e1be93709ae2dba81977301cb4a19eaa
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -27,13 +27,13 @@ Am 8. Dezember 2020 meldete eine Benachrichtigung den Neustart der zuvor gestopp
 
 Am 26. November 2020 bat shoooou Mitglieder der Baufirma, beim Verlegen von Schienen im Nether zu helfen. Am 30. November berichtete teartan, mit Gui entschieden zu haben, die Bahn rund um den Stützpunkt unter die Erde zu verlegen. Yuki hatte laut teartan den Bau des Bahnhofs übernommen. Am selben Tag schlug teartan ein Gebäude für Rathaus und Bahnhof vor, und Yuki\_0909 kündigte an, Platz für einen Verbindungsgang vorzusehen. [Bitte um Mithilfe beim Schienenbau im Nether](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Entscheidung zur Verlegung der Bahn unter die Erde](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Bericht über Yukis Übernahme des Bahnhofsbaus](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Vorschlag für Rathaus und Bahnhof](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Platz für einen Verbindungsgang](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
 
-Am 26. November 2020 berichtete &#12390;&#12355;&#12354;, ein separates Haus gebaut zu haben, damit Spieler Dorfbewohner vermehren und auswählen konnten. Im selben Gespräch berichtete Gui von einer Korrektur und ging davon aus, dass Dorfbewohner nun Nachwuchs bekommen konnten. &#12390;&#12355;&#12354; berichtete auch, dass Gumi das Gebäude erweitert und repariert hatte. [Gumis Erweiterung und Reparatur des Gebäudes](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Bericht über das separate Haus für Dorfbewohner](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Guis Bericht über die Korrektur](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
+Am 26. November 2020 berichtete &#12390;&#12355;&#12354;, ein separates Haus gebaut zu haben, damit Spieler Dorfbewohner vermehren und auswählen konnten. Im selben Gespräch berichtete Gui von einer Korrektur und ging davon aus, dass Dorfbewohner nun Nachwuchs bekommen konnten. &#12390;&#12355;&#12354; berichtete auch, dass Gumi das Gebäude erweitert und repariert hatte. Gui fügte außerdem einen Screenshot mit einem jungen Dorfbewohner bei. [Gumis Erweiterung und Reparatur des Gebäudes](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Bericht über das separate Haus für Dorfbewohner](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Guis Bericht über die Korrektur](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
 
 Im Dezember 2020 koordinierte てぃあ den frühen Eisenbahnbau und erklärte, wie Bauvorhaben zu dieser Zeit im Voraus anzumelden waren. [Ankündigung zum Eisenbahnbau](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
 Am 5. Dezember 2020 gab es eine Frage zur Ausrichtung eines Bahnhofsnamens. teartan erklärte, dass das Serverteam die Ausstattung an der Ausrichtung der Karte orientiert hatte. [Hinweis zur Ausrichtung der Ausstattung](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [An der Karte ausgerichtete Installation](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
 
-Am 5. Dezember 2020 brachte Youlinji12 die Idee eines Vogelmuseums auf, falls die Zahl weiter steigen sollte. [Idee für ein Vogelmuseum](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260)
+Am 5. Dezember 2020 brachte Youlinji12 die Idee eines Vogelmuseums auf, falls die Zahl weiter steigen sollte. Youlinji12 teilte auch einen Screenshot eines Seerosenblatts in einem Gegenstandsrahmen. [Idee für ein Vogelmuseum](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260) [Seerosenblatt im Gegenstandsrahmen](https://discord.com/channels/737538781024092170/737538781024092173/784483262327816253)
 
 Im Dezember 2020 kündigte てぃあ die Veröffentlichung eines frühen Wikis mit den Regeln an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 

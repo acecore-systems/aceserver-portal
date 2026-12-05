@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
+sourceHash: sha256:dd9da2d3e33bd675131c816212ec6ed4e1be93709ae2dba81977301cb4a19eaa
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -27,13 +27,13 @@ Em 8 de dezembro de 2020, uma notificação informou que o mundo que havia sido 
 
 Em 26 de novembro de 2020, shoooou pediu aos integrantes da construtora ajuda para instalar trilhos no Nether. Em 30 de novembro, teartan contou que decidiu com Gui transferir para o subsolo os trilhos ao redor da base e que Yuki havia aceitado construir a estação. Naquele dia, teartan propôs reunir a prefeitura e a estação em um prédio, e Yuki\_0909 disse que reservaria espaço para uma passagem de ligação. [Pedido de ajuda para instalar trilhos no Nether](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Decisão de transferir os trilhos para o subsolo](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Relato de que Yuki assumiu a construção](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Proposta de prefeitura e estação no mesmo prédio](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Espaço para uma passagem de ligação](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
 
-Em 26 de novembro de 2020, &#12390;&#12355;&#12354; informou que havia construído uma casa separada para que jogadores pudessem reproduzir e selecionar aldeões. Na mesma conversa, Gui informou que havia feito uma correção e que acreditava que os aldeões já podiam ter filhotes. &#12390;&#12355;&#12354; também disse que Gumi havia ampliado e consertado o prédio. [Ampliação e reparo do prédio por Gumi](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Relato da casa separada para aldeões](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Relato de Gui sobre a correção](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
+Em 26 de novembro de 2020, &#12390;&#12355;&#12354; informou que havia construído uma casa separada para que jogadores pudessem reproduzir e selecionar aldeões. Na mesma conversa, Gui informou que havia feito uma correção e que acreditava que os aldeões já podiam ter filhotes. &#12390;&#12355;&#12354; também disse que Gumi havia ampliado e consertado o prédio. Gui também anexou uma captura de tela mostrando um aldeão bebê. [Ampliação e reparo do prédio por Gumi](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Relato da casa separada para aldeões](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Relato de Gui sobre a correção](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
 
 Em dezembro de 2020, てぃあ coordenou as primeiras obras da ferrovia e explicou o procedimento de solicitação exigido antes de construir naquela época. [Anúncio sobre a construção da ferrovia](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
 Em 5 de dezembro de 2020, um jogador perguntou sobre a orientação do nome de uma estação. teartan explicou que a equipe havia posicionado as estruturas de acordo com a orientação do mapa. [Orientação sobre a posição das estruturas](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [Instalação de acordo com o mapa](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
 
-Em 5 de dezembro de 2020, Youlinji12 sugeriu criar um museu de aves caso a quantidade continuasse aumentando. [Ideia do museu de aves](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260)
+Em 5 de dezembro de 2020, Youlinji12 sugeriu criar um museu de aves caso a quantidade continuasse aumentando. Youlinji12 também compartilhou uma captura de uma vitória-régia exposta em uma moldura. [Ideia do museu de aves](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260) [Vitória-régia exposta em uma moldura](https://discord.com/channels/737538781024092170/737538781024092173/784483262327816253)
 
 Em dezembro de 2020, てぃあ anunciou a abertura de uma Wiki inicial com as regras. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 

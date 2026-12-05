@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
+sourceHash: sha256:dd9da2d3e33bd675131c816212ec6ed4e1be93709ae2dba81977301cb4a19eaa
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -27,13 +27,13 @@ On December 8, 2020, a notification showed that the stopped world had come back 
 
 On November 26, 2020, shoooou asked members of the construction company to help lay Nether tracks. On November 30, teartan said they and Gui had decided to move the railway around the base underground and reported that Yuki had taken on the station build. That day, teartan proposed a combined town hall and station, and Yuki\_0909 said they would set aside space for a connecting passage. [Call for help laying Nether tracks](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Decision to move the railway underground](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Report that Yuki took on the station build](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Proposal for a combined town hall and station](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Space for a connecting passage](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
 
-On November 26, 2020, &#12390;&#12355;&#12354; reported building a separate house where players could breed and select villagers. In the same conversation, Gui said they had made a fix and thought villagers could now have children. &#12390;&#12355;&#12354; also said that Gumi had expanded and repaired the building. [Gumi’s expansion and repairs](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Report on the separate house for villagers](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Gui’s report on the fix](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
+On November 26, 2020, &#12390;&#12355;&#12354; reported building a separate house where players could breed and select villagers. In the same conversation, Gui said they had made a fix and thought villagers could now have children. &#12390;&#12355;&#12354; also said that Gumi had expanded and repaired the building. Gui also attached a screenshot showing a baby villager. [Gumi’s expansion and repairs](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Report on the separate house for villagers](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Gui’s report on the fix](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
 
 In December 2020, てぃあ coordinated early railway construction and explained the application process builders were asked to follow at the time. [Railway construction announcement](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
 On December 5, 2020, a player asked about the direction of a station name. teartan explained that staff had placed the fixtures to match the map’s orientation. [Guidance on the direction of the fixtures](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [Installation aligned with the map](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
 
-On December 5, 2020, Youlinji12 floated the idea of building a bird museum if the number kept growing. [Bird museum idea](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260)
+On December 5, 2020, Youlinji12 floated the idea of building a bird museum if the number kept growing. Youlinji12 also shared a screenshot of a lily pad displayed in an item frame. [Bird museum idea](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260) [Lily pad displayed in an item frame](https://discord.com/channels/737538781024092170/737538781024092173/784483262327816253)
 
 In December 2020, てぃあ announced the launch of an early Wiki containing the rules. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 

@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
+sourceHash: sha256:dd9da2d3e33bd675131c816212ec6ed4e1be93709ae2dba81977301cb4a19eaa
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -27,13 +27,13 @@ El 8 de diciembre de 2020, una notificación indicó que el mundo que había est
 
 El 26 de noviembre de 2020, shoooou pidió a los miembros de la empresa constructora ayuda para tender vías en el Nether. El 30 de noviembre, teartan dijo que había acordado con Gui trasladar al subsuelo las vías de la zona de la base y que Yuki se había encargado de construir la estación. Ese día, teartan propuso combinar el ayuntamiento y la estación, y Yuki\_0909 dijo que reservaría espacio para un pasadizo. [Petición de ayuda para tender vías en el Nether](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Acuerdo para trasladar las vías al subsuelo](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Aviso de que Yuki asumió la construcción](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Propuesta de ayuntamiento y estación en un edificio](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Espacio para un pasadizo](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
 
-El 26 de noviembre de 2020, &#12390;&#12355;&#12354; informó de que había construido una casa aparte para que los jugadores pudieran criar y seleccionar aldeanos. En la misma conversación, Gui dijo que había aplicado una corrección y que creía que los aldeanos ya podían tener crías. &#12390;&#12355;&#12354; también dijo que Gumi había ampliado y reparado el edificio. [Ampliación y reparación del edificio por Gumi](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Informe sobre la casa aparte para aldeanos](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Informe de Gui sobre la corrección](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
+El 26 de noviembre de 2020, &#12390;&#12355;&#12354; informó de que había construido una casa aparte para que los jugadores pudieran criar y seleccionar aldeanos. En la misma conversación, Gui dijo que había aplicado una corrección y que creía que los aldeanos ya podían tener crías. &#12390;&#12355;&#12354; también dijo que Gumi había ampliado y reparado el edificio. Gui también adjuntó una captura en la que aparece un aldeano bebé. [Ampliación y reparación del edificio por Gumi](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Informe sobre la casa aparte para aldeanos](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Informe de Gui sobre la corrección](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
 
 En diciembre de 2020, てぃあ coordinó las primeras obras del ferrocarril y explicó el trámite que se pedía realizar antes de construir en aquella época. [Anuncio de la construcción ferroviaria](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
 El 5 de diciembre de 2020, un jugador preguntó por la orientación del nombre de una estación. teartan explicó que el equipo había colocado los elementos de acuerdo con la orientación del mapa. [Indicaciones sobre la orientación](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [Colocación de acuerdo con el mapa](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
 
-El 5 de diciembre de 2020, Youlinji12 planteó la idea de construir un museo de aves si la cantidad seguía aumentando. [Idea del museo de aves](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260)
+El 5 de diciembre de 2020, Youlinji12 planteó la idea de construir un museo de aves si la cantidad seguía aumentando. Youlinji12 también compartió una captura de un nenúfar expuesto en un marco. [Idea del museo de aves](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260) [Nenúfar expuesto en un marco](https://discord.com/channels/737538781024092170/737538781024092173/784483262327816253)
 
 En diciembre de 2020, てぃあ anunció la apertura de una wiki inicial con las reglas. [Publicación original](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
