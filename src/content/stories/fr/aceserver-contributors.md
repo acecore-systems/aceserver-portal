@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
+sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -544,6 +544,8 @@ Le 22 octobre 2021, taiyaki5190 a demandé s’il était possible de publier sur
 Le 12 septembre 2021, JagdFeind(jp) a annoncé le début de la rénovation de la ferme à monstres surélevée du village de Suke et a sollicité des idées de blocs et d’aménagement pour les étages d’apparition et de collecte par l’eau. [Appel à idées pour la ferme à monstres](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
 
 Le 30 janvier 2022, \_BE\_kurenohachi a dit que des personnes étaient disposées à aider et a partagé un projet de parc d’attractions assez grand, avec un mécanisme qui tirerait des feux d’artifice une seule fois la nuit.
+
+Le 27 janvier 2022, Yamada a présenté un bâtiment réalisé par vandalism et annoncé son intention de le mettre en vente. Le message décrivait des pièces du deuxième étage au deuxième sous-sol, un coin de pêche relié à un étang et un atelier bordé de fours. [Présentation du bâtiment par Yamada](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
 
 Le 20 février 2022, &#12414;&#12356;&#12369;&#12427; a demandé de l’aide pour niveler le terrain destiné à un labyrinthe. [Appel à préparer le terrain du labyrinthe](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 

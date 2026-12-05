@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
+sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -544,6 +544,8 @@ Am 22. Oktober 2021 fragte taiyaki5190, ob ein Wegweiser für das selbst gebaute
 Am 12. September 2021 meldete JagdFeind(jp), dass der Umbau der erhöhten Monsterfarm im Dorf Suke begonnen hatte, und bat um Vorschläge für Blöcke und die Gestaltung der Spawn- und Sammelbereiche mit Wasser. [Aufruf zur Gestaltung der Monsterfarm](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
 
 Am 30. Januar 2022 sagte \_BE\_kurenohachi, dass einige Personen helfen wollten, und stellte einen Plan für einen größeren Vergnügungspark vor. Eine Vorrichtung sollte nachts einmal ein Feuerwerk auslösen.
+
+Am 27. Januar 2022 stellte Yamada ein Bauwerk von vandalism vor und kündigte an, es zum Verkauf anzubieten. Der Beitrag beschrieb Räume vom zweiten Obergeschoss bis zum zweiten Untergeschoss, einen mit einem Teich verbundenen Angelplatz und eine Werkstatt mit vielen Öfen. [Yamadas Vorstellung des Bauwerks](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
 
 Am 20. Februar 2022 bat &#12414;&#12356;&#12369;&#12427; um Hilfe beim Einebnen des Geländes für ein Labyrinth. [Aufruf zur Mithilfe bei der Vorbereitung des Labyrinthgeländes](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 

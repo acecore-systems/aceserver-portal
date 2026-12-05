@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
+sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -544,6 +544,8 @@ El 22 de octubre de 2021, taiyaki5190 consultó si podía publicar en el tablón
 El 12 de septiembre de 2021, JagdFeind(jp) informó de que había empezado a remodelar la granja elevada de criaturas de la aldea Suke y pidió ideas de bloques y diseños para los pisos de aparición y recogida por corrientes de agua. [Convocatoria de diseños para la granja de criaturas](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
 
 El 30 de enero de 2022, \_BE\_kurenohachi dijo que contaba con personas dispuestas a ayudar y compartió su plan de construir un parque de atracciones bastante grande con un mecanismo para lanzar fuegos artificiales una sola vez de noche.
+
+El 27 de enero de 2022, Yamada presentó una construcción de vandalism y anunció que planeaba ponerla a la venta. Describió habitaciones desde la segunda planta hasta el segundo sótano, un punto de pesca conectado a un estanque y un taller con hileras de hornos. [Presentación del edificio por Yamada](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
 
 El 20 de febrero de 2022, &#12414;&#12356;&#12369;&#12427; pidió ayuda para nivelar el terreno donde se haría un laberinto. [Convocatoria para preparar el terreno del laberinto](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 

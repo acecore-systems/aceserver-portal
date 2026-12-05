@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
+sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -544,6 +544,8 @@ Em 22 de outubro de 2021, taiyaki5190 perguntou se poderia publicar no mural um 
 Em 12 de setembro de 2021, JagdFeind(jp) informou que havia começado a reformar a fazenda elevada de monstros da Vila Suke e pediu ideias de blocos e designs para os andares de surgimento e coleta por água. [Chamada de ideias para a fazenda de monstros](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
 
 Em 30 de janeiro de 2022, \_BE\_kurenohachi disse que tinha pessoas dispostas a ajudar e compartilhou o plano de construir um parque de diversões de porte considerável com um mecanismo para soltar fogos de artifício uma única vez à noite.
+
+Em 27 de janeiro de 2022, Yamada apresentou uma construção de vandalism e anunciou que pretendia colocá-la à venda. A publicação descrevia cômodos do segundo andar ao segundo subsolo, um local de pesca ligado a um lago e uma oficina cheia de fornalhas. [Apresentação da construção por Yamada](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
 
 Em 20 de fevereiro de 2022, &#12414;&#12356;&#12369;&#12427; pediu ajuda para nivelar o terreno para um labirinto. [Pedido de ajuda para preparar o terreno do labirinto](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 

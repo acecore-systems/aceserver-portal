@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
+sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -544,6 +544,8 @@ On October 22, 2021, taiyaki5190 asked whether a guide to the residential distri
 On September 12, 2021, JagdFeind(jp) said renovation had begun on the elevated mob farm in Suke Village and invited suggestions for block choices and designs for its spawning and water collection floors. [Call for mob farm designs](https://discord.com/channels/737538781024092170/779569416438415421/886428347884798012)
 
 On January 30, 2022, \_BE\_kurenohachi said people had offered to help and shared a plan to build a sizable amusement park with a mechanism that would set off fireworks just once at night.
+
+On January 27, 2022, Yamada introduced a building by vandalism and announced plans to offer it for sale. The post described rooms from the second floor to the second basement level, a fishing spot connected to a pond, and a workshop lined with furnaces. [Yamada’s introduction to the building](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
 
 On February 20, 2022, &#12414;&#12356;&#12369;&#12427; asked for help leveling the ground for a maze. [Call for help preparing the maze site](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 
