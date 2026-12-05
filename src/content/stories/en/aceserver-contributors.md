@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:3761e521d608e91c819165b3f8728e9d6023d57c8dd43c55e7926fa9a51acd4c
+sourceHash: sha256:13b9219b056ebb0f3acc0d5622f392f764b35d01096b3acd352f306d08a6a7be
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -418,6 +418,8 @@ On December 7, 2024, Take shared the plans for the year-end Tsunagu ASF event an
 On December 20, 2024, Yukke opened the player registration forum for the PvP Ace Cup. The same day, Take no Niwa revised the recreation building contest scoring, which used the time limit, time taken to build, and how complete the build was. [Opening of the player registration forum](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Recreation building contest scoring](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
 
 タケ made the poster for Ace Summer Festival in 2024. For the year-end “つなぐASF” event, taibon helped with the New Year countdown device. タケ reported the end of the full program in January 2025. [Poster announcement](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Countdown announcement](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Closing report](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
+
+On December 26, 2024, Yuri announced “Aceserver’s Initial D,” an ice boat tournament planned for New Year’s Eve. Yuri invited up to eight entrants and explained the head-to-head format, in which the first to finish three laps would win. [Ice boat tournament invitation](https://discord.com/channels/737538781024092170/774152638450237460/1321720130027130941)
 
 In September 2024, Yukke asked Aceserver Photography Club members to suggest locations and showed them where to post their album entries. On September 27, taibon852 posted photos and articles about the lobby, town hall, and POCKET ACES CASINO.
 
@@ -1065,6 +1067,8 @@ On March 31, 2022, while testing an item in Azkaban, taibon852 reported that it 
 
 On April 21, 2022, &#12414;&#12356;&#12369;&#12427; proposed dividing responsibility for helping new players get oriented by time slot. KOTA-SAN suggested leaving that help up to players who volunteered.
 
+In October 2021, Tia announced a plugin that made leaves decay faster after a tree was fully felled. Saplings would still drop as usual. [Plugin announcement](https://discord.com/channels/737538781024092170/774152638450237460/898446863013937183)
+
 On November 21, 2021, while discussing replanting crops, てぃあ thanked \_BE\_FibroidBugle for helping. [Thanks for helping](https://discord.com/channels/737538781024092170/737538781024092173/911821558635442196) [Reply from the contributor](https://discord.com/channels/737538781024092170/737538781024092173/911821776495976448)
 
 On December 28, 2021, はっくん explained the role of the Discord account-linking bot to a player. The following day, はっくん offered to show a player where prepared building plots were available. [Explanation of the account-linking bot](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Offer to show the building plots](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
@@ -1185,6 +1189,8 @@ On February 11, 2023, taka8621 shared Dynmap data generated on the main server a
 
 On March 6, 2023, Gui ran a trial database migration and reported that the migration took less time. On May 11, taka8621 explained that they were using a plugin to check server processing speed and network latency.
 
+In March 2023, taka8621 announced a trial on the resource server that changed how players summoned the Wither and managed beacons. Asutan reported that the tested changes had reached the main server and that Bedrock players could now place and break blocks above the Nether roof. Later that month, taka8621 announced a PvP setting that was disabled on login and could be toggled by each player. [Resource server trial](https://discord.com/channels/737538781024092170/774152638450237460/1081845497725194320) [Main server rollout](https://discord.com/channels/737538781024092170/774152638450237460/1084145190417203221) [PvP settings announcement](https://discord.com/channels/737538781024092170/774152638450237460/1086991718458609764)
+
 On March 21, 2023, taka8621 shared seven images of Aceserver’s custom recipes at the time. They showed examples using grass or petrified oak slabs as ingredients and recipes for enchanted books and equipment. On April 21, a collection of seven recipe charts from that period was posted and pinned on the public forum. [Seven pinned recipe charts](https://discord.com/channels/737538781024092170/779569416438415421/1098983752669077515)
 
 On March 23, 2023, NIkumatu514 asked whether a temporary portal could be set up from the event venue to the resource server.
@@ -1296,6 +1302,8 @@ In November 2025, a Minecraft and Discord chat integration made by あすたん 
 In November 2025, ゆり explained how to link Minecraft and Discord at the time and posted the general rules in the channel for acknowledging the rules. End&#12539;コッカー posted answers to common questions about confirming the rules and finding where to link Discord. [Minecraft and Discord linking guide](https://discord.com/channels/737538781024092170/1434155347832078398/1434158498148651008) [General rules in the rules confirmation channel](https://discord.com/channels/737538781024092170/1386851151428980856/1434162187475091529) [Rules confirmation and linking FAQ](https://discord.com/channels/737538781024092170/1104052367407718533/1438756485701173270)
 
 In November 2025, sekisei proposed an Ace Coin-linked shop for roles and cosmetic items, along with a feature for customizing profiles.
+
+On December 31, 2025, sekisei extended access to the “Season Creative” concept server through January 7 and called for someone to take over its management. The same announcement set January 5 as the planned deadline for voting in the concept server contest final. [Access extension, call for a manager, and contest final announcement](https://discord.com/channels/737538781024092170/774152638450237460/1455755990103494741)
 
 In December 2025, sekisei posted a guide to using the Season Creative concept server. In January 2026, sekisei reported handing its management over to sh31415. [Season Creative guide](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Management handover report](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
 

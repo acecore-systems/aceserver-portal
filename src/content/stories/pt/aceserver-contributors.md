@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:3761e521d608e91c819165b3f8728e9d6023d57c8dd43c55e7926fa9a51acd4c
+sourceHash: sha256:13b9219b056ebb0f3acc0d5622f392f764b35d01096b3acd352f306d08a6a7be
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -418,6 +418,8 @@ Em 7 de dezembro de 2024, Take apresentou os planos do evento de fim de ano Tsun
 Em 20 de dezembro de 2024, Yukke abriu o fórum de inscrição de jogadores para a Copa Ace de PvP. No mesmo dia, Take no Niwa revisou a pontuação do concurso de recriação de construções, baseada no limite de tempo, no tempo gasto e no grau de conclusão. [Abertura do fórum de inscrição](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Pontuação do concurso de recriação](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
 
 タケ criou o cartaz do Ace Summer Festival de 2024. No evento de fim de ano 「つなぐASF」, taibon ajudou com o dispositivo de contagem regressiva. タケ informou o encerramento de toda a programação em janeiro de 2025. [Anúncio do cartaz](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Anúncio da contagem regressiva](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Relato de encerramento](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
+
+Em 26 de dezembro de 2024, Yuri anunciou o «Initial D do Aceserver», um torneio de barcos no gelo previsto para a véspera de Ano-Novo. Yuri convidou até oito participantes e explicou as disputas individuais, em que venceria quem completasse três voltas primeiro. [Convite para o torneio de barcos no gelo](https://discord.com/channels/737538781024092170/774152638450237460/1321720130027130941)
 
 Em setembro de 2024, Yukke pediu ao clube de fotografia do Aceserver sugestões de locais para fotografar e indicou onde publicar as contribuições ao álbum. Em 27 de setembro, taibon852 publicou fotos e matérias sobre o lobby, a prefeitura e o POCKET ACES CASINO.
 
@@ -1065,6 +1067,8 @@ Em 31 de março de 2022, durante o teste de um item em Azkaban, taibon852 inform
 
 Em 21 de abril de 2022, &#12414;&#12356;&#12369;&#12427; propôs organizar por faixas de horário a orientação aos novos jogadores. KOTA-SAN sugeriu deixar essa ajuda a cargo de quem se oferecesse.
 
+Em outubro de 2021, Tia anunciou a adoção de um plugin que fazia as folhas sumirem mais rápido após o corte completo da árvore. As mudas continuavam a cair normalmente. [Anúncio do plugin](https://discord.com/channels/737538781024092170/774152638450237460/898446863013937183)
+
 Em 21 de novembro de 2021, durante uma conversa sobre replantar as culturas, てぃあ agradeceu a ajuda de \_BE\_FibroidBugle. [Agradecimento pela ajuda](https://discord.com/channels/737538781024092170/737538781024092173/911821558635442196) [Resposta de quem ajudou](https://discord.com/channels/737538781024092170/737538781024092173/911821776495976448)
 
 Em 28 de dezembro de 2021, はっくん explicou a um jogador a função do bot de vinculação de contas do Discord. No dia seguinte, ofereceu-se para mostrar onde ficavam os terrenos preparados. [Explicação do bot de vinculação](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Oferta de mostrar os terrenos](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
@@ -1185,6 +1189,8 @@ Em 11 de fevereiro de 2023, taka8621 compartilhou os dados do Dynmap gerados no 
 
 Em 6 de março de 2023, Gui fez uma migração de teste do banco de dados e relatou que ela levou menos tempo. Em 11 de maio, taka8621 explicou que usava um plugin para verificar a velocidade de processamento do servidor e a latência da rede.
 
+Em março de 2023, taka8621 anunciou um teste no servidor de recursos para mudar a invocação do Wither e o gerenciamento de sinalizadores. Asutan informou que as mudanças testadas chegaram ao servidor principal e que jogadores do Bedrock já podiam colocar e quebrar blocos acima do teto do Nether. Ainda naquele mês, taka8621 apresentou uma opção individual de PvP que começava desativada ao entrar. [Teste no servidor de recursos](https://discord.com/channels/737538781024092170/774152638450237460/1081845497725194320) [Implantação no servidor principal](https://discord.com/channels/737538781024092170/774152638450237460/1084145190417203221) [Anúncio das configurações de PvP](https://discord.com/channels/737538781024092170/774152638450237460/1086991718458609764)
+
 Em 21 de março de 2023, taka8621 compartilhou sete imagens com as receitas personalizadas que o Aceserver tinha na época. Elas mostravam exemplos que usavam grama ou lajes de carvalho petrificado como ingredientes e receitas de livros encantados e equipamentos. Em 21 de abril, uma coletânea com sete diagramas de receitas daquela época foi publicada e fixada no fórum público. [Sete diagramas de receitas na publicação fixada](https://discord.com/channels/737538781024092170/779569416438415421/1098983752669077515)
 
 Em 23 de março de 2023, NIkumatu514 perguntou se seria possível instalar um portal temporário do local do evento até o servidor de recursos.
@@ -1296,6 +1302,8 @@ Em novembro de 2025, foi introduzido um sistema de integração de chat entre Mi
 Em novembro de 2025, ゆり explicou como vincular Minecraft e Discord na época e publicou as regras gerais no canal destinado à confirmação delas. End&#12539;コッカー publicou perguntas frequentes para quem tinha dúvidas sobre a confirmação das regras ou onde concluir a vinculação com o Discord. [Guia de vinculação de Minecraft e Discord](https://discord.com/channels/737538781024092170/1434155347832078398/1434158498148651008) [Regras gerais no canal de confirmação](https://discord.com/channels/737538781024092170/1386851151428980856/1434162187475091529) [Perguntas frequentes sobre regras e vinculação](https://discord.com/channels/737538781024092170/1104052367407718533/1438756485701173270)
 
 Em novembro de 2025, sekisei propôs uma loja vinculada às Ace Coins para cargos e itens cosméticos, além de um recurso para personalizar perfis.
+
+Em 31 de dezembro de 2025, sekisei prorrogou o acesso ao servidor temático «Season Creative» até 7 de janeiro e procurou alguém para assumir sua administração. No mesmo anúncio, informou que a votação da final do concurso de servidores temáticos estava prevista para terminar em 5 de janeiro. [Prorrogação do acesso, busca por administrador e anúncio da final](https://discord.com/channels/737538781024092170/774152638450237460/1455755990103494741)
 
 Em dezembro de 2025, sekisei publicou orientações para usar o servidor temático Season Creative. Em janeiro de 2026, informou que havia transferido a gestão do servidor para sh31415. [Guia do Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Relato da transferência da gestão](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
 
