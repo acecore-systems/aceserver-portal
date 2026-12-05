@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:f5b8b80055694284ea4b2f3e5011345dceb4dc425a4cbb24bbc47c5d228f3803
+sourceHash: sha256:a7949c75e8dd01fcae3122cf3142392f45a04bc4947628e0f23159122dfd04df
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -193,6 +193,8 @@ On May 22, 2022, Edamame announced that an event had ended and asked players to 
 
 On July 22, 2022, Take shared a video on Discord documenting the Iroha Festival fireworks and other scenes. [Iroha Festival video post](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
+On August 10, 2022, KOTA-SAN announced a limited-time quiz about server staff member Hatt. [Announcement of the Hatt quiz](https://discord.com/channels/737538781024092170/774152638450237460/1006865668722933760)
+
 On August 3, 2022, &#12479;&#12465;&#12398;&#24237; asked players to suggest a name for the station next to the original spawn point and shared an in-game screenshot of the station. [Call for station names](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Station screenshot](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
 
 On August 4, 2022, Take no Niwa shared an in-game aerial screenshot of a circular arena and its waterfront surroundings. [Aerial view of the arena and surroundings](https://discord.com/channels/737538781024092170/737538781024092173/1004564718251430022)
@@ -361,6 +363,8 @@ The festival staffing schedule named Ohagi for running tag and preparing command
 
 On December 7, 2024, Take shared the plans for the year-end Tsunagu ASF event and invited the community to help make it happen. [Tsunagu ASF event plans](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
+On December 20, 2024, Yukke opened the player registration forum for the PvP Ace Cup. The same day, Take no Niwa revised the recreation building contest scoring, which used the time limit, time taken to build, and how complete the build was. [Opening of the player registration forum](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Recreation building contest scoring](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
+
 タケ made the poster for Ace Summer Festival in 2024. For the year-end “つなぐASF” event, taibon helped with the New Year countdown device. タケ reported the end of the full program in January 2025. [Poster announcement](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Countdown announcement](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Closing report](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
 
 In September 2024, Yukke asked Aceserver Photography Club members to suggest locations and showed them where to post their album entries. On September 27, taibon852 posted photos and articles about the lobby, town hall, and POCKET ACES CASINO.
@@ -443,6 +447,8 @@ For the event at the end of 2025, ハルビィ, セキセイ and タケ helped w
 
 A December 2025 announcement explained how players could join a planned photo shoot for a new header image at Tōgenkyō Shrine. [Photo shoot invitation](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 
+On October 17, 2025, sekisei launched the Concept Server Contest and called for players to submit ideas for servers they wanted to build. On January 2, 2026, End Cocker announced a timed event in which players would work together to defeat three bosses. [Call for Concept Server Contest entries](https://discord.com/channels/737538781024092170/774152638450237460/1428682221631443067) [Three-boss time attack announcement](https://discord.com/channels/737538781024092170/774152638450237460/1456593939447676968)
+
 For the concept server contest in autumn 2025, sekisei prepared a submission template. At the end of December, sekisei presented four finalists and held a vote. The finalists were 山田’s liminal spaces, Mugi’s AceTechModPvP, Yukke’s creative server, and タケ’s old main server. In the January 3, 2026 tally, 山田’s liminal-space proposal received the most votes, at 38%.
 
 Other submissions included Mugi’s Curse You, Mythic and ATM, 山田’s robots, タケ’s Let’s Take the Ace Train, Defend Maikura City by &#12454;&#12455;&#12531;&#12486;&#12451; (Hosttech255), Moon\_666’s high-difficulty Ender Dragon battle, sekisei’s seasonal building, and sh’s Chef’s Whim Server.
@@ -464,6 +470,8 @@ In February and August 2026, sh introduced the Aceserver Revitalization Committe
 In February 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; asked players to submit photos for social media posts. LuMiSIA\_&#26376;&#31070;&#24736;&#33673;, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;, Amagi\_467, Moon\_666, CP-sinzin, Yukke, and あすたん submitted photos for consideration for social media posts.
 
 In February 2026, End&#12539;コッカー announced the Aceserver Photo Contest and listed February 16 to 28 as the submission period. End&#12539;コッカー provided sample submissions for both the general and staff categories. キツネコ entered a photo showing drainage work in progress. [2026 Photo Contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
+
+After the photo contest opened, End Cocker explained that entrants without an X account could submit their photos through the staff entry option. [Submitting without an X account](https://discord.com/channels/737538781024092170/774152638450237460/1473310989234737328)
 
 On New Year’s Eve 2025, Take no Niwa shared a screenshot of the in-game board displaying the previous year’s ema wish plaques. [Photo of the previous year’s ema](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
 
@@ -955,6 +963,8 @@ On September 27, 2021, はっくん announced the start of filming a guide to Ac
 
 On October 1, 2021, KOTA-SAN said they could still pass questions along to the server team after stepping away from their role on it. [Notice about passing questions to the server team](https://discord.com/channels/737538781024092170/773171457487929344/893335023158173729)
 
+On November 28, 2021, as more players joined, Tia directed newcomers to the server rules on the official site. [Rules reminder for new players](https://discord.com/channels/737538781024092170/774152638450237460/914496935082213448)
+
 In January 2022, YM reported writing a book with joining instructions for new players. YM suggested placing the book on a lectern either in the lobby or inside the black train where players spawned when they first joined the survival server. Another option was to put the instructions in the initial welcome message. はっ said the message seemed feasible, and YM asked to use that approach.
 
 On February 24, 2022, ringoponn asked whether Azkaban was a world for gathering resources. はっ explained that Azkaban was to be treated as a world in its own right, and yanyan_fafnir described the design idea of a world where players could take risks to obtain items and other rewards.
@@ -1057,6 +1067,8 @@ On August 30, 2022, Sh31415 explained that the Overworld and Nether portal posit
 
 On September 5, 2022, sh offered to help with restoring the old server and Azkaban if anyone needed a hand. [Offer to help with restoration](https://discord.com/channels/737538781024092170/773171457487929344/1016001002085818428)
 
+On November 6, 2022, taka8621 announced that, following a survey, the server would use a command-based protection plugin with the same settings as the old main server. On December 29, Yukke reported fixing a spot that endermen could teleport to at an enderman farm. [Results of the protection plugin survey](https://discord.com/channels/737538781024092170/774152638450237460/1038757787641057290) [Enderman farm repair report](https://discord.com/channels/737538781024092170/774152638450237460/1058026086346260510)
+
 In September 2022, Gui announced a test release of the site. In October, Gui reported separating the blog from the documentation and setting up pages that multiple people could edit. taka8621 requested command guides, illustrated guides to facilities, and maps. yanyan proposed editable pages. In January 2023, &#33775;\*HAiNE tried the wiki editing environment and raised a question about how readers would navigate if guidance were split across pages.
 
 From July to August 2022, KOTA-SAN explained the policies of the time for building applications and land clearing. In October, taka8621 explained how community applications and chunk loaders were handled.
@@ -1098,6 +1110,8 @@ On June 9, 2023, new and longtime players were invited to suggest questions for 
 In June 2023, タケ asked in the English chat channel whether there was a bot that could translate between English and Japanese.
 
 On June 24, 2023, タケ reported that the game tended to crash when they entered the staff-run trading post on Nintendo Switch. [Nintendo Switch crash report](https://discord.com/channels/737538781024092170/773171457487929344/1122011036246097970)
+
+In June 2023, Asutan shared a notice and a detection tool for malware affecting Minecraft mods. In October, Asutan announced the planned switch for first connections from the lobby to the HUB and explained how to reach the staff trading area and resource server from there. On December 17 and 18, Yuri each time reported that access had been restored. [Minecraft mod security notice](https://discord.com/channels/737538781024092170/774152638450237460/1116005161605804174) [HUB transition announcement](https://discord.com/channels/737538781024092170/774152638450237460/1165423758257967135) [December 17 service restoration notice](https://discord.com/channels/737538781024092170/774152638450237460/1185801504389611541) [December 18 service restoration notice](https://discord.com/channels/737538781024092170/774152638450237460/1186264411791425598)
 
 In July 2023, Yukke announced creating a new resource server world. [Resource world announcement](https://discord.com/channels/737538781024092170/774152638450237460/1135574163080364103)
 
@@ -1186,6 +1200,8 @@ In November 2025, ゆり explained how to link Minecraft and Discord at the time
 In November 2025, sekisei proposed an Ace Coin-linked shop for roles and cosmetic items, along with a feature for customizing profiles.
 
 In December 2025, sekisei posted a guide to using the Season Creative concept server. In January 2026, sekisei reported handing its management over to sh31415. [Season Creative guide](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Management handover report](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+In November 2025, sekisei announced that maintenance was complete and players could connect on the latest Bedrock Edition version available at the time. In December, sekisei announced the planned Season Alpha update. In May 2026, sekisei reported that the survival server had reopened, and in July announced the completion of maintenance and explained how to access the resource server. [Maintenance completed with Bedrock Edition support](https://discord.com/channels/737538781024092170/774152638450237460/1441799489420656691) [Season Alpha update schedule](https://discord.com/channels/737538781024092170/774152638450237460/1448137216365957221) [Survival server reopening](https://discord.com/channels/737538781024092170/774152638450237460/1499660333516722277) [Maintenance completion and resource server access](https://discord.com/channels/737538781024092170/774152638450237460/1531839455655362710)
 
 On December 4, 2025, sekisei explained how to enter Season Creative at the time, using a gold ore block as a landmark. The accompanying screenshot showed a plaza with gold ore and rails. [Historical entrance guidance](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [Screenshot accompanying the entrance guidance](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 

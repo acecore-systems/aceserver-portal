@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:f5b8b80055694284ea4b2f3e5011345dceb4dc425a4cbb24bbc47c5d228f3803
+sourceHash: sha256:a7949c75e8dd01fcae3122cf3142392f45a04bc4947628e0f23159122dfd04df
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -193,6 +193,8 @@ El 22 de mayo de 2022, Edamame anunció el final de un evento y pidió contar la
 
 El 22 de julio de 2022, Take compartió en Discord un vídeo con los fuegos artificiales del festival Iroha y otras escenas. [Vídeo del festival Iroha](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
+El 10 de agosto de 2022, KOTA-SAN anunció un concurso de preguntas por tiempo limitado sobre Hatt, integrante del equipo del servidor. [Anuncio del concurso sobre Hatt](https://discord.com/channels/737538781024092170/774152638450237460/1006865668722933760)
+
 El 3 de agosto de 2022, &#12479;&#12465;&#12398;&#24237; pidió propuestas de nombre para la estación junto al punto de aparición original y compartió una captura de la estación dentro del juego. [Convocatoria para nombrar la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373425910988850) [Captura de la estación](https://discord.com/channels/737538781024092170/1004373419359486072/1004373559801557043)
 
 El 4 de agosto de 2022, Take no Niwa compartió una captura aérea del recinto circular junto al agua y sus alrededores. [Vista aérea del recinto y sus alrededores](https://discord.com/channels/737538781024092170/737538781024092173/1004564718251430022)
@@ -361,6 +363,8 @@ El reparto de tareas del festival asignaba a Ohagi la organización del juego de
 
 El 7 de diciembre de 2024, Take compartió los planes del evento de fin de año Tsunagu ASF e invitó a colaborar. [Planes de Tsunagu ASF](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
+El 20 de diciembre de 2024, Yukke abrió el foro de inscripción para la Copa Ace de PvP. Ese día, Take no Niwa revisó las reglas de puntuación del concurso de recreación de construcciones, basadas en el límite de tiempo, el tiempo empleado y el grado de acabado. [Apertura del foro de inscripción](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Puntuación del concurso de recreación](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
+
 タケ creó el cartel del Ace Summer Festival de 2024. En el evento de fin de año «つなぐASF», taibon ayudó con el dispositivo de cuenta regresiva. タケ informó del fin de todas las actividades en enero de 2025. [Anuncio del cartel](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Anuncio de la cuenta regresiva](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Informe de cierre](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
 
 En septiembre de 2024, Yukke pidió al club de fotografía de Aceserver que propusiera lugares para las sesiones e indicó dónde publicar las aportaciones al álbum. El 27 de septiembre, taibon852 publicó fotos y artículos sobre el vestíbulo, el ayuntamiento y POCKET ACES CASINO.
@@ -443,6 +447,8 @@ En el evento de finales de 2025, ハルビィ, セキセイ y タケ ayudaron co
 
 Un anuncio de diciembre de 2025 explicó cómo sumarse a una sesión de fotos prevista en el santuario Tōgenkyō para crear una nueva imagen de cabecera. [Invitación a la sesión de fotos](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 
+El 17 de octubre de 2025, sekisei abrió el concurso de servidores temáticos e invitó a los jugadores a enviar ideas para servidores que querían crear. El 2 de enero de 2026, End Cocker anunció una prueba cronometrada en la que los jugadores colaborarían para derrotar a tres jefes. [Convocatoria del concurso de servidores temáticos](https://discord.com/channels/737538781024092170/774152638450237460/1428682221631443067) [Anuncio de la prueba contra tres jefes](https://discord.com/channels/737538781024092170/774152638450237460/1456593939447676968)
+
 Para el concurso de servidores temáticos del otoño de 2025, sekisei preparó una plantilla de inscripción. A finales de diciembre presentó cuatro finalistas y organizó la votación. Los finalistas fueron los espacios liminales de 山田, AceTechModPvP de Mugi, el servidor creativo de Yukke y el antiguo servidor principal de タケ. En el recuento del 3 de enero de 2026, el proyecto de espacios liminales de 山田 fue el más votado, con un 38%.
 
 Otras propuestas fueron Maldito Mythic y ATM de Mugi, los robots de 山田, Viajemos en el tren Ace de タケ, Defiende la ciudad de Maikura de &#12454;&#12455;&#12531;&#12486;&#12451; (Hosttech255), el combate de dificultad elevada contra el dragón del End de Moon\_666, la construcción por temporadas de sekisei y El servidor a capricho del chef de sh.
@@ -464,6 +470,8 @@ En febrero y agosto de 2026, sh presentó las actividades de organización de ev
 En febrero de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; solicitó fotos para publicaciones promocionales en redes sociales. LuMiSIA\_&#26376;&#31070;&#24736;&#33673;, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;, Amagi\_467, Moon\_666, CP-sinzin, Yukke y あすたん enviaron fotos para que se consideraran para publicaciones promocionales en redes sociales.
 
 En febrero de 2026, End&#12539;コッカー anunció el Concurso de Fotografía de Aceserver e indicó que las fotos podían enviarse del 16 al 28 de febrero. Preparó ejemplos de participación para las categorías general y del equipo de gestión. キツネコ presentó una foto de un trabajo de drenaje en curso. [Anuncio del Concurso de Fotografía de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
+
+Una vez abierto el concurso de fotografía, End Cocker explicó que quienes no tuvieran cuenta en X podían enviar fotos a través del equipo de administración. [Cómo participar sin una cuenta en X](https://discord.com/channels/737538781024092170/774152638450237460/1473310989234737328)
 
 En la víspera de Año Nuevo de 2025, Take no Niwa compartió una captura del tablón del juego que mostraba las tablillas de deseos ema del año anterior. [Imagen de las tablillas ema del año anterior](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
 
@@ -955,6 +963,8 @@ El 27 de septiembre de 2021, はっくん anunció que empezaba a grabar una gu�
 
 El 1 de octubre de 2021, KOTA-SAN comunicó que podía seguir trasladando consultas al equipo del servidor después de dejar su puesto en él. [Aviso sobre la posibilidad de trasladar consultas](https://discord.com/channels/737538781024092170/773171457487929344/893335023158173729)
 
+El 28 de noviembre de 2021, ante la llegada de más jugadores, Tia recordó a los recién llegados que consultaran las reglas en el sitio oficial. [Recordatorio de las reglas para nuevos jugadores](https://discord.com/channels/737538781024092170/774152638450237460/914496935082213448)
+
 En enero de 2022, YM informó de que había escrito un libro con instrucciones para nuevos jugadores. Sugirió colocarlo en un atril, en el vestíbulo o dentro del tren negro en el que aparecían los jugadores al entrar por primera vez en el servidor de supervivencia. También propuso incluir las instrucciones en el mensaje inicial de bienvenida. はっ respondió que lo del mensaje parecía viable y YM pidió seguir esa opción.
 
 El 24 de febrero de 2022, ringoponn preguntó si Azkaban era un mundo para reunir recursos. はっ explicó que se consideraría un mundo independiente, y yanyan_fafnir describió la idea de un mundo donde los jugadores podían asumir riesgos a cambio de objetos y otras recompensas.
@@ -1057,6 +1067,8 @@ El 30 de agosto de 2022, Sh31415 explicó que las ubicaciones de los portales de
 
 El 5 de septiembre de 2022, sh se ofreció a ayudar con la recuperación del servidor anterior y de Azkaban si hacía falta. [Ofrecimiento de ayuda para la recuperación](https://discord.com/channels/737538781024092170/773171457487929344/1016001002085818428)
 
+El 6 de noviembre de 2022, tras una encuesta, taka8621 anunció que se usaría un plugin de protección basado en comandos con la misma configuración que el antiguo servidor principal. El 29 de diciembre, Yukke informó de que había reparado un punto al que podían teletransportarse los endermen en una granja. [Resultados de la encuesta sobre el plugin de protección](https://discord.com/channels/737538781024092170/774152638450237460/1038757787641057290) [Informe de reparación de la granja de endermen](https://discord.com/channels/737538781024092170/774152638450237460/1058026086346260510)
+
 En septiembre de 2022, Gui anunció una versión de prueba del sitio. En octubre informó de que había separado el blog de la documentación y preparado páginas que varias personas podían editar. taka8621 pidió guías de comandos, guías de instalaciones con imágenes y mapas. yanyan propuso páginas editables. En enero de 2023, &#33775;\*HAiNE probó el entorno de edición de la wiki y planteó cómo se orientarían los lectores si las guías quedaban repartidas entre distintas páginas.
 
 Entre julio y agosto de 2022, KOTA-SAN explicó los criterios de la época para solicitar permisos de construcción y preparar terrenos. En octubre, taka8621 explicó cómo se gestionaban las solicitudes de comunidades y los cargadores de chunks.
@@ -1098,6 +1110,8 @@ El 9 de junio de 2023 se invitó a jugadores nuevos y veteranos a proponer pregu
 En junio de 2023, タケ preguntó en el canal de conversación en inglés si había algún bot capaz de traducir entre inglés y japonés.
 
 El 24 de junio de 2023, タケ informó de que el juego tendía a cerrarse al entrar en el puesto comercial del equipo del servidor desde Nintendo Switch. [Informe de cierres en Nintendo Switch](https://discord.com/channels/737538781024092170/773171457487929344/1122011036246097970)
+
+En junio de 2023, Asutan compartió un aviso sobre malware en mods de Minecraft y una herramienta de detección. En octubre, anunció el cambio previsto del vestíbulo al HUB para la primera conexión y explicó cómo acceder desde allí a la zona comercial oficial y al servidor de recursos. El 17 y el 18 de diciembre, Yuri comunicó que el acceso se había restablecido. [Aviso de seguridad sobre mods de Minecraft](https://discord.com/channels/737538781024092170/774152638450237460/1116005161605804174) [Anuncio del cambio al HUB](https://discord.com/channels/737538781024092170/774152638450237460/1165423758257967135) [Aviso de restablecimiento del 17 de diciembre](https://discord.com/channels/737538781024092170/774152638450237460/1185801504389611541) [Aviso de restablecimiento del 18 de diciembre](https://discord.com/channels/737538781024092170/774152638450237460/1186264411791425598)
 
 En julio de 2023, Yukke anunció la creación de un nuevo mundo para el servidor de recursos. [Anuncio del mundo de recursos](https://discord.com/channels/737538781024092170/774152638450237460/1135574163080364103)
 
@@ -1186,6 +1200,8 @@ En noviembre de 2025, ゆり explicó cómo se vinculaban Minecraft y Discord en
 En noviembre de 2025, sekisei propuso una tienda vinculada a las Ace Coins para roles y objetos cosméticos, además de una función para personalizar perfiles.
 
 En diciembre de 2025, sekisei explicó cómo usar Season Creative, un servidor temático. En enero de 2026, informó de que había traspasado su administración a sh31415. [Guía de Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Informe del traspaso de la administración](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+En noviembre de 2025, sekisei comunicó el fin del mantenimiento y la reapertura del acceso con la versión de Bedrock Edition más reciente en ese momento. En diciembre anunció el plan de actualización a la temporada alfa. En mayo de 2026 informó de la reapertura del servidor de supervivencia. En julio anunció el fin del mantenimiento y explicó cómo acceder al servidor de recursos. [Fin del mantenimiento y compatibilidad con Bedrock Edition](https://discord.com/channels/737538781024092170/774152638450237460/1441799489420656691) [Plan de actualización a la temporada alfa](https://discord.com/channels/737538781024092170/774152638450237460/1448137216365957221) [Reapertura del servidor de supervivencia](https://discord.com/channels/737538781024092170/774152638450237460/1499660333516722277) [Fin del mantenimiento y acceso al servidor de recursos](https://discord.com/channels/737538781024092170/774152638450237460/1531839455655362710)
 
 El 4 de diciembre de 2025, sekisei explicó cómo se entraba entonces a Season Creative tomando un bloque de mena de oro como referencia. La captura adjunta mostraba una plaza con mena de oro y raíles. [Indicaciones de acceso de la época](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [Captura adjunta a las indicaciones](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 
