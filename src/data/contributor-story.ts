@@ -334,6 +334,36 @@ export const contributorProfiles = [
     playerName: 'Amagi_467',
     image: '/uploads/contributors/amagi_467.png',
   },
+  {
+    id: 'summerFestivalProgram',
+    name: 'ゆりくん',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/BM_tsukiyurikun_.png
+    playerName: 'BM_tsukiyurikun_',
+    image: '/uploads/contributors/bm_tsukiyurikun.png',
+  },
+  {
+    id: 'summerFireworksPreparation',
+    name: 'miin2000',
+    month: '2024-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'miin2000',
+    image: '/uploads/contributors/miin2000.png',
+  },
+  {
+    id: 'summerFireworksSupport',
+    name: 'usualparrot',
+    month: '2024-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'usualparrot',
+    image: '/uploads/contributors/usualparrot.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -422,6 +452,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      summerFestivalProgram:
+        '2022年の新夏祭りで、花火大会やPV試聴会など当日のプログラムを案内しました。',
+      summerFireworksPreparation:
+        '2024年の夏祭りで、花火の準備を手伝い、最初の3列がそろったと報告しました。',
+      summerFireworksSupport:
+        '2024年の夏祭りで大玉花火の準備を手伝い、miin2000から感謝を伝えられました。',
       gameShortcut: 'ゲーム内に近道を作り、完成を画像付きで報告しました。',
       earlyLibraBuild:
         '開設初期に、ゲーム内チャットで建築の完成を報告しました。',
@@ -521,6 +557,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      summerFestivalProgram:
+        'Announced the program for the 2022 summer festival, including the fireworks show and PV screening.',
+      summerFireworksPreparation:
+        'Helped prepare the fireworks for the 2024 summer festival and reported that the first three rows were ready.',
+      summerFireworksSupport:
+        'Helped prepare the large fireworks at the 2024 summer festival and received thanks from miin2000.',
       gameShortcut:
         'Built an in-game shortcut and shared a picture of the completed route.',
       earlyLibraBuild:
@@ -631,6 +673,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      summerFestivalProgram:
+        '公布了 2022 年夏祭当天的节目，包括烟花大会和宣传片试映。',
+      summerFireworksPreparation:
+        '协助准备 2024 年夏祭的烟花，并报告前三排已经备好。',
+      summerFireworksSupport:
+        '协助准备 2024 年夏祭的大型烟花，miin2000 为此向其致谢。',
       gameShortcut: '在游戏中修建了一条近路，并附图报告完工。',
       earlyLibraBuild: '在服务器开设初期，通过游戏聊天报告一项建筑完工。',
       readingCafe: '在站区 Ekichika 建造了供访客读书的阅读咖啡馆。',
@@ -714,6 +762,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      summerFestivalProgram:
+        'Anunció el programa del festival de verano de 2022, con los fuegos artificiales y la proyección del vídeo promocional.',
+      summerFireworksPreparation:
+        'Ayudó a preparar los fuegos artificiales del festival de verano de 2024 e informó de que las tres primeras filas estaban listas.',
+      summerFireworksSupport:
+        'Ayudó a preparar los fuegos artificiales de gran tamaño del festival de verano de 2024 y recibió el agradecimiento de miin2000.',
       gameShortcut:
         'Construyó un atajo en el juego y compartió una imagen de la ruta terminada.',
       earlyLibraBuild:
@@ -829,6 +883,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      summerFestivalProgram:
+        'Divulgou o programa da festa de verão de 2022, incluindo o fogo de artifício e a exibição do vídeo promocional.',
+      summerFireworksPreparation:
+        'Ajudou a preparar o fogo de artifício da festa de verão de 2024 e informou que as três primeiras filas estavam prontas.',
+      summerFireworksSupport:
+        'Ajudou a preparar os foguetes maiores da festa de verão de 2024 e recebeu o agradecimento de miin2000.',
       gameShortcut:
         'Construiu um atalho no jogo e compartilhou uma imagem do caminho pronto.',
       earlyLibraBuild:
@@ -945,6 +1005,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      summerFestivalProgram:
+        'A annoncé le programme du festival d’été 2022, dont le feu d’artifice et la projection de la vidéo promotionnelle.',
+      summerFireworksPreparation:
+        'A aidé à préparer le feu d’artifice du festival d’été 2024 et a indiqué que les trois premières rangées étaient prêtes.',
+      summerFireworksSupport:
+        'A aidé à préparer les gros feux d’artifice du festival d’été 2024 et a reçu les remerciements de miin2000.',
       gameShortcut:
         'A construit un raccourci dans le jeu et partagé une image du passage terminé.',
       earlyLibraBuild:
@@ -1060,6 +1126,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      summerFestivalProgram:
+        '2022년 여름 축제에서 불꽃놀이와 홍보 영상 시사회 등 당일 프로그램을 안내했습니다.',
+      summerFireworksPreparation:
+        '2024년 여름 축제의 불꽃놀이 준비를 돕고 첫 세 줄의 준비를 마쳤다고 알렸습니다.',
+      summerFireworksSupport:
+        '2024년 여름 축제에서 대형 폭죽을 준비하는 데 도움을 주었고, miin2000이 감사를 전했습니다.',
       gameShortcut:
         '게임 속 지름길을 만들고 완성한 모습의 사진을 공유했습니다.',
       earlyLibraBuild:
@@ -1163,6 +1235,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      summerFestivalProgram:
+        'Kündigte das Programm des Sommerfests 2022 mit Feuerwerk und Vorführung des Werbevideos an.',
+      summerFireworksPreparation:
+        'Half beim Feuerwerk für das Sommerfest 2024 und meldete, dass die ersten drei Reihen bereit waren.',
+      summerFireworksSupport:
+        'Half beim Vorbereiten der großen Feuerwerkskörper für das Sommerfest 2024 und erhielt dafür Dank von miin2000.',
       gameShortcut:
         'Baute im Spiel eine Abkürzung und zeigte den fertigen Weg auf einem Bild.',
       earlyLibraBuild:
@@ -1277,6 +1355,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      summerFestivalProgram:
+        'Объявил программу летнего фестиваля 2022 года, в том числе фейерверк и показ рекламного ролика.',
+      summerFireworksPreparation:
+        'Помогал готовить фейерверк к летнему фестивалю 2024 года и сообщил, что первые три ряда готовы.',
+      summerFireworksSupport:
+        'Помогал готовить крупные фейерверки к летнему фестивалю 2024 года, за что miin2000 поблагодарил его.',
       gameShortcut:
         'Построил в игре короткий проход и поделился снимком готового маршрута.',
       earlyLibraBuild:
