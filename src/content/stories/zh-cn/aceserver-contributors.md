@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
+sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -245,7 +245,7 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 
 2023年4月8日，`Rina''`在当时的 Ace 食堂频道邀请大家参加春季线下聚会。 [春季线下聚会邀请](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
-2023 年 4 月，ゆり 和 Inuneko 分别在 Discord 介绍了官方频道发布的第二期 Ace Server 宣传片。 [ゆり 的分享](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Inuneko 的分享](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+2023 年 4 月，ゆり 和 Inuneko 分别在 Discord 介绍了官方频道发布的第二期 Ace Server 宣传片。 [第 2 季官方宣传片（2023 年 4 月 19 日发布）](https://www.youtube.com/watch?v=03XvopRIHCc) [ゆり 的分享](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Inuneko 的分享](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
 
 2023年3月，Yukke说明了观赛VIP席的申请方式和所含权益。4月，entoYamKalRZO64在公告板的归档讨论串中点评了几种路线设计，指出哪一种最像赛道，以及哪一种轮廓独特。 entoYamKalRZO64 分享了画在地形图上的十种赛道方案，还提供了一张可供大家画上新方案的底图。 [VIP席指南](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [赛道设计点评](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [供绘制新路线的底图](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [对一条独特赛道的点评](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091)
 

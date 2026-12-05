@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
+sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -245,7 +245,7 @@ For Ace Fest Offline in spring 2023, Gui posted the official announcements and �
 
 On April 8, 2023, `Rina''` invited people to join the spring meetup in the Ace Cafeteria channel. [Invitation to the spring meetup](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
-In April 2023, ゆり and Inuneko each shared the season two Ace Server promotional video from the official channel on Discord. [ゆり’s post](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Inuneko’s post](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+In April 2023, ゆり and Inuneko each shared the season two Ace Server promotional video from the official channel on Discord. [Official Season 2 video, published April 19, 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [ゆり’s post](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Inuneko’s post](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
 
 In March 2023, Yukke posted instructions for reserving VIP spectator seats and explained what they included. In April, in an archived bulletin-board thread, entoYamKalRZO64 commented on proposed layouts, including which looked most like a circuit and which stood out for its unusual shape. entoYamKalRZO64 shared ten layouts drawn on a map of the terrain, along with a base map that others could draw on. [VIP seating instructions](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comments on a proposed layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Base map for new layouts](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comments on an unusual layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
+sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -245,7 +245,7 @@ Pour l’Ace Fest Offline du printemps 2023, Gui a publié les annonces officiel
 
 Le 8 avril 2023, `Rina''` a invité les joueurs à participer à la rencontre en personne du printemps dans le salon Cantine Ace de l’époque. [Invitation à la rencontre du printemps](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
-En avril 2023, ゆり et Inuneko ont chacun partagé sur Discord la vidéo promotionnelle officielle de la deuxième saison d’Ace Server. [Publication de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publication d’Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+En avril 2023, ゆり et Inuneko ont chacun partagé sur Discord la vidéo promotionnelle officielle de la deuxième saison d’Ace Server. [Vidéo officielle de la saison 2, publiée le 19 avril 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [Publication de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publication d’Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
 
 En mars 2023, Yukke a expliqué comment réserver des places VIP pour les spectateurs et ce qu’elles comprenaient. En avril, dans un fil archivé du tableau d’affichage, entoYamKalRZO64 a commenté les tracés proposés et relevé celui qui ressemblait le plus à un circuit ainsi que celui qui se distinguait par sa forme inhabituelle. entoYamKalRZO64 a partagé dix tracés dessinés sur une carte du terrain ainsi qu’un fond de carte sur lequel ajouter d’autres tracés. [Informations sur les places VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Commentaire sur un tracé proposé](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Fond de carte pour de nouveaux tracés](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Commentaire sur un tracé inhabituel](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091)
 

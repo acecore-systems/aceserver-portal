@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
+sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -245,7 +245,7 @@ Para el Ace Fest Offline de primavera de 2023, Gui publicó los anuncios oficial
 
 El 8 de abril de 2023, `Rina''` invitó a participar en el encuentro presencial de primavera en el canal Comedor Ace de aquella época. [Invitación al encuentro de primavera](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
-En abril de 2023, ゆり e Inuneko compartieron en Discord el vídeo promocional oficial de la segunda temporada de Ace Server. [Publicación de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publicación de Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+En abril de 2023, ゆり e Inuneko compartieron en Discord el vídeo promocional oficial de la segunda temporada de Ace Server. [Vídeo oficial de la segunda temporada, publicado el 19 de abril de 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [Publicación de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publicación de Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
 
 En marzo de 2023, Yukke explicó cómo reservar localidades VIP para espectadores y qué incluían. En abril, en un hilo archivado del tablón, entoYamKalRZO64 comentó varios trazados propuestos y señaló cuál se parecía más a un circuito y cuál destacaba por su forma inusual. entoYamKalRZO64 compartió diez trazados dibujados sobre un mapa del terreno y un mapa base en el que se podían dibujar otros recorridos. [Instrucciones sobre las localidades VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comentario sobre un trazado propuesto](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Mapa base para otros recorridos](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comentario sobre un trazado inusual](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091)
 

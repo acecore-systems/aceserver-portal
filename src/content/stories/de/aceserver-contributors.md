@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
+sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -245,7 +245,7 @@ Für das Ace Fest Offline im Frühjahr 2023 veröffentlichte Gui die offiziellen
 
 Am 8. April 2023 lud `Rina''` im damaligen Kanal Ace-Kantine zum persönlichen Frühlingstreffen ein. [Einladung zum Frühlingstreffen](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
-Im April 2023 teilten ゆり und Inuneko auf Discord jeweils das offizielle Werbevideo zur zweiten Saison von Ace Server. [Beitrag von ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Beitrag von Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+Im April 2023 teilten ゆり und Inuneko auf Discord jeweils das offizielle Werbevideo zur zweiten Saison von Ace Server. [Offizielles Video zur zweiten Saison, veröffentlicht am 19. April 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [Beitrag von ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Beitrag von Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
 
 Im März 2023 erklärte Yukke, wie VIP-Zuschauerplätze reserviert werden konnten und was sie umfassten. Im April kommentierte entoYamKalRZO64 in einem archivierten Thread an der Pinnwand mehrere Streckenentwürfe und beschrieb, welcher am ehesten wie eine Rennstrecke aussah und welcher durch seine ungewöhnliche Form auffiel. entoYamKalRZO64 teilte zehn Entwürfe auf einer Geländekarte und eine Vorlage, auf der andere weitere Entwürfe einzeichnen konnten. [Hinweise zu den VIP-Plätzen](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Kommentar zu einem Streckenentwurf](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Vorlage für neue Entwürfe](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Kommentar zu einer ungewöhnlichen Streckenführung](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091)
 
