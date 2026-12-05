@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7949c75e8dd01fcae3122cf3142392f45a04bc4947628e0f23159122dfd04df
+sourceHash: sha256:89260dd50195b41915e6ee3a0e321b1632df5704d1352c49bbfc1bec7e0d8c91
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -328,6 +328,8 @@ Am 29. Dezember 2023 meldete Take\_no\_niwa die Fertigstellung eines Kartenkunst
 Am 16. Februar 2024 lud Sakana wa Oyogitai in einem Minecraft-Livestream zum Mitspielen auf Aceserver ein. In der Aufzeichnung ist das Schild am Portal zum Eingang des LuMiSIA Dome zu sehen. [Minecraft-Livestream von Sakana wa Oyogitai](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 Am 23. Februar 2024 veranstaltete Tsukikami Yuri auf Aceserver einen Livestream zum Mitbauen an einer interkontinentalen Autobahn. [Livestream zum Autobahnbau](https://www.youtube.com/watch?v=NqAzJ4gpALI)
+
+Am 4. März 2024 teilte Take no Niwa das 30-minütige Hintergrundmusikvideo „Seijaku no Fanfare“. Laut Videobeschreibung filmte Take no Niwa die im Hintergrund verwendete Landschaft auf dem Ace Server. [Beitrag zum Musikvideo und Aufnahmenachweis](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
 Am 12. März 2024 wurde eine von Harubie erstellte PvE-Karte auf Discord zum Download angekündigt. Version 2.0 erschien noch am selben Tag. Der Download für Version 2.0 enthielt Weltdaten im Format der Java Edition. [Ankündigung der PvE-Karte](https://discord.com/channels/737538781024092170/1216934048719442030) [Beitrag zum Download von Version 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 

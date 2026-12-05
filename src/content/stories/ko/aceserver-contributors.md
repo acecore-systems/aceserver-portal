@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7949c75e8dd01fcae3122cf3142392f45a04bc4947628e0f23159122dfd04df
+sourceHash: sha256:89260dd50195b41915e6ee3a0e321b1632df5704d1352c49bbfc1bec7e0d8c91
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -328,6 +328,8 @@ edamameRex_java(Edamame)는 부스 운영을 알렸고 Moon_666도 부스에서 
 2024년 2월 16일, Sakana wa Oyogitai는 Aceserver에서 마인크래프트 참여형 방송을 진행했습니다. 다시 보기에는 LuMiSIA 돔 입구로 이어지는 게이트의 안내판이 나옵니다. [Sakana wa Oyogitai의 마인크래프트 참여형 방송](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 2024년 2월 23일, Tsukikami Yuri는 Aceserver에서 대륙을 잇는 고속도로를 만드는 참여형 방송을 진행했습니다. [대륙 간 고속도로 건설 방송](https://www.youtube.com/watch?v=NqAzJ4gpALI)
+
+2024년 3월 4일, Take no Niwa는 30분짜리 배경 음악 영상 “Seijaku no Fanfare”를 공유했습니다. 영상 설명에는 에이스 서버의 게임 속 풍경을 배경으로 사용했으며 Take no Niwa가 촬영했다고 적혀 있습니다. [배경 음악 영상 공유 글과 촬영 크레디트](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
 2024년 3월 12일, Harubie가 제작한 배포용 PvE 맵이 Discord에서 소개됐고 같은 날 버전 2.0이 공개됐습니다. Ver.2.0 배포 파일에는 Java Edition 형식의 월드 데이터가 들어 있었습니다. [PvE 배포 맵 공지](https://discord.com/channels/737538781024092170/1216934048719442030) [Ver.2.0 배포 게시물](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:a7949c75e8dd01fcae3122cf3142392f45a04bc4947628e0f23159122dfd04df
+sourceHash: sha256:89260dd50195b41915e6ee3a0e321b1632df5704d1352c49bbfc1bec7e0d8c91
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -328,6 +328,8 @@ Le 29 décembre 2023, Take\_no\_niwa a annoncé avoir terminé une œuvre sur ca
 Le 16 février 2024, Sakana wa Oyogitai a diffusé une partie participative de Minecraft sur Aceserver. Le replay montre le panneau du portail qui mène à l’entrée du LuMiSIA Dome. [Direct Minecraft de Sakana wa Oyogitai](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 Le 23 février 2024, Tsukikami Yuri a animé sur Aceserver un direct participatif consacré à la construction d’une autoroute intercontinentale. [Direct sur la construction de l’autoroute](https://www.youtube.com/watch?v=NqAzJ4gpALI)
+
+Le 4 mars 2024, Take no Niwa a partagé une vidéo de musique d’ambiance de 30 minutes, « Seijaku no Fanfare ». La description attribue à Take no Niwa la prise de vues du paysage d’Ace Server utilisé en arrière-plan. [Publication de la vidéo musicale et crédit de prise de vues](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
 Le 12 mars 2024, une carte PvE à télécharger créée par Harubie a été annoncée sur Discord. La version 2.0 est sortie le même jour. Le téléchargement de la version 2.0 contenait les données du monde au format Java Edition. [Annonce de la carte PvE](https://discord.com/channels/737538781024092170/1216934048719442030) [Publication du téléchargement de la version 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 

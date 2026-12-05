@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:a7949c75e8dd01fcae3122cf3142392f45a04bc4947628e0f23159122dfd04df
+sourceHash: sha256:89260dd50195b41915e6ee3a0e321b1632df5704d1352c49bbfc1bec7e0d8c91
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -328,6 +328,8 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 2024 年 2 月 16 日，Sakana wa Oyogitai 在 Aceserver 进行了一场可供玩家参与的 Minecraft 直播。录像中可以看到通往 LuMiSIA 穹顶入口的传送门指示牌。 [Sakana wa Oyogitai 的 Minecraft 直播](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 2024 年 2 月 23 日，月神悠莉在 Aceserver 进行了一场可供玩家参与的直播，主题是建设跨大陆高速公路。 [跨大陆高速公路建设直播](https://www.youtube.com/watch?v=NqAzJ4gpALI)
+
+2024 年 3 月 4 日，Take no Niwa 分享了 30 分钟的背景音乐视频《Seijaku no Fanfare》。视频说明注明，背景采用了 Take no Niwa 拍摄的 Ace Server 游戏内风景。 [背景音乐视频分享帖与背景拍摄署名](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
 2024 年 3 月 12 日，Discord 上发布了 Harubie 制作的可下载 PvE 地图的公告，同日公开了 2.0 版本。 2.0 版压缩包内含 Java Edition 格式的世界数据。 [PvE 地图发布公告](https://discord.com/channels/737538781024092170/1216934048719442030) [2.0 版下载帖](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
