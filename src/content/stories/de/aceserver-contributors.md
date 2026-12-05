@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
+sourceHash: sha256:184c4128de6baed2ff433a3bc769776609804031a1d8b2b5071f75728a1011d0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -918,6 +918,8 @@ Am 21. November 2021 bedankte sich てぃあ bei \_BE\_FibroidBugle für die Hil
 Am 28. Dezember 2021 erklärte はっくん einem Spieler den Discord-Bot zur Kontoverknüpfung. Am folgenden Tag bot はっくん an, vorbereitete Baugrundstücke zu zeigen. [Erklärung zum Verknüpfungsbot](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Angebot einer Führung zu den Grundstücken](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
 
 Am 31. Januar 2022 erklärte Hachi, dass Materialien an vorgesehenen Orten gesammelt wurden, und bot an, den Weg dorthin zu zeigen. [Hinweis zu den Sammelgebieten](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Angebot einer Führung](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
+
+Am 28. Januar 2022 teilte YM eine Übersichtskarte der Welt mit Markierungen. Am 26. Februar bat YM um Federn und Tintenbeutel und zeigte, wo die Spendentruhe im Rathaus stand. Am 1. Februar teilte Hachi die Tabelle zur Erzverteilung, die beim Abbau als Orientierung diente. [Von YM geteilte Karte](https://discord.com/channels/737538781024092170/737538781024092173/936503282040447047) [Aufruf zu Materialspenden](https://discord.com/channels/737538781024092170/737538781024092173/947002079522730014) [Standort der Spendentruhe im Rathaus](https://discord.com/channels/737538781024092170/737538781024092173/947002623964356638) [Von Hachi geteilte Tabelle zur Erzverteilung](https://discord.com/channels/737538781024092170/737538781024092173/938073468577132615)
 
 Am 5. Februar 2022 teilte mugishino das offizielle Video zu den Einrichtungen von Ace Server als Orientierung. Die Beschreibung enthält Zeitmarken für Baumfarm, Mine, Gemeinschaftsfelder und weitere Einrichtungen. [Beitrag zum offiziellen Video](https://discord.com/channels/737538781024092170/773171457487929344/939372243635560458)
 

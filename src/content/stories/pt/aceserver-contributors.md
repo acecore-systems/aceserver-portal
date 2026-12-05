@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
+sourceHash: sha256:184c4128de6baed2ff433a3bc769776609804031a1d8b2b5071f75728a1011d0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -918,6 +918,8 @@ Em 21 de novembro de 2021, durante uma conversa sobre replantar as culturas, て
 Em 28 de dezembro de 2021, はっくん explicou a um jogador a função do bot de vinculação de contas do Discord. No dia seguinte, ofereceu-se para mostrar onde ficavam os terrenos preparados. [Explicação do bot de vinculação](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Oferta de mostrar os terrenos](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
 
 Em 31 de janeiro de 2022, Hachi explicou que havia áreas destinadas à coleta de materiais e se ofereceu para mostrar o caminho. [Explicação sobre as áreas de coleta](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Oferta de indicar o caminho](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
+
+Em 28 de janeiro de 2022, YM compartilhou um mapa do mundo visto de cima com pontos marcados. Em 26 de fevereiro, pediu doações de penas e bolsas de tinta e mostrou onde ficava o baú de doações na prefeitura. Em 1º de fevereiro, Hachi compartilhou a tabela de distribuição de minérios que usava como referência para minerar. [Mapa compartilhado por YM](https://discord.com/channels/737538781024092170/737538781024092173/936503282040447047) [Pedido de doação de materiais](https://discord.com/channels/737538781024092170/737538781024092173/947002079522730014) [Localização do baú de doações](https://discord.com/channels/737538781024092170/737538781024092173/947002623964356638) [Tabela de minérios compartilhada por Hachi](https://discord.com/channels/737538781024092170/737538781024092173/938073468577132615)
 
 Em 5 de fevereiro de 2022, mugishino compartilhou como referência o vídeo oficial das instalações do Ace Server. A descrição indica quando aparecem a plantação, a mina, as hortas comuns e outros locais. [Publicação do guia oficial em vídeo](https://discord.com/channels/737538781024092170/773171457487929344/939372243635560458)
 

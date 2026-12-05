@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
+sourceHash: sha256:184c4128de6baed2ff433a3bc769776609804031a1d8b2b5071f75728a1011d0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -918,6 +918,8 @@ On November 21, 2021, while discussing replanting crops, てぃあ thanked \_BE\
 On December 28, 2021, はっくん explained the role of the Discord account-linking bot to a player. The following day, はっくん offered to show a player where prepared building plots were available. [Explanation of the account-linking bot](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Offer to show the building plots](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
 
 On January 31, 2022, Hachi explained that materials were gathered in designated areas and offered to show where to go. [Explanation of material gathering areas](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Offer to show the location](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
+
+On January 28, 2022, YM shared a marked overview map of the world. On February 26, YM asked for donations of feathers and ink sacs and showed where to find the donation chest at city hall. On February 1, Hachi shared the ore distribution chart they used as a mining reference. [Map shared by YM](https://discord.com/channels/737538781024092170/737538781024092173/936503282040447047) [Call for material donations](https://discord.com/channels/737538781024092170/737538781024092173/947002079522730014) [City hall donation chest](https://discord.com/channels/737538781024092170/737538781024092173/947002623964356638) [Ore chart shared by Hachi](https://discord.com/channels/737538781024092170/737538781024092173/938073468577132615)
 
 On February 5, 2022, mugishino shared the official video guide to Ace Server’s facilities for reference. The video description lists timestamps for the tree farm, mine, shared fields and other facilities. [Post sharing the official facilities guide](https://discord.com/channels/737538781024092170/773171457487929344/939372243635560458)
 
