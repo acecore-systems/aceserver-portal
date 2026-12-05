@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
+sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -174,6 +174,8 @@ En abril de 2022, durante la preparación del segundo Ace Fest, KOTA-SAN indicó
 En abril de 2022, NCGpotechi preparó seis posibles emplazamientos para el concurso de construcción de Yasuragi no Mori asociado al segundo Ace Fest. En mayo, KOTA-SAN anunció que se cancelaba la votación. El 15 de mayo, YM informó que había terminado su propia construcción y compartió una foto.
 
 El 11 de abril de 2022, Braki indicó a los participantes del desafío del Wither que se reunieran en el faro rosa. [Anuncio del punto de encuentro](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
+
+El 16 de abril de 2022, taka8621 compartió tres páginas de un libro del juego con instrucciones para hacer pedidos en el puesto de fuegos artificiales de la tienda Kisaragi. Las páginas presentaban lotes, pedidos con colores y formas a elegir, y una ballesta para lanzar los fuegos. [Lotes de fuegos artificiales](https://discord.com/channels/737538781024092170/737538781024092173/964754099616747520) [Colores y formas a elegir](https://discord.com/channels/737538781024092170/737538781024092173/964754150543998976) [Ballesta para lanzar fuegos artificiales](https://discord.com/channels/737538781024092170/737538781024092173/964754188993187840)
 
 El 19 de abril de 2022, Gui anunció la incorporación de Ace Server al programa oficial de socios de Discord. [Anuncio de la colaboración con Discord](https://discord.com/channels/737538781024092170/774152638450237460/965797412927062097)
 
@@ -1042,6 +1044,8 @@ Los días 2 y 9 de junio de 2024, taka8621 compartió los planes para una práct
 En julio de 2024, taka8621 documentó el procedimiento para reiniciar el mundo del servidor de recursos y compartió la guía con el equipo del servidor.
 
 El 5 de septiembre de 2024, sekisei informó de que trabajaba en un minijuego en el que se usarían bolas de nieve para romper los bloques bajo los rivales y hacerlos caer. También se habló de recrear otros minijuegos y crear otros nuevos.
+
+El 30 de agosto de 2024, Pluto compartió tres capturas del mismo paisaje nevado para comparar el ajuste de brillo y la visión nocturna. Harubie recomendó la función para hacer turismo. [Capturas comparativas de Pluto](https://discord.com/channels/737538781024092170/737538781024092173/1278982136149311549) [Consejo de Harubie para hacer turismo](https://discord.com/channels/737538781024092170/737538781024092173/1278983547746779278)
 
 El 8 de septiembre de 2024, sekisei habló de un minijuego que estaba desarrollando como proyecto personal. Quería ofrecerlo primero por tiempo limitado en el servidor de eventos y permitir más adelante que se pudiera entrar en cualquier momento. [Planes de publicación del minijuego](https://discord.com/channels/737538781024092170/773171457487929344/1281994129416523786)
 

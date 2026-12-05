@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
+sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -174,6 +174,8 @@ Im April 2022, bei der Vorbereitung des zweiten Ace Fests, nannte KOTA-SAN キ�
 Im April 2022 bereitete NCGpotechi sechs mögliche Standorte für den Bauwettbewerb in Yasuragi no Mori im Rahmen des zweiten Ace Fest vor. Im Mai kündigte KOTA-SAN an, dass die Abstimmung abgesagt wurde. Am 15. Mai meldete YM die Fertigstellung des eigenen Bauwerks und teilte ein Foto davon.
 
 Am 11. April 2022 bat Braki die Teilnehmenden des Wither-Wettbewerbs, sich am rosa Leuchtfeuer zu sammeln. [Ankündigung des Treffpunkts](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
+
+Am 16. April 2022 teilte taka8621 drei Seiten aus einem Buch im Spiel mit Bestellhinweisen für den Feuerwerksstand des Kisaragi-Ladens. Die Seiten stellten Feuerwerkspakete, Bestellungen mit wählbaren Farben und Formen sowie eine Armbrust zum Abschießen der Feuerwerkskörper vor. [Feuerwerkspakete](https://discord.com/channels/737538781024092170/737538781024092173/964754099616747520) [Farben und Formen zur Auswahl](https://discord.com/channels/737538781024092170/737538781024092173/964754150543998976) [Armbrust zum Abschießen von Feuerwerkskörpern](https://discord.com/channels/737538781024092170/737538781024092173/964754188993187840)
 
 Am 19. April 2022 gab Gui bekannt, dass Ace Server in das offizielle Discord-Partnerprogramm aufgenommen worden war. [Bekanntgabe der Discord-Partnerschaft](https://discord.com/channels/737538781024092170/774152638450237460/965797412927062097)
 
@@ -1042,6 +1044,8 @@ Am 2. und 9. Juni 2024 teilte taka8621 Pläne für praktische Übungen mit Minec
 Im Juli 2024 dokumentierte taka8621 das Vorgehen zum Zurücksetzen der Welt auf dem Ressourcenserver und teilte es mit dem Serverteam.
 
 Am 5. September 2024 berichtete sekisei von der Arbeit an einem Minispiel, in dem Spieler mit Schneebällen die Blöcke unter ihren Gegnern zerstören und sie so zu Fall bringen sollten. Auch der Nachbau anderer Minispiele und die Entwicklung neuer Minispiele wurden besprochen.
+
+Am 30. August 2024 teilte Pluto drei Screenshots derselben Schneelandschaft, um die Effekte der Helligkeitseinstellung und der Nachtsicht zu vergleichen. Harubie empfahl die Funktion für Besichtigungstouren. [Plutos Vergleichsbilder](https://discord.com/channels/737538781024092170/737538781024092173/1278982136149311549) [Harubies Tipp für Besichtigungstouren](https://discord.com/channels/737538781024092170/737538781024092173/1278983547746779278)
 
 Am 8. September 2024 sprach sekisei über ein Minispiel, das als eigenes Projekt in Entwicklung war. sekisei wollte es zunächst zeitlich begrenzt auf dem Eventserver anbieten und später jederzeit zugänglich machen. [Pläne zur Veröffentlichung des Minispiels](https://discord.com/channels/737538781024092170/773171457487929344/1281994129416523786)
 

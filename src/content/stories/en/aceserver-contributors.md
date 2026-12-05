@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
+sourceHash: sha256:e952356d1406177c135315f30bf93a66c594a6592337558128cf8d1a28a97e2e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -174,6 +174,8 @@ In April 2022, during preparations for the second Ace Fest, KOTA-SAN named キ�
 In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori building contest associated with the second Ace Fest. In May, KOTA-SAN announced that voting had been canceled. On May 15, YM reported completing their own build and shared a photo of it.
 
 On April 11, 2022, Braki told participants in the Wither challenge to gather at the pink beacon. [Meeting point announcement](https://discord.com/channels/737538781024092170/737538781024092173/963046549112389722)
+
+On April 16, 2022, taka8621 shared three pages from an in-game book explaining how to order at the Kisaragi Shop fireworks booth. The pages listed fireworks sets, custom orders with a choice of colors and shapes, and a crossbow for launching them. [Fireworks sets](https://discord.com/channels/737538781024092170/737538781024092173/964754099616747520) [Custom colors and shapes](https://discord.com/channels/737538781024092170/737538781024092173/964754150543998976) [Crossbow for launching fireworks](https://discord.com/channels/737538781024092170/737538781024092173/964754188993187840)
 
 On April 19, 2022, Gui announced that Ace Server had been accepted into the official Discord Partner Program. [Discord Partner announcement](https://discord.com/channels/737538781024092170/774152638450237460/965797412927062097)
 
@@ -1042,6 +1044,8 @@ On June 2 and 9, 2024, taka8621 shared plans for hands-on Minecraft plugin pract
 In July 2024, taka8621 documented how to reset the resource server world and shared the procedure with the server team.
 
 On September 5, 2024, sekisei reported working on a minigame in which players would use snowballs to break the blocks beneath opponents and make them fall. The discussion also covered recreating other minigames and making new ones.
+
+On August 30, 2024, Pluto shared three screenshots of the same snowy scene to show the effects of brightness adjustments and night vision. Harubie recommended the feature for sightseeing. [Pluto’s comparison screenshots](https://discord.com/channels/737538781024092170/737538781024092173/1278982136149311549) [Harubie’s sightseeing tip](https://discord.com/channels/737538781024092170/737538781024092173/1278983547746779278)
 
 On September 8, 2024, sekisei discussed a minigame they were developing as a personal project. They wanted to make it available on the event server for a limited time at first and eventually let players join whenever they wanted. [Minigame release plans](https://discord.com/channels/737538781024092170/773171457487929344/1281994129416523786)
 
