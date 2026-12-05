@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1a77228ab0854a3a32203e1ffaa442459c71204b6815bddea98f9a03ffd9f906
+sourceHash: sha256:3761e521d608e91c819165b3f8728e9d6023d57c8dd43c55e7926fa9a51acd4c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -41,6 +41,8 @@ On December 5, 2020, Youlinji12 floated the idea of building a bird museum if th
 
 In December 2020, てぃあ announced the launch of an early Wiki containing the rules. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
+On December 21, 2020, Gui opened a channel for new communities to apply for their own dedicated spaces. On July 3, 2021, KOTA-SAN announced that Tia had returned to the administration team. [Community application channel](https://discord.com/channels/737538781024092170/774152638450237460/790447066290847764) [Tia’s return to the administration team](https://discord.com/channels/737538781024092170/774152638450237460/860813579187388426)
+
 In January 2021, Gui introduced two groups. The Aceserver Tourism Association, led by KotaMizuno, aimed to build attractions such as aquariums and amusement parks, while Master_Yinfe’s Between Tower focused on pixel art. The announcement also named 6nuts, \_Dont_Stop\_, none_violet, taisa68, and Flare1011 as early participants. [Community group announcement](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
 
 In Between Tower’s old Discord reports, PillowKebap announced the completion of the first pixel artwork, “Beekeeper,” in January 2021 and a second work of about 65,000 blocks in August. PillowKebap thanked the people who gathered and placed materials. dont_stop reported on the third project on the group’s behalf. In 2022, izaiza contributed clay blocks, and in March naop5 and Ivalaidea became official members in recognition of their contributions. In April, PillowKebap announced the opening of a map art display at the museum.
@@ -48,6 +50,8 @@ In Between Tower’s old Discord reports, PillowKebap announced the completion o
 In August 2021, Gui said the server began so anyone could visit はっ and play in their world. Gui also announced that コタ would take over operational decisions for the time being. コタ confirmed accepting the role. [Gui’s announcement](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [コタ’s announcement](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 
 In August 2021, KOTA-SAN previewed a call for first-anniversary logo designs. In September, Mugi reported reorganizing Discord and opened submissions. On October 2, Mugi opened voting on five candidate designs. On November 4, てぃあ announced that YM’s design had been selected and applied on Discord, and thanked YM, J&#27663;, Mea, and Café Mocha for their work. [Call preview](https://discord.com/channels/737538781024092170/774152638450237460/881193662321684601) [Submissions open](https://discord.com/channels/737538781024092170/774152638450237460/882433940621758474) [Voting announcement](https://discord.com/channels/737538781024092170/882218927055331369/893689014039765053) [Selection and thanks to the designers](https://discord.com/channels/737538781024092170/882218927055331369/905494118606725131) [Selected logo announcement](https://discord.com/channels/737538781024092170/774152638450237460/905830523761487872)
+
+Ahead of the first anniversary, KOTA-SAN announced that a commemorative remix of Minecraft music was in production. That August, KOTA-SAN also reported a website update that expanded the rules and how-to-play pages. [Anniversary remix announcement](https://discord.com/channels/737538781024092170/774152638450237460/880761846586548224) [Rules and play guide update](https://discord.com/channels/737538781024092170/774152638450237460/881432632083234816)
 
 The call asked for a logo based on the letter A, with a standard version and a first-anniversary version if possible. The ballot showed five designs, two by Murabito J and one each by YM1529, Café Mocha, and Mea (Kabushiki Gaisha Teiō). YM shared both versions, and Café Mocha shared a garden-inspired entry. [Call for designs](https://discord.com/channels/737538781024092170/882218927055331369/882247121120669726) [Murabito J’s first design](https://discord.com/channels/737538781024092170/882218927055331369/893689129550897182) [Murabito J’s second design](https://discord.com/channels/737538781024092170/882218927055331369/893689149155053618) [YM1529’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689164510408735) [Café Mocha’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689183535783936) [Mea’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689200107479060) [YM’s standard version](https://discord.com/channels/737538781024092170/882218927055331369/883267632369922068) [YM’s anniversary version](https://discord.com/channels/737538781024092170/882218927055331369/883267683947257867) [Café Mocha’s submission](https://discord.com/channels/737538781024092170/882218927055331369/891347455298400326)
 
@@ -223,6 +227,8 @@ In October 2022, nuu\_mink invited players to visit the casino and bar at POCKET
 
 On October 30, 2022, \_BE\_Minksecond87 asked players to gather and sit for an in-game group photo. [Invitation to the group photo](https://discord.com/channels/737538781024092170/737538781024092173/1036282746298970192)
 
+On November 8, 2022, Feruno opened a dedicated Discord forum to make community introductions easier to find. [Community introductions forum announcement](https://discord.com/channels/737538781024092170/774152638450237460/1039208383166816367)
+
 In November 2022, yanyan_fafnir reported that ゆり (Yū) had become a supporter after a recommendation from Sosuke. [Supporter appointment announcement](https://discord.com/channels/737538781024092170/774152638450237460/1043527218191663114)
 
 In December 2022, Yukke opened a channel for the Aceserver Photography Club. Records from the old Discord channel show that taibon0727 asked for photos of old and new worlds for an album. By January 2023, dont\_stop had contributed one photo taken at the world border to commemorate the climb to Saihate. PillowKebap had contributed five saved photos showing in-game creations, facilities, and moments with players. nnn\_percent had contributed one photo of a building with red pillars and an orange roof. taibon0727 described the building as Chinese-style.
@@ -331,6 +337,8 @@ On October 19, 2023, PillowKebap called for PvP testers. [Call for PvP testers](
 
 On October 25, 2023, Take shared a trial video on Discord about renovations at TT-mae Station. [Post sharing the station renovation video](https://discord.com/channels/737538781024092170/773171457487929344/1166454075852853309)
 
+In June 2022, Hatt put out a call for videos and screenshots taken on Aceserver. In June 2023, Asutan invited players to share screenshots of builds for the official Twitter account. [Call for videos and screenshots](https://discord.com/channels/737538781024092170/774152638450237460/981562023911522304) [Call for building screenshots for Twitter](https://discord.com/channels/737538781024092170/774152638450237460/1122349576981069864)
+
 In November 2023, あすたん invited entries to the Aceserver Photo Contest and Hatto was named as a judge. Biwahoshi was among the people who entered work. [Photo contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a competition using bows and double jumps. The proposal listed Master\_Yinfe for commentary and camera work. On November 15, &#12422;&#12426; drafted a photo-based location hunt in which players would get early access to the world and report when they found a location shown in a clue. The old thread also contains an ACEGUESSR title image and a score sheet tallying correct answers.
@@ -368,6 +376,8 @@ In the version 3.0 post, Pluto said that a resource pack was included for the wo
 In spring 2024, sekisei announced the start time and contact details for Ace Guesser v2. In summer, Pluto announced a parkour event.
 
 In April 2024, ゆり announced an E-ha Radio episode with “Master” and “Yuri-kun” listed in the lead credits. The August special was announced with appearances by コタ and はっ. KOTA-SAN reported setting up a fishing pond and announced that the stream scheduled for that day had been called off.
+
+In June 2023, Yukke invited regular members to apply as a guest on Aha Radio, and Asutan announced that &#26907; had been selected by lottery. Asutan invited listener messages for the December winter-event episode. In April 2024, Yuri invited listener messages and asked for a guest. [Yukke’s call for a guest](https://discord.com/channels/737538781024092170/774152638450237460/1116344730209505321) [Asutan’s guest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1120271842758885396) [Call for winter-event listener messages](https://discord.com/channels/737538781024092170/774152638450237460/1181865848269455403) [Yuri’s call for messages and a guest](https://discord.com/channels/737538781024092170/774152638450237460/1225077172406845532)
 
 The official YouTube channel has public recordings of Aha Radio episodes from May 27, June 24, and December 10, 2023. The May episode title names Hatt, the June episode focuses on dedicated Minecraft players, and the December episode looks back on the year. Master and Yukke hosted the June episode. Hatt introduced himself as a participant at the start of the December episode. [Moonlit episode with Hatt](https://www.youtube.com/watch?v=wBTnGGmUQG4) [Episode on dedicated Minecraft players](https://www.youtube.com/watch?v=nylh_mzyxsw) [Year-in-review episode](https://www.youtube.com/watch?v=6qTAqXaM9l8)
 
@@ -424,6 +434,8 @@ In December 2024, Pluto proposed an area called Parkour Zone and reported that i
 ### **2025 to 2026**
 
 In January 2025, Aceserver announced that Wenti (Hosttech255), Pluto, and あすたん had become event supporters. [Event supporter announcement](https://discord.com/channels/737538781024092170/774152638450237460/1323911696237990039)
+
+On January 6, 2025, Merutak announced that sekisei had joined the administration team and that Take no Niwa had stepped down as an event supporter. Merutak thanked Take no Niwa for planning and running events. [Staff announcement and thanks for event work](https://discord.com/channels/737538781024092170/774152638450237460/1325658252771328031)
 
 On January 12, 2025, sekisei invited suggestions for a daily discussion topic. Pluto suggested favorite foods and sports, タケ suggested towns and cities, gasawara suggested game and music genres, and Merutak suggested Minecraft biomes. On January 20, Merutak opened a thread to keep track of past topics, and Pluto added entries.
 
@@ -483,6 +495,8 @@ On January 1, 2025, sekisei relayed sh’s announcement about forming guilds for
 
 On December 1, 2025, sekisei announced 15-minute slots for player-led activities at the winter event. Players could take part by proposing an activity, sharing organizational duties, or running an activity themselves. [Call for player-led winter activities](https://discord.com/channels/737538781024092170/774152638450237460/1445002550951809085)
 
+In October 2025, sekisei announced a Discord broadcast about the server’s reform project. The announcement named Yuri as the planned host and Hatt as a scheduled participant. In December, sekisei invited ideas, help writing rules, and on-air hosts for E-saba Radio. The winter event committee was intended to focus on publicity and scheduling. [Reform broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1423884473723912242) [Call for radio collaborators and committee members](https://discord.com/channels/737538781024092170/774152638450237460/1446693072019787819)
+
 In December 2025, building on ゆり’s proposal, sekisei suggested recruiting an event organizing committee to handle planning, promotion, event-day coordination, and scheduling.
 
 For the event at the end of 2025, ハルビィ, セキセイ and タケ helped with the snowy mountain race. セキセイ developed the snowball fight PvP plugin. 山田 built the venue and ゆり supported live commentary and event operations. Participants also helped with the rehearsal. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859)
@@ -516,6 +530,8 @@ On February 12, 2026, KITUNEKO0605 posted a ten-second animation featuring the w
 In February 2026, End&#12539;コッカー announced the Aceserver Photo Contest and listed February 16 to 28 as the submission period. End&#12539;コッカー provided sample submissions for both the general and staff categories. キツネコ entered a photo showing drainage work in progress. [2026 Photo Contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
 After the photo contest opened, End Cocker explained that entrants without an X account could submit their photos through the staff entry option. [Submitting without an X account](https://discord.com/channels/737538781024092170/774152638450237460/1473310989234737328)
+
+On March 5, 2026, End Cocker announced the photo contest winners. Timu Sulanu received the Ace Snap Award, KITUNEKO the E-Snap Award, and Moon Hatt’s Award. [Photo contest results](https://discord.com/channels/737538781024092170/774152638450237460/1479042963198967849)
 
 On New Year’s Eve 2025, Take no Niwa shared a screenshot of the in-game board displaying the previous year’s ema wish plaques. [Photo of the previous year’s ema](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
 
@@ -1239,6 +1255,8 @@ In October 2024, sekisei prepared a guide to using the Advanced Portals plugin w
 
 On December 24, 2024, asutarisucu proposed a major revision of Aceserver’s existing plugins. The next day, they explained that the setup running Paper at the time used the plugin version of the mod under discussion. [Proposal to review the plugins](https://discord.com/channels/737538781024092170/773171457487929344/1321107837891383317) [Explanation of the plugin version used at the time](https://discord.com/channels/737538781024092170/773171457487929344/1321352642907078706)
 
+On January 7, 2025, Asutan announced a trial of the new text-to-speech bot Kutya2. Asutan explained how to use it and invited bug reports, feature requests, and proposals for a new icon. [Kutya2 trial and call for icons](https://discord.com/channels/737538781024092170/774152638450237460/1326187367543078976)
+
 In January 2025, sekisei announced that the grass crafting recipe was unavailable following an update.
 
 On March 11, 2025, End&#12539;コッカー drafted a guide for first-time players that covered visiting the official website and wiki, joining Discord, and linking it with Minecraft. [Draft guide for first-time players](https://discord.com/channels/737538781024092170/773171457487929344/1348935788095737869)
@@ -1322,6 +1340,8 @@ On September 30, 2026, End&#12539;コッカー shared a third-party video guide 
 In October 2026, sekisei proposed that people arriving in the lobby for the first time pass through an introductory world before reaching the regular lobby. End&#12539;コッカー shared the [official world map](/en/world-map/) for viewing the Survival Server and other worlds and proposed covering commands, server terminology, and Shop in the guide. On October 21, End&#12539;コッカー reported that the introductory lobby was complete. Two images they posted that day showed a lectern displaying the rules and a gate.
 
 On October 26, 2026, End&#12539;コッカー proposed preparing and publishing an initial version of the lobby message, then adding to and editing it regularly.
+
+On October 8, 2026, Asutan announced the rollout of a performance plugin for Bedrock Edition and explained that it could delay the rendering of armor stands or minecarts. [Bedrock performance plugin announcement](https://discord.com/channels/737538781024092170/774152638450237460/1557611364711665667)
 
 On November 11, 2026, Gui directed players with connection, verification, or Discord linking problems to the official wiki’s FAQ and joining guide. If the problem persisted, Gui asked them to contact staff through the questions channel and include their device, whether they used Java or Bedrock Edition, the error, and the steps they had tried. [Troubleshooting and contacting staff](https://discord.com/channels/737538781024092170/1569771434945806476/1569771922676252713)
 
