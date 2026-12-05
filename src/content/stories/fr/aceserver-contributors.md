@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:a334b14c2a54a4f067c152e98f6e428319e950504ed33d9fd5b97f094ec07555
+sourceHash: sha256:47db66c9cc3a822b43784224fd8e5b2867b1f73ea9b0c364d476f7425b52be2e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -237,7 +237,11 @@ En décembre 2022, &#12383;&#12356;&#12420;&#12365; (taiyaki5190) a ouvert deux 
 
 Pour l’Ace Fest in Christmas Life de décembre 2022, ゆり a présenté le programme, avec la cérémonie d’ouverture et la diffusion en direct, et expliqué comment s’inscrire à la troisième Coupe Ace. Dans l’annonce du 24 décembre, ゆり a indiqué comme site principal le stade Edamame et les environs du comptoir d’échange de l’équipe du serveur. Le dôme LuMiSIA était annoncé pour la ligue de qualification de la Coupe Ace. [Annonce des lieux de l’événement](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872) Sur le forum, Yuri a aussi annoncé un échange de cadeaux le premier jour et précisé que la personne gagnante pourrait nommer le stade Edamame. [Programme sur le forum](https://discord.com/channels/737538781024092170/779569416438415421/1056125005865435137) [Droit de nommer le stade](https://discord.com/channels/737538781024092170/779569416438415421/1056171073139384320)
 
+Yuri a publié l’ordre et les règles des matchs de la troisième Coupe Ace, puis une image du jeu annotée avec le tableau final. Le 25 décembre, Yuri a de nouveau donné rendez-vous aux joueurs au dôme LuMiSIA avant la deuxième journée. En janvier, Mugi a annoncé la fusion des rôles Discord des vainqueurs et des finalistes des trois premières coupes en un rôle par classement. [Ordre et règles des matchs](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Tableau de la phase finale](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Rendez-vous de la deuxième journée](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Regroupement des rôles de la coupe](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+
 タケ a aussi annoncé le programme du réveillon 2022–2023 à Tōgenkyō. L’annonce présentait l’Association des chasseurs, dont faisaient partie タケ et コッカー, comme organisatrice et Taibon comme collaborateur.
+
+Ce soir-là, Taibon a dit dans le chat du jeu qu’il surveillerait le mécanisme du compte à rebours. Juste après minuit, Taibon a indiqué que le compte à rebours s’était globalement bien passé. Edamame a partagé deux images montrant les participants rassemblés et l’affichage du compte à rebours. [Surveillance du compte à rebours](https://discord.com/channels/737538781024092170/737538781024092173/1058736956726575166) [Compte rendu après minuit](https://discord.com/channels/737538781024092170/779569416438415421/1058762917597675591) [Deux photos partagées par Edamame](https://discord.com/channels/737538781024092170/779569416438415421/1058763786590359603)
 
 Le 5 janvier 2023, ジェスター a proposé une partie personnalisée d’Apex Legends sous le nom de Coupe Aceserver afin de réunir la communauté en dehors de Minecraft. [Proposition de partie personnalisée d’Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1060393114579259402)
 
@@ -248,6 +252,8 @@ Le 26 janvier 2023, Asutan a lancé un concours dans le canal artistique public 
 Le 17 février 2023, Gui a publié une icône à un seul œil, avec des ailes bleues et un anneau jaune, des traits que l’on retrouve dans l’image d’Alpha-kun sur le portail. Le même jour, Gui a partagé des propositions en style 3D sélectionnées parmi plus d’une centaine d’essais, des versions régénérées après ajustement des couleurs et sept éléments pour les icônes. Le lendemain, Gui a publié quelques propositions écartées. [Icône à un seul œil](https://discord.com/channels/737538781024092170/882218927055331369/1076081570550661222) [Premières propositions en style 3D](https://discord.com/channels/737538781024092170/882218927055331369/1076092330655875112) [Propositions retenues parmi plus d’une centaine d’essais](https://discord.com/channels/737538781024092170/882218927055331369/1076108025980518471) [Propositions aux couleurs ajustées](https://discord.com/channels/737538781024092170/882218927055331369/1076113235616477185) [Sept éléments pour les icônes](https://discord.com/channels/737538781024092170/882218927055331369/1076153751821365278) [Propositions écartées](https://discord.com/channels/737538781024092170/882218927055331369/1076157484198285393)
 
 Début 2023, Taiyaki (taiyaki5190) a annoncé en tant qu’organisateur le PvP in the Sky et invité les concurrents et les responsables de stands à s’inscrire. Pour la fête du Wither en février, edamameRex_java a invité les joueurs à affronter le Wither sur le serveur de ressources, géré les prêts d’équipement et les récompenses de participation, puis remercié les participants après l’événement.
+
+Sur le tableau public, Taiyaki a annoncé que les combats se feraient avec des élytres et qu’une paire d’élytres était prévue en guise de prix pour la première place. [Annonce publique du tournoi de JcJ aérien](https://discord.com/channels/737538781024092170/779569416438415421/1060385791840374834)
 
 En février 2023, ゆり a proposé des tours de démonstration et des courses après l’achèvement du Circuit international de l’Empire Sega.
 
@@ -322,6 +328,8 @@ Le 28 août 2023, lors d’une discussion sur les règles du serveur, Yukke a pr
 Le 7 septembre 2023, BURAKI\_UTALOVE\_ a raconté avoir organisé pendant l’Ace Fest un défi pour voir combien de pommes de terre les joueurs pouvaient récolter. [Retour sur le défi des pommes de terre](https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897)
 
 Le 25 septembre 2023, Pluto a partagé la version 2.0 de la carte Minecraft Only Up et a publié le même jour la version 2.1 avec des corrections de bugs. Le lendemain, Pluto a partagé la version 2.2 avec un parcours modifié, puis la version 2.3 avec des ajustements de difficulté. Les téléchargements des versions 2.1 à 2.3 contenaient les données du monde au format Java Edition.
+
+Avant le deuxième anniversaire du monorail Ace, sekisei a relayé l’annonce de Take dans le canal officiel. Le 6 août, Momiji a annoncé que la fête était en cours. Take a signalé que l’express spécial circulait et a montré ses arrêts sur un schéma. [Annonce relayée par sekisei](https://discord.com/channels/737538781024092170/774152638450237460/1268375988807667836) [Message de Momiji pendant la fête](https://discord.com/channels/737538781024092170/774152638450237460/1270187090965041172) [Express spécial et arrêts](https://discord.com/channels/737538781024092170/779569416438415421/1270225503604838472)
 
 Le 7 août 2024, タケ a annoncé la fin de l’ensemble du programme de la fête du deuxième anniversaire. La visite a dévoilé la nouvelle signalétique des stations et présenté la nouvelle station ainsi que le prolongement de la ligne Jiyūgaoka. [Compte rendu du deuxième anniversaire](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
