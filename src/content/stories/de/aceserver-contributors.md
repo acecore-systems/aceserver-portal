@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:019b77923ac6d27b13933c80f67640b80e42febd2939851a3241ae6d797f715a
+sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -27,9 +27,13 @@ Am 8. Dezember 2020 meldete eine Benachrichtigung den Neustart der zuvor gestopp
 
 Am 26. November 2020 bat shoooou Mitglieder der Baufirma, beim Verlegen von Schienen im Nether zu helfen. Am 30. November berichtete teartan, mit Gui entschieden zu haben, die Bahn rund um den Stützpunkt unter die Erde zu verlegen. Yuki hatte laut teartan den Bau des Bahnhofs übernommen. Am selben Tag schlug teartan ein Gebäude für Rathaus und Bahnhof vor, und Yuki\_0909 kündigte an, Platz für einen Verbindungsgang vorzusehen. [Bitte um Mithilfe beim Schienenbau im Nether](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Entscheidung zur Verlegung der Bahn unter die Erde](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Bericht über Yukis Übernahme des Bahnhofsbaus](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Vorschlag für Rathaus und Bahnhof](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Platz für einen Verbindungsgang](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
 
+Am 26. November 2020 berichtete &#12390;&#12355;&#12354;, ein separates Haus gebaut zu haben, damit Spieler Dorfbewohner vermehren und auswählen konnten. Im selben Gespräch berichtete Gui von einer Korrektur und ging davon aus, dass Dorfbewohner nun Nachwuchs bekommen konnten. &#12390;&#12355;&#12354; berichtete auch, dass Gumi das Gebäude erweitert und repariert hatte. [Gumis Erweiterung und Reparatur des Gebäudes](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Bericht über das separate Haus für Dorfbewohner](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Guis Bericht über die Korrektur](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
+
 Im Dezember 2020 koordinierte てぃあ den frühen Eisenbahnbau und erklärte, wie Bauvorhaben zu dieser Zeit im Voraus anzumelden waren. [Ankündigung zum Eisenbahnbau](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
 Am 5. Dezember 2020 gab es eine Frage zur Ausrichtung eines Bahnhofsnamens. teartan erklärte, dass das Serverteam die Ausstattung an der Ausrichtung der Karte orientiert hatte. [Hinweis zur Ausrichtung der Ausstattung](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [An der Karte ausgerichtete Installation](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
+
+Am 5. Dezember 2020 brachte Youlinji12 die Idee eines Vogelmuseums auf, falls die Zahl weiter steigen sollte. [Idee für ein Vogelmuseum](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260)
 
 Im Dezember 2020 kündigte てぃあ die Veröffentlichung eines frühen Wikis mit den Regeln an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
@@ -458,6 +462,8 @@ Im Dezember 2020 suchte bamoshi4869 Freiwillige für die Geländevorbereitung un
 Im Dezember 2020 berichtete bamoshi4869 in der damaligen Arbeitsgruppe, dass am 24. und 25. Dezember Arbeiten am Abtrag eines Berges und an einer Aushebung im Tagebau stattfanden. Dem Bericht zufolge war die Aushebung im Tagebau bis auf Höhe 5 abgeschlossen. Als Beteiligte wurden &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531; und &#12504;&#12490;&#12509;&#12531; genannt.
 
 Am 29. Dezember desselben Jahres berichtete bamoshi4869, dass bei einem separaten Projekt die Entwässerung eines Ozeanmonuments abgeschlossen war. Die Liste der Beteiligten nannte &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; und &#12371;&#12383;. Im selben Bericht bedankte sich bamoshi4869 auch bei dem neu hinzugekommenen Mitglied &#12371;&#12383; für die Hilfe. [Bericht der Arbeitsgruppe über die Entwässerung](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+Am 13. Dezember 2020 bat amu\_83833 &#12504;&#12490;&#12509;&#12531; um Hilfe beim Sammeln von Schwarzpulver. [Bitte um Hilfe beim Sammeln von Schwarzpulver](https://discord.com/channels/737538781024092170/737538781024092173/787545733707595837)
 
 Am 14. Dezember 2020 wurde im Spielchat ein Bild des Endportals in einem Holzraum geteilt. Als das Holzdesign zur Sprache kam, erklärte sousuke3018, diesen Teil des Weges ins Ende umgebaut zu haben. [Foto des Endportals](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Kommentar zum Holzdesign](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Umbau von sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 

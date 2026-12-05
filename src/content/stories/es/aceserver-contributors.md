@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:019b77923ac6d27b13933c80f67640b80e42febd2939851a3241ae6d797f715a
+sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -27,9 +27,13 @@ El 8 de diciembre de 2020, una notificación indicó que el mundo que había est
 
 El 26 de noviembre de 2020, shoooou pidió a los miembros de la empresa constructora ayuda para tender vías en el Nether. El 30 de noviembre, teartan dijo que había acordado con Gui trasladar al subsuelo las vías de la zona de la base y que Yuki se había encargado de construir la estación. Ese día, teartan propuso combinar el ayuntamiento y la estación, y Yuki\_0909 dijo que reservaría espacio para un pasadizo. [Petición de ayuda para tender vías en el Nether](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Acuerdo para trasladar las vías al subsuelo](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Aviso de que Yuki asumió la construcción](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Propuesta de ayuntamiento y estación en un edificio](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Espacio para un pasadizo](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
 
+El 26 de noviembre de 2020, &#12390;&#12355;&#12354; informó de que había construido una casa aparte para que los jugadores pudieran criar y seleccionar aldeanos. En la misma conversación, Gui dijo que había aplicado una corrección y que creía que los aldeanos ya podían tener crías. &#12390;&#12355;&#12354; también dijo que Gumi había ampliado y reparado el edificio. [Ampliación y reparación del edificio por Gumi](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Informe sobre la casa aparte para aldeanos](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Informe de Gui sobre la corrección](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
+
 En diciembre de 2020, てぃあ coordinó las primeras obras del ferrocarril y explicó el trámite que se pedía realizar antes de construir en aquella época. [Anuncio de la construcción ferroviaria](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
 El 5 de diciembre de 2020, un jugador preguntó por la orientación del nombre de una estación. teartan explicó que el equipo había colocado los elementos de acuerdo con la orientación del mapa. [Indicaciones sobre la orientación](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [Colocación de acuerdo con el mapa](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
+
+El 5 de diciembre de 2020, Youlinji12 planteó la idea de construir un museo de aves si la cantidad seguía aumentando. [Idea del museo de aves](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260)
 
 En diciembre de 2020, てぃあ anunció la apertura de una wiki inicial con las reglas. [Publicación original](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
@@ -458,6 +462,8 @@ En diciembre de 2020, bamoshi4869 invitó a colaborar en la nivelación de terre
 En diciembre de 2020, bamoshi4869 informó en el antiguo grupo de trabajo de que los días 24 y 25 de diciembre se trabajó en el rebaje de la montaña y en la excavación a cielo abierto. Según el informe, la excavación a cielo abierto se completó hasta la cota 5. En el informe figuraban como participantes &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531; y &#12504;&#12490;&#12509;&#12531;.
 
 El 29 de diciembre de ese año, bamoshi4869 informó de que había terminado el drenaje de un monumento oceánico en otro proyecto. En la lista de participantes figuraban &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; y &#12371;&#12383;. En el mismo informe, bamoshi4869 también agradeció la ayuda de &#12371;&#12383;, que se acababa de incorporar al grupo. [Informe del grupo sobre el drenaje](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+El 13 de diciembre de 2020, amu\_83833 le pidió a &#12504;&#12490;&#12509;&#12531; ayuda para reunir pólvora. [Petición de ayuda para reunir pólvora](https://discord.com/channels/737538781024092170/737538781024092173/787545733707595837)
 
 El 14 de diciembre de 2020, se compartió en el chat del juego una imagen del portal del End en una sala de madera. Al responder a un comentario sobre la construcción en madera, sousuke3018 explicó que había remodelado esa parte del camino hacia el End. [Foto del portal del End](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Comentario sobre la construcción en madera](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Informe de la remodelación de sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 

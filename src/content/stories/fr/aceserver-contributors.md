@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:019b77923ac6d27b13933c80f67640b80e42febd2939851a3241ae6d797f715a
+sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -27,9 +27,13 @@ Le 8 décembre 2020, une notification a signalé le redémarrage du monde qui av
 
 Le 26 novembre 2020, shoooou a demandé aux membres de l'entreprise de construction d'aider à poser des voies dans le Nether. Le 30 novembre, teartan a expliqué avoir décidé avec Gui de déplacer sous terre les voies autour de la base. teartan a également indiqué que Yuki s'était chargé de construire la gare. Le même jour, teartan a proposé de réunir la mairie et la gare, et Yuki\_0909 a dit qu'un espace serait réservé pour un passage. [Appel à l'aide pour poser les rails dans le Nether](https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592) [Décision d'enterrer les voies](https://discord.com/channels/737538781024092170/737538781024092173/782788548952195132) [Annonce de la prise en charge de la gare par Yuki](https://discord.com/channels/737538781024092170/737538781024092173/782789147152351243) [Proposition de réunir la mairie et la gare](https://discord.com/channels/737538781024092170/737538781024092173/782633001690464298) [Espace réservé pour un passage](https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579)
 
+Le 26 novembre 2020, &#12390;&#12355;&#12354; a indiqué avoir construit une maison séparée pour permettre aux joueurs de faire se reproduire les villageois et de les sélectionner. Dans la même discussion, Gui a indiqué avoir apporté une correction et a estimé que les villageois pouvaient désormais avoir des enfants. &#12390;&#12355;&#12354; a aussi indiqué que Gumi avait agrandi et réparé le bâtiment. [Agrandissement et réparation du bâtiment par Gumi](https://discord.com/channels/737538781024092170/737538781024092173/781284965430198303) [Annonce de la maison séparée pour les villageois](https://discord.com/channels/737538781024092170/737538781024092173/781285062905823242) [Annonce de la correction par Gui](https://discord.com/channels/737538781024092170/737538781024092173/781285279964856381)
+
 En décembre 2020, てぃあ a coordonné les premiers travaux ferroviaires et expliqué la démarche à suivre à l’époque pour demander l’autorisation de construire. [Annonce sur la construction ferroviaire](https://discord.com/channels/737538781024092170/774152638450237460/783543829676556349)
 
 Le 5 décembre 2020, un joueur a posé une question sur l'orientation du nom d'une gare. teartan a expliqué que l'équipe avait orienté les éléments selon la carte. [Indication sur l'orientation des éléments](https://discord.com/channels/737538781024092170/737538781024092173/784592011859853322) [Installation selon l'orientation de la carte](https://discord.com/channels/737538781024092170/737538781024092173/784592324104683531)
+
+Le 5 décembre 2020, Youlinji12 a évoqué l’idée de construire un musée des oiseaux si le nombre continuait d’augmenter. [Idée du musée des oiseaux](https://discord.com/channels/737538781024092170/737538781024092173/784484338749276260)
 
 En décembre 2020, てぃあ a annoncé l’ouverture d’un premier Wiki contenant les règles. [Message d’origine](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
@@ -458,6 +462,8 @@ En décembre 2020, bamoshi4869 a invité les joueurs à aider au nivellement des
 En décembre 2020, bamoshi4869 a indiqué dans l’ancien groupe de travaux que des travaux d’arasement de la montagne et d’excavation à ciel ouvert avaient eu lieu les 24 et 25 décembre. Le compte rendu précise que l’excavation à ciel ouvert avait été menée à terme jusqu’à l’altitude 5. Le compte rendu cite &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, &#12356;&#12385;&#12398;&#12379;, jag., &#12513;&#12525;&#12531; et &#12504;&#12490;&#12509;&#12531; parmi les participants.
 
 Le 29 décembre de la même année, bamoshi4869 a signalé que l’assèchement d’un monument océanique avait été achevé dans le cadre d’un autre chantier. La liste des participants mentionnait &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; et &#12371;&#12383;. Dans le même compte rendu, bamoshi4869 a aussi remercié &#12371;&#12383;, qui venait de rejoindre le groupe, pour son aide. [Compte rendu de l’assèchement](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
+
+Le 13 décembre 2020, amu\_83833 a demandé à &#12504;&#12490;&#12509;&#12531; de l’aider à récolter de la poudre à canon. [Demande d’aide pour récolter de la poudre à canon](https://discord.com/channels/737538781024092170/737538781024092173/787545733707595837)
 
 Le 14 décembre 2020, une image du portail de l'End dans une salle en bois a été partagée dans le chat du jeu. En réponse à un commentaire sur le décor en bois, sousuke3018 a expliqué avoir réaménagé cette partie du chemin vers l'End. [Photo du portail de l'End](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Commentaire sur le décor en bois](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Compte rendu des travaux de sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
 
