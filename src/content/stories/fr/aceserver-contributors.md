@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e041e52b7fe014e39c95476d5eea7e7df25598cedfb1a0ccdf79523e98831461
+sourceHash: sha256:525af7b644a4c1f3b7a1b736d7d026e9461f9fbb370ff88bfb4ca07a4d06f0ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -497,7 +497,7 @@ Le soir du réveillon de 2025, Take no Niwa a partagé une capture du tableau en
 
 Le 25 mars 2026, End Cocker a annoncé « Construisez ! Affrontez-vous ! Combattez ! », un événement de construction de forteresses et de siège. Quatre schémas présentaient notamment la construction d’une forteresse et le déroulement d’une partie. Les personnes intéressées étaient invitées à s’inscrire en suivant le modèle fourni. Le combat était facultatif et la première échéance était fixée au 18 avril. [Annonce officielle de l’événement et schémas](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
-Le 8 mars 2026, cokk a ouvert un fil sur le forum pour partager des photos destinées aux réseaux sociaux d’Aceserver. [Ouverture du fil de photos pour les réseaux sociaux](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
+Le 8 mars 2026, End&#12539;コッカー a ouvert un fil sur le forum pour partager des photos destinées aux réseaux sociaux d’Aceserver. [Ouverture du fil de photos pour les réseaux sociaux](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
 
 Le 28 mars 2026, dans le fil consacré aux images pour les réseaux sociaux, sh31415 a proposé une publication laissant entendre que quelque chose allait commencer dans l’End et a joint une image. L’image montrait des plateformes en verre et des lanternes suspendues. [Proposition de publication pour les réseaux sociaux](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image jointe à la proposition](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
@@ -759,7 +759,7 @@ Le 24 juillet 2022, ゆり (BM\_yurikun) a annoncé que la boutique de matériau
 
 Le 27 juillet 2022, ゆり (BM\_yurikun) a annoncé avoir créé un serveur Discord pour la boutique de matériaux. [Annonce du serveur Discord de la boutique](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 
-Le 2 août 2022, ringopon a indiqué sur le forum l’emplacement d’une ferme à golems de fer et ses conditions d’accès de l’époque. [Emplacement et accès à la ferme à golems](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
+Le 2 août 2022, ringoponn a indiqué sur le forum l’emplacement d’une ferme à golems de fer et ses conditions d’accès de l’époque. [Emplacement et accès à la ferme à golems](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
 
 Le 28 juillet 2022, BURAKI03 a demandé de délimiter un chantier avec des clôtures. [Demande de clôtures pour le chantier](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
@@ -1141,7 +1141,7 @@ Le 11 février 2023, taka8621 a partagé les données Dynmap générées sur le 
 
 Le 6 mars 2023, Gui a effectué une migration de test de la base de données et a indiqué que l’opération avait pris moins de temps. Le 11 mai, taka8621 a expliqué utiliser un plugin pour vérifier la vitesse de traitement du serveur et la latence du réseau.
 
-Le 21 mars 2023, taka8621 a partagé sept images présentant les recettes personnalisées d’Aceserver à l’époque. Elles montraient des exemples utilisant de l’herbe ou des dalles de chêne pétrifié comme ingrédients, ainsi que des recettes de livres enchantés et d’équipements.
+Le 21 mars 2023, taka8621 a partagé sept images présentant les recettes personnalisées d’Aceserver à l’époque. Elles montraient des exemples utilisant de l’herbe ou des dalles de chêne pétrifié comme ingrédients, ainsi que des recettes de livres enchantés et d’équipements. Le 21 avril, un ensemble de sept schémas de recettes de cette époque a été publié et épinglé sur le forum public. [Sept schémas de recettes épinglés](https://discord.com/channels/737538781024092170/779569416438415421/1098983752669077515)
 
 Le 23 mars 2023, NIkumatu514 a demandé s’il serait possible d’installer un portail temporaire reliant le lieu de l’événement au serveur de ressources.
 

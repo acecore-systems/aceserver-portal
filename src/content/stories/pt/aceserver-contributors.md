@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e041e52b7fe014e39c95476d5eea7e7df25598cedfb1a0ccdf79523e98831461
+sourceHash: sha256:525af7b644a4c1f3b7a1b736d7d026e9461f9fbb370ff88bfb4ca07a4d06f0ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -497,7 +497,7 @@ Na véspera de Ano-Novo de 2025, Take no Niwa compartilhou uma captura do mural 
 
 Em 25 de março de 2026, End Cocker anunciou “Construa! Dispute! Lute!”, um evento de construção de fortalezas e cerco. Quatro diagramas explicavam como construir uma fortaleza e como funcionaria a partida, entre outros detalhes. Os interessados deveriam se inscrever usando o modelo indicado. O combate era opcional, e o primeiro prazo terminava em 18 de abril. [Anúncio oficial do evento e diagramas](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
-Em 8 de março de 2026, cokk abriu um tópico no fórum para compartilhar fotos para as redes sociais do Aceserver. [Abertura do tópico de fotos para redes sociais](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
+Em 8 de março de 2026, End&#12539;コッカー abriu um tópico no fórum para compartilhar fotos para as redes sociais do Aceserver. [Abertura do tópico de fotos para redes sociais](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
 
 Em 28 de março de 2026, no tópico de imagens para redes sociais, sh31415 sugeriu uma publicação que desse a entender que algo estava prestes a começar no End e anexou uma imagem. A imagem mostrava plataformas de vidro e lanternas suspensas. [Sugestão de publicação para redes sociais](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Imagem anexada à sugestão](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
@@ -759,7 +759,7 @@ Em 24 de julho de 2022, ゆり (BM\_yurikun) informou que a loja de materiais no
 
 Em 27 de julho de 2022, ゆり (BM\_yurikun) informou que criou um servidor no Discord para a loja de materiais. [Anúncio do Discord da loja de materiais](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 
-Em 2 de agosto de 2022, ringopon publicou no fórum a localização de uma fazenda de golens de ferro e as condições de uso na época. [Localização e acesso à fazenda de golens](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
+Em 2 de agosto de 2022, ringoponn publicou no fórum a localização de uma fazenda de golens de ferro e as condições de uso na época. [Localização e acesso à fazenda de golens](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
 
 Em 28 de julho de 2022, BURAKI03 pediu a instalação de cercas para delimitar uma área de construção. [Pedido de cercas para a área de construção](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
@@ -1141,7 +1141,7 @@ Em 11 de fevereiro de 2023, taka8621 compartilhou os dados do Dynmap gerados no 
 
 Em 6 de março de 2023, Gui fez uma migração de teste do banco de dados e relatou que ela levou menos tempo. Em 11 de maio, taka8621 explicou que usava um plugin para verificar a velocidade de processamento do servidor e a latência da rede.
 
-Em 21 de março de 2023, taka8621 compartilhou sete imagens com as receitas personalizadas que o Aceserver tinha na época. Elas mostravam exemplos que usavam grama ou lajes de carvalho petrificado como ingredientes e receitas de livros encantados e equipamentos.
+Em 21 de março de 2023, taka8621 compartilhou sete imagens com as receitas personalizadas que o Aceserver tinha na época. Elas mostravam exemplos que usavam grama ou lajes de carvalho petrificado como ingredientes e receitas de livros encantados e equipamentos. Em 21 de abril, uma coletânea com sete diagramas de receitas daquela época foi publicada e fixada no fórum público. [Sete diagramas de receitas na publicação fixada](https://discord.com/channels/737538781024092170/779569416438415421/1098983752669077515)
 
 Em 23 de março de 2023, NIkumatu514 perguntou se seria possível instalar um portal temporário do local do evento até o servidor de recursos.
 

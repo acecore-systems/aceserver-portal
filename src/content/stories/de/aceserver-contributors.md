@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e041e52b7fe014e39c95476d5eea7e7df25598cedfb1a0ccdf79523e98831461
+sourceHash: sha256:525af7b644a4c1f3b7a1b736d7d026e9461f9fbb370ff88bfb4ca07a4d06f0ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -497,7 +497,7 @@ An Silvester 2025 teilte Take no Niwa einen Screenshot der Tafel im Spiel, auf d
 
 Am 25. März 2026 kündigte End Cocker „Baut! Messt euch! Kämpft!“, ein Event zum Festungsbau und zur Belagerung, an. Vier Schaubilder erläuterten unter anderem den Bau einer Festung und den Ablauf einer Partie. Interessierte sollten sich mit der bereitgestellten Vorlage anmelden. Die Teilnahme an Kämpfen war freiwillig und die erste Frist endete am 18. April. [Offizielle Eventankündigung und Schaubilder](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
-Am 8. März 2026 eröffnete cokk im Forum einen Thread zum Teilen von Fotos für die Social-Media-Kanäle von Aceserver. [Eröffnung des Foto-Threads für soziale Medien](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
+Am 8. März 2026 eröffnete End&#12539;コッカー im Forum einen Thread zum Teilen von Fotos für die Social-Media-Kanäle von Aceserver. [Eröffnung des Foto-Threads für soziale Medien](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
 
 Am 28. März 2026 schlug sh31415 im Thread für Social-Media-Bilder einen Beitrag vor, der andeuten sollte, dass im Ende etwas beginnt. Dem Vorschlag fügte sh31415 ein Bild bei. Das Bild zeigte Glasplattformen und hängende Laternen. [Vorschlag für einen Social-Media-Beitrag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Bild zum Vorschlag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
@@ -759,7 +759,7 @@ Am 24. Juli 2022 berichtete ゆり (BM\_yurikun), dass der Materialshop im Spiel
 
 Am 27. Juli 2022 berichtete ゆり (BM\_yurikun), einen Discord-Server für den Materialshop erstellt zu haben. [Ankündigung des Discord-Servers für den Materialshop](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 
-Am 2. August 2022 veröffentlichte ringopon im Forum den Standort einer Eisengolemfarm und die damaligen Nutzungsbedingungen. [Standort und Zugang zur Eisengolemfarm](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
+Am 2. August 2022 veröffentlichte ringoponn im Forum den Standort einer Eisengolemfarm und die damaligen Nutzungsbedingungen. [Standort und Zugang zur Eisengolemfarm](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
 
 Am 28. Juli 2022 bat BURAKI03 darum, das Baugelände mit Zäunen zu markieren. [Bitte um Zäune für das Baugelände](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
@@ -1141,7 +1141,7 @@ Am 11. Februar 2023 teilte taka8621 die auf dem Hauptserver erzeugten Dynmap-Dat
 
 Am 6. März 2023 führte Gui eine Testmigration der Datenbank durch und berichtete, dass der Umzug weniger Zeit benötigte. Am 11. Mai erklärte taka8621, dass ein Plugin zur Prüfung der Verarbeitungsgeschwindigkeit des Servers und der Netzwerklatenz im Einsatz war.
 
-Am 21. März 2023 teilte taka8621 sieben Bilder mit den damaligen eigenen Rezepten von Aceserver. Sie zeigten Beispiele mit Gras oder versteinerten Eichenholzstufen als Zutaten sowie Rezepte für verzauberte Bücher und Ausrüstung.
+Am 21. März 2023 teilte taka8621 sieben Bilder mit den damaligen eigenen Rezepten von Aceserver. Sie zeigten Beispiele mit Gras oder versteinerten Eichenholzstufen als Zutaten sowie Rezepte für verzauberte Bücher und Ausrüstung. Am 21. April wurde im öffentlichen Forum ein Beitrag mit sieben Rezeptdiagrammen aus dieser Zeit veröffentlicht und angeheftet. [Sieben angeheftete Rezeptdiagramme](https://discord.com/channels/737538781024092170/779569416438415421/1098983752669077515)
 
 Am 23. März 2023 fragte NIkumatu514, ob ein vorübergehendes Portal vom Veranstaltungsort zum Ressourcenserver eingerichtet werden könnte.
 

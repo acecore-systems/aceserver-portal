@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e041e52b7fe014e39c95476d5eea7e7df25598cedfb1a0ccdf79523e98831461
+sourceHash: sha256:525af7b644a4c1f3b7a1b736d7d026e9461f9fbb370ff88bfb4ca07a4d06f0ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -497,7 +497,7 @@ On New Year’s Eve 2025, Take no Niwa shared a screenshot of the in-game board 
 
 On March 25, 2026, End Cocker announced a fortress-building and siege event called “Build! Compete! Fight!” Four diagrams covered subjects such as building a fortress and the flow of a match. Players were asked to sign up using the provided template. Taking part in combat was optional, and the first deadline was April 18. [Official event announcement and diagrams](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
-On March 8, 2026, cokk started a forum thread for sharing photos for Aceserver’s social accounts. [Start of the social media photo thread](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
+On March 8, 2026, End&#12539;コッカー started a forum thread for sharing photos for Aceserver’s social accounts. [Start of the social media photo thread](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
 
 On March 28, 2026, sh31415 used the thread for social media images to suggest a post hinting that something was about to begin in the End, and shared an image with the suggestion. The image showed glass platforms and hanging lanterns. [Suggested social media post](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image shared with the suggestion](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
@@ -759,7 +759,7 @@ On July 24, 2022, ゆり (BM\_yurikun) reported that the in-game materials shop 
 
 On July 27, 2022, ゆり (BM\_yurikun) reported creating a Discord server for the materials shop. [Materials shop Discord announcement](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 
-On August 2, 2022, ringopon used the forum to share the location and terms of access for an iron golem farm. [Iron golem farm location and access](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
+On August 2, 2022, ringoponn used the forum to share the location and terms of access for an iron golem farm. [Iron golem farm location and access](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
 
 On July 28, 2022, BURAKI03 asked for fences to mark the boundaries of a building site. [Request for fences at a building site](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
@@ -1141,7 +1141,7 @@ On February 11, 2023, taka8621 shared Dynmap data generated on the main server a
 
 On March 6, 2023, Gui ran a trial database migration and reported that the migration took less time. On May 11, taka8621 explained that they were using a plugin to check server processing speed and network latency.
 
-On March 21, 2023, taka8621 shared seven images of Aceserver’s custom recipes at the time. They showed examples using grass or petrified oak slabs as ingredients and recipes for enchanted books and equipment.
+On March 21, 2023, taka8621 shared seven images of Aceserver’s custom recipes at the time. They showed examples using grass or petrified oak slabs as ingredients and recipes for enchanted books and equipment. On April 21, a collection of seven recipe charts from that period was posted and pinned on the public forum. [Seven pinned recipe charts](https://discord.com/channels/737538781024092170/779569416438415421/1098983752669077515)
 
 On March 23, 2023, NIkumatu514 asked whether a temporary portal could be set up from the event venue to the resource server.
 
