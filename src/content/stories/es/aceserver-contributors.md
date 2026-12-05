@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:0a3114a00a5be6b94342d29bd4fbb6f168626b5f869de932056877316d9d42de
+sourceHash: sha256:e903687c08e7bca7ab4af6daa92bc4446ee7277bd3fc21f3edbcf103ca1bf8f7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -48,6 +48,8 @@ En los informes de Between Tower del antiguo canal de Discord, PillowKebap anunc
 En agosto de 2021, Gui explicó que el servidor comenzó para que cualquiera pudiera visitar y jugar en el mundo de はっ. También anunció que コタ asumiría las decisiones de gestión por el momento. コタ confirmó que aceptaba. [Anuncio de Gui](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [Anuncio de コタ](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 
 En agosto de 2021, KOTA-SAN adelantó una convocatoria para el logotipo del primer aniversario. En septiembre, Mugi informó de la reorganización de Discord y abrió la convocatoria. El 2 de octubre, Mugi abrió la votación entre cinco diseños candidatos. El 4 de noviembre, てぃあ anunció que se había elegido el diseño de YM y que ya se usaba en Discord, y agradeció las aportaciones de YM, J&#27663;, Mea y Café Mocha. [Avance de la convocatoria](https://discord.com/channels/737538781024092170/774152638450237460/881193662321684601) [Apertura de la convocatoria](https://discord.com/channels/737538781024092170/774152638450237460/882433940621758474) [Anuncio del inicio de la votación](https://discord.com/channels/737538781024092170/882218927055331369/893689014039765053) [Resultado de la selección y agradecimientos](https://discord.com/channels/737538781024092170/882218927055331369/905494118606725131) [Anuncio del logotipo elegido](https://discord.com/channels/737538781024092170/774152638450237460/905830523761487872)
+
+La convocatoria pedía un logotipo inspirado en la letra A, con una versión estándar y, si era posible, otra del primer aniversario. En la votación hubo cinco propuestas, dos de Murabito J y una de cada uno de los otros participantes, YM1529, Café Mocha y Mea (Kabushiki Gaisha Teiō). YM compartió ambas versiones y Café Mocha publicó su propuesta inspirada en un jardín. [Bases de la convocatoria](https://discord.com/channels/737538781024092170/882218927055331369/882247121120669726) [Primera propuesta de Murabito J](https://discord.com/channels/737538781024092170/882218927055331369/893689129550897182) [Segunda propuesta de Murabito J](https://discord.com/channels/737538781024092170/882218927055331369/893689149155053618) [Propuesta de YM1529](https://discord.com/channels/737538781024092170/882218927055331369/893689164510408735) [Propuesta de Café Mocha](https://discord.com/channels/737538781024092170/882218927055331369/893689183535783936) [Propuesta de Mea](https://discord.com/channels/737538781024092170/882218927055331369/893689200107479060) [Versión estándar de YM](https://discord.com/channels/737538781024092170/882218927055331369/883267632369922068) [Versión de aniversario de YM](https://discord.com/channels/737538781024092170/882218927055331369/883267683947257867) [Publicación de Café Mocha](https://discord.com/channels/737538781024092170/882218927055331369/891347455298400326)
 
 El 30 de agosto de 2021, &#38646; buscó jugadores que pudieran llevarse por su cuenta a los pandas y zorros dentro del juego. KOTA-SAN respaldó la convocatoria en nombre del equipo del servidor. [Convocatoria de adopción de &#38646;](https://discord.com/channels/737538781024092170/881827499074539611/882286204320624671) [Apoyo de KOTA-SAN](https://discord.com/channels/737538781024092170/881827499074539611/882286206757535826) [Publicación original de adopción del 30 de agosto](https://discord.com/channels/737538781024092170/773171457487929344/881827499074539611)
 
@@ -177,6 +179,8 @@ El 5 de marzo de 2022, YM1529 pidió a los participantes que se reunieran con su
 
 El 20 de marzo de 2022, taka8621 le dijo a Taibon que podía celebrar un evento para reiniciar las torres de obsidiana. [Indicación sobre el evento](https://discord.com/channels/737538781024092170/737538781024092173/954935651785117726)
 
+El 25 de marzo de 2022, Mea (Kabushiki Gaisha Teiō) compartió una lámina para colorear con el ayuntamiento y el puesto comercial de Aceserver. Ese mismo día, KITUNEKO0605 compartió una versión coloreada e indicó quién había hecho el dibujo original. [Lámina original para colorear](https://discord.com/channels/737538781024092170/882218927055331369/956600761876381707) [Descripción de los edificios por Mea](https://discord.com/channels/737538781024092170/882218927055331369/956605126406209607) [Versión coloreada de KITUNEKO0605](https://discord.com/channels/737538781024092170/882218927055331369/956591402811289601)
+
 En abril de 2022, durante la preparación del segundo Ace Fest, KOTA-SAN indicó que キツネコ y otras personas se encargarían de preparar el recinto y que Mugi haría el video de adelanto. キツネコ informó de que había creado un nuevo gacha de pociones.
 
 En abril de 2022, NCGpotechi preparó seis posibles emplazamientos para el concurso de construcción de Yasuragi no Mori asociado al segundo Ace Fest. En mayo, KOTA-SAN anunció que se cancelaba la votación. El 15 de mayo, YM informó que había terminado su propia construcción y compartió una foto.
@@ -226,6 +230,8 @@ Para el Ace Fest in Christmas Life de diciembre de 2022, ゆり publicó el prog
 タケ también anunció el plan de fin de año 2022–2023 en Tōgenkyō. El anuncio presentó como organizadora a la Asociación de Cazadores, de la que formaban parte タケ y コッカー, y a Taibon como colaborador.
 
 El 5 de enero de 2023, ジェスター propuso una partida personalizada de Apex Legends llamada Copa Aceserver para reunir a la comunidad fuera de Minecraft. [Propuesta de partida personalizada de Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1060393114579259402)
+
+El 30 de diciembre de 2022, Mea (Kabushiki Gaisha Teiō) publicó una ilustración en píxeles de A-Saba-kun. El 17 de febrero de 2023, Gui compartió dos imágenes cuadradas de un personaje de un solo ojo, de 512 y 1024 píxeles, con fondo transparente. [Ilustración en píxeles de Mea](https://discord.com/channels/737538781024092170/882218927055331369/1058059494296395806) [Imágenes con fondo transparente de Gui](https://discord.com/channels/737538781024092170/882218927055331369/1076148807370285117)
 
 A principios de 2023, Taiyaki (taiyaki5190) anunció como organizador el evento PvP in the Sky e invitó a inscribirse a competidores y responsables de puestos. Para el Festival del Wither de febrero, edamameRex_java invitó a enfrentarse al Wither en el servidor de recursos, gestionó los préstamos de equipo y las recompensas de participación, y dio las gracias al terminar.
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:0a3114a00a5be6b94342d29bd4fbb6f168626b5f869de932056877316d9d42de
+sourceHash: sha256:e903687c08e7bca7ab4af6daa92bc4446ee7277bd3fc21f3edbcf103ca1bf8f7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -48,6 +48,8 @@ In Between Tower’s old Discord reports, PillowKebap announced the completion o
 In August 2021, Gui said the server began so anyone could visit はっ and play in their world. Gui also announced that コタ would take over operational decisions for the time being. コタ confirmed accepting the role. [Gui’s announcement](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [コタ’s announcement](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 
 In August 2021, KOTA-SAN previewed a call for first-anniversary logo designs. In September, Mugi reported reorganizing Discord and opened submissions. On October 2, Mugi opened voting on five candidate designs. On November 4, てぃあ announced that YM’s design had been selected and applied on Discord, and thanked YM, J&#27663;, Mea, and Café Mocha for their work. [Call preview](https://discord.com/channels/737538781024092170/774152638450237460/881193662321684601) [Submissions open](https://discord.com/channels/737538781024092170/774152638450237460/882433940621758474) [Voting announcement](https://discord.com/channels/737538781024092170/882218927055331369/893689014039765053) [Selection and thanks to the designers](https://discord.com/channels/737538781024092170/882218927055331369/905494118606725131) [Selected logo announcement](https://discord.com/channels/737538781024092170/774152638450237460/905830523761487872)
+
+The call asked for a logo based on the letter A, with a standard version and a first-anniversary version if possible. The ballot showed five designs, two by Murabito J and one each by YM1529, Café Mocha, and Mea (Kabushiki Gaisha Teiō). YM shared both versions, and Café Mocha shared a garden-inspired entry. [Call for designs](https://discord.com/channels/737538781024092170/882218927055331369/882247121120669726) [Murabito J’s first design](https://discord.com/channels/737538781024092170/882218927055331369/893689129550897182) [Murabito J’s second design](https://discord.com/channels/737538781024092170/882218927055331369/893689149155053618) [YM1529’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689164510408735) [Café Mocha’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689183535783936) [Mea’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689200107479060) [YM’s standard version](https://discord.com/channels/737538781024092170/882218927055331369/883267632369922068) [YM’s anniversary version](https://discord.com/channels/737538781024092170/882218927055331369/883267683947257867) [Café Mocha’s submission](https://discord.com/channels/737538781024092170/882218927055331369/891347455298400326)
 
 On August 30, 2021, &#38646; asked for players who could take pandas and foxes home in the game on their own. KOTA-SAN backed the call on behalf of the server staff. [&#38646;’s call for adopters](https://discord.com/channels/737538781024092170/881827499074539611/882286204320624671) [KOTA-SAN’s call](https://discord.com/channels/737538781024092170/881827499074539611/882286206757535826) [Original adoption post from August 30](https://discord.com/channels/737538781024092170/773171457487929344/881827499074539611)
 
@@ -177,6 +179,8 @@ On March 5, 2022, YM1529 asked players to gather with their Nether Stars and poi
 
 On March 20, 2022, taka8621 told Taibon that they could hold an event to reset the obsidian towers. [Event guidance](https://discord.com/channels/737538781024092170/737538781024092173/954935651785117726)
 
+On March 25, 2022, Mea (Kabushiki Gaisha Teiō) shared line art for a coloring page featuring Aceserver’s city hall and trading post. That day, KITUNEKO0605 shared a colored version and credited Mea for the original. [Original coloring page](https://discord.com/channels/737538781024092170/882218927055331369/956600761876381707) [Mea’s description of the buildings](https://discord.com/channels/737538781024092170/882218927055331369/956605126406209607) [KITUNEKO0605’s colored version](https://discord.com/channels/737538781024092170/882218927055331369/956591402811289601)
+
 In April 2022, during preparations for the second Ace Fest, KOTA-SAN named キツネコ and others as responsible for setting up the venue and Mugi as responsible for making the teaser video. キツネコ reported creating a new potion gacha.
 
 In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori building contest associated with the second Ace Fest. In May, KOTA-SAN announced that voting had been canceled. On May 15, YM reported completing their own build and shared a photo of it.
@@ -226,6 +230,8 @@ For Ace Fest in Christmas Life in December 2022, ゆり shared the schedule, inc
 タケ also announced New Year’s plans at Tōgenkyō for 2022–2023. The announcement named the Hunters’ Association, which included タケ and コッカー, as organizer and Taibon as a collaborator.
 
 On January 5, 2023, ジェスター proposed a custom Apex Legends match called the Aceserver Cup as a way for the community to get together outside Minecraft. [Custom Apex Legends match proposal](https://discord.com/channels/737538781024092170/882222121135251486/1060393114579259402)
+
+On December 30, 2022, Mea (Kabushiki Gaisha Teiō) posted pixel art featuring A-Saba-kun. On February 17, 2023, Gui shared transparent-background images of a one-eyed character in two sizes, 512 and 1024 pixels square. [Pixel art shared by Mea](https://discord.com/channels/737538781024092170/882218927055331369/1058059494296395806) [Transparent images shared by Gui](https://discord.com/channels/737538781024092170/882218927055331369/1076148807370285117)
 
 In early 2023, Taiyaki (taiyaki5190) announced PvP in the Sky as its organizer and invited competitors and stallholders to sign up. For the Wither Festival in February, edamameRex_java invited players to fight the Wither on the resource server, handled equipment loans and participation rewards, and thanked everyone who joined after the event.
 
