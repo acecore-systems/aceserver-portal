@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:ad83d2adefde1b883a4d4287d7350933375338c12010434696405bacc940098d
+sourceHash: sha256:8861375d233e4abada89c959e455821e988308167fdf6a1bfd88ef48b9742a77
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -153,7 +153,7 @@ On March 31, 2021, KITUNEKO0605 showed players the casino and art museum in-game
 
 A screenshot posted the same day under the name KITUNEKO showed the castle from below, with a gold ornament resembling a clock face at the top. [Screenshot of the castle from below](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
-In April 2021, moko1128’s series about Ace Server was shared on Discord. It covered Suke Village and its library, the casino, a Western-style castle, and the residential area. [Suke Village and the library](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Casino episode](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Castle episode](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Residential area episode](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+In April 2021, moko1128’s series about Ace Server was shared on Discord. It covered Suke Village and its library, the casino, a Western-style castle, and the residential area. [First episode](https://discord.com/channels/737538781024092170/773171457487929344/826837839912239124) [Suke Village and the library](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Casino episode](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Castle episode](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Residential area episode](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
 On April 17, 2021, moko1128 shared earlier footage as a reference and suggested filming with shadows enabled. [Request to review the sample](https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416) [Sharing the sample](https://discord.com/channels/737538781024092170/737538781024092173/832669585807245371) [Suggestion to film with shadows](https://discord.com/channels/737538781024092170/737538781024092173/832670744764874815)
 

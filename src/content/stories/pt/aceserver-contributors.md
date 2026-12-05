@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:ad83d2adefde1b883a4d4287d7350933375338c12010434696405bacc940098d
+sourceHash: sha256:8861375d233e4abada89c959e455821e988308167fdf6a1bfd88ef48b9742a77
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -153,7 +153,7 @@ Em 31 de março de 2021, KITUNEKO0605 mostrou o cassino e o museu de arte no jog
 
 No mesmo dia, uma imagem publicada com o nome KITUNEKO mostrou o castelo visto de baixo, com um enfeite dourado no topo que lembra um mostrador de relógio. [Imagem do castelo visto de baixo](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
-Em abril de 2021, a série de moko1128 sobre o Ace Server foi compartilhada no Discord. Ela mostrou a Vila Suke e sua biblioteca, o cassino, um castelo em estilo ocidental e a área residencial. [Vila Suke e biblioteca](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Episódio sobre o cassino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Episódio sobre o castelo](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Episódio sobre a área residencial](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+Em abril de 2021, a série de moko1128 sobre o Ace Server foi compartilhada no Discord. Ela mostrou a Vila Suke e sua biblioteca, o cassino, um castelo em estilo ocidental e a área residencial. [Primeiro episódio](https://discord.com/channels/737538781024092170/773171457487929344/826837839912239124) [Vila Suke e biblioteca](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Episódio sobre o cassino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Episódio sobre o castelo](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Episódio sobre a área residencial](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
 Em 17 de abril de 2021, moko1128 compartilhou uma gravação anterior como referência e sugeriu filmar com as sombras ativadas. [Pedido de avaliação da amostra](https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416) [Compartilhamento da amostra](https://discord.com/channels/737538781024092170/737538781024092173/832669585807245371) [Sugestão de gravar com sombras](https://discord.com/channels/737538781024092170/737538781024092173/832670744764874815)
 

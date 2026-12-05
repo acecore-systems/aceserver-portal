@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:ad83d2adefde1b883a4d4287d7350933375338c12010434696405bacc940098d
+sourceHash: sha256:8861375d233e4abada89c959e455821e988308167fdf6a1bfd88ef48b9742a77
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -153,7 +153,7 @@ Le 31 mars 2021, KITUNEKO0605 a fait visiter le casino et le musée d'art en jeu
 
 Le même jour, une capture publiée sous le nom de KITUNEKO montrait le château vu d’en bas, avec au sommet un ornement doré qui évoque un cadran d’horloge. [Capture du château vu d’en bas](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
-En avril 2021, la série de moko1128 sur Ace Server a été partagée sur Discord. Elle présentait le village Suke et sa bibliothèque, le casino, un château de style occidental et le quartier résidentiel. [Village Suke et bibliothèque](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Épisode sur le casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Épisode sur le château](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Épisode sur le quartier résidentiel](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+En avril 2021, la série de moko1128 sur Ace Server a été partagée sur Discord. Elle présentait le village Suke et sa bibliothèque, le casino, un château de style occidental et le quartier résidentiel. [Premier épisode](https://discord.com/channels/737538781024092170/773171457487929344/826837839912239124) [Village Suke et bibliothèque](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Épisode sur le casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Épisode sur le château](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Épisode sur le quartier résidentiel](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
 Le 17 avril 2021, moko1128 a partagé une ancienne séquence comme référence et a proposé de filmer avec les ombres activées. [Demande de visionnage de l'extrait](https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416) [Partage de l'extrait](https://discord.com/channels/737538781024092170/737538781024092173/832669585807245371) [Proposition de filmer avec les ombres](https://discord.com/channels/737538781024092170/737538781024092173/832670744764874815)
 

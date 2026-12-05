@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:ad83d2adefde1b883a4d4287d7350933375338c12010434696405bacc940098d
+sourceHash: sha256:8861375d233e4abada89c959e455821e988308167fdf6a1bfd88ef48b9742a77
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -153,7 +153,7 @@ Am 31. März 2021 zeigte KITUNEKO0605 im Spiel das Casino und das Kunstmuseum un
 
 Am selben Tag zeigte ein unter dem Namen KITUNEKO veröffentlichter Screenshot das Schloss von unten. Oben ist ein goldener Schmuck zu sehen, der an ein Zifferblatt erinnert. [Screenshot des Schlosses von unten](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
-Im April 2021 wurde moko1128s Reihe über Ace Server auf Discord geteilt. Sie zeigte Suke Village und die Bibliothek, das Casino, ein Schloss im westlichen Stil und das Wohngebiet. [Suke Village und Bibliothek](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Folge zum Casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Folge zum Schloss](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Folge zum Wohngebiet](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
+Im April 2021 wurde moko1128s Reihe über Ace Server auf Discord geteilt. Sie zeigte Suke Village und die Bibliothek, das Casino, ein Schloss im westlichen Stil und das Wohngebiet. [Erste Folge](https://discord.com/channels/737538781024092170/773171457487929344/826837839912239124) [Suke Village und Bibliothek](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Folge zum Casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Folge zum Schloss](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Folge zum Wohngebiet](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
 Am 17. April 2021 teilte moko1128 frühere Aufnahmen als Vorlage und schlug vor, mit aktivierten Schatten zu filmen. [Bitte um Sichtung der Beispielaufnahme](https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416) [Freigabe der Beispielaufnahme](https://discord.com/channels/737538781024092170/737538781024092173/832669585807245371) [Vorschlag für Aufnahmen mit Schatten](https://discord.com/channels/737538781024092170/737538781024092173/832670744764874815)
 
