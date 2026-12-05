@@ -204,6 +204,56 @@ export const contributorProfiles = [
     playerName: 'taiyaki5190',
     image: '/uploads/contributors/taiyaki5190.png',
   },
+  {
+    id: 'photoMeetup',
+    name: 'YM1529',
+    month: '2022-03',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/949567820822372372',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'YM1529',
+    image: '/uploads/contributors/ym1529.png',
+  },
+  {
+    id: 'housingWelcome',
+    name: 'Hagedokuro',
+    month: '2022-04',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/968470293171568651',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'Hagedokuro',
+    image: '/uploads/contributors/hagedokuro.png',
+  },
+  {
+    id: 'buildingOffer',
+    name: 'Barrel2next',
+    month: '2022-04',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/962334483879718922',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'Barrel2next',
+    image: '/uploads/contributors/barrel2next.png',
+  },
+  {
+    id: 'pvpTesting',
+    name: 'PillowKebap',
+    month: '2023-10',
+    source:
+      'https://discord.com/channels/737538781024092170/773171457487929344/1164527658013569135',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/PillowKebap.png
+    playerName: 'PillowKebap',
+    image: '/uploads/contributors/pillowkebap.png',
+  },
+  {
+    id: 'floatingIslandRules',
+    name: 'yanyan_fafnir',
+    month: '2022-06',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'yanyan_fafnir',
+    image: '/uploads/contributors/yanyan_fafnir.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -292,6 +342,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      photoMeetup: 'ゲーム内で、記念撮影に集まる場所を案内しました。',
+      housingWelcome:
+        'ゲーム内で、建物の近くに家を建ててもよいと案内しました。',
+      buildingOffer: 'ほかの参加者に、建築を手伝うと申し出ました。',
+      pvpTesting: 'PvP企画を試すテスターを募集しました。',
+      floatingIslandRules:
+        '浮島コンテストのルールをまとめ、申し込み方法を案内しました。',
       animationEncoding:
         '後半が未完成だった線画アニメーションの途中版をエンコードし、Discordで共有しました。',
       harvestFestivalGuide:
@@ -371,6 +428,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      photoMeetup:
+        'Directed players to the in-game meeting point for a group photo.',
+      housingWelcome:
+        'Let players know they could build homes near the building.',
+      buildingOffer: 'Offered to help another player with construction.',
+      pvpTesting: 'Recruited players to test a PvP activity.',
+      floatingIslandRules:
+        'Published the floating island contest rules and explained how to enter.',
       animationEncoding:
         'Encoded a work-in-progress line-art animation and shared it on Discord while its second half was still unfinished.',
       harvestFestivalGuide:
@@ -458,6 +523,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      photoMeetup: '在游戏内为玩家指明了合影集合地点。',
+      housingWelcome: '在游戏内告诉玩家可以在该建筑附近盖房。',
+      buildingOffer: '主动提出协助另一名玩家建造。',
+      pvpTesting: '为 PvP 活动招募了测试玩家。',
+      floatingIslandRules: '整理了浮空岛比赛的规则，并说明了报名方式。',
       animationEncoding: '将后半段尚未完成的线稿动画编码后分享到 Discord。',
       harvestFestivalGuide:
         '公布了 2023 年 Hatt 大丰收节的规则和日程，并说明了参加方法。',
@@ -527,6 +597,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      photoMeetup: 'Indicó en el juego dónde reunirse para una foto de grupo.',
+      housingWelcome:
+        'Avisó en el juego de que se podían construir casas cerca del edificio.',
+      buildingOffer: 'Se ofreció a ayudar a otro jugador con una construcción.',
+      pvpTesting: 'Buscó jugadores para probar una actividad de PvP.',
+      floatingIslandRules:
+        'Publicó las reglas del concurso de islas flotantes y explicó cómo inscribirse.',
       animationEncoding:
         'Codificó y compartió en Discord una animación de dibujos de línea cuya segunda mitad aún estaba en preparación.',
       harvestFestivalGuide:
@@ -619,6 +696,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      photoMeetup:
+        'Indicou no jogo o ponto de encontro para uma foto em grupo.',
+      housingWelcome:
+        'Avisou no jogo que era possível construir casas perto do edifício.',
+      buildingOffer: 'Ofereceu ajuda a outro jogador com uma construção.',
+      pvpTesting: 'Convidou jogadores para testar uma atividade de PvP.',
+      floatingIslandRules:
+        'Publicou as regras do concurso de ilhas flutuantes e explicou como se inscrever.',
       animationEncoding:
         'Codificou e compartilhou no Discord uma animação de desenho em linha com a segunda metade ainda em produção.',
       harvestFestivalGuide:
@@ -711,6 +796,15 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      photoMeetup:
+        'A indiqué dans le jeu où se réunir pour une photo de groupe.',
+      housingWelcome:
+        'A précisé dans le jeu que les joueurs pouvaient construire des maisons près du bâtiment.',
+      buildingOffer:
+        'A proposé son aide à un autre joueur pour une construction.',
+      pvpTesting: 'A recruté des joueurs pour tester une activité PvP.',
+      floatingIslandRules:
+        'A publié les règles du concours d’îles flottantes et expliqué comment s’inscrire.',
       animationEncoding:
         'A encodé et partagé sur Discord une animation au trait dont la seconde moitié était encore en cours.',
       harvestFestivalGuide:
@@ -801,6 +895,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      photoMeetup: '게임 안에서 단체 기념사진을 찍을 집결 장소를 안내했습니다.',
+      housingWelcome:
+        '게임 안에서 건물 근처에 집을 지어도 된다고 안내했습니다.',
+      buildingOffer: '다른 참가자에게 건축을 돕겠다고 제안했습니다.',
+      pvpTesting: 'PvP 콘텐츠를 시험해 볼 참가자를 모집했습니다.',
+      floatingIslandRules:
+        '떠 있는 섬 콘테스트의 규칙을 정리하고 참가 신청 방법을 안내했습니다.',
       animationEncoding:
         '후반부가 미완성인 선화 애니메이션을 인코딩해 Discord에 공유했습니다.',
       harvestFestivalGuide:
@@ -882,6 +983,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      photoMeetup: 'Nannte im Spiel den Treffpunkt für ein Gruppenfoto.',
+      housingWelcome:
+        'Erklärte im Spiel, dass in der Nähe des Gebäudes Häuser gebaut werden durften.',
+      buildingOffer:
+        'Bot einem anderen Spieler an, bei einem Bauprojekt zu helfen.',
+      pvpTesting: 'Suchte Spieler zum Testen eines PvP-Angebots.',
+      floatingIslandRules:
+        'Veröffentlichte die Regeln des Wettbewerbs für schwebende Inseln und erklärte die Anmeldung.',
       animationEncoding:
         'Kodierte eine noch nicht fertiggestellte Animation aus Strichzeichnungen und teilte sie auf Discord.',
       harvestFestivalGuide:
@@ -972,6 +1081,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      photoMeetup: 'Указал в игре место сбора для группового снимка.',
+      housingWelcome:
+        'Объяснил в игре, что рядом с постройкой можно возводить дома.',
+      buildingOffer: 'Предложил другому игроку помощь со строительством.',
+      pvpTesting: 'Пригласил игроков протестировать PvP-мероприятие.',
+      floatingIslandRules:
+        'Опубликовал правила конкурса летающих островов и объяснил, как подать заявку.',
       animationEncoding:
         'Закодировал рабочую версию анимации с контурными рисунками и поделился ею в Discord. Вторая половина ещё не была готова.',
       harvestFestivalGuide:
