@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:66e7b325ba08d3947cefbf39295e872aae7e1a37aae2aa669ad26016bc3ba510
+sourceHash: sha256:6e5cc2d2aaeef79c98bd0e88c7ba7647431c7675000ea2152489102a59ad66de
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -277,6 +277,8 @@ El 16 de agosto de 2023, ゆり preguntó a quién le interesaba una partida per
 
 El 25 de agosto de 2023, &#26570; se ofreció a ayudar con la minería y otras tareas que pudiera hacer mientras estuviera en línea. [Oferta de ayuda](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Detalles sobre la minería y otras tareas](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 
+El 25 de agosto de 2023, Take\_no\_niwa compartió dos vídeos de un paseo por el mundo de entonces. Se ven carteles y cofres junto a una calle y un recorrido por el interior hasta un portal. [Dos vídeos compartidos por Take\_no\_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1144615956870594642)
+
 El 28 de agosto de 2023, al hablar sobre la política del servidor, Yukke propuso dar prioridad a proteger las construcciones de los jugadores junto con conservar el mundo.
 
 El 7 de septiembre de 2023, BURAKI\_UTALOVE\_ recordó que había organizado durante el Ace Fest un reto para ver cuántas patatas podían recoger los jugadores. [Recuerdo del reto de las patatas](https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897)
@@ -324,6 +326,8 @@ En la primavera de 2024, sekisei anunció la hora de inicio y el contacto de Ace
 En abril de 2024, ゆり anunció un episodio de E-ha Radio con Master y Yuri-kun en los créditos principales. Para el especial de agosto se anunció la participación de コタ y はっ. KOTA-SAN informó de que había preparado un estanque de pesca y anunció la cancelación de la transmisión prevista para aquel día.
 
 El 25 de mayo de 2024, sh31415 contó en el chat del juego que había nivelado terreno para que otros jugadores pudieran instalarse allí. [Informe sobre la preparación del terreno](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
+
+Ese mismo día, sh31415 compartió un vídeo del juego en el que se ve el recorrido hacia el subsuelo desde un edificio con el cartel «MARKET». [Recorrido del mercado al subsuelo](https://discord.com/channels/737538781024092170/737538781024092173/1243903712997412955)
 
 El 10 de junio de 2024, KOTA-SAN anunció que se planeaba celebrar el Ace Fest y pidió ideas para las actividades. [Consulta sobre la programación del Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
@@ -390,6 +394,8 @@ El 12 de agosto de 2025, &#12415;&#12389;&#12364;&#12397; pidió propuestas de n
 En septiembre de 2025, End&#12539;コッカー presentó el trabajo de las cuatro áreas de ferrocarriles, eventos, construcción y trabajos compartidos e invitó a incorporarse al Comité de Revitalización de Aceserver.
 
 El 22 de julio de 2025, NocolorMercury80 solicitó ideas para construir en dos terrenos vacíos del circuito. El 3 de agosto explicó que izaiza había ayudado a construir el tramo de vía que sale de la estación de &#32013;&#33538;&#20970;&#26449;. El 27 de agosto planteó buscar colaboradores para 16 lugares del circuito y tres de la estación KKR Circuit. [Convocatoria de ideas de construcción](https://discord.com/channels/737538781024092170/737538781024092173/1397100852594085898) [Colaboración de izaiza en la vía](https://discord.com/channels/737538781024092170/737538781024092173/1401222805718306850) [Lugares propuestos para construir](https://discord.com/channels/737538781024092170/737538781024092173/1410193868980355072)
+
+El 8 de septiembre de 2025, Timu Sulanu compartió un vídeo breve que pasa de un dibujo lineal a imágenes de un jugador en Minecraft. [Vídeo breve compartido por Timu Sulanu](https://discord.com/channels/737538781024092170/737538781024092173/1414595576603086908)
 
 El 9 de septiembre de 2025, 山田 mostró el paisaje y los detalles del ferrocarril con una imagen del mapa en la que se veían una curva de las vías y un puente que cruzaba el mar, y una vista de la parte de piedra desde el juego. [Mapa con las vías y el puente](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [Vista de la parte de piedra desde el juego](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
 

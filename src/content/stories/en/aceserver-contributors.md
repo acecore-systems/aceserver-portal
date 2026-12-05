@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:66e7b325ba08d3947cefbf39295e872aae7e1a37aae2aa669ad26016bc3ba510
+sourceHash: sha256:6e5cc2d2aaeef79c98bd0e88c7ba7647431c7675000ea2152489102a59ad66de
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -277,6 +277,8 @@ On August 16, 2023, ゆり asked who was interested in a custom Apex Legends mat
 
 On August 25, 2023, &#26570; offered to help with mining and other tasks when online and able to pitch in. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details about mining and other tasks](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 
+On August 25, 2023, Take\_no\_niwa shared two videos of walking through the world at the time. They show signs and chests along a street and an indoor route toward a portal. [Two videos shared by Take\_no\_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1144615956870594642)
+
 On August 28, 2023, during a discussion about server policy, Yukke proposed making the protection of players’ builds a priority alongside preserving the world itself.
 
 On September 7, 2023, BURAKI\_UTALOVE\_ recalled organizing and running a challenge during Ace Fest to see how many potatoes players could collect. [Potato-collecting challenge](https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897)
@@ -324,6 +326,8 @@ In spring 2024, sekisei announced the start time and contact details for Ace Gue
 In April 2024, ゆり announced an E-ha Radio episode with “Master” and “Yuri-kun” listed in the lead credits. The August special was announced with appearances by コタ and はっ. KOTA-SAN reported setting up a fishing pond and announced that the stream scheduled for that day had been called off.
 
 On May 25, 2024, sh31415 said in the in-game chat that they had leveled land so others could settle there. [Report on preparing land for settlement](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
+
+On the same day, sh31415 shared in-game footage of heading underground from a building marked “MARKET.” [Footage from the market to the underground area](https://discord.com/channels/737538781024092170/737538781024092173/1243903712997412955)
 
 On June 10, 2024, KOTA-SAN announced plans for Ace Fest and asked for input on what activities to include. [Ace Fest planning discussion](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
@@ -390,6 +394,8 @@ On August 12, 2025, &#12415;&#12389;&#12364;&#12397; invited people to suggest n
 In September 2025, End&#12539;コッカー introduced the work of four departments devoted to railways, events, building, and work projects, and invited people to join the Aceserver Revitalization Committee.
 
 On July 22, 2025, NocolorMercury80 asked for building ideas for two vacant plots on the circuit grounds. On August 3, they said that izaiza had helped build the railway section leading away from &#32013;&#33538;&#20970;&#26449; Station. On August 27, they considered recruiting builders for 16 spots on the circuit grounds and three at KKR Circuit Station. [Call for building ideas](https://discord.com/channels/737538781024092170/737538781024092173/1397100852594085898) [izaiza’s railway work](https://discord.com/channels/737538781024092170/737538781024092173/1401222805718306850) [Proposed building locations](https://discord.com/channels/737538781024092170/737538781024092173/1410193868980355072)
+
+On September 8, 2025, Timu Sulanu shared a short video that transitions from a line drawing to footage of a player in Minecraft. [Short video shared by Timu Sulanu](https://discord.com/channels/737538781024092170/737538781024092173/1414595576603086908)
 
 On September 9, 2025, 山田 featured railway scenery and details with a map image showing a curve in the tracks and a bridge crossing the sea, and an in-game view of the stonework. [Map showing the tracks and bridge](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [In-game view of the stonework](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
 

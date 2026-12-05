@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:66e7b325ba08d3947cefbf39295e872aae7e1a37aae2aa669ad26016bc3ba510
+sourceHash: sha256:6e5cc2d2aaeef79c98bd0e88c7ba7647431c7675000ea2152489102a59ad66de
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -277,6 +277,8 @@ Am 16. August 2023 suchte ゆり nach Interessierten für eine benutzerdefiniert
 
 Am 25. August 2023 bot &#26570; an, beim Abbau von Rohstoffen und bei anderen Aufgaben zu helfen, wenn es während des Spielens möglich war. [Hilfsangebot](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details zum Rohstoffabbau und anderen Aufgaben](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 
+Am 25. August 2023 teilte Take\_no\_niwa zwei Videos von einem Rundgang durch die damalige Welt. Sie zeigen Schilder und Truhen an einer Straße sowie einen Weg durch ein Gebäude zu einem Portal. [Zwei Videos von Take\_no\_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1144615956870594642)
+
 Am 28. August 2023 regte Yukke bei einer Diskussion über die Serverregeln an, neben dem Erhalt der Welt auch den Schutz der Bauwerke der Spieler als Priorität zu behandeln.
 
 Am 7. September 2023 berichtete BURAKI\_UTALOVE\_ von einer selbst organisierten Aktion beim Ace Fest, bei der es darum ging, möglichst viele Kartoffeln zu sammeln. [Rückblick auf den Kartoffelwettbewerb](https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897)
@@ -324,6 +326,8 @@ Im Frühjahr 2024 teilte sekisei die Startzeit und die Kontaktstelle für Ace Gu
 Im April 2024 kündigte ゆり eine Folge von E-ha Radio mit Master und Yuri-kun in der angekündigten Hauptbesetzung an. Für die Sondersendung im August wurden Auftritte von コタ und はっ angekündigt. KOTA-SAN berichtete, einen Angelteich vorbereitet zu haben, und sagte den für diesen Tag geplanten Stream ab.
 
 Am 25. Mai 2024 berichtete sh31415 im Spielchat, Gelände eingeebnet zu haben, damit sich andere dort ansiedeln konnten. [Bericht über die Vorbereitung des Geländes](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
+
+Am selben Tag teilte sh31415 eine Spielaufnahme vom Weg in den Untergrund aus einem Gebäude mit dem Schild „MARKET“. [Spielaufnahme vom Markt in den Untergrund](https://discord.com/channels/737538781024092170/737538781024092173/1243903712997412955)
 
 Am 10. Juni 2024 teilte KOTA-SAN mit, dass das Ace Fest geplant war, und bat um Ideen für das Programm. [Planung und Programmideen für das Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
@@ -390,6 +394,8 @@ Am 12. August 2025 bat &#12415;&#12389;&#12364;&#12397; um Namensvorschläge fü
 Im September 2025 stellte End&#12539;コッカー die Arbeit der vier Bereiche Eisenbahn, Veranstaltungen, Bauen und gemeinsame Arbeiten vor und warb um Mitglieder für das Belebungskomitee von Aceserver.
 
 Am 22. Juli 2025 sammelte NocolorMercury80 Bauideen für zwei freie Flächen auf dem Rennstreckengelände. Am 3. August erwähnte NocolorMercury80, dass izaiza beim Bau des Gleisabschnitts ab dem Bahnhof &#32013;&#33538;&#20970;&#26449; geholfen hatte. Am 27. August kam der Vorschlag hinzu, Helfer für 16 Bauplätze auf dem Gelände und drei am Bahnhof KKR Circuit zu suchen. [Aufruf zu Bauideen](https://discord.com/channels/737538781024092170/737538781024092173/1397100852594085898) [izaizas Hilfe beim Gleisbau](https://discord.com/channels/737538781024092170/737538781024092173/1401222805718306850) [Vorgeschlagene Bauplätze](https://discord.com/channels/737538781024092170/737538781024092173/1410193868980355072)
+
+Am 8. September 2025 teilte Timu Sulanu ein kurzes Video, das von einer Strichzeichnung zu einer Spielaufnahme eines Minecraft-Spielers wechselt. [Kurzes Video von Timu Sulanu](https://discord.com/channels/737538781024092170/737538781024092173/1414595576603086908)
 
 Am 9. September 2025 stellte 山田 die Landschaft und Details der Bahnstrecke mit einem Kartenbild vor, das eine Gleiskurve und eine Brücke über das Meer zeigte. Dazu kam eine Ansicht des Mauerwerks aus dem Spiel. [Karte mit Gleisen und Brücke](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [Ansicht des Mauerwerks aus dem Spiel](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
 
