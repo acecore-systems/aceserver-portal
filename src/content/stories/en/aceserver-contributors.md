@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
+sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -553,9 +553,17 @@ On March 12, 2021, mugishino shared a screenshot of a redstone circuit and asked
 
 On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explained its tripwire system, which let each floor run independently, and its facilities for curing and moving villagers. On March 9, KITUNEKO shared a photo of the finished tatami floor. On March 14, Mr Bokkusu reported finishing a second cave spider farm that collected string automatically. [Mob farm tower photo and technical details](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo of the finished tatami floor](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Completion report for the second cave spider farm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
+On March 12, 2021, Mr Bokkusu shared a screenshot of the revamped blaze farm. [Screenshot of the revamped blaze farm](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
+
+On March 19, 2021, Jagdsolid recalled that around January 23 a cured villager had been moved by minecart to Kuroneko’s place. [Recollection of the villager transfer](https://discord.com/channels/737538781024092170/737538781024092173/822282081241530438)
+
 On March 24, 2021, Jagdsolid said they had built an iron golem farm after the earlier farm installed by staff was discontinued. They also told players that iron was available in Suke Village. [Building the iron golem farm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Where to get iron in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 On April 15, 2021, Kuro neko shared a screenshot of a block-built face that had turned out differently from the skeleton they set out to make. [Kuro neko’s screenshot](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
+On April 19, 2021, KITUNEKO shared a screenshot of the music discs collected so far. On May 10, KITUNEKO proposed building a bookshop because there seemed to be demand and shared a screenshot of a possible site. Hakkun suggested building near a mob farm so that it would keep running while people read. [Music disc collection](https://discord.com/channels/737538781024092170/737538781024092173/833575973571002378) [Bookshop proposal](https://discord.com/channels/737538781024092170/737538781024092173/841292952168693810) [Suggested site near a mob farm](https://discord.com/channels/737538781024092170/737538781024092173/841293145714851861) [How reading could keep the farm active](https://discord.com/channels/737538781024092170/737538781024092173/841293353584951297) [Screenshot of the possible site](https://discord.com/channels/737538781024092170/737538781024092173/841294480090464276)
+
+On May 19, 2021, Hexia6164 reported that a building’s exterior was finished and that the garden and interior still needed work. In the same exchange, Kuro neko shared a screenshot of a building. [Exterior completion report](https://discord.com/channels/737538781024092170/737538781024092173/844546396304834560) [Garden and interior plans](https://discord.com/channels/737538781024092170/737538781024092173/844546734105427978) [Building screenshot shared by Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/844546715662155836)
 
 On May 22, 2021, Hexia6164 asked for volunteers to help build a tree farm. [Call for help building a tree farm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 

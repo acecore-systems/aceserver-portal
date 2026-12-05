@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
+sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -553,9 +553,17 @@ Am 12. März 2021 teilte mugishino einen Screenshot einer Redstone-Schaltung und
 
 Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor. Stolperdrähte ließen jede Etage unabhängig arbeiten. Zur Anlage gehörten auch Einrichtungen zum Heilen und Transportieren von Dorfbewohnern. Am 9. März zeigte KITUNEKO ein Foto des fertigen Tatami-Bodens. Am 14. März meldete Mr Bokkusu die Fertigstellung einer zweiten Höhlenspinnenfarm, die automatisch Fäden sammelte. [Foto und Funktionsweise des Mobfarm-Turms](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto des fertigen Tatami-Bodens](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Fertigstellung der zweiten Höhlenspinnenfarm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
+Am 12. März 2021 stellte Mr Bokkusu die erneuerte Lohenfarm mit einem Screenshot vor. [Screenshot der erneuerten Lohenfarm](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
+
+Am 19. März 2021 erinnerte sich Jagdsolid daran, dass um den 23. Januar ein geheilter Dorfbewohner mit einer Lore zu Kuroneko gebracht worden war. [Rückblick auf den Transport des Dorfbewohners](https://discord.com/channels/737538781024092170/737538781024092173/822282081241530438)
+
 Am 24. März 2021 erklärte Jagdsolid, nach der Stilllegung der früheren Eisengolemfarm des Serverteams selbst eine gebaut zu haben. Außerdem wies Jagdsolid darauf hin, dass es auch in Suke Village Eisen gab. [Bau der Eisengolemfarm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Eisen in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 Am 15. April 2021 teilte Kuro neko einen Screenshot eines Gesichts aus Blöcken. Es sah anders aus als das Skelett, das ursprünglich entstehen sollte. [Screenshot von Kuro nekos Bauwerk](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
+Am 19. April 2021 zeigte KITUNEKO die bis dahin gesammelten Schallplatten. Am 10. Mai schlug KITUNEKO wegen des vermuteten Bedarfs eine Buchhandlung vor und zeigte einen möglichen Standort. Hakkun schlug vor, in der Nähe einer Mobfarm zu bauen, damit diese während des Lesens weiterlief. [Sammlung der Schallplatten](https://discord.com/channels/737538781024092170/737538781024092173/833575973571002378) [Vorschlag für eine Buchhandlung](https://discord.com/channels/737538781024092170/737538781024092173/841292952168693810) [Vorgeschlagener Standort nahe einer Mobfarm](https://discord.com/channels/737538781024092170/737538781024092173/841293145714851861) [Vorschlag zum Weiterbetrieb der Farm](https://discord.com/channels/737538781024092170/737538781024092173/841293353584951297) [Screenshot eines möglichen Standorts](https://discord.com/channels/737538781024092170/737538781024092173/841294480090464276)
+
+Am 19. Mai 2021 meldete Hexia6164, dass der Außenbau eines Gebäudes fertig war und noch Arbeiten am Garten und im Inneren anstanden. Im selben Austausch teilte Kuro neko einen Screenshot eines Gebäudes. [Meldung zum fertigen Außenbau](https://discord.com/channels/737538781024092170/737538781024092173/844546396304834560) [Arbeiten am Garten und im Inneren](https://discord.com/channels/737538781024092170/737538781024092173/844546734105427978) [Von Kuro neko geteilter Screenshot eines Gebäudes](https://discord.com/channels/737538781024092170/737538781024092173/844546715662155836)
 
 Am 22. Mai 2021 suchte Hexia6164 Freiwillige für den Bau einer Baumfarm. [Aufruf zur Mithilfe beim Bau einer Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 

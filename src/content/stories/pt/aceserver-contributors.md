@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
+sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -553,9 +553,17 @@ Em 12 de março de 2021, mugishino compartilhou uma captura de um circuito de re
 
 Em 4 de março de 2021, Mr Bokkusu compartilhou uma foto de uma nova torre de geração de criaturas. Explicou que o sistema de fios de tropeço deixava cada andar funcionar de forma independente e descreveu as instalações para curar e transportar aldeões. Em 9 de março, KITUNEKO compartilhou uma foto do piso de tatame pronto. Em 14 de março, Mr Bokkusu informou que concluiu a segunda fazenda de aranhas das cavernas, que coletava linha automaticamente. [Foto da torre e explicação dos mecanismos](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto do piso de tatame pronto](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Relato da conclusão da segunda fazenda de aranhas das cavernas](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
+Em 12 de março de 2021, Mr Bokkusu mostrou a fazenda de blazes reformada em uma captura de tela. [Imagem da fazenda de blazes reformada](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
+
+Em 19 de março de 2021, Jagdsolid relembrou que, por volta de 23 de janeiro, um aldeão curado havia sido levado de carrinho de mina até o local de Kuroneko. [Relato sobre o transporte do aldeão](https://discord.com/channels/737538781024092170/737538781024092173/822282081241530438)
+
 Em 24 de março de 2021, Jagdsolid explicou que construiu uma fazenda de golens de ferro após o fechamento da antiga fazenda da equipe do servidor. Também informou que era possível conseguir ferro na Vila Suke. [Construção da fazenda de golens de ferro](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Onde conseguir ferro na Vila Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 Em 15 de abril de 2021, Kuro neko compartilhou uma imagem de um rosto feito com blocos. O resultado ficou diferente do esqueleto que pretendia construir. [Imagem da obra de Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
+Em 19 de abril de 2021, KITUNEKO mostrou em uma captura os discos de música reunidos até então. Em 10 de maio, propôs construir uma livraria porque parecia haver interesse e mostrou um possível local. Hakkun sugeriu construí-la perto de uma fazenda de criaturas para que ela continuasse funcionando enquanto as pessoas liam. [Coleção de discos de música](https://discord.com/channels/737538781024092170/737538781024092173/833575973571002378) [Proposta da livraria](https://discord.com/channels/737538781024092170/737538781024092173/841292952168693810) [Sugestão de local perto de uma fazenda](https://discord.com/channels/737538781024092170/737538781024092173/841293145714851861) [Proposta para manter a fazenda ativa](https://discord.com/channels/737538781024092170/737538781024092173/841293353584951297) [Imagem de um possível local](https://discord.com/channels/737538781024092170/737538781024092173/841294480090464276)
+
+Em 19 de maio de 2021, Hexia6164 informou que o exterior de uma construção estava pronto e que ainda faltava trabalhar no jardim e no interior. Na mesma conversa, Kuro neko compartilhou uma imagem de uma construção. [Conclusão do exterior](https://discord.com/channels/737538781024092170/737538781024092173/844546396304834560) [Trabalhos no jardim e no interior](https://discord.com/channels/737538781024092170/737538781024092173/844546734105427978) [Imagem de uma construção compartilhada por Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/844546715662155836)
 
 Em 22 de maio de 2021, Hexia6164 pediu voluntários para ajudar a construir uma fazenda de árvores. [Pedido de ajuda para construir uma fazenda de árvores](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 

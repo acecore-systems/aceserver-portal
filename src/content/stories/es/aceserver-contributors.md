@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
+sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -553,9 +553,17 @@ El 12 de marzo de 2021, mugishino compartió una captura de un circuito de redst
 
 El 4 de marzo de 2021, Mr Bokkusu compartió una foto de una nueva granja de criaturas en forma de torre y explicó cómo los cables trampa permitían que cada planta funcionara de forma independiente. También describió las instalaciones para curar y trasladar aldeanos. El 9 de marzo, KITUNEKO compartió una foto del suelo de tatami terminado. El 14 de marzo, Mr Bokkusu informó de que había terminado una segunda granja de arañas de cueva que recogía hilo automáticamente. [Foto y explicación del funcionamiento de la torre](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto del suelo de tatami terminado](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Finalización de la segunda granja de arañas de cueva](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
+El 12 de marzo de 2021, Mr Bokkusu presentó con una captura la granja de blazes renovada. [Captura de la granja de blazes renovada](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
+
+El 19 de marzo de 2021, Jagdsolid recordó que, hacia el 23 de enero, se había llevado a un aldeano curado en vagoneta hasta el lugar de Kuroneko. [Recuerdo del traslado del aldeano](https://discord.com/channels/737538781024092170/737538781024092173/822282081241530438)
+
 El 24 de marzo de 2021, Jagdsolid explicó que construyó una granja de gólems de hierro tras el cierre de la que había instalado el equipo del servidor. Ese día también indicó que se podía conseguir hierro en la aldea Suke. [Construcción de la granja de gólems de hierro](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Dónde conseguir hierro en la aldea Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 El 15 de abril de 2021, Kuro neko compartió una captura de una cara hecha con bloques que había quedado distinta del esqueleto que quería construir. [Captura de la obra de Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
+El 19 de abril de 2021, KITUNEKO compartió una captura de los discos de música que había reunido. El 10 de mayo, propuso construir una librería porque parecía haber demanda y mostró una posible ubicación. Hakkun sugirió situarla cerca de una granja de criaturas para mantenerla funcionando mientras la gente leía. [Colección de discos de música](https://discord.com/channels/737538781024092170/737538781024092173/833575973571002378) [Propuesta de librería](https://discord.com/channels/737538781024092170/737538781024092173/841292952168693810) [Ubicación sugerida cerca de una granja](https://discord.com/channels/737538781024092170/737538781024092173/841293145714851861) [Propuesta para mantener la granja activa](https://discord.com/channels/737538781024092170/737538781024092173/841293353584951297) [Captura de una posible ubicación](https://discord.com/channels/737538781024092170/737538781024092173/841294480090464276)
+
+El 19 de mayo de 2021, Hexia6164 informó de que había terminado el exterior de un edificio y de que aún quedaban el jardín y el interior. En el mismo intercambio, Kuro neko compartió una captura de un edificio. [Informe sobre el exterior terminado](https://discord.com/channels/737538781024092170/737538781024092173/844546396304834560) [Trabajos pendientes en el jardín y el interior](https://discord.com/channels/737538781024092170/737538781024092173/844546734105427978) [Captura de un edificio compartida por Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/844546715662155836)
 
 El 22 de mayo de 2021, Hexia6164 pidió voluntarios para ayudar a construir una granja de árboles. [Petición de ayuda para construir una granja de árboles](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 

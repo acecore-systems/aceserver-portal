@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
+sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -553,9 +553,17 @@ Le 12 mars 2021, mugishino a partagé une capture d’un circuit de redstone pou
 
 Le 4 mars 2021, Mr Bokkusu a présenté en photo une nouvelle tour à monstres. Le système de fils de déclenchement permettait aux étages de fonctionner indépendamment et la tour disposait d’installations pour soigner et transporter des villageois. Le 9 mars, KITUNEKO a partagé une photo du sol en tatamis terminé. Le 14 mars, Mr Bokkusu a annoncé avoir terminé une seconde ferme à araignées venimeuses qui récoltait automatiquement de la ficelle. [Photo et fonctionnement de la tour à monstres](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo du sol en tatamis terminé](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Annonce de l’achèvement de la seconde ferme à araignées](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
+Le 12 mars 2021, Mr Bokkusu a présenté en image la ferme à blazes rénovée. [Image de la ferme à blazes rénovée](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
+
+Le 19 mars 2021, Jagdsolid a rappelé que, vers le 23 janvier, un villageois guéri avait été transporté en wagonnet jusque chez Kuroneko. [Retour sur le transport du villageois](https://discord.com/channels/737538781024092170/737538781024092173/822282081241530438)
+
 Le 24 mars 2021, Jagdsolid a expliqué avoir construit une ferme à golems de fer après l'arrêt de celle qu'avait installée l'équipe. Jagdsolid a aussi signalé qu'il était possible d'obtenir du fer au village Suke. [Construction de la ferme à golems de fer](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Obtention de fer au village Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
 Le 15 avril 2021, Kuro neko a partagé une capture d’un visage construit avec des blocs. Le résultat s’éloignait du squelette prévu. [Capture de la création de Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
+Le 19 avril 2021, KITUNEKO a montré en image les disques de musique réunis jusque-là. Le 10 mai, KITUNEKO a proposé de construire une librairie, qui semblait répondre à un besoin, et a montré un emplacement possible. Hakkun a suggéré de la construire près d’une ferme à monstres pour qu’elle reste active pendant la lecture. [Collection de disques de musique](https://discord.com/channels/737538781024092170/737538781024092173/833575973571002378) [Proposition de librairie](https://discord.com/channels/737538781024092170/737538781024092173/841292952168693810) [Emplacement proposé près d’une ferme](https://discord.com/channels/737538781024092170/737538781024092173/841293145714851861) [Proposition pour garder la ferme active](https://discord.com/channels/737538781024092170/737538781024092173/841293353584951297) [Image d’un emplacement possible](https://discord.com/channels/737538781024092170/737538781024092173/841294480090464276)
+
+Le 19 mai 2021, Hexia6164 a indiqué que l’extérieur d’un bâtiment était terminé et qu’il restait à s’occuper du jardin et de l’intérieur. Dans le même échange, Kuro neko a partagé une image d’un bâtiment. [Annonce de la fin des travaux extérieurs](https://discord.com/channels/737538781024092170/737538781024092173/844546396304834560) [Travaux à faire au jardin et à l’intérieur](https://discord.com/channels/737538781024092170/737538781024092173/844546734105427978) [Image d’un bâtiment partagée par Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/844546715662155836)
 
 Le 22 mai 2021, Hexia6164 a demandé des volontaires pour construire une ferme d'arbres. [Appel à l'aide pour construire une ferme d'arbres](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 
