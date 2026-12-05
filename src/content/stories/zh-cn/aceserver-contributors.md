@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:036f278b2b55e9a72fc3d18c6d36b7a93a7d081a84ee0180463949483a1a01e2
+sourceHash: sha256:1a77228ab0854a3a32203e1ffaa442459c71204b6815bddea98f9a03ffd9f906
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -236,6 +236,8 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 2023年1月5日，ジェスター提议举办名为“Aceserver 杯”的 Apex Legends 自定义对局，作为 Minecraft 之外的社区交流活动。 [Apex Legends 自定义对局提案](https://discord.com/channels/737538781024092170/882222121135251486/1060393114579259402)
 
 2022年12月30日，Mea（株式会社帝王）发布了以 A-Saba-kun 为主题的像素画。2023年2月17日，Gui 分享了独眼角色的透明背景素材，提供边长为 512 和 1024 像素的两个版本。 [Mea 发布的像素画](https://discord.com/channels/737538781024092170/882218927055331369/1058059494296395806) [Gui 分享的透明背景素材](https://discord.com/channels/737538781024092170/882218927055331369/1076148807370285117)
+
+2023 年 1 月 26 日，Asutan 在公开的 Discord 艺术频道发起以自己为原型的角色立绘比赛。Biwahoshi、Hatt 和 KITUNEKO 各分享了插画。2 月，Kabushiki Gaisha Teiō 在了解 Asutan 的喜好后绘制并分享了一张头像。3 月，Asutan 提议通过投票选出优胜者。 [立绘比赛征集](https://discord.com/channels/737538781024092170/882218927055331369/1068051746322133113) [Biwahoshi 的插画](https://discord.com/channels/737538781024092170/882218927055331369/1068057565512085586) [Hatt 的插画](https://discord.com/channels/737538781024092170/882218927055331369/1068082996760039474) [KITUNEKO 的插画](https://discord.com/channels/737538781024092170/882218927055331369/1068133573128892436) [Kabushiki Gaisha Teiō 绘制的头像](https://discord.com/channels/737538781024092170/882218927055331369/1070502905351786556) [投票选出优胜者的提议](https://discord.com/channels/737538781024092170/882218927055331369/1082922500452777984)
 
 2023年2月17日，Gui 发布了一个带蓝色翅膀和黄色圆环的独眼图标，这些设计也见于门户网站的 Alpha-kun 图像。当天，Gui 分享了从一百多个方案中筛选出的立体风格方案、调整色调后重新生成的版本，以及七件图标素材。次日，Gui 还公开了未选用的方案。 [独眼图标](https://discord.com/channels/737538781024092170/882218927055331369/1076081570550661222) [早期立体风格方案](https://discord.com/channels/737538781024092170/882218927055331369/1076092330655875112) [从一百多个方案中筛选出的版本](https://discord.com/channels/737538781024092170/882218927055331369/1076108025980518471) [调整色调后的方案](https://discord.com/channels/737538781024092170/882218927055331369/1076113235616477185) [七件可用的图标素材](https://discord.com/channels/737538781024092170/882218927055331369/1076153751821365278) [未选用的方案](https://discord.com/channels/737538781024092170/882218927055331369/1076157484198285393)
 

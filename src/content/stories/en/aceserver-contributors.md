@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:036f278b2b55e9a72fc3d18c6d36b7a93a7d081a84ee0180463949483a1a01e2
+sourceHash: sha256:1a77228ab0854a3a32203e1ffaa442459c71204b6815bddea98f9a03ffd9f906
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -236,6 +236,8 @@ For Ace Fest in Christmas Life in December 2022, ゆり shared the schedule, inc
 On January 5, 2023, ジェスター proposed a custom Apex Legends match called the Aceserver Cup as a way for the community to get together outside Minecraft. [Custom Apex Legends match proposal](https://discord.com/channels/737538781024092170/882222121135251486/1060393114579259402)
 
 On December 30, 2022, Mea (Kabushiki Gaisha Teiō) posted pixel art featuring A-Saba-kun. On February 17, 2023, Gui shared transparent-background images of a one-eyed character in two sizes, 512 and 1024 pixels square. [Pixel art shared by Mea](https://discord.com/channels/737538781024092170/882218927055331369/1058059494296395806) [Transparent images shared by Gui](https://discord.com/channels/737538781024092170/882218927055331369/1076148807370285117)
+
+On January 26, 2023, Asutan launched a character drawing contest in the public Discord art channel, inviting people to draw a character based on them. Biwahoshi, Hatt, and KITUNEKO shared illustrations. In February, Kabushiki Gaisha Teiō shared an avatar they drew after discussing Asutan’s preferences. In March, Asutan proposed a vote to choose the winner. [Call for character art](https://discord.com/channels/737538781024092170/882218927055331369/1068051746322133113) [Biwahoshi’s illustration](https://discord.com/channels/737538781024092170/882218927055331369/1068057565512085586) [Hatt’s illustration](https://discord.com/channels/737538781024092170/882218927055331369/1068082996760039474) [KITUNEKO’s illustration](https://discord.com/channels/737538781024092170/882218927055331369/1068133573128892436) [Avatar by Kabushiki Gaisha Teiō](https://discord.com/channels/737538781024092170/882218927055331369/1070502905351786556) [Proposal to vote for a winner](https://discord.com/channels/737538781024092170/882218927055331369/1082922500452777984)
 
 On February 17, 2023, Gui posted an icon with a single eye, blue wings, and a yellow ring, features also seen in the portal’s Alpha-kun image. That day Gui shared 3D-style designs chosen from more than 100 attempts, versions regenerated with adjusted colors, and seven icon assets. The next day Gui shared some designs that had been set aside. [One-eyed icon](https://discord.com/channels/737538781024092170/882218927055331369/1076081570550661222) [Early 3D-style designs](https://discord.com/channels/737538781024092170/882218927055331369/1076092330655875112) [Designs selected from more than 100 attempts](https://discord.com/channels/737538781024092170/882218927055331369/1076108025980518471) [Designs with adjusted colors](https://discord.com/channels/737538781024092170/882218927055331369/1076113235616477185) [Seven icon assets](https://discord.com/channels/737538781024092170/882218927055331369/1076153751821365278) [Designs that were set aside](https://discord.com/channels/737538781024092170/882218927055331369/1076157484198285393)
 
