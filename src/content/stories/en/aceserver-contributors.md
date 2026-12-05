@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
+sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -481,6 +481,8 @@ On January 14, 2021, KOTA-SAN invited players to help with Ace Server Tourism As
 
 On January 19, 2021, AristOf\_bird proposed turning the Yokai Alley build into a place where visitors could find books and read stories as they walked. They invited others to write ghost stories for it. [Yokai Alley proposal](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea for finding books on the walk](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Call for ghost stories](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
+On January 26, 2021, Jagdsolid reported that the fishing hut was finished. [Fishing hut completion report](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
 On February 13, 2021, bamoshi4869 said they ran the Work Group and invited anyone who wanted to work alongside other players to join. [Invitation to the Work Group](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 In January 2021, bamoshi4869 announced a plan to dismantle a Nether fortress. That month, yizu\_TrPf prototyped a house with mechanical contraptions in Creative mode and also gathered materials.
@@ -504,6 +506,8 @@ In June 2021, KOTA-SAN reported the launch of the collaborative building project
 On February 11, 2021, はっくん offered to join the Kisaragi Station build and provide materials. [Offer to join the Kisaragi Station build](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Offer to provide materials](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 On February 28, 2021, Hako_Otoko asked Henapon to help maintain the Nether ice road toward the first fortress and explained how to match the existing design. [Request for help with the ice road](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Road section](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Guidance on matching the existing road](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explained its tripwire system, which let each floor run independently, and its facilities for curing and moving villagers. On March 9, KITUNEKO shared a photo of the finished tatami floor. On March 14, Mr Bokkusu reported finishing a second cave spider farm that collected string automatically. [Mob farm tower photo and technical details](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo of the finished tatami floor](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Completion report for the second cave spider farm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
 On March 24, 2021, Jagdsolid said they had built an iron golem farm after the earlier farm installed by staff was discontinued. They also told players that iron was available in Suke Village. [Building the iron golem farm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Where to get iron in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 

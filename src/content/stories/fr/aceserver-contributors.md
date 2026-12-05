@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
+sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -481,6 +481,8 @@ Le 14 janvier 2021, KOTA-SAN a invité les joueurs à aider aux constructions de
 
 Le 19 janvier 2021, AristOf\_bird a proposé que les visiteurs de la ruelle des yōkai, encore en construction, puissent trouver des livres et lire des histoires en chemin. AristOf\_bird a invité les autres joueurs à écrire des histoires effrayantes pour le parcours. [Projet de la ruelle des yōkai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idée de chercher des livres en chemin](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Appel aux histoires effrayantes](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
+Le 26 janvier 2021, Jagdsolid a annoncé que la cabane de pêche était terminée. [Annonce de l’achèvement de la cabane de pêche](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
 Le 13 février 2021, bamoshi4869 a expliqué diriger l'équipe de travaux et a invité les personnes souhaitant travailler avec d'autres joueurs à la rejoindre. [Invitation à rejoindre l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 En janvier 2021, bamoshi4869 a préparé et annoncé le démantèlement d’une forteresse du Nether. Le même mois, yizu\_TrPf a réalisé en mode Créatif un prototype de maison à mécanismes et a également réuni des matériaux.
@@ -504,6 +506,8 @@ En juin 2021, KOTA-SAN a signalé le démarrage du projet de construction collec
 Le 11 février 2021, はっくん a proposé de participer à la construction de la gare Kisaragi et de fournir des matériaux. [Proposition de participer à la construction de la gare Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Proposition de fournir des matériaux](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Le 28 février 2021, Hako_Otoko a demandé à Henapon de l'aider à aménager la route de glace vers la première forteresse du Nether et lui a expliqué de reprendre le modèle de la route existante. [Demande d'aide pour la route de glace](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tronçon de la route](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Consigne pour suivre le modèle existant](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+Le 4 mars 2021, Mr Bokkusu a présenté en photo une nouvelle tour à monstres. Le système de fils de déclenchement permettait aux étages de fonctionner indépendamment et la tour disposait d’installations pour soigner et transporter des villageois. Le 9 mars, KITUNEKO a partagé une photo du sol en tatamis terminé. Le 14 mars, Mr Bokkusu a annoncé avoir terminé une seconde ferme à araignées venimeuses qui récoltait automatiquement de la ficelle. [Photo et fonctionnement de la tour à monstres](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo du sol en tatamis terminé](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Annonce de l’achèvement de la seconde ferme à araignées](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
 Le 24 mars 2021, Jagdsolid a expliqué avoir construit une ferme à golems de fer après l'arrêt de celle qu'avait installée l'équipe. Jagdsolid a aussi signalé qu'il était possible d'obtenir du fer au village Suke. [Construction de la ferme à golems de fer](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Obtention de fer au village Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 

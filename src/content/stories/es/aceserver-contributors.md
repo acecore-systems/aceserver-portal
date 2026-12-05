@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
+sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -481,6 +481,8 @@ El 14 de enero de 2021, KOTA-SAN pidió ayuda con las construcciones de la Asoci
 
 El 19 de enero de 2021, AristOf\_bird propuso que los visitantes del Callejón Yokai, aún en construcción, encontraran libros y leyeran historias mientras paseaban. Invitó a otros jugadores a escribir relatos de miedo para el recorrido. [Propuesta del Callejón Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea para encontrar libros durante el paseo](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convocatoria de relatos de miedo](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
+El 26 de enero de 2021, Jagdsolid informó de que la caseta de pesca estaba terminada. [Anuncio de la finalización de la caseta de pesca](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
 El 13 de febrero de 2021, bamoshi4869 explicó que dirigía el Grupo de Trabajo e invitó a participar a quienes quisieran colaborar con otros jugadores. [Invitación al Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 En enero de 2021, bamoshi4869 planificó y anunció el desmantelamiento de una fortaleza del Nether. Ese mes, yizu\_TrPf hizo un prototipo de una casa con mecanismos en modo creativo y también reunió materiales.
@@ -504,6 +506,8 @@ En junio de 2021, KOTA-SAN informó del inicio del proyecto de construcción col
 El 11 de febrero de 2021, はっくん se ofreció a colaborar en la construcción de la estación Kisaragi y aportar materiales. [Oferta para colaborar en la estación Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Oferta de aportar materiales](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 El 28 de febrero de 2021, Hako_Otoko le pidió a Henapon ayuda para acondicionar el camino de hielo hacia la primera fortaleza del Nether y explicó que debía seguir el diseño existente. [Petición de ayuda para el camino de hielo](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tramo del camino](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Indicaciones para seguir el diseño existente](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+El 4 de marzo de 2021, Mr Bokkusu compartió una foto de una nueva granja de criaturas en forma de torre y explicó cómo los cables trampa permitían que cada planta funcionara de forma independiente. También describió las instalaciones para curar y trasladar aldeanos. El 9 de marzo, KITUNEKO compartió una foto del suelo de tatami terminado. El 14 de marzo, Mr Bokkusu informó de que había terminado una segunda granja de arañas de cueva que recogía hilo automáticamente. [Foto y explicación del funcionamiento de la torre](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto del suelo de tatami terminado](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Finalización de la segunda granja de arañas de cueva](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
 El 24 de marzo de 2021, Jagdsolid explicó que construyó una granja de gólems de hierro tras el cierre de la que había instalado el equipo del servidor. Ese día también indicó que se podía conseguir hierro en la aldea Suke. [Construcción de la granja de gólems de hierro](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Dónde conseguir hierro en la aldea Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 

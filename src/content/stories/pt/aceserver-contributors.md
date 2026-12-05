@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
+sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -481,6 +481,8 @@ Em 14 de janeiro de 2021, KOTA-SAN convidou jogadores a ajudar nas construções
 
 Em 19 de janeiro de 2021, AristOf\_bird propôs que os visitantes do Beco Yokai, ainda em construção, encontrassem livros e lessem histórias pelo caminho. Também convidou outros jogadores a escrever histórias de terror para o local. [Proposta para o Beco Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Ideia de encontrar livros pelo caminho](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convite para escrever histórias de terror](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
+Em 26 de janeiro de 2021, Jagdsolid informou que a cabana de pesca estava pronta. [Relato da conclusão da cabana de pesca](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
 Em 13 de fevereiro de 2021, bamoshi4869 explicou que coordenava o Grupo de Trabalho e convidou quem quisesse trabalhar junto com outros jogadores a participar. [Convite para o Grupo de Trabalho](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 Em janeiro de 2021, bamoshi4869 planejou e anunciou a desmontagem de uma fortaleza do Nether. No mesmo mês, yizu\_TrPf fez um protótipo de uma casa com mecanismos no modo Criativo e também reuniu materiais.
@@ -504,6 +506,8 @@ Em junho de 2021, KOTA-SAN anunciou o início do projeto de construção coletiv
 Em 11 de fevereiro de 2021, はっくん se ofereceu para participar da construção da estação Kisaragi e fornecer materiais. [Oferta para colaborar na estação Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Oferta de fornecer materiais](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Em 28 de fevereiro de 2021, Hako_Otoko pediu ajuda a Henapon para preparar a estrada de gelo do Nether em direção à primeira fortaleza e orientou a seguir o padrão da via existente. [Pedido de ajuda para a estrada de gelo](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Trecho da estrada](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Orientação sobre o padrão existente](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+Em 4 de março de 2021, Mr Bokkusu compartilhou uma foto de uma nova torre de geração de criaturas. Explicou que o sistema de fios de tropeço deixava cada andar funcionar de forma independente e descreveu as instalações para curar e transportar aldeões. Em 9 de março, KITUNEKO compartilhou uma foto do piso de tatame pronto. Em 14 de março, Mr Bokkusu informou que concluiu a segunda fazenda de aranhas das cavernas, que coletava linha automaticamente. [Foto da torre e explicação dos mecanismos](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto do piso de tatame pronto](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Relato da conclusão da segunda fazenda de aranhas das cavernas](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
 Em 24 de março de 2021, Jagdsolid explicou que construiu uma fazenda de golens de ferro após o fechamento da antiga fazenda da equipe do servidor. Também informou que era possível conseguir ferro na Vila Suke. [Construção da fazenda de golens de ferro](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Onde conseguir ferro na Vila Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
+sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -481,6 +481,8 @@ Am 14. Januar 2021 suchte KOTA-SAN Helfer für die Bauprojekte des Tourismusverb
 
 Am 19. Januar 2021 schlug AristOf\_bird vor, die im Bau befindliche Yokai-Gasse so zu gestalten, dass Besucher beim Rundgang Bücher finden und Geschichten lesen konnten. Dafür wurden Gruselgeschichten gesucht. [Entwurf für die Yokai-Gasse](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idee zur Büchersuche beim Rundgang](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Aufruf für Gruselgeschichten](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
+Am 26. Januar 2021 meldete Jagdsolid, dass die Angelhütte fertig war. [Fertigstellung der Angelhütte](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
 Am 13. Februar 2021 erklärte bamoshi4869, die Arbeitsgruppe zu leiten, und lud alle ein, die sich an gemeinsamen Arbeiten beteiligen wollten. [Einladung zur Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 Im Januar 2021 kündigte bamoshi4869 an, eine Netherfestung abbauen zu wollen. Im selben Monat entwarf yizu\_TrPf im Kreativmodus einen Prototyp für ein Haus mit Mechanismen und sammelte auch Materialien.
@@ -504,6 +506,8 @@ Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi 
 Am 11. Februar 2021 bot はっくん an, beim Bau des Bahnhofs Kisaragi mitzuhelfen und Material bereitzustellen. [Angebot zur Mitarbeit am Bahnhof Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Angebot, Material bereitzustellen](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Am 28. Februar 2021 bat Hako_Otoko Henapon um Mithilfe am Eisweg zur ersten Netherfestung und erklärte, dass der neue Abschnitt zum vorhandenen Weg passen sollte. [Bitte um Mithilfe am Eisweg](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Abschnitt des Eiswegs](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Hinweis zum bestehenden Weg](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor. Stolperdrähte ließen jede Etage unabhängig arbeiten. Zur Anlage gehörten auch Einrichtungen zum Heilen und Transportieren von Dorfbewohnern. Am 9. März zeigte KITUNEKO ein Foto des fertigen Tatami-Bodens. Am 14. März meldete Mr Bokkusu die Fertigstellung einer zweiten Höhlenspinnenfarm, die automatisch Fäden sammelte. [Foto und Funktionsweise des Mobfarm-Turms](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto des fertigen Tatami-Bodens](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Fertigstellung der zweiten Höhlenspinnenfarm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
 Am 24. März 2021 erklärte Jagdsolid, nach der Stilllegung der früheren Eisengolemfarm des Serverteams selbst eine gebaut zu haben. Außerdem wies Jagdsolid darauf hin, dass es auch in Suke Village Eisen gab. [Bau der Eisengolemfarm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Eisen in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
