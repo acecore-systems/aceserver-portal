@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
+sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ El 1 de enero de 2024, タケ informó de que había terminado la celebración d
 El 4 de febrero de 2024, ゆり informó de que había compuesto la canción temática oficial de Aceserver. Indicó que se trataba de una versión corta y propuso invitar a enviar letras. Ese mismo día, compartió una versión provisional titulada «ACE&#12394;&#20882;&#38522;». [Informe sobre la composición de la canción](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Aclaración sobre la versión provisional](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Publicación de «ACE na Bōken»](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 El 29 de diciembre de 2023, Take\_no\_niwa anunció que había terminado una obra de arte en mapa. El 7 de febrero de 2024, yoshi\_game mostró una obra que había creado con un mapa del juego. [Obra terminada de Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Arte en mapa de yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+El 16 de febrero de 2024, Sakana wa Oyogitai hizo un directo participativo de Minecraft en Aceserver. En la grabación se ve el cartel del portal que lleva a la entrada del LuMiSIA Dome. [Directo de Minecraft de Sakana wa Oyogitai](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 El 23 de febrero de 2024, Tsukikami Yuri hizo un directo participativo en Aceserver dedicado a construir una autopista intercontinental. [Directo de la construcción de la autopista](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 

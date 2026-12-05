@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
+sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ Am 1. Januar 2024 meldete タケ das Ende der Neujahrsfeier und die Verteilung v
 Am 4. Februar 2024 berichtete ゆり, das offizielle Titellied von Aceserver komponiert zu haben. ゆり wies darauf hin, dass es sich um eine kurze Fassung handelte, und regte an, Vorschläge für den Liedtext zu sammeln. Später am selben Tag teilte ゆり eine vorläufige Fassung mit dem Titel „ACE&#12394;&#20882;&#38522;“. [Bericht zur Komposition des Titellieds](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Hinweis zur vorläufigen Fassung](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Beitrag zu „ACE na Bōken“](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 Am 29. Dezember 2023 meldete Take\_no\_niwa die Fertigstellung eines Kartenkunstwerks. Am 7. Februar 2024 zeigte yoshi\_game ein mit einer Spielkarte erstelltes Kartenkunstwerk. [Fertigstellung durch Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Kartenkunst von yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+Am 16. Februar 2024 lud Sakana wa Oyogitai in einem Minecraft-Livestream zum Mitspielen auf Aceserver ein. In der Aufzeichnung ist das Schild am Portal zum Eingang des LuMiSIA Dome zu sehen. [Minecraft-Livestream von Sakana wa Oyogitai](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 Am 23. Februar 2024 veranstaltete Tsukikami Yuri auf Aceserver einen Livestream zum Mitbauen an einer interkontinentalen Autobahn. [Livestream zum Autobahnbau](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 

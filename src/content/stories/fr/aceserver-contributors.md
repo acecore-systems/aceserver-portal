@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
+sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ Le 1er janvier 2024, タケ a annoncé la fin des festivités du Nouvel An et la
 Le 4 février 2024, ゆり a indiqué avoir composé la chanson thème officielle d’Aceserver. ゆり a précisé qu’il s’agissait d’une version courte et a proposé d’inviter les joueurs à soumettre des paroles. Plus tard dans la journée, ゆり a partagé une version provisoire intitulée « ACE&#12394;&#20882;&#38522; ». [Annonce de la composition de la chanson thème](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Précision sur la version provisoire](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Publication d’« ACE na Bōken »](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 Le 29 décembre 2023, Take\_no\_niwa a annoncé avoir terminé une œuvre sur carte. Le 7 février 2024, yoshi\_game a présenté une œuvre réalisée à l’aide d’une carte du jeu. [Annonce de l’achèvement par Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Œuvre sur carte de yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+Le 16 février 2024, Sakana wa Oyogitai a diffusé une partie participative de Minecraft sur Aceserver. Le replay montre le panneau du portail qui mène à l’entrée du LuMiSIA Dome. [Direct Minecraft de Sakana wa Oyogitai](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 Le 23 février 2024, Tsukikami Yuri a animé sur Aceserver un direct participatif consacré à la construction d’une autoroute intercontinentale. [Direct sur la construction de l’autoroute](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 

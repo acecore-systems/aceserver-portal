@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
+sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ On January 1, 2024, タケ reported that the New Year’s celebration had ended 
 On February 4, 2024, ゆり reported composing Aceserver’s official theme song. ゆり noted that the version was short and suggested inviting people to submit lyrics. Later that day, ゆり shared a provisional version titled “ACE&#12394;&#20882;&#38522;”. [Theme song composition report](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Note on the provisional version](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Post sharing “ACE na Bōken”](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 On December 29, 2023, Take\_no\_niwa reported finishing a piece of map art. On February 7, 2024, yoshi\_game showed map art made using an in-game map. [Take_no_niwa’s completion update](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [yoshi_game’s map art](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+On February 16, 2024, Sakana wa Oyogitai streamed an open Minecraft session on Aceserver. The recording shows a sign for the gate leading to the LuMiSIA Dome entrance. [Minecraft livestream by Sakana wa Oyogitai](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 On February 23, 2024, Tsukikami Yuri hosted a livestream on Aceserver where players could join in building an intercontinental highway. [Intercontinental highway livestream](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 

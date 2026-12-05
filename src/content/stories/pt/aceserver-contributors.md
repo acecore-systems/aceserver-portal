@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
+sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ Em 1º de janeiro de 2024, タケ informou que a celebração da virada havia te
 Em 4 de fevereiro de 2024, ゆり informou que havia composto a música-tema oficial do Aceserver. Explicou que a versão era curta e sugeriu abrir uma chamada para letras. No mesmo dia, compartilhou uma versão provisória intitulada «ACE&#12394;&#20882;&#38522;». [Relato sobre a composição da música-tema](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Observação sobre a versão provisória](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Publicação que compartilhou “ACE na Bōken”](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 A 29 de dezembro de 2023, Take\_no\_niwa anunciou a conclusão de uma obra de arte em mapa. A 7 de fevereiro de 2024, yoshi\_game mostrou uma obra feita com um mapa do jogo. [Conclusão anunciada por Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Arte em mapa de yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+Em 16 de fevereiro de 2024, Sakana wa Oyogitai fez uma transmissão participativa de Minecraft no Aceserver. A gravação mostra a placa do portal que leva à entrada do LuMiSIA Dome. [Transmissão de Minecraft de Sakana wa Oyogitai](https://www.youtube.com/watch?v=HGi8P4laYTA)
 
 Em 23 de fevereiro de 2024, Tsukikami Yuri fez uma transmissão participativa no Aceserver sobre a construção de uma rodovia intercontinental. [Transmissão da construção da rodovia](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 
