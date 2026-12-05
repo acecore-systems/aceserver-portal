@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
+sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ edamameRex_java(Edamame)는 부스 운영을 알렸고 Moon_666도 부스에서 
 2024년 2월 4일, ゆり는 에이스서버의 공식 테마곡을 작곡했다고 보고했습니다. 짧은 버전이라고 설명하고 가사를 모집하자는 안도 냈습니다. 같은 날 ‘ACE&#12394;&#20882;&#38522;’이라는 제목의 임시 버전을 공유했습니다. [테마곡 작곡 보고](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [임시 버전에 대한 설명](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [‘ACE na Bōken’ 공유 게시물](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 2023년 12월 29일, Take\_no\_niwa는 지도 그림을 완성했다고 알렸습니다. 2024년 2월 7일에는 yoshi\_game이 게임 속 지도를 활용해 만든 지도 그림을 소개했습니다. [Take_no_niwa의 완성 알림](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [yoshi_game의 지도 그림](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+2024년 2월 23일, Tsukikami Yuri는 Aceserver에서 대륙을 잇는 고속도로를 만드는 참여형 방송을 진행했습니다. [대륙 간 고속도로 건설 방송](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 
 2024년 3월 12일, Harubie가 제작한 배포용 PvE 맵이 Discord에서 소개됐고 같은 날 버전 2.0이 공개됐습니다. Ver.2.0 배포 파일에는 Java Edition 형식의 월드 데이터가 들어 있었습니다. [PvE 배포 맵 공지](https://discord.com/channels/737538781024092170/1216934048719442030) [Ver.2.0 배포 게시물](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 

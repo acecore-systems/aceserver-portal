@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
+sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ El 1 de enero de 2024, タケ informó de que había terminado la celebración d
 El 4 de febrero de 2024, ゆり informó de que había compuesto la canción temática oficial de Aceserver. Indicó que se trataba de una versión corta y propuso invitar a enviar letras. Ese mismo día, compartió una versión provisional titulada «ACE&#12394;&#20882;&#38522;». [Informe sobre la composición de la canción](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Aclaración sobre la versión provisional](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Publicación de «ACE na Bōken»](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 El 29 de diciembre de 2023, Take\_no\_niwa anunció que había terminado una obra de arte en mapa. El 7 de febrero de 2024, yoshi\_game mostró una obra que había creado con un mapa del juego. [Obra terminada de Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Arte en mapa de yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+El 23 de febrero de 2024, Tsukikami Yuri hizo un directo participativo en Aceserver dedicado a construir una autopista intercontinental. [Directo de la construcción de la autopista](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 
 El 12 de marzo de 2024 se anunció en Discord un mapa PvE descargable creado por Harubie y ese mismo día se publicó la versión 2.0. La descarga de la versión 2.0 incluía los datos del mundo en el formato de Java Edition. [Anuncio del mapa PvE](https://discord.com/channels/737538781024092170/1216934048719442030) [Publicación de descarga de la versión 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 

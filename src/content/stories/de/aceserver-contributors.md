@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
+sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ Am 1. Januar 2024 meldete タケ das Ende der Neujahrsfeier und die Verteilung v
 Am 4. Februar 2024 berichtete ゆり, das offizielle Titellied von Aceserver komponiert zu haben. ゆり wies darauf hin, dass es sich um eine kurze Fassung handelte, und regte an, Vorschläge für den Liedtext zu sammeln. Später am selben Tag teilte ゆり eine vorläufige Fassung mit dem Titel „ACE&#12394;&#20882;&#38522;“. [Bericht zur Komposition des Titellieds](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Hinweis zur vorläufigen Fassung](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Beitrag zu „ACE na Bōken“](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 Am 29. Dezember 2023 meldete Take\_no\_niwa die Fertigstellung eines Kartenkunstwerks. Am 7. Februar 2024 zeigte yoshi\_game ein mit einer Spielkarte erstelltes Kartenkunstwerk. [Fertigstellung durch Take_no_niwa](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [Kartenkunst von yoshi_game](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+Am 23. Februar 2024 veranstaltete Tsukikami Yuri auf Aceserver einen Livestream zum Mitbauen an einer interkontinentalen Autobahn. [Livestream zum Autobahnbau](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 
 Am 12. März 2024 wurde eine von Harubie erstellte PvE-Karte auf Discord zum Download angekündigt. Version 2.0 erschien noch am selben Tag. Der Download für Version 2.0 enthielt Weltdaten im Format der Java Edition. [Ankündigung der PvE-Karte](https://discord.com/channels/737538781024092170/1216934048719442030) [Beitrag zum Download von Version 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 

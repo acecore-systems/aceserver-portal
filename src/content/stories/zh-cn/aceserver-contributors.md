@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:0ed8074152aeb39cabfda0eb70abb3ba46acdc0f1ffb5d1403d60dcf25b449f8
+sourceHash: sha256:1f25cab7d7f75e9b289e834513fdcb9b639c04a6c2a54d9d14ed654f2735003d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -318,6 +318,8 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 2024年2月4日，ゆり报告称，已完成 Aceserver 官方主题曲的谱曲。ゆり说明这是一个简短版本，也提出了征歌词的建议。同一天，ゆり分享了题为《ACE&#12394;&#20882;&#38522;》的暂定版本。 [主题曲作曲报告](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [暂定版本说明](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [《ACE na Bōken》分享帖](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
 2023年12月29日，Take\_no\_niwa 宣布完成了一幅地图画。2024年2月7日，yoshi\_game 介绍了自己使用游戏内地图制作的地图画。 [Take_no_niwa 的完工记录](https://discord.com/channels/737538781024092170/737538781024092173/1189950747350142986) [yoshi_game 的地图画](https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699)
+
+2024 年 2 月 23 日，月神悠莉在 Aceserver 进行了一场可供玩家参与的直播，主题是建设跨大陆高速公路。 [跨大陆高速公路建设直播](https://www.youtube.com/watch?v=NqAzJ4gpALI)
 
 2024 年 3 月 12 日，Discord 上发布了 Harubie 制作的可下载 PvE 地图的公告，同日公开了 2.0 版本。 2.0 版压缩包内含 Java Edition 格式的世界数据。 [PvE 地图发布公告](https://discord.com/channels/737538781024092170/1216934048719442030) [2.0 版下载帖](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
