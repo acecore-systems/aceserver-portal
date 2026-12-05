@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:db89d54482a8eb6157edd4e8e54f3588fbf332b35650d59dd13bb9f697fac0e4
+sourceHash: sha256:a334b14c2a54a4f067c152e98f6e428319e950504ed33d9fd5b97f094ec07555
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -583,7 +583,7 @@ In August 2026, sekisei and ふーや announced a jointly hosted online CTF trea
 
 On September 6, 20, and 30, 2026, End&#12539;コッカー submitted images and copy about builds, carpentry and real estate in the End, and railways for consideration for social media posts.
 
-On November 1, 2026, End&#12539;コッカー announced Trick-or-run, a fall event in which players would compete by delivering Halloween-themed items. On November 8, they asked participants to gather in the lobby before the start and reported the results on November 9. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Event results](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+On November 1, 2026, End&#12539;コッカー announced Trick-or-run, a fall event in which players would compete by delivering Halloween-themed items. On November 8, they asked participants to gather in the lobby before the start and reported the results on November 9. In the published results, nanashi led with 8,550 points. On November 18, an announcement said the prizes had been placed near the fountain. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Event results](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160) [Prize pickup announcement](https://discord.com/channels/737538781024092170/774152638450237460/1572510274672664666)
 
 On November 8, Golden Cocker Sub shared six screenshots showing item trades and point values in the public event materials thread. They explained that players could gather materials together and would compete for the highest total score by submitting items to their own chests. [Trading and scoring materials](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Cooperation when gathering materials](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Submission and scoring rules](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 

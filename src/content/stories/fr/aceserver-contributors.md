@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:db89d54482a8eb6157edd4e8e54f3588fbf332b35650d59dd13bb9f697fac0e4
+sourceHash: sha256:a334b14c2a54a4f067c152e98f6e428319e950504ed33d9fd5b97f094ec07555
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -583,7 +583,7 @@ En août 2026, sekisei et ふーや ont annoncé un CTF commun sous forme de cha
 
 Les 6, 20 et 30 septembre 2026, End&#12539;コッカー a soumis des images et des textes sur des constructions, la menuiserie et l’immobilier dans l’End, ainsi que le chemin de fer, en vue d’une éventuelle publication sur les réseaux sociaux.
 
-Le 1er novembre 2026, End&#12539;コッカー a annoncé Trick-or-run, un événement d’automne où les joueurs devaient concourir en livrant des objets sur le thème d’Halloween. Le 8 novembre, End&#12539;コッカー a invité les participants à se retrouver dans le lobby avant le départ et a communiqué les résultats le 9 novembre. [Annonce de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Résultats de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+Le 1er novembre 2026, End&#12539;コッカー a annoncé Trick-or-run, un événement d’automne où les joueurs devaient concourir en livrant des objets sur le thème d’Halloween. Le 8 novembre, End&#12539;コッカー a invité les participants à se retrouver dans le lobby avant le départ et a communiqué les résultats le 9 novembre. D’après les résultats publiés, nanashi a terminé en tête avec 8 550 points. Le 18 novembre, une annonce a indiqué que les prix avaient été déposés près de la fontaine. [Annonce de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Résultats de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160) [Annonce du retrait des prix](https://discord.com/channels/737538781024092170/774152638450237460/1572510274672664666)
 
 Le 8 novembre, Golden Cocker Sub a publié six captures d’écran montrant les échanges d’objets et leur valeur en points dans le fil public des ressources de l’événement. Le message précisait que les joueurs pouvaient s’entraider pour collecter des matériaux et concourir pour le meilleur score total en déposant les objets dans leurs coffres respectifs. [Documents sur les échanges et le barème](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Entraide pour collecter les matériaux](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Règles de dépôt et de calcul des points](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:db89d54482a8eb6157edd4e8e54f3588fbf332b35650d59dd13bb9f697fac0e4
+sourceHash: sha256:a334b14c2a54a4f067c152e98f6e428319e950504ed33d9fd5b97f094ec07555
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -583,7 +583,7 @@ Im August 2026 kündigten sekisei und ふーや gemeinsam einen Online-CTF-Wettb
 
 Am 6., 20. und 30. September 2026 reichte End&#12539;コッカー Bilder und Texte zu Bauwerken, zu Zimmerei und Immobilien im Ende und zur Eisenbahn für eine mögliche Veröffentlichung in sozialen Medien ein.
 
-Am 1. November 2026 kündigte End&#12539;コッカー das Herbstevent Trick-or-run an, bei dem die Teilnehmenden durch das Abliefern von Halloween-Gegenständen gegeneinander antreten sollten. Am 8. November rief End&#12539;コッカー dazu auf, sich vor Beginn in der Lobby zu versammeln. Am 9. November folgte der Ergebnisbericht. [Ankündigung des Events](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Ergebnisse des Events](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+Am 1. November 2026 kündigte End&#12539;コッカー das Herbstevent Trick-or-run an, bei dem die Teilnehmenden durch das Abliefern von Halloween-Gegenständen gegeneinander antreten sollten. Am 8. November rief End&#12539;コッカー dazu auf, sich vor Beginn in der Lobby zu versammeln. Am 9. November folgte der Ergebnisbericht. In den veröffentlichten Ergebnissen lag nanashi mit 8.550 Punkten auf Platz eins. Am 18. November wurde angekündigt, dass die Preise beim Brunnen bereitlagen. [Ankündigung des Events](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Ergebnisse des Events](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160) [Hinweis zur Abholung der Preise](https://discord.com/channels/737538781024092170/774152638450237460/1572510274672664666)
 
 Am 8. November teilte Golden Cocker Sub im öffentlichen Materialthread zum Event sechs Screenshots zu den Tauschgeschäften und Punktwerten der Gegenstände. Beim Sammeln der Materialien durften sich die Teilnehmenden gegenseitig helfen. Mit den in der eigenen Truhe abgegebenen Gegenständen sammelten sie Punkte für die Gesamtwertung. [Material zu Tauschgeschäften und Punktwerten](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Zusammenarbeit beim Sammeln](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Regeln zur Abgabe und Wertung](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 

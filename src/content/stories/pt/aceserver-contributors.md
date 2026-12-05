@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:db89d54482a8eb6157edd4e8e54f3588fbf332b35650d59dd13bb9f697fac0e4
+sourceHash: sha256:a334b14c2a54a4f067c152e98f6e428319e950504ed33d9fd5b97f094ec07555
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -583,7 +583,7 @@ Em agosto de 2026, sekisei e ふーや anunciaram um CTF conjunto de caça ao te
 
 Em 6, 20 e 30 de setembro de 2026, End&#12539;コッカー enviou imagens e textos sobre construções, carpintaria e imóveis no End e ferrovias para possível uso nas redes sociais.
 
-Em 1º de novembro de 2026, End&#12539;コッカー anunciou Trick-or-run, um evento de outono em que os jogadores competiriam entregando itens temáticos de Halloween. Em 8 de novembro, pediu que os participantes se reunissem no lobby antes do início e, no dia 9, divulgou os resultados. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Resultados do evento](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+Em 1º de novembro de 2026, End&#12539;コッカー anunciou Trick-or-run, um evento de outono em que os jogadores competiriam entregando itens temáticos de Halloween. Em 8 de novembro, pediu que os participantes se reunissem no lobby antes do início e, no dia 9, divulgou os resultados. Nos resultados publicados, nanashi ficou em primeiro lugar com 8.550 pontos. A 18 de novembro, foi anunciado que os prémios estavam junto à fonte. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Resultados do evento](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160) [Aviso para levantar os prémios](https://discord.com/channels/737538781024092170/774152638450237460/1572510274672664666)
 
 Em 8 de novembro, Golden Cocker Sub compartilhou seis imagens com as trocas de itens e suas pontuações no tópico público de materiais do evento. Também explicou que os jogadores podiam colaborar na coleta de materiais e disputar a maior pontuação total depositando itens nos próprios baús. [Materiais sobre trocas e pontuação](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Cooperação na coleta de materiais](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Regras de entrega e pontuação](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 
