@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
+sourceHash: sha256:1dc53c57c20a221566c3a628b5f19713e1ecdd051c9e9a8134c350f11ac5f7dc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -76,6 +76,8 @@ En 2022, s1nan0sub explicó las normas de uso de la Aldea Iroha e informó que e
 Entre finales de marzo y abril de 2022, Braki (BURAKI03) informó que había retomado y completado la sede del grupo Eirin, una recreación del Parlamento de Hungría. Explicó que varias personas aportaron materiales y que la construcción duró cinco días. [Construcción y apoyo con materiales](https://discord.com/channels/737538781024092170/737538781024092173/958295424182128640) [Informe del relevo de la obra](https://discord.com/channels/737538781024092170/737538781024092173/960430678460219402) [Duración de la obra](https://discord.com/channels/737538781024092170/737538781024092173/961862075884372008)
 
 El 2 de abril de 2022, BURAKI03 informó que el almacén que Ringo había estado construyendo ya estaba terminado. [Informe de finalización del almacén](https://discord.com/channels/737538781024092170/737538781024092173/959673127653232650)
+
+El 4 de abril de 2022, motoYAA1 publicó una captura de un portal al Nether que había construido y que quedó encajado en la roca madre. Otro participante indicó que, al bajar por la escalera cercana, se llegaba a una construcción de Buraki que parecía una zona de espera provisional para el personal. [Informe del portal al Nether encajado en la roca madre](https://discord.com/channels/737538781024092170/737538781024092173/960401157132525578) [Mensaje sobre la construcción de Buraki](https://discord.com/channels/737538781024092170/737538781024092173/960402048887689266)
 
 El 9 de abril de 2022, Barrel2next se ofreció a ayudar a Doku con una construcción. [Oferta de ayuda con la obra](https://discord.com/channels/737538781024092170/737538781024092173/962334483879718922)
 
@@ -511,6 +513,8 @@ El 4 de marzo de 2021, Mr Bokkusu compartió una foto de una nueva granja de cri
 
 El 24 de marzo de 2021, Jagdsolid explicó que construyó una granja de gólems de hierro tras el cierre de la que había instalado el equipo del servidor. Ese día también indicó que se podía conseguir hierro en la aldea Suke. [Construcción de la granja de gólems de hierro](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Dónde conseguir hierro en la aldea Suke](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
+El 15 de abril de 2021, Kuro neko compartió una captura de una cara hecha con bloques que había quedado distinta del esqueleto que quería construir. [Captura de la obra de Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
 El 23 de mayo de 2021, Hexia6164 pidió voluntarios para ayudar a construir una granja de árboles. [Petición de ayuda para construir una granja de árboles](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 
 El 25 de junio de 2021, yanyan anunció E-Kore, un evento para que los jugadores construyeran juntos en un mismo lugar. El 2 de julio, てぃあ explicó que el evento había pasado a llamarse Yasuragi no Mori y yanyan invitó a participar. [Anuncio de construcción comunitaria](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Cambio de nombre del evento](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitación a participar](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
@@ -760,6 +764,8 @@ El 20 de octubre de 2025, Nishikino Sega presentó el proyecto de una gran estac
 El 1 de noviembre de 2025, End&#12539;コッカー informó de que había conectado un portal de regreso al vestíbulo y añadido allí carteles con detalles entre bastidores sobre la construcción.
 
 En noviembre de 2025, End&#12539;コッカー informó de que había instalado portales en ocho direcciones para llegar a zonas lejanas del servidor de supervivencia. [Anuncio de la instalación de portales](https://discord.com/channels/737538781024092170/774152638450237460/1434193495752704134)
+
+El 6 de diciembre de 2025, Yuhina mostró en una captura un monumento dorado que construyó en el servidor Creativo, inspirado en el logotipo de 20th Century Fox. [Construcción en el servidor Creativo](https://discord.com/channels/737538781024092170/737538781024092173/1446820737695617054)
 
 El 4 de noviembre de 2025, &#12479;&#12465; publicó una guía para explorar el sureste del servidor. Incluyó las coordenadas de nueve biomas, entre ellos los cerezales, los bosques de bambú y las tierras baldías, y señaló cuáles podían encontrarse de camino desde el punto de aparición. [Guía de los biomas del sureste](https://discord.com/channels/737538781024092170/779569416438415421/1435272329025294377)
 

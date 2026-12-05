@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
+sourceHash: sha256:1dc53c57c20a221566c3a628b5f19713e1ecdd051c9e9a8134c350f11ac5f7dc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -76,6 +76,8 @@ Am 16. Januar 2022 fragte はっ im Thread zur Produktentwicklung, welche neuen 
 Ende März und im April 2022 berichtete Braki (BURAKI03), den Bau des Hauptquartiers der Eirin-Gruppe übernommen und abgeschlossen zu haben. Für den Nachbau des ungarischen Parlamentsgebäudes stellten mehrere Personen Material bereit. Der Bau dauerte laut Braki fünf Tage. [Bau und Materialhilfe](https://discord.com/channels/737538781024092170/737538781024092173/958295424182128640) [Bericht zur Bauübernahme](https://discord.com/channels/737538781024092170/737538781024092173/960430678460219402) [Angabe zur Bauzeit](https://discord.com/channels/737538781024092170/737538781024092173/961862075884372008)
 
 Am 2. April 2022 berichtete BURAKI03, dass das Lagerhaus fertig war, an dem Ringo gebaut hatte. [Bericht zum fertigen Lagerhaus](https://discord.com/channels/737538781024092170/737538781024092173/959673127653232650)
+
+Am 4. April 2022 teilte motoYAA1 einen Screenshot eines selbst gebauten Netherportals, das im Grundgestein steckte. Ein anderer Teilnehmer wies am Fuß der nahen Treppe auf ein Gebäude von Buraki hin, das wie ein provisorischer Warteraum für das Team aussah. [Meldung zum Netherportal im Grundgestein](https://discord.com/channels/737538781024092170/737538781024092173/960401157132525578) [Beitrag zum Gebäude von Buraki](https://discord.com/channels/737538781024092170/737538781024092173/960402048887689266)
 
 Am 9. April 2022 bot Barrel2next Doku Hilfe beim Bauen an. [Angebot zur Bauhilfe](https://discord.com/channels/737538781024092170/737538781024092173/962334483879718922)
 
@@ -511,6 +513,8 @@ Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor.
 
 Am 24. März 2021 erklärte Jagdsolid, nach der Stilllegung der früheren Eisengolemfarm des Serverteams selbst eine gebaut zu haben. Außerdem wies Jagdsolid darauf hin, dass es auch in Suke Village Eisen gab. [Bau der Eisengolemfarm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Eisen in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
+Am 15. April 2021 teilte Kuro neko einen Screenshot eines Gesichts aus Blöcken. Es sah anders aus als das Skelett, das ursprünglich entstehen sollte. [Screenshot von Kuro nekos Bauwerk](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
 Am 23. Mai 2021 suchte Hexia6164 Freiwillige für den Bau einer Baumfarm. [Aufruf zur Mithilfe beim Bau einer Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 
 Am 25. Juni 2021 kündigte yanyan E-Kore an, bei dem Spieler gemeinsam an einem Ort bauten. Am 2. Juli erklärte てぃあ, dass die Aktion nun Yasuragi no Mori hieß, und yanyan lud zur Teilnahme ein. [Ankündigung des gemeinsamen Bauens](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Umbenennung der Aktion](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Einladung zur Teilnahme](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
@@ -760,6 +764,8 @@ Am 20. Oktober 2025 stellte Nishikino Sega das Vorhaben des Belebungskomitees vo
 Am 1. November 2025 berichtete End&#12539;コッカー, ein Portal für die Rückkehr in die Lobby verbunden und dort Schilder mit Einblicken in die Entstehung aufgestellt zu haben.
 
 Im November 2025 meldete End&#12539;コッカー, dass Portale in acht Richtungen eingerichtet worden waren, die zu entfernten Bereichen des Survival-Servers führten. [Ankündigung zum Einbau der Portale](https://discord.com/channels/737538781024092170/774152638450237460/1434193495752704134)
+
+Am 6. Dezember 2025 teilte Yuhina einen Screenshot eines goldenen Monuments, das auf dem Kreativserver im Stil des Logos von 20th Century Fox gebaut wurde. [Bauwerk auf dem Kreativserver](https://discord.com/channels/737538781024092170/737538781024092173/1446820737695617054)
 
 Am 4. November 2025 veröffentlichte &#12479;&#12465; einen Erkundungsführer für die Südostregion des Servers. Er enthielt die Koordinaten von neun Biomen, darunter Kirschhaine, Bambuswälder und Tafelberge, und nannte weitere Biome auf dem Weg vom Startpunkt. [Leitfaden zu den Biomen der Südostregion](https://discord.com/channels/737538781024092170/779569416438415421/1435272329025294377)
 

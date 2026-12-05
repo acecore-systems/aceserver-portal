@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:324ae82fd14bccbfb1042184d3b7a16f15eafc968c5865cd547a96bd8e6f3876
+sourceHash: sha256:1dc53c57c20a221566c3a628b5f19713e1ecdd051c9e9a8134c350f11ac5f7dc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -76,6 +76,8 @@ In 2022, s1nan0sub shared the rules for using Iroha Village and reported that In
 In late March and April 2022, Braki (BURAKI03) reported taking over and completing the Eirin Group’s headquarters, a recreation of the Hungarian Parliament Building. Braki said several players supplied materials and the build took five days. [Build and materials support](https://discord.com/channels/737538781024092170/737538781024092173/958295424182128640) [Report on taking over the build](https://discord.com/channels/737538781024092170/737538781024092173/960430678460219402) [Build timeline](https://discord.com/channels/737538781024092170/737538781024092173/961862075884372008)
 
 On April 2, 2022, BURAKI03 reported that the warehouse Ringo had been building was complete. [Warehouse completion report](https://discord.com/channels/737538781024092170/737538781024092173/959673127653232650)
+
+On April 4, 2022, motoYAA1 shared a screenshot showing that a Nether portal they built had ended up embedded in bedrock. Another participant pointed out that Buraki had built what looked like a temporary staff waiting area down the nearby stairs. [Report of the Nether portal embedded in bedrock](https://discord.com/channels/737538781024092170/737538781024092173/960401157132525578) [Post about the structure Buraki built](https://discord.com/channels/737538781024092170/737538781024092173/960402048887689266)
 
 On April 9, 2022, Barrel2next offered to help Doku with construction. [Offer to help build](https://discord.com/channels/737538781024092170/737538781024092173/962334483879718922)
 
@@ -511,6 +513,8 @@ On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explaine
 
 On March 24, 2021, Jagdsolid said they had built an iron golem farm after the earlier farm installed by staff was discontinued. They also told players that iron was available in Suke Village. [Building the iron golem farm](https://discord.com/channels/737538781024092170/737538781024092173/823932907193761834) [Where to get iron in Suke Village](https://discord.com/channels/737538781024092170/737538781024092173/823933403974860863)
 
+On April 15, 2021, Kuro neko shared a screenshot of a block-built face that had turned out differently from the skeleton they set out to make. [Kuro neko’s screenshot](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
+
 On May 23, 2021, Hexia6164 asked for volunteers to help build a tree farm. [Call for help building a tree farm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
 
 On June 25, 2021, yanyan announced E-Kore, an event where players built together in one place. On July 2, てぃあ said the event had been renamed Yasuragi no Mori, and yanyan invited players to join. [Community build announcement](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Event name change](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitation to join](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
@@ -760,6 +764,8 @@ On October 20, 2025, Nishikino Sega described the Aceserver Revitalization Commi
 On November 1, 2025, End&#12539;コッカー reported connecting a gate back to the lobby and adding signs in the lobby with behind-the-scenes notes about the build.
 
 In November 2025, End&#12539;コッカー reported installing gates in eight directions to reach distant parts of the survival server. [Gate installation announcement](https://discord.com/channels/737538781024092170/774152638450237460/1434193495752704134)
+
+On December 6, 2025, Yuhina shared a screenshot of a golden monument they built on the Creative server in the style of the 20th Century Fox logo. [Build on the Creative server](https://discord.com/channels/737538781024092170/737538781024092173/1446820737695617054)
 
 On November 4, 2025, &#12479;&#12465; posted an exploration guide to the server’s southeast region. It listed coordinates for nine biomes, including cherry groves, bamboo forests, and badlands, and noted which biomes players could find on the way from spawn. [Guide to the southeast region’s biomes](https://discord.com/channels/737538781024092170/779569416438415421/1435272329025294377)
 
