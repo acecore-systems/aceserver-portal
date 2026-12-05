@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
+sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -458,6 +458,8 @@ Im Februar 2026 bat LuMiSIA\_&#26376;&#31070;&#24736;&#33673; um Fotos für Werb
 Im Februar 2026 kündigte End&#12539;コッカー den Aceserver-Fotowettbewerb an und gab den 16. bis 28. Februar als Einreichungszeitraum an. End&#12539;コッカー bereitete Beispiele für die allgemeine Kategorie und die Kategorie für das Serverteam vor. キツネコ reichte ein Foto von laufenden Entwässerungsarbeiten ein. [Ankündigung des Fotowettbewerbs 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
 An Silvester 2025 teilte Take no Niwa einen Screenshot der Tafel im Spiel, auf der die Ema-Wunschtafeln aus dem Vorjahr hingen. [Aufnahme der Ema-Wunschtafeln aus dem Vorjahr](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
+Am 25. März 2026 kündigte End Cocker „Baut! Messt euch! Kämpft!“, ein Event zum Festungsbau und zur Belagerung, an. Vier Schaubilder erläuterten unter anderem den Bau einer Festung und den Ablauf einer Partie. Interessierte sollten sich mit der bereitgestellten Vorlage anmelden. Die Teilnahme an Kämpfen war freiwillig und die erste Frist endete am 18. April. [Offizielle Eventankündigung und Schaubilder](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
 Am 28. März 2026 schlug sh31415 im Thread für Social-Media-Bilder einen Beitrag vor, der andeuten sollte, dass im Ende etwas beginnt. Dem Vorschlag fügte sh31415 ein Bild bei. Das Bild zeigte Glasplattformen und hängende Laternen. [Vorschlag für einen Social-Media-Beitrag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Bild zum Vorschlag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
+sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -458,6 +458,8 @@ Em fevereiro de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; pediu fotos para
 Em fevereiro de 2026, End&#12539;コッカー anunciou o Concurso de Fotografia do Aceserver e informou que o período de envio era de 16 a 28 de fevereiro. Preparou exemplos de inscrições para a categoria geral e para a equipe de gestão. キツネコ enviou uma foto de um trabalho de drenagem em andamento. [Anúncio do Concurso de Fotografia de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
 Na véspera de Ano-Novo de 2025, Take no Niwa compartilhou uma captura do mural do jogo com as placas ema de desejos do ano anterior. [Imagem das placas ema do ano anterior](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
+Em 25 de março de 2026, End Cocker anunciou “Construa! Dispute! Lute!”, um evento de construção de fortalezas e cerco. Quatro diagramas explicavam como construir uma fortaleza e como funcionaria a partida, entre outros detalhes. Os interessados deveriam se inscrever usando o modelo indicado. O combate era opcional, e o primeiro prazo terminava em 18 de abril. [Anúncio oficial do evento e diagramas](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
 Em 28 de março de 2026, no tópico de imagens para redes sociais, sh31415 sugeriu uma publicação que desse a entender que algo estava prestes a começar no End e anexou uma imagem. A imagem mostrava plataformas de vidro e lanternas suspensas. [Sugestão de publicação para redes sociais](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Imagem anexada à sugestão](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 

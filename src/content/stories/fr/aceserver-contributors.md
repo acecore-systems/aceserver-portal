@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
+sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -458,6 +458,8 @@ En février 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; a sollicité des pho
 En février 2026, End&#12539;コッカー a annoncé le concours photo d’Aceserver et indiqué que les candidatures étaient prévues du 16 au 28 février. Des exemples ont été préparés par End&#12539;コッカー pour la catégorie générale et celle de l’équipe de gestion. キツネコ a présenté une photo de travaux de drainage en cours. [Annonce du concours photo de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
 Le soir du réveillon de 2025, Take no Niwa a partagé une capture du tableau en jeu où étaient exposées les plaquettes de vœux ema de l’année précédente. [Image des plaquettes ema de l’année précédente](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
+Le 25 mars 2026, End Cocker a annoncé « Construisez ! Affrontez-vous ! Combattez ! », un événement de construction de forteresses et de siège. Quatre schémas présentaient notamment la construction d’une forteresse et le déroulement d’une partie. Les personnes intéressées étaient invitées à s’inscrire en suivant le modèle fourni. Le combat était facultatif et la première échéance était fixée au 18 avril. [Annonce officielle de l’événement et schémas](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
 Le 28 mars 2026, dans le fil consacré aux images pour les réseaux sociaux, sh31415 a proposé une publication laissant entendre que quelque chose allait commencer dans l’End et a joint une image. L’image montrait des plateformes en verre et des lanternes suspendues. [Proposition de publication pour les réseaux sociaux](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image jointe à la proposition](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 

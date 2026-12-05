@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
+sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -458,6 +458,8 @@ En febrero de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; solicitó fotos pa
 En febrero de 2026, End&#12539;コッカー anunció el Concurso de Fotografía de Aceserver e indicó que las fotos podían enviarse del 16 al 28 de febrero. Preparó ejemplos de participación para las categorías general y del equipo de gestión. キツネコ presentó una foto de un trabajo de drenaje en curso. [Anuncio del Concurso de Fotografía de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
 En la víspera de Año Nuevo de 2025, Take no Niwa compartió una captura del tablón del juego que mostraba las tablillas de deseos ema del año anterior. [Imagen de las tablillas ema del año anterior](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
+El 25 de marzo de 2026, End Cocker anunció «¡Construye! ¡Compite! ¡Lucha!», un evento de construcción de fortalezas y asedio. En cuatro diagramas explicó, entre otros aspectos, cómo construir una fortaleza y cómo se desarrollaría una partida. Pidió a quienes quisieran participar que se inscribieran con la plantilla. El combate era opcional y el primer plazo terminaba el 18 de abril. [Anuncio oficial del evento y diagramas](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
 El 28 de marzo de 2026, sh31415 propuso en el hilo de imágenes para redes sociales una publicación que insinuara que algo estaba a punto de empezar en el End, y adjuntó una imagen. La imagen mostraba plataformas de cristal y faroles colgantes. [Propuesta de publicación para redes sociales](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Imagen adjunta a la propuesta](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 

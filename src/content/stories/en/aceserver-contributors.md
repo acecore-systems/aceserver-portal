@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
+sourceHash: sha256:e4cf6891cb0d5921d7e8f3bb61571dbadb1420724c97aea77c67b57f25062598
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -458,6 +458,8 @@ In February 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; asked players to sub
 In February 2026, End&#12539;コッカー announced the Aceserver Photo Contest and listed February 16 to 28 as the submission period. End&#12539;コッカー provided sample submissions for both the general and staff categories. キツネコ entered a photo showing drainage work in progress. [2026 Photo Contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
 On New Year’s Eve 2025, Take no Niwa shared a screenshot of the in-game board displaying the previous year’s ema wish plaques. [Photo of the previous year’s ema](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
+On March 25, 2026, End Cocker announced a fortress-building and siege event called “Build! Compete! Fight!” Four diagrams covered subjects such as building a fortress and the flow of a match. Players were asked to sign up using the provided template. Taking part in combat was optional, and the first deadline was April 18. [Official event announcement and diagrams](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
 On March 28, 2026, sh31415 used the thread for social media images to suggest a post hinting that something was about to begin in the End, and shared an image with the suggestion. The image showed glass platforms and hanging lanterns. [Suggested social media post](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image shared with the suggestion](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
