@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
+sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -276,6 +276,8 @@ Em 25 de outubro de 2023, Take compartilhou no Discord um vídeo de teste sobre 
 Em novembro de 2023, あすたん abriu as inscrições do concurso de fotografia do Aceserver e Hatto foi anunciado como jurado. Biwahoshi esteve entre os jogadores que enviaram trabalhos. [Anúncio do concurso de fotografia](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 A 7 de novembro de 2023, &#12405;&#12359;&#12427;&#12398; apresentou a proposta de AcrobatSniper, uma competição de arco com saltos duplos. A proposta indicava Master\_Yinfe para o comentário e a câmara. A 15 de novembro, &#12422;&#12426; delineou uma caça a locais a partir de fotos, com acesso antecipado ao mundo e um aviso dos jogadores quando encontrassem cada local. O tópico antigo também conserva uma imagem com o título ACEGUESSR e uma tabela com o número de respostas certas.
+
+Em 16 de novembro de 2023, asutarisucu publicou no GitHub a versão 1.0.0 do plugin Aceguessr para Minecraft. As notas da versão informam que os foguetes de fogos de artifício deixaram de ser consumidos ao serem usados. [Versão 1.0.0 do Aceguessr](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 A 9 de dezembro, AcrobatSniper foi anunciado no jogo como torneio PvP do evento de inverno. As inscrições ficaram abertas até pouco antes do início. [Anúncio do torneio](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Aviso de inscrições](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 

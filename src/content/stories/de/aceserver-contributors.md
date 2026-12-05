@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
+sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -276,6 +276,8 @@ Am 25. Oktober 2023 teilte Take auf Discord ein Probevideo zum Umbau des Bahnhof
 Im November 2023 rief あすたん zu Einsendungen für den Aceserver-Fotowettbewerb auf und Hatto wurde als Jurymitglied genannt. Biwahoshi gehörte zu den Teilnehmern, die ein Werk einreichten. [Ankündigung des Fotowettbewerbs](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 Am 7. November 2023 skizzierte &#12405;&#12359;&#12427;&#12398; AcrobatSniper, einen Wettbewerb mit Bögen und Doppelsprüngen. Im Entwurf war Master\_Yinfe für Kommentar und Kamera vorgesehen. Am 15. November entwarf &#12422;&#12426; ein Suchspiel, bei dem die Welt vorab zugänglich sein und die Spieler anhand eines Fotos einen Ort finden und melden sollten. Im alten Thread sind auch eine Titelgrafik zu ACEGUESSR und eine Übersicht der richtigen Antworten erhalten.
+
+Am 16. November 2023 veröffentlichte asutarisucu auf GitHub die Version 1.0.0 des Minecraft-Plugins Aceguessr. Laut Versionshinweisen wurden Feuerwerksraketen beim Einsatz nicht mehr verbraucht. [Aceguessr 1.0.0](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 Am 9. Dezember wurde AcrobatSniper im Spiel als PvP-Turnier des Winterevents angekündigt. Die Anmeldung blieb bis kurz vor Beginn offen. [Turnierankündigung](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Anmeldehinweis](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 

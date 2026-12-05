@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
+sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -276,6 +276,8 @@ Le 25 octobre 2023, Take a partagé sur Discord une vidéo d’essai sur les tra
 En novembre 2023, あすたん a annoncé l’ouverture du concours photo d’Aceserver, dans lequel Hatto était présenté comme membre du jury. Biwahoshi figurait parmi les personnes qui ont proposé des œuvres. [Annonce du concours photo](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 Le 7 novembre 2023, &#12405;&#12359;&#12427;&#12398; a esquissé AcrobatSniper, une compétition à l’arc avec des doubles sauts. La proposition prévoyait Master\_Yinfe aux commentaires et à la caméra. Le 15 novembre, &#12422;&#12426; a préparé le déroulé d’une chasse aux lieux à partir de photos, avec une ouverture anticipée du monde et un signalement par les joueurs lorsqu’ils trouvaient un lieu. L’ancien fil conserve aussi un visuel de titre d’ACEGUESSR et un tableau du nombre de bonnes réponses.
+
+Le 16 novembre 2023, asutarisucu a publié sur GitHub la version 1.0.0 du plugin Aceguessr pour Minecraft. Selon les notes de version, les fusées de feu d’artifice n’étaient plus consommées à l’utilisation. [Version 1.0.0 d’Aceguessr](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 Le 9 décembre, AcrobatSniper a été annoncé en jeu comme tournoi PvP de l’événement d’hiver. Les inscriptions sont restées ouvertes jusqu’à peu avant le début. [Annonce du tournoi](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Avis d’inscription](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 

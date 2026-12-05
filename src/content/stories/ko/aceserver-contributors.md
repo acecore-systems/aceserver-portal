@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
+sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -276,6 +276,8 @@ edamameRex_java(Edamame)는 부스 운영을 알렸고 Moon_666도 부스에서 
 2023년 11월, あすたん이 에이스서버 사진 콘테스트의 작품을 모집했고 Hatto가 심사위원으로 소개됐습니다. Biwahoshi 등 여러 사람이 작품을 출품했습니다. [사진 콘테스트 공지](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 2023년 11월 7일, &#12405;&#12359;&#12427;&#12398;는 이중 점프와 활을 사용하는 대전 ‘AcrobatSniper’의 기획안을 작성했습니다. 기획안에는 Master\_Yinfe가 중계와 카메라를 맡을 예정이라고 적었습니다. 11월 15일에는 &#12422;&#12426;가 사진으로 게임 속 장소를 찾는 기획을 정리했습니다. 월드를 미리 공개하고, 문제에 나온 장소를 찾으면 참가자가 알리는 방식이었습니다. 이전 스레드에는 ACEGUESSR의 제목 이미지와 퀴즈 정답 수를 정리한 집계표도 남아 있습니다.
+
+2023년 11월 16일, asutarisucu는 마인크래프트 플러그인 Aceguessr 1.0.0을 GitHub에 공개했습니다. 릴리스 노트에는 폭죽 로켓을 사용해도 소모되지 않도록 했다고 적혀 있습니다. [Aceguessr 1.0.0 릴리스](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 12월 9일에는 겨울 이벤트의 PvP 대회로 AcrobatSniper를 게임 안에서 공지하고 시작 직전까지 참가 신청을 받았습니다. [대회 공지](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [참가 신청 안내](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 

@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
+sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -276,6 +276,8 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 2023 年 11 月，あすたん 发布了 Aceserver 摄影比赛的征集公告，Hatto 被列为评委。Biwahoshi 等玩家提交了作品。 [摄影比赛公告](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 2023年11月7日，&#12405;&#12359;&#12427;&#12398; 拟订了使用二段跳和弓的对战活动 AcrobatSniper，计划由 Master\_Yinfe 负责解说和摄像。11月15日，&#12422;&#12426; 为根据照片寻找游戏内地点的活动拟订流程，计划提前开放世界，并让玩家在找到题目所指地点后报备。 旧讨论串还保留了 ACEGUESSR 的标题图片和统计正确答案数的表格。
+
+2023年11月16日，asutarisucu 在 GitHub 上发布了 Minecraft 插件 Aceguessr 的 1.0.0 版本。发布说明提到，使用烟花火箭时不再消耗它们。 [Aceguessr 1.0.0 发布页](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 12月9日，冬季活动的 PvP 比赛 AcrobatSniper 在游戏内发布公告，报名一直开放到开赛前不久。 [比赛公告](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [报名通知](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 

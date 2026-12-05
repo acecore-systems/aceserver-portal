@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:13a62dbc66b42bb03d742a543b2f6fdef4b38c768f2f854deaabe820a02ebce4
+sourceHash: sha256:09cb548c15da457796a4555235b39ac4bd177fd4817d558a7eab3bf1455a12cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -276,6 +276,8 @@ El 25 de octubre de 2023, Take compartió en Discord un vídeo de prueba sobre l
 En noviembre de 2023, あすたん abrió la convocatoria del concurso de fotografía de Aceserver y Hatto fue anunciado como jurado. Biwahoshi estuvo entre quienes presentaron obras. [Anuncio del concurso de fotografía](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
 El 7 de noviembre de 2023, &#12405;&#12359;&#12427;&#12398; presentó la propuesta de AcrobatSniper, una competición con arcos y saltos dobles. En la propuesta figuraba Master\_Yinfe para la narración y la cámara. El 15 de noviembre, &#12422;&#12426; diseñó una búsqueda de lugares a partir de fotos, con acceso anticipado al mundo y un aviso al encontrar el lugar de cada pista. En el hilo antiguo también se conservan una imagen del título de ACEGUESSR y una tabla con el número de aciertos.
+
+El 16 de noviembre de 2023, asutarisucu publicó en GitHub la versión 1.0.0 del complemento Aceguessr para Minecraft. Según las notas de la versión, al usar cohetes de fuegos artificiales estos ya no se consumían. [Versión 1.0.0 de Aceguessr](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 El 9 de diciembre se anunció en el juego AcrobatSniper como torneo PvP del evento de invierno. La inscripción siguió abierta hasta poco antes del inicio. [Anuncio del torneo](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Aviso de inscripción](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
