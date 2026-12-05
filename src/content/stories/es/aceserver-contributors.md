@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:d49e3d2d2710cff85a5784c36968ba8c1dd9366347192418adc97cb84ecfc3a6
+sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -526,6 +526,8 @@ El 12 de septiembre de 2021, JagdFeind(jp) informó de que había empezado a rem
 El 30 de enero de 2022, \_BE\_kurenohachi dijo que contaba con personas dispuestas a ayudar y compartió su plan de construir un parque de atracciones bastante grande con un mecanismo para lanzar fuegos artificiales una sola vez de noche.
 
 El 20 de febrero de 2022, &#12414;&#12356;&#12369;&#12427; pidió ayuda para nivelar el terreno donde se haría un laberinto. [Convocatoria para preparar el terreno del laberinto](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
+
+El 23 de marzo de 2022, shoyu compartió un vídeo breve en el que nivelaba el terreno extrayendo piedra. Después de la publicación, BURAKI03 comentó que quería volver a nivelar terreno y \_BE\_Nikumatu514 invitó a hacerlo en grupo. [Vídeo de nivelación compartido por shoyu](https://discord.com/channels/737538781024092170/737538781024092173/956139244097773568) [Comentario de BURAKI03 sobre volver a nivelar](https://discord.com/channels/737538781024092170/737538781024092173/956139648990728262) [Invitación para nivelar el terreno en grupo](https://discord.com/channels/737538781024092170/737538781024092173/956139740053250078)
 
 El 1 de marzo de 2022, Tomiryo presentó un plan para construir un dispositivo para elaborar pociones cerca del cultivo comunitario. El día 2, はっ dio el visto bueno a la construcción e indicó un dispositivo existente que podía servir de referencia.
 

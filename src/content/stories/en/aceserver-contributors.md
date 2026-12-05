@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:d49e3d2d2710cff85a5784c36968ba8c1dd9366347192418adc97cb84ecfc3a6
+sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -526,6 +526,8 @@ On September 12, 2021, JagdFeind(jp) said renovation had begun on the elevated m
 On January 30, 2022, \_BE\_kurenohachi said people had offered to help and shared a plan to build a sizable amusement park with a mechanism that would set off fireworks just once at night.
 
 On February 20, 2022, &#12414;&#12356;&#12369;&#12427; asked for help leveling the ground for a maze. [Call for help preparing the maze site](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
+
+On March 23, 2022, shoyu shared a short video of leveling terrain by mining stone. After the video was shared, BURAKI03 said they wanted to do some leveling again, and \_BE\_Nikumatu514 invited others to level terrain together. [Terrain-leveling video shared by shoyu](https://discord.com/channels/737538781024092170/737538781024092173/956139244097773568) [BURAKI03 on leveling terrain again](https://discord.com/channels/737538781024092170/737538781024092173/956139648990728262) [Invitation to level terrain together](https://discord.com/channels/737538781024092170/737538781024092173/956139740053250078)
 
 On March 1, 2022, Tomiryo outlined a plan for a potion-brewing contraption near the shared farm. On March 2, はっ agreed to the build and pointed to an existing contraption as a reference.
 

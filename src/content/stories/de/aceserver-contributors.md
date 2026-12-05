@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:d49e3d2d2710cff85a5784c36968ba8c1dd9366347192418adc97cb84ecfc3a6
+sourceHash: sha256:6c301358e7df0b2edca42a5de8dbabda29c47c67f17ec07c81cb110aad438d6f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -526,6 +526,8 @@ Am 12. September 2021 meldete JagdFeind(jp), dass der Umbau der erhöhten Monste
 Am 30. Januar 2022 sagte \_BE\_kurenohachi, dass einige Personen helfen wollten, und stellte einen Plan für einen größeren Vergnügungspark vor. Eine Vorrichtung sollte nachts einmal ein Feuerwerk auslösen.
 
 Am 20. Februar 2022 bat &#12414;&#12356;&#12369;&#12427; um Hilfe beim Einebnen des Geländes für ein Labyrinth. [Aufruf zur Mithilfe bei der Vorbereitung des Labyrinthgeländes](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
+
+Am 23. März 2022 teilte shoyu ein kurzes Video vom Einebnen des Geländes durch den Abbau von Stein. Danach schrieb BURAKI03, dass sie wieder Gelände einebnen wollten, und \_BE\_Nikumatu514 lud dazu ein, es gemeinsam zu tun. [Von shoyu geteiltes Video vom Einebnen des Geländes](https://discord.com/channels/737538781024092170/737538781024092173/956139244097773568) [BURAKI03 über die Rückkehr zur Geländearbeit](https://discord.com/channels/737538781024092170/737538781024092173/956139648990728262) [Einladung zum gemeinsamen Einebnen des Geländes](https://discord.com/channels/737538781024092170/737538781024092173/956139740053250078)
 
 Am 1. März 2022 plante Tomiryo eine Vorrichtung zum Brauen von Tränken in der Nähe des Gemeinschaftsfeldes. Am 2. März stimmte はっ dem Bau zu und wies auf eine vorhandene Vorrichtung als Vorbild hin.
 
