@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1eb78c645fdf59a3fcf580b6945e363c18150f34bf8096a40301cff7cab54553
+sourceHash: sha256:67074cf8fc95bc84f8613a2c51c5431fd3c81291d96d26bcbe2fc43b3db14f83
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -429,6 +429,8 @@ En febrero de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; solicitó fotos pa
 
 En febrero de 2026, End&#12539;コッカー anunció el Concurso de Fotografía de Aceserver e indicó que las fotos podían enviarse del 16 al 28 de febrero. Preparó ejemplos de participación para las categorías general y del equipo de gestión. キツネコ presentó una foto de un trabajo de drenaje en curso. [Anuncio del Concurso de Fotografía de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
+En la víspera de Año Nuevo de 2025, Take no Niwa compartió una captura del tablón del juego que mostraba las tablillas de deseos ema del año anterior. [Imagen de las tablillas ema del año anterior](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
 El 28 de marzo de 2026, sh31415 propuso en el hilo de imágenes para redes sociales una publicación que insinuara que algo estaba a punto de empezar en el End, y adjuntó una imagen. La imagen mostraba plataformas de cristal y faroles colgantes. [Propuesta de publicación para redes sociales](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Imagen adjunta a la propuesta](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
 El 19 de febrero de 2026, End&#12539;コッカー compartió un texto para pedir ayuda con la grabación de una partida de pilla-pilla en el vestíbulo, con vistas a promocionar Aceserver en YouTube.
@@ -458,6 +460,8 @@ A finales de julio de 2026, sekisei informó de que los planes de dos actividade
 El 26 de julio de 2026, &#12422;&#12426; anunció en nombre de Mobility Resort LuMiSIA que se habían renovado los carriles de boxes de tres circuitos. [Anuncio de la renovación de los carriles de boxes](https://discord.com/channels/737538781024092170/779569416438415421/1530931917497696447)
 
 El 29 de julio de 2026, &#29792;&#22856; propuso una carrera de barcos sobre hielo con una recompensa para quienes llegaran a la meta dentro del tiempo asignado.
+
+El 2 de agosto de 2026, golden_cokka pidió en el juego a los jugadores sin permisos de operador que probaran si podían usar el comando de PvP en el servidor Life. [Solicitud de prueba de PvP a jugadores sin permisos de operador](https://discord.com/channels/737538781024092170/737538781024092173/1533449073858707568)
 
 El 4 de agosto de 2026, primer día de «VALORANT&#12360;&#12540;&#39894;CUP», Merutak explicó las reglas de los enfrentamientos del torneo uno contra uno. También anunció que planeaba compartir la pantalla de las partidas en el canal de voz del evento como espectador. [Reglas de los enfrentamientos del primer día](https://discord.com/channels/737538781024092170/1533997135127777450/1534000223372705793)
 
@@ -804,6 +808,8 @@ El 2 de febrero de 2026, Merutak propuso conservar la construcción del antiguo 
 El 11 de marzo de 2026, Merutak pidió ideas para el terreno e incluyó entre las opciones un monumento oceánico a seis veces su escala original. Pluto sugirió otras construcciones, como una biblioteca enorme. sekisei propuso usar los materiales del monumento original solo en el exterior. [Convocatoria de ideas para el terreno](https://discord.com/channels/737538781024092170/1476561093244620913/1481297210389041334) [Propuesta de materiales del monumento oceánico](https://discord.com/channels/737538781024092170/1476561093244620913/1481298053309661275)
 
 El 16 de marzo de 2026, Merutak compartió fotos y anunció que se había terminado de marcar la posición de los cimientos del monumento oceánico. Merutak dio las gracias a Harubie y Timū por su ayuda. [Ubicación de los cimientos y agradecimientos](https://discord.com/channels/737538781024092170/779569416438415421/1483047092296482897)
+
+El 17 de marzo de 2026, Merutak pidió ayuda para reunir materiales para los pilares y los cohetes de fuegos artificiales. Compartió un mapa del juego con la zona de excavación y pidió empezar excavando dos bloques de profundidad. Moon ofreció arena del almacén de la granja de guardianes para drenar el agua. [Petición de materiales](https://discord.com/channels/737538781024092170/737538781024092173/1483476054076293304) [Mapa de excavación](https://discord.com/channels/737538781024092170/737538781024092173/1483477083349979197) [Zona de trabajo delimitada](https://discord.com/channels/737538781024092170/737538781024092173/1483477123594457210) [Indicaciones para empezar a excavar](https://discord.com/channels/737538781024092170/737538781024092173/1483477430298738748) [Arena para drenar el agua](https://discord.com/channels/737538781024092170/737538781024092173/1483477747807424627)
 
 En marzo de 2026, Merutak informó de que había concluido el drenaje de una amplia zona para el proyecto del monumento oceánico ×6 y la excavación a cielo abierto. Dio las gracias a sega, take, sekisei, harubie, hatt, timu, buraki, yukke, moon, sinzin y siu por aportar materiales y ayuda con el trabajo. [Informe del drenaje y agradecimientos](https://discord.com/channels/737538781024092170/779569416438415421/1483522273020215497)
 

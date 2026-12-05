@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1eb78c645fdf59a3fcf580b6945e363c18150f34bf8096a40301cff7cab54553
+sourceHash: sha256:67074cf8fc95bc84f8613a2c51c5431fd3c81291d96d26bcbe2fc43b3db14f83
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -429,6 +429,8 @@ Em fevereiro de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; pediu fotos para
 
 Em fevereiro de 2026, End&#12539;コッカー anunciou o Concurso de Fotografia do Aceserver e informou que o período de envio era de 16 a 28 de fevereiro. Preparou exemplos de inscrições para a categoria geral e para a equipe de gestão. キツネコ enviou uma foto de um trabalho de drenagem em andamento. [Anúncio do Concurso de Fotografia de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
+Na véspera de Ano-Novo de 2025, Take no Niwa compartilhou uma captura do mural do jogo com as placas ema de desejos do ano anterior. [Imagem das placas ema do ano anterior](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
 Em 28 de março de 2026, no tópico de imagens para redes sociais, sh31415 sugeriu uma publicação que desse a entender que algo estava prestes a começar no End e anexou uma imagem. A imagem mostrava plataformas de vidro e lanternas suspensas. [Sugestão de publicação para redes sociais](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Imagem anexada à sugestão](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
 Em 19 de fevereiro de 2026, End&#12539;コッカー compartilhou um texto para pedir ajuda na gravação de uma partida de pega-pega no lobby a fim de divulgar o Aceserver no YouTube.
@@ -458,6 +460,8 @@ No fim de julho de 2026, sekisei informou que os planos para duas atividades est
 Em 26 de julho de 2026, &#12422;&#12426; anunciou em nome da Mobility Resort LuMiSIA que as vias de acesso aos boxes de três circuitos haviam sido reformadas. [Anúncio da reforma das vias de acesso aos boxes](https://discord.com/channels/737538781024092170/779569416438415421/1530931917497696447)
 
 Em 29 de julho de 2026, &#29792;&#22856; propôs uma corrida de barcos sobre gelo com recompensa para quem chegasse à meta dentro do tempo reservado.
+
+Em 2 de agosto de 2026, golden_cokka pediu aos jogadores sem permissões de operador que testassem se podiam usar o comando de PvP no servidor Life. [Pedido de teste de PvP a jogadores sem permissões de operador](https://discord.com/channels/737538781024092170/737538781024092173/1533449073858707568)
 
 Em 4 de agosto de 2026, primeiro dia do “VALORANT&#12360;&#12540;&#39894;CUP”, Merutak explicou as regras das partidas do torneio um contra um. Merutak também anunciou que pretendia compartilhar a tela das partidas no canal de voz do evento como espectador. [Regras das partidas do primeiro dia](https://discord.com/channels/737538781024092170/1533997135127777450/1534000223372705793)
 
@@ -804,6 +808,8 @@ Em 2 de fevereiro de 2026, Merutak propôs preservar a construção do antigo lo
 Em 11 de março de 2026, Merutak pediu ideias para o terreno e apresentou um monumento oceânico em escala de seis para um como uma das opções. Pluto sugeriu outras construções, como uma biblioteca enorme. sekisei sugeriu usar os materiais do monumento original só no exterior. [Convite para sugerir usos para o terreno](https://discord.com/channels/737538781024092170/1476561093244620913/1481297210389041334) [Proposta de materiais do monumento oceânico](https://discord.com/channels/737538781024092170/1476561093244620913/1481298053309661275)
 
 Em 16 de março de 2026, Merutak compartilhou fotos e informou que a posição das fundações do monumento oceânico havia sido demarcada. Merutak mencionou a ajuda de Harubie e Timū. [Marcação das fundações e agradecimentos](https://discord.com/channels/737538781024092170/779569416438415421/1483047092296482897)
+
+Em 17 de março de 2026, Merutak pediu ajuda para reunir materiais para os pilares e os foguetes de artifício. Compartilhou um mapa do jogo com a área de escavação e orientou a equipe a começar escavando dois blocos de profundidade. Moon ofereceu areia do depósito da farm de guardiões para drenar a água. [Pedido de materiais](https://discord.com/channels/737538781024092170/737538781024092173/1483476054076293304) [Mapa da escavação](https://discord.com/channels/737538781024092170/737538781024092173/1483477083349979197) [Área de trabalho delimitada](https://discord.com/channels/737538781024092170/737538781024092173/1483477123594457210) [Orientações para o início da escavação](https://discord.com/channels/737538781024092170/737538781024092173/1483477430298738748) [Areia para drenar a água](https://discord.com/channels/737538781024092170/737538781024092173/1483477747807424627)
 
 Em março de 2026, Merutak informou que a drenagem de uma área extensa para o projeto do Monumento Oceânico ×6 e da escavação a céu aberto havia sido concluída. Agradeceu a sega, take, sekisei, harubie, hatt, timu, buraki, yukke, moon, sinzin e siu pelos materiais e pela ajuda no trabalho. [Relato da drenagem e agradecimentos](https://discord.com/channels/737538781024092170/779569416438415421/1483522273020215497)
 

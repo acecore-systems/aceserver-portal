@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1eb78c645fdf59a3fcf580b6945e363c18150f34bf8096a40301cff7cab54553
+sourceHash: sha256:67074cf8fc95bc84f8613a2c51c5431fd3c81291d96d26bcbe2fc43b3db14f83
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -429,6 +429,8 @@ In February 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; asked players to sub
 
 In February 2026, End&#12539;コッカー announced the Aceserver Photo Contest and listed February 16 to 28 as the submission period. End&#12539;コッカー provided sample submissions for both the general and staff categories. キツネコ entered a photo showing drainage work in progress. [2026 Photo Contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
+On New Year’s Eve 2025, Take no Niwa shared a screenshot of the in-game board displaying the previous year’s ema wish plaques. [Photo of the previous year’s ema](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
 On March 28, 2026, sh31415 used the thread for social media images to suggest a post hinting that something was about to begin in the End, and shared an image with the suggestion. The image showed glass platforms and hanging lanterns. [Suggested social media post](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image shared with the suggestion](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
 On February 19, 2026, End&#12539;コッカー shared wording for a call for help filming a game of tag in the lobby to promote Aceserver on YouTube.
@@ -458,6 +460,8 @@ In late July 2026, sekisei reported that plans for two activities were nearly re
 On July 26, 2026, &#12422;&#12426; announced on behalf of Mobility Resort LuMiSIA that the pit lanes at three circuits had been renovated. [Pit lane renovation announcement](https://discord.com/channels/737538781024092170/779569416438415421/1530931917497696447)
 
 On July 29, 2026, &#29792;&#22856; proposed an ice boat race in which players would earn a reward for reaching the finish within their allotted time.
+
+On August 2, 2026, golden_cokka asked players without operator permissions to test whether they could use the PvP command on the Life server. [Request for regular players to test PvP](https://discord.com/channels/737538781024092170/737538781024092173/1533449073858707568)
 
 On August 4, 2026, the opening day of “VALORANT&#12360;&#12540;&#39894;CUP”, Merutak explained the match rules for the one-on-one tournament. Merutak also said they planned to share the match screen in the event voice channel as a spectator. [Opening-day match rules](https://discord.com/channels/737538781024092170/1533997135127777450/1534000223372705793)
 
@@ -804,6 +808,8 @@ On February 2, 2026, Merutak proposed preserving the build from the former lobby
 On March 11, 2026, Merutak asked for ideas for the site, naming an ocean monument at six times its original scale as one option. Pluto suggested other builds, including a huge library. sekisei suggested using the original monument’s materials only for the exterior. [Call for ideas for the site](https://discord.com/channels/737538781024092170/1476561093244620913/1481297210389041334) [Ocean monument materials proposal](https://discord.com/channels/737538781024092170/1476561093244620913/1481298053309661275)
 
 On March 16, 2026, Merutak shared photos and reported that the position of the ocean monument’s foundations had been marked out. Merutak credited Harubie and Timū with helping with the work. [Foundation layout and acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1483047092296482897)
+
+On March 17, 2026, Merutak asked for help collecting materials for pillars and firework rockets, then shared an in-game map marking the area to excavate. Merutak asked the team to start by digging two blocks deep. Moon offered sand from the guardian farm’s supply area for draining the water. [Request for materials](https://discord.com/channels/737538781024092170/737538781024092173/1483476054076293304) [Excavation map](https://discord.com/channels/737538781024092170/737538781024092173/1483477083349979197) [Marked work area](https://discord.com/channels/737538781024092170/737538781024092173/1483477123594457210) [Initial digging instructions](https://discord.com/channels/737538781024092170/737538781024092173/1483477430298738748) [Sand for draining the water](https://discord.com/channels/737538781024092170/737538781024092173/1483477747807424627)
 
 In March 2026, Merutak reported that drainage of a large area for the ×6 Ocean Monument and Open-Pit Excavation project was complete and thanked sega, take, sekisei, harubie, hatt, timu, buraki, yukke, moon, sinzin, and siu for materials and help with the work. [Drainage and acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1483522273020215497)
 

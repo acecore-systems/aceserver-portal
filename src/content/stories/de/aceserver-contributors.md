@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:1eb78c645fdf59a3fcf580b6945e363c18150f34bf8096a40301cff7cab54553
+sourceHash: sha256:67074cf8fc95bc84f8613a2c51c5431fd3c81291d96d26bcbe2fc43b3db14f83
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -429,6 +429,8 @@ Im Februar 2026 bat LuMiSIA\_&#26376;&#31070;&#24736;&#33673; um Fotos für Werb
 
 Im Februar 2026 kündigte End&#12539;コッカー den Aceserver-Fotowettbewerb an und gab den 16. bis 28. Februar als Einreichungszeitraum an. End&#12539;コッカー bereitete Beispiele für die allgemeine Kategorie und die Kategorie für das Serverteam vor. キツネコ reichte ein Foto von laufenden Entwässerungsarbeiten ein. [Ankündigung des Fotowettbewerbs 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
+An Silvester 2025 teilte Take no Niwa einen Screenshot der Tafel im Spiel, auf der die Ema-Wunschtafeln aus dem Vorjahr hingen. [Aufnahme der Ema-Wunschtafeln aus dem Vorjahr](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
 Am 28. März 2026 schlug sh31415 im Thread für Social-Media-Bilder einen Beitrag vor, der andeuten sollte, dass im Ende etwas beginnt. Dem Vorschlag fügte sh31415 ein Bild bei. Das Bild zeigte Glasplattformen und hängende Laternen. [Vorschlag für einen Social-Media-Beitrag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Bild zum Vorschlag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
 Am 19. Februar 2026 teilte End&#12539;コッカー einen Text, der zur Mithilfe beim Filmen eines Fangspiels in der Lobby für die Öffentlichkeitsarbeit von Aceserver auf YouTube aufrief.
@@ -458,6 +460,8 @@ Ende Juli 2026 berichtete sekisei, dass die Pläne für zwei Aktivitäten fast f
 Am 26. Juli 2026 gab &#12422;&#12426; im Namen von Mobility Resort LuMiSIA bekannt, dass die Boxengassen an drei Rennstrecken umgebaut worden waren. [Mitteilung zum Umbau der Boxengassen](https://discord.com/channels/737538781024092170/779569416438415421/1530931917497696447)
 
 Am 29. Juli 2026 schlug &#29792;&#22856; ein Eisbootrennen vor, bei dem Spieler eine Belohnung erhalten würden, wenn sie das Ziel innerhalb der vorgegebenen Zeit erreichten.
+
+Am 2. August 2026 bat golden_cokka im Spiel Personen ohne Operatorrechte, zu testen, ob sie den PvP-Befehl auf dem Life-Server nutzen konnten. [Aufruf zum PvP-Test ohne Operatorrechte](https://discord.com/channels/737538781024092170/737538781024092173/1533449073858707568)
 
 Am 4. August 2026, dem ersten Tag des „VALORANT&#12360;&#12540;&#39894;CUP“, erklärte Merutak die Regeln für die Partien des Eins-gegen-eins-Turniers. Merutak kündigte auch an, als Zuschauer das Spielgeschehen im Sprachkanal der Veranstaltung zeigen zu wollen. [Spielregeln am ersten Turniertag](https://discord.com/channels/737538781024092170/1533997135127777450/1534000223372705793)
 
@@ -804,6 +808,8 @@ Am 2. Februar 2026 schlug Merutak vor, das Bauwerk aus der früheren Lobby zu er
 Am 11. März 2026 bat Merutak um Ideen für das Gelände und nannte ein Ozeanmonument im sechsfachen Maßstab als Möglichkeit. Pluto schlug andere Bauwerke vor, darunter eine riesige Bibliothek. sekisei regte an, nur für die Außenseite die Materialien des ursprünglichen Ozeanmonuments zu verwenden. [Aufruf zu Ideen für das Gelände](https://discord.com/channels/737538781024092170/1476561093244620913/1481297210389041334) [Materialvorschlag für das Ozeanmonument](https://discord.com/channels/737538781024092170/1476561093244620913/1481298053309661275)
 
 Am 16. März 2026 berichtete Merutak mit Fotos, dass die Lage der Fundamente des Ozeanmonuments festgelegt war. Merutak erwähnte dabei die Hilfe von Harubie und Timū. [Bericht zum Fundament und zur Mithilfe](https://discord.com/channels/737538781024092170/779569416438415421/1483047092296482897)
+
+Am 17. März 2026 bat Merutak darum, Material für die Pfeiler und Feuerwerksraketen zu sammeln. Eine Karte aus dem Spiel zeigte den Bereich für den Aushub. Merutak bat darum, zunächst zwei Blöcke tief zu graben. Moon bot Sand aus dem Materiallager der Wächterfarm zum Trockenlegen an. [Aufruf zum Materialsammeln](https://discord.com/channels/737538781024092170/737538781024092173/1483476054076293304) [Karte für den Aushub](https://discord.com/channels/737538781024092170/737538781024092173/1483477083349979197) [Markierter Arbeitsbereich](https://discord.com/channels/737538781024092170/737538781024092173/1483477123594457210) [Anweisungen für den Grabungsbeginn](https://discord.com/channels/737538781024092170/737538781024092173/1483477430298738748) [Sand zum Trockenlegen](https://discord.com/channels/737538781024092170/737538781024092173/1483477747807424627)
 
 Im März 2026 berichtete Merutak, dass die Trockenlegung eines großen Gebiets für das Projekt ×6 Ozeanmonument und offener Aushub abgeschlossen war. Merutak dankte sega, take, sekisei, harubie, hatt, timu, buraki, yukke, moon, sinzin und siu für Material und Mithilfe. [Bericht über die Entwässerung und Dank](https://discord.com/channels/737538781024092170/779569416438415421/1483522273020215497)
 
