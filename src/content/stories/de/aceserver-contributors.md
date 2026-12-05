@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:8861375d233e4abada89c959e455821e988308167fdf6a1bfd88ef48b9742a77
+sourceHash: sha256:f5b8b80055694284ea4b2f3e5011345dceb4dc425a4cbb24bbc47c5d228f3803
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -269,6 +269,8 @@ Im Sommer 2023 kündigte タケ das erste Jubiläumsfest der Ace Monorail Take C
 
 Am 6. August 2023 wurde im Spiel erklärt, dass der Bahnhof Ibaraki-Kolosseum zunächst den vorläufigen Namen „Vor dem Kolosseum“ trug. Er wurde umbenannt, nachdem das Kolosseum bei einem PvP-Event am Eröffnungsabend des Bahnhofs seinen Namen erhalten hatte. [Vorstellung des Bahnhofs](https://discord.com/channels/737538781024092170/737538781024092173/1137704934440185857) [Umbenennung des Bahnhofs](https://discord.com/channels/737538781024092170/737538781024092173/1137705264452206682)
 
+Am 14. Dezember 2023 teilte Take no Niwa einen frühen handgezeichneten Streckenplan der Ace-Monorail mit der vorgesehenen Hauptstrecke und ihren Abzweigungen. Der Beitrag erinnerte daran, dass am 6. August 2022 der erste Abschnitt zwischen dem Server-Zentralbahnhof (später Bahnhof A) und Coliseum-mae (später Ibaraki Coliseum) eröffnet wurde. [Handgezeichneter Streckenplan und Bericht zur ersten Eröffnung](https://discord.com/channels/737538781024092170/773171457487929344/1184869151425179688)
+
 Im Bericht vom 7. August 2023 über das Fest zum ersten Jahrestag der Eröffnung von Ace Monorail dankte タケ den Gästen BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239 und mallosan_52 sowie sekisei0077 für die Unterstützung als Sponsor. Der Bericht nannte einen Mob-Turm in der Höhe, eine Lohenfarm und eine Überfallfarm für ihre Materialbeiträge. [Bericht zum ersten Jubiläumsfest](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 
 Im archivierten Aufruf zur Namenssuche schlug ゆり „Wall Maria und Frieden“ vor. Edamame (edamameRex_java) schlug „Katto Cake“ und CP-sinzin „Bunke“ vor. タケ beschrieb die Station im Aufruf als den damals einzigen Abzweigbahnhof der Linie 1 und zeigte das Bahnhofsgebäude sowie den Blick vom Bahnsteig aufs Meer. [Aufruf zur Namenssuche](https://discord.com/channels/737538781024092170/1124669938293035008/1124669944966152245) [Vorschlag von ゆり](https://discord.com/channels/737538781024092170/1124669938293035008/1128663441306042448) [Vorschlag von Edamame](https://discord.com/channels/737538781024092170/1124669938293035008/1128668925975085157) [Vorschlag von CP-sinzin](https://discord.com/channels/737538781024092170/1124669938293035008/1131000303383224352) [Bilder zum Aufruf](https://discord.com/channels/737538781024092170/1124669938293035008/1124671167811305594)
@@ -519,6 +521,8 @@ Im Dezember 2020 berichtete bamoshi4869 in der damaligen Arbeitsgruppe, dass am 
 
 Am 29. Dezember desselben Jahres berichtete bamoshi4869, dass bei einem separaten Projekt die Entwässerung eines Ozeanmonuments abgeschlossen war. Die Liste der Beteiligten nannte &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462; und &#12371;&#12383;. Im selben Bericht bedankte sich bamoshi4869 auch bei dem neu hinzugekommenen Mitglied &#12371;&#12383; für die Hilfe. [Bericht der Arbeitsgruppe über die Entwässerung](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+Am 13. Dezember 2020 meldete JagdFeind(jp) die Fertigstellung einer vorgeschobenen Basis für den Angriff auf das Ozeanmonument. Das Foto zeigt die schiffsförmige Basis im Meer. [Fertigstellungsmeldung und Foto der Basis](https://discord.com/channels/737538781024092170/773171457487929344/787359196256796675)
+
 Am 13. Dezember 2020 bat amu\_83833 &#12504;&#12490;&#12509;&#12531; um Hilfe beim Sammeln von Schwarzpulver. [Bitte um Hilfe beim Sammeln von Schwarzpulver](https://discord.com/channels/737538781024092170/737538781024092173/787545733707595837)
 
 Am 14. Dezember 2020 wurde im Spielchat ein Bild des Endportals in einem Holzraum geteilt. Als das Holzdesign zur Sprache kam, erklärte sousuke3018, diesen Teil des Weges ins Ende umgebaut zu haben. [Foto des Endportals](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Kommentar zum Holzdesign](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [Umbau von sousuke3018](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
@@ -586,6 +590,8 @@ Am 24. März 2021 erklärte Jagdsolid, nach der Stilllegung der früheren Eiseng
 Am 15. April 2021 teilte Kuro neko einen Screenshot eines Gesichts aus Blöcken. Es sah anders aus als das Skelett, das ursprünglich entstehen sollte. [Screenshot von Kuro nekos Bauwerk](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
 
 Am 19. April 2021 zeigte KITUNEKO die bis dahin gesammelten Schallplatten. Am 10. Mai schlug KITUNEKO wegen des vermuteten Bedarfs eine Buchhandlung vor und zeigte einen möglichen Standort. Hakkun schlug vor, in der Nähe einer Mobfarm zu bauen, damit diese während des Lesens weiterlief. [Sammlung der Schallplatten](https://discord.com/channels/737538781024092170/737538781024092173/833575973571002378) [Vorschlag für eine Buchhandlung](https://discord.com/channels/737538781024092170/737538781024092173/841292952168693810) [Vorgeschlagener Standort nahe einer Mobfarm](https://discord.com/channels/737538781024092170/737538781024092173/841293145714851861) [Vorschlag zum Weiterbetrieb der Farm](https://discord.com/channels/737538781024092170/737538781024092173/841293353584951297) [Screenshot eines möglichen Standorts](https://discord.com/channels/737538781024092170/737538781024092173/841294480090464276)
+
+Am 11. April 2021 zeigte &#12518;&#12481; ein Foto des fertiggestellten Glasladens im Bahnhofsbereich Ekichika. Am 15. Mai stellte Kuro neko im selben Bereich ein Lesecafé vor, in dem Gäste in Büchern blättern konnten. [Fertigstellungsmeldung des Glasladens](https://discord.com/channels/737538781024092170/773171457487929344/830485445195595806) [Vorstellung und Foto des Lesecafés](https://discord.com/channels/737538781024092170/773171457487929344/843002247506821131)
 
 Am 19. Mai 2021 meldete Hexia6164, dass der Außenbau eines Gebäudes fertig war und noch Arbeiten am Garten und im Inneren anstanden. Im selben Austausch teilte Kuro neko einen Screenshot eines Gebäudes. [Meldung zum fertigen Außenbau](https://discord.com/channels/737538781024092170/737538781024092173/844546396304834560) [Arbeiten am Garten und im Inneren](https://discord.com/channels/737538781024092170/737538781024092173/844546734105427978) [Von Kuro neko geteilter Screenshot eines Gebäudes](https://discord.com/channels/737538781024092170/737538781024092173/844546715662155836)
 
@@ -725,6 +731,8 @@ Am 27. Juli 2022 berichtete ゆり (BM\_yurikun), einen Discord-Server für den 
 
 Am 28. Juli 2022 bat BURAKI03 darum, das Baugelände mit Zäunen zu markieren. [Bitte um Zäune für das Baugelände](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
+Am 29. Juli 2022 zeigte &#39135;&#12409;&#12365;&#12425;&#12428;&#12383;&#12413;&#12390;&#12385; ein Foto des steinernen Burgtors, das gerade im Meer entstand, und bat um Vorschläge für die Dachfarbe. [Baustellenfoto und Vorschläge zur Dachfarbe](https://discord.com/channels/737538781024092170/773171457487929344/1002407115027128420)
+
 Im August 2022 begann \_BE\_Kuten2021110, das Gelände für den Platz mit dem Arbeitstitel Ace Plaza mit Erde abzustecken, und suchte Hilfe beim Bau und beim Entwurf des Stadions. Die Person teilte auch einen handgezeichneten Lageplan mit einer Strecke rund um den Platz, Pferdeställen und Platz für Verkaufsstände. Die Person erstellte außerdem einen vorläufigen Entwurf für die Ställe und teilte vier Screenshots von außen und innen. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) zeigte ein Foto von Ställen als Vorlage und schlug ein dreieckiges Dach aus Tiefenschiefer vor. Am nächsten Tag teilte \_BE\_Kuten2021110 ein Bild des eigenen Grundgerüsts aus einer Testwelt.
 
 Am 18. August 2022 erklärte NCGpoteti, dass für ein Bauprojekt eine große Menge Stein benötigt wurde. n0gisu bot an, regelmäßig Stein zu liefern. [Benötigte Baumaterialien](https://discord.com/channels/737538781024092170/737538781024092173/1009748865756434452) [Angebot zur Steinlieferung](https://discord.com/channels/737538781024092170/737538781024092173/1009749480616230933)
@@ -817,9 +825,13 @@ In einem Fotowettbewerbsbeitrag vom November 2023 erinnerte sich Yukke daran, 25
 
 Am 17. Januar 2024 meldete KITUNEKO0605 den Nachbau eines früheren Aceservers und erklärte, dass man ihn durch ein Portal auf der Hauptinsel im Ende besuchen konnte. Am 23. März empfahl &#12479;&#12465;, Kartenkunst abseits viel besuchter Orte zu bauen und die fertige Karte mit einer Glasscheibe zu sperren und zu erhalten. [Nachbau und Wegbeschreibung](https://discord.com/channels/737538781024092170/779569416438415421/1197088107082821662) [Tipps für Kartenkunst](https://discord.com/channels/737538781024092170/779569416438415421/1221082086954504202)
 
+Am 10. Februar 2024 berichtete &#12496;&#12523;&#12469;&#12511;&#12467;&#37218;&#37240; mit Fotos über Maßnahmen gegen das Erscheinen von Monstern im Nether. Beim Bauen und Umbauen in der Umgebung sollten diese Maßnahmen beibehalten werden. [Bericht über Maßnahmen gegen Monster im Nether](https://discord.com/channels/737538781024092170/773171457487929344/1205866435851849779)
+
 Am 4. Mai 2024 berichtete sh, im Spiel ein Denkmal für einen Spieler gebaut zu haben, und bat um Vorschläge, wem das nächste gewidmet werden könnte.
 
 Im Mai 2024 reichte PillowKebap einen Antrag für ein großes Kartenkunstprojekt ein. Im August legte Amagi\_467 einen Plan für eine Golemfarm für öffentliche Einrichtungen vor. Im November beantragte タケ den Bau von Einrichtungen wie einem Bahnbetriebshof und Lagerhäusern.
+
+Im August 2024 berichtete Take no Niwa im Bautagebuch, eine Fahne vom eigenen Stand auf dem ASSF2024 im Gebäude von Bahnhof A ausgestellt und im darüberliegenden A Station Tower eine Aussichtsplattform eingerichtet zu haben. Im September zeigte Take no Niwa Fotos eines Schleusentors, mit dem ein durch Bauarbeiten abgetrennter Flussabschnitt zur Bucht umgestaltet werden sollte. [Ausstellung der Standfahne](https://discord.com/channels/737538781024092170/773171457487929344/1275500995924852736) [Vorstellung und Fotos der Aussichtsplattform](https://discord.com/channels/737538781024092170/773171457487929344/1277670725318348904) [Baubericht und Fotos des Schleusentors](https://discord.com/channels/737538781024092170/773171457487929344/1282725495556804740)
 
 Am 29. Dezember 2024 lud sh31415 dazu ein, auf einer abgelegenen Insel im Ende gemeinsam eine Stadt von Grund auf zu bauen. Ein weiterer Beitrag an diesem Tag suchte Personen, die im Ende ein Land gründen und dort Bewohner aufnehmen wollten. [Einladung zum Städtebau im Ende](https://discord.com/channels/737538781024092170/779569416438415421/1322737207856988241) [Aufruf an Interessierte für eine Landesgründung](https://discord.com/channels/737538781024092170/779569416438415421/1322756768585089105)
 

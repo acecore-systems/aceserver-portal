@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:8861375d233e4abada89c959e455821e988308167fdf6a1bfd88ef48b9742a77
+sourceHash: sha256:f5b8b80055694284ea4b2f3e5011345dceb4dc425a4cbb24bbc47c5d228f3803
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -269,6 +269,8 @@ In summer 2023, タケ announced the first anniversary festival organized by Ace
 
 An in-game guide on August 6, 2023, explained that Ibaraki Colosseum Station initially had a provisional name meaning “In Front of the Colosseum.” It was renamed after the colosseum received its name during a PvP event on the station’s opening night. [Station introduction](https://discord.com/channels/737538781024092170/737538781024092173/1137704934440185857) [How the station was renamed](https://discord.com/channels/737538781024092170/737538781024092173/1137705264452206682)
 
+On December 14, 2023, Take no Niwa shared an early hand-drawn route plan for the Ace Monorail, showing the proposed main and branch lines. The post recalled that the first stretch opened on August 6, 2022, between Server Central Station (later A Station) and Coliseum-mae Station (later Ibaraki Coliseum Station). [Hand-drawn route plan and first opening record](https://discord.com/channels/737538781024092170/773171457487929344/1184869151425179688)
+
 In the August 7, 2023 report on the first anniversary festival for Ace Monorail’s opening, タケ thanked visitors BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239, and mallosan_52, as well as event sponsor sekisei0077. The report credited a sky mob tower, a blaze farm, and a raid farm for providing materials. [First anniversary festival report](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 
 In the archived station naming thread, ゆり proposed “Wall Maria and Peace,” Edamame (edamameRex_java) proposed “Katto Cake Station,” and CP-sinzin proposed “Bunke Station.” In the call for suggestions, タケ described it as the only junction station on Line 1 at the time and shared views of the station exterior and of the sea from the platform. [Call for station names](https://discord.com/channels/737538781024092170/1124669938293035008/1124669944966152245) [Yuri’s proposal](https://discord.com/channels/737538781024092170/1124669938293035008/1128663441306042448) [Edamame’s proposal](https://discord.com/channels/737538781024092170/1124669938293035008/1128668925975085157) [CP-sinzin’s proposal](https://discord.com/channels/737538781024092170/1124669938293035008/1131000303383224352) [Images shared with the call](https://discord.com/channels/737538781024092170/1124669938293035008/1124671167811305594)
@@ -519,6 +521,8 @@ In December 2020, bamoshi4869 reported in the former work group that mountain cl
 
 On December 29 that year, bamoshi4869 reported that a separate project to drain an ocean monument was complete. It listed &#12400;&#12418;&#12375;, &#21311;&#21517;, &#12354;&#12363;&#12426;&#12435;, J, &#12450;&#12474;, &#12504;&#12490;&#12509;&#12531;, &#12495;&#12488;&#12512;&#12462;, and &#12371;&#12383; as participants. In the same report, bamoshi4869 also thanked newcomer &#12371;&#12383; for helping. [Work group’s drainage report](https://discord.com/channels/737538781024092170/779569416438415421/793490071394189374)
 
+On December 13, 2020, JagdFeind(jp) reported completing a staging base for the ocean monument raid. The photo shows a ship-shaped base built at sea. [Staging base completion report and photo](https://discord.com/channels/737538781024092170/773171457487929344/787359196256796675)
+
 On December 13, 2020, amu\_83833 asked &#12504;&#12490;&#12509;&#12531; to help gather gunpowder. [Request for help gathering gunpowder](https://discord.com/channels/737538781024092170/737538781024092173/787545733707595837)
 
 On December 14, 2020, a picture of the End portal in a wooden room was shared in the in-game chat. In response to a comment about the woodwork, sousuke3018 said they had remodeled that part of the route to the End. [Photo of the End portal](https://discord.com/channels/737538781024092170/737538781024092173/787839547546271755) [Comment on the woodwork](https://discord.com/channels/737538781024092170/737538781024092173/787839901362028554) [sousuke3018’s renovation report](https://discord.com/channels/737538781024092170/737538781024092173/787839993639993345)
@@ -586,6 +590,8 @@ On March 24, 2021, Jagdsolid said they had built an iron golem farm after the ea
 On April 15, 2021, Kuro neko shared a screenshot of a block-built face that had turned out differently from the skeleton they set out to make. [Kuro neko’s screenshot](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
 
 On April 19, 2021, KITUNEKO shared a screenshot of the music discs collected so far. On May 10, KITUNEKO proposed building a bookshop because there seemed to be demand and shared a screenshot of a possible site. Hakkun suggested building near a mob farm so that it would keep running while people read. [Music disc collection](https://discord.com/channels/737538781024092170/737538781024092173/833575973571002378) [Bookshop proposal](https://discord.com/channels/737538781024092170/737538781024092173/841292952168693810) [Suggested site near a mob farm](https://discord.com/channels/737538781024092170/737538781024092173/841293145714851861) [How reading could keep the farm active](https://discord.com/channels/737538781024092170/737538781024092173/841293353584951297) [Screenshot of the possible site](https://discord.com/channels/737538781024092170/737538781024092173/841294480090464276)
+
+On April 11, 2021, &#12518;&#12481; shared a photo of the completed glass shop in the Ekichika station area. On May 15, Kuro neko announced a reading café in the same area where visitors could browse books. [Glass shop completion report](https://discord.com/channels/737538781024092170/773171457487929344/830485445195595806) [Reading café announcement and photo](https://discord.com/channels/737538781024092170/773171457487929344/843002247506821131)
 
 On May 19, 2021, Hexia6164 reported that a building’s exterior was finished and that the garden and interior still needed work. In the same exchange, Kuro neko shared a screenshot of a building. [Exterior completion report](https://discord.com/channels/737538781024092170/737538781024092173/844546396304834560) [Garden and interior plans](https://discord.com/channels/737538781024092170/737538781024092173/844546734105427978) [Building screenshot shared by Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/844546715662155836)
 
@@ -725,6 +731,8 @@ On July 27, 2022, ゆり (BM\_yurikun) reported creating a Discord server for th
 
 On July 28, 2022, BURAKI03 asked for fences to mark the boundaries of a building site. [Request for fences at a building site](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
+On July 29, 2022, &#39135;&#12409;&#12365;&#12425;&#12428;&#12383;&#12413;&#12390;&#12385; shared a photo of a stone castle gate under construction at sea and asked for ideas for the roof color. [Castle gate progress photo and roof color discussion](https://discord.com/channels/737538781024092170/773171457487929344/1002407115027128420)
+
 In August 2022, \_BE\_Kuten2021110 began marking out the site for the project tentatively called Ace Plaza with dirt and asked for help with construction and stadium design. They also shared a hand-drawn layout showing a course around the plaza, horse stables, and space for stalls. They also made a preliminary design for the stables and shared four screenshots showing the exterior and interior. &#12525;&#12483;&#12463;&#12384;&#12424;&#12316; (BlissfulRook\_BE\_) shared a photo of stables as a reference and suggested a triangular deepslate roof. The next day, \_BE\_Kuten2021110 shared an image of the framework they built in a test world.
 
 On August 18, 2022, NCGpoteti said a build needed a large quantity of stone materials. n0gisu offered to deliver stone regularly. [Materials needed](https://discord.com/channels/737538781024092170/737538781024092173/1009748865756434452) [Offer to supply stone](https://discord.com/channels/737538781024092170/737538781024092173/1009749480616230933)
@@ -817,9 +825,13 @@ In a November 2023 photo contest entry, Yukke looked back on excavating 256 chun
 
 On January 17, 2024, KITUNEKO0605 reported recreating an earlier version of Aceserver and told players they could visit through a gateway on the End’s main island. On March 23, &#12479;&#12465; suggested making map art away from busy areas and using a glass pane to lock and preserve the finished map. [Recreation and visitor directions](https://discord.com/channels/737538781024092170/779569416438415421/1197088107082821662) [Map art advice](https://discord.com/channels/737538781024092170/779569416438415421/1221082086954504202)
 
+On February 10, 2024, &#12496;&#12523;&#12469;&#12511;&#12467;&#37218;&#37240; posted photos and reported spawn-proofing an area in the Nether. They asked builders to keep it spawn-proof when building or making alterations nearby. [Nether spawn-proofing report](https://discord.com/channels/737538781024092170/773171457487929344/1205866435851849779)
+
 On May 4, 2024, sh reported creating an in-game monument dedicated to a player and asked for suggestions of players to feature in the next one.
 
 In May 2024, PillowKebap applied for a large map art project. In August, Amagi\_467 submitted a plan for a golem farm for public facilities. In November, タケ applied to build facilities including a rail depot and warehouses.
+
+In their August 2024 diary, Take no Niwa reported displaying a flag from their ASSF2024 stall in the A Station building and adding an observation deck to A Station Tower above it. In September, they shared photos of a floodgate they built to turn a river section cut off by construction into a bay. [ASSF2024 stall flag display](https://discord.com/channels/737538781024092170/773171457487929344/1275500995924852736) [Observation deck announcement and photos](https://discord.com/channels/737538781024092170/773171457487929344/1277670725318348904) [Floodgate construction report and photos](https://discord.com/channels/737538781024092170/773171457487929344/1282725495556804740)
 
 On December 29, 2024, sh31415 invited players to help build a town from scratch on a remote End island. Another bulletin-board post that day called for players interested in founding a country in the End and welcoming residents. [Invitation to help build a town in the End](https://discord.com/channels/737538781024092170/779569416438415421/1322737207856988241) [Call for prospective founders](https://discord.com/channels/737538781024092170/779569416438415421/1322756768585089105)
 
