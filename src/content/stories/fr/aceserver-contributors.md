@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:8b1185f9b520c36213ffc3cfab26f344941210d2d439a678c8859b4a4db4fa9d
+sourceHash: sha256:e041e52b7fe014e39c95476d5eea7e7df25598cedfb1a0ccdf79523e98831461
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -221,7 +221,7 @@ En décembre 2022, Yukke a ouvert un salon pour le club photo d’Aceserver. D�
 
 En décembre 2022, &#12383;&#12356;&#12420;&#12365; (taiyaki5190) a ouvert deux fils de discussion dans le salon du courrier de l’ancien Discord. Les joueurs étaient invités à écrire sur des sujets comme ce qui les avait surpris à leur arrivée.
 
-Pour l’Ace Fest in Christmas Life de décembre 2022, ゆり a présenté le programme, avec la cérémonie d’ouverture et la diffusion en direct, et expliqué comment s’inscrire à la troisième Coupe Ace. Dans l’annonce du 24 décembre, ゆり a indiqué comme site principal le stade Edamame et les environs du comptoir d’échange de l’équipe du serveur. Le dôme LuMiSIA était annoncé pour la ligue de qualification de la Coupe Ace. [Annonce des lieux de l’événement](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872)
+Pour l’Ace Fest in Christmas Life de décembre 2022, ゆり a présenté le programme, avec la cérémonie d’ouverture et la diffusion en direct, et expliqué comment s’inscrire à la troisième Coupe Ace. Dans l’annonce du 24 décembre, ゆり a indiqué comme site principal le stade Edamame et les environs du comptoir d’échange de l’équipe du serveur. Le dôme LuMiSIA était annoncé pour la ligue de qualification de la Coupe Ace. [Annonce des lieux de l’événement](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872) Sur le forum, Yuri a aussi annoncé un échange de cadeaux le premier jour et précisé que la personne gagnante pourrait nommer le stade Edamame. [Programme sur le forum](https://discord.com/channels/737538781024092170/779569416438415421/1056125005865435137) [Droit de nommer le stade](https://discord.com/channels/737538781024092170/779569416438415421/1056171073139384320)
 
 タケ a aussi annoncé le programme du réveillon 2022–2023 à Tōgenkyō. L’annonce présentait l’Association des chasseurs, dont faisaient partie タケ et コッカー, comme organisatrice et Taibon comme collaborateur.
 
@@ -356,6 +356,8 @@ Le 25 mai 2024, sh31415 a indiqué dans le chat du jeu avoir nivelé un terrain 
 Le même jour, sh31415 a partagé une vidéo en jeu du trajet vers les souterrains depuis un bâtiment portant l’enseigne « MARKET ». [Vidéo du trajet du marché aux souterrains](https://discord.com/channels/737538781024092170/737538781024092173/1243903712997412955)
 
 Le 10 juin 2024, KOTA-SAN a annoncé que l’Ace Fest était prévu et a demandé des idées pour les activités. [Discussion sur la préparation de l’Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
+
+Le même jour, mugishino a proposé le 17 août pour une rencontre à Tokyo et a invité les personnes intéressées à réagir au message. [Date proposée et sondage pour la rencontre à Tokyo](https://discord.com/channels/737538781024092170/773171457487929344/1249613033026621460)
 
 Le 24 juin 2024, &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; a proposé de demander aux joueurs des captures du jeu, puis de les publier sur les réseaux sociaux à tour de rôle. La proposition envisageait aussi que l’équipe et les bénévoles réalisent les captures.
 
@@ -494,6 +496,8 @@ Après l’ouverture du concours photo, End Cocker a indiqué que les personnes 
 Le soir du réveillon de 2025, Take no Niwa a partagé une capture du tableau en jeu où étaient exposées les plaquettes de vœux ema de l’année précédente. [Image des plaquettes ema de l’année précédente](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
 
 Le 25 mars 2026, End Cocker a annoncé « Construisez ! Affrontez-vous ! Combattez ! », un événement de construction de forteresses et de siège. Quatre schémas présentaient notamment la construction d’une forteresse et le déroulement d’une partie. Les personnes intéressées étaient invitées à s’inscrire en suivant le modèle fourni. Le combat était facultatif et la première échéance était fixée au 18 avril. [Annonce officielle de l’événement et schémas](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
+
+Le 8 mars 2026, cokk a ouvert un fil sur le forum pour partager des photos destinées aux réseaux sociaux d’Aceserver. [Ouverture du fil de photos pour les réseaux sociaux](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
 
 Le 28 mars 2026, dans le fil consacré aux images pour les réseaux sociaux, sh31415 a proposé une publication laissant entendre que quelque chose allait commencer dans l’End et a joint une image. L’image montrait des plateformes en verre et des lanternes suspendues. [Proposition de publication pour les réseaux sociaux](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image jointe à la proposition](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
@@ -755,6 +759,8 @@ Le 24 juillet 2022, ゆり (BM\_yurikun) a annoncé que la boutique de matériau
 
 Le 27 juillet 2022, ゆり (BM\_yurikun) a annoncé avoir créé un serveur Discord pour la boutique de matériaux. [Annonce du serveur Discord de la boutique](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 
+Le 2 août 2022, ringopon a indiqué sur le forum l’emplacement d’une ferme à golems de fer et ses conditions d’accès de l’époque. [Emplacement et accès à la ferme à golems](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
+
 Le 28 juillet 2022, BURAKI03 a demandé de délimiter un chantier avec des clôtures. [Demande de clôtures pour le chantier](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
 En octobre 2021, JagdFeind(jp) a ouvert un fleuriste gratuit avec six variétés cultivées au sous-sol. En mai 2022, Edamame a terminé un colisée pour combattre le Wither, utilisable aussi en PvP. En juin, n % a achevé le socle lunaire du hall en laissant un espace plat pour de futures constructions ou un lac. [Fleuriste et culture des fleurs](https://discord.com/channels/737538781024092170/779569416438415421/896579063177699389) [Colisée du Wither](https://discord.com/channels/737538781024092170/779569416438415421/980088845917892639) [Socle lunaire du hall](https://discord.com/channels/737538781024092170/779569416438415421/986608857503633408)
@@ -970,6 +976,8 @@ Le 3 septembre 2021, てぃあ a expliqué que le guide invitait les nouveaux jo
 En août 2021, KOTA-SAN a recensé des commandes utiles des plugins installés à l’époque.
 
 D’après les archives de l’ancien salon Discord, en août 2021, KOTA-SAN a indiqué avoir créé et mis en service Ace-kun, un bot qui envoyait automatiquement des consignes aux personnes qui venaient de rejoindre le hall. En janvier 2022, KOTA-SAN, l’un des créateurs d’Ace-kun et de Kutya, a annoncé la remise en service d’Ace-kun. En mai, KOTA-SAN a ajouté la publication automatique d’un modèle de présentation personnelle.
+
+D’octobre 2021 à août 2022, Tia, Café Mocha, coys, mugishino et Game_Tokumei ont partagé des modèles de présentation pour aider les nouveaux membres à se présenter sur Discord. [Modèle de Tia](https://discord.com/channels/737538781024092170/773171619031285781/904113599889440829) [Modèle de Café Mocha](https://discord.com/channels/737538781024092170/773171619031285781/922108258393677914) [Modèle de coys](https://discord.com/channels/737538781024092170/773171619031285781/933602501633118219) [Modèle de mugishino (février)](https://discord.com/channels/737538781024092170/773171619031285781/946581235621314620) [Modèle de mugishino (mars)](https://discord.com/channels/737538781024092170/773171619031285781/956375301049446431) [Modèle de Game_Tokumei](https://discord.com/channels/737538781024092170/773171619031285781/1008575315146182667)
 
 Le 28 décembre 2020, azu000 a demandé s'il était permis de construire une ferme en trouvant un générateur d'araignées. はっくん a répondu que c'était autorisé à l'époque. Dans le même échange, bamoshi4869 a proposé d'expliquer une ferme à blazes à Henapon. [Question sur le générateur d'araignées](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Réponse de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Proposition d'expliquer la ferme à blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
 
@@ -1232,6 +1240,8 @@ Le 2 octobre 2025, Take\_no\_niwa a montré que la santé des joueurs s’affich
 Les 6 et 27 octobre 2025, あすたん a signalé avoir mis en place un moyen de regrouper et de consulter les réglages des mini-jeux à l’écran.
 
 Entre la fin octobre et le début novembre 2025, ゆり a organisé et publié séparément les règles générales, celles du serveur de survie, du contenu et des saisons, de la création de serveurs thématiques, de la communauté et du Discord sur le forum des règles du Discord officiel. [Publication des règles générales](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Publication des règles de la communauté](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Publication des règles du Discord](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654)
+
+Le 1er novembre 2025, sekisei a annoncé que la maintenance du jour lancerait les serveurs Survie, Saison et Concept et introduirait un nouveau système d’association des comptes. L’annonce invitait aussi la communauté à proposer des idées pour le serveur Concept. [Annonce des trois serveurs et appel à propositions](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
 En novembre 2025, un système de liaison des discussions Minecraft et Discord créé par あすたん a été installé. [Annonce de la liaison des discussions](https://discord.com/channels/737538781024092170/774152638450237460/1437973211961622670)
 

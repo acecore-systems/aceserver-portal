@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:8b1185f9b520c36213ffc3cfab26f344941210d2d439a678c8859b4a4db4fa9d
+sourceHash: sha256:e041e52b7fe014e39c95476d5eea7e7df25598cedfb1a0ccdf79523e98831461
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -221,7 +221,7 @@ Im Dezember 2022 eröffnete Yukke einen Kanal für den Fotoclub von Aceserver. L
 
 Im Dezember 2022 eröffnete &#12383;&#12356;&#12420;&#12365; (taiyaki5190) im Briefraum des damaligen Discord-Servers zwei Threads für Zuschriften. Gefragt waren unter anderem Erlebnisse, die Spieler bei ihrem ersten Besuch überrascht hatten.
 
-Für das Ace Fest in Christmas Life im Dezember 2022 stellte ゆり den Ablauf mit Eröffnung und Livestream vor und erklärte die Anmeldung zum dritten Ace Cup. In der Ankündigung vom 24. Dezember nannte ゆり das Edamame-Stadion und das Umfeld des Handelspostens des Serverteams als Hauptschauplatz. Für die Vorrunde des Ace Cup war der LuMiSIA Dome genannt. [Veranstaltungsorte laut Ankündigung](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872)
+Für das Ace Fest in Christmas Life im Dezember 2022 stellte ゆり den Ablauf mit Eröffnung und Livestream vor und erklärte die Anmeldung zum dritten Ace Cup. In der Ankündigung vom 24. Dezember nannte ゆり das Edamame-Stadion und das Umfeld des Handelspostens des Serverteams als Hauptschauplatz. Für die Vorrunde des Ace Cup war der LuMiSIA Dome genannt. [Veranstaltungsorte laut Ankündigung](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872) Im Forum kündigte Yuri außerdem einen Geschenkaustausch am ersten Tag an und erklärte, dass die Gewinnerin oder der Gewinner dem Edamame-Stadion einen Namen geben dürfe. [Zeitplan im Forum](https://discord.com/channels/737538781024092170/779569416438415421/1056125005865435137) [Namensrecht für das Stadion](https://discord.com/channels/737538781024092170/779569416438415421/1056171073139384320)
 
 タケ kündigte außerdem die Pläne für den Jahreswechsel 2022–2023 in Tōgenkyō an. Die Ankündigung nannte den Jägerverband, zu dem タケ und コッカー gehörten, als Veranstalter und Taibon als Helfer.
 
@@ -356,6 +356,8 @@ Am 25. Mai 2024 berichtete sh31415 im Spielchat, Gelände eingeebnet zu haben, d
 Am selben Tag teilte sh31415 eine Spielaufnahme vom Weg in den Untergrund aus einem Gebäude mit dem Schild „MARKET“. [Spielaufnahme vom Markt in den Untergrund](https://discord.com/channels/737538781024092170/737538781024092173/1243903712997412955)
 
 Am 10. Juni 2024 teilte KOTA-SAN mit, dass das Ace Fest geplant war, und bat um Ideen für das Programm. [Planung und Programmideen für das Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
+
+Am selben Tag schlug mugishino den 17. August für ein Treffen in Tokio vor und bat Interessierte, mit einer Reaktion zu antworten. [Terminvorschlag und Teilnahmeabfrage für Tokio](https://discord.com/channels/737538781024092170/773171457487929344/1249613033026621460)
 
 Am 24. Juni 2024 regte &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; an, Screenshots der Spieler zu sammeln und sie abwechselnd in sozialen Medien zu veröffentlichen. Als weitere Möglichkeit sah der Vorschlag vor, dass das Serverteam und Unterstützer Screenshots aufnehmen.
 
@@ -494,6 +496,8 @@ Nach Beginn des Fotowettbewerbs erklärte End Cocker, dass Teilnehmer ohne X-Kon
 An Silvester 2025 teilte Take no Niwa einen Screenshot der Tafel im Spiel, auf der die Ema-Wunschtafeln aus dem Vorjahr hingen. [Aufnahme der Ema-Wunschtafeln aus dem Vorjahr](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
 
 Am 25. März 2026 kündigte End Cocker „Baut! Messt euch! Kämpft!“, ein Event zum Festungsbau und zur Belagerung, an. Vier Schaubilder erläuterten unter anderem den Bau einer Festung und den Ablauf einer Partie. Interessierte sollten sich mit der bereitgestellten Vorlage anmelden. Die Teilnahme an Kämpfen war freiwillig und die erste Frist endete am 18. April. [Offizielle Eventankündigung und Schaubilder](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
+
+Am 8. März 2026 eröffnete cokk im Forum einen Thread zum Teilen von Fotos für die Social-Media-Kanäle von Aceserver. [Eröffnung des Foto-Threads für soziale Medien](https://discord.com/channels/737538781024092170/779569416438415421/1480060237141508268)
 
 Am 28. März 2026 schlug sh31415 im Thread für Social-Media-Bilder einen Beitrag vor, der andeuten sollte, dass im Ende etwas beginnt. Dem Vorschlag fügte sh31415 ein Bild bei. Das Bild zeigte Glasplattformen und hängende Laternen. [Vorschlag für einen Social-Media-Beitrag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Bild zum Vorschlag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
@@ -755,6 +759,8 @@ Am 24. Juli 2022 berichtete ゆり (BM\_yurikun), dass der Materialshop im Spiel
 
 Am 27. Juli 2022 berichtete ゆり (BM\_yurikun), einen Discord-Server für den Materialshop erstellt zu haben. [Ankündigung des Discord-Servers für den Materialshop](https://discord.com/channels/737538781024092170/737538781024092173/1001811408209588235)
 
+Am 2. August 2022 veröffentlichte ringopon im Forum den Standort einer Eisengolemfarm und die damaligen Nutzungsbedingungen. [Standort und Zugang zur Eisengolemfarm](https://discord.com/channels/737538781024092170/779569416438415421/1003779664898175046)
+
 Am 28. Juli 2022 bat BURAKI03 darum, das Baugelände mit Zäunen zu markieren. [Bitte um Zäune für das Baugelände](https://discord.com/channels/737538781024092170/737538781024092173/1002063722942054492)
 
 Im Oktober 2021 eröffnete JagdFeind(jp) einen kostenlosen Blumenladen mit sechs Blumenarten aus der Anlage darunter. Im Mai 2022 stellte Edamame ein Kolosseum für Kämpfe gegen den Wither und für PvP fertig. Im Juni vollendete n % das mondförmige Fundament der Lobby mit Platz für künftige Gebäude oder einen See. [Blumenladen und Farm](https://discord.com/channels/737538781024092170/779569416438415421/896579063177699389) [Wither-Kolosseum](https://discord.com/channels/737538781024092170/779569416438415421/980088845917892639) [Mondförmiges Lobbyfundament](https://discord.com/channels/737538781024092170/779569416438415421/986608857503633408)
@@ -970,6 +976,8 @@ Am 3. September 2021 erklärte てぃあ, neuen Spielern in der Einführung gera
 Im August 2021 stellte KOTA-SAN nützliche Befehle für die damals installierten Plugins zusammen.
 
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal berichtete KOTA-SAN im August 2021, den Bot Ace-kun erstellt und in Betrieb genommen zu haben. Der Bot schickte neuen Teilnehmern in der Lobby automatisch eine Anleitung. Im Januar 2022 meldete KOTA-SAN als einer der Mitentwickler von Ace-kun und Kutya, dass Ace-kun wieder lief. Im Mai ergänzte KOTA-SAN die automatische Veröffentlichung einer Vorlage für die persönliche Vorstellung.
+
+Von Oktober 2021 bis August 2022 teilten Tia, Café Mocha, coys, mugishino und Game_Tokumei Vorlagen, mit denen sich neue Mitglieder auf Discord vorstellen konnten. [Vorlage von Tia](https://discord.com/channels/737538781024092170/773171619031285781/904113599889440829) [Vorlage von Café Mocha](https://discord.com/channels/737538781024092170/773171619031285781/922108258393677914) [Vorlage von coys](https://discord.com/channels/737538781024092170/773171619031285781/933602501633118219) [Vorlage von mugishino (Februar)](https://discord.com/channels/737538781024092170/773171619031285781/946581235621314620) [Vorlage von mugishino (März)](https://discord.com/channels/737538781024092170/773171619031285781/956375301049446431) [Vorlage von Game_Tokumei](https://discord.com/channels/737538781024092170/773171619031285781/1008575315146182667)
 
 Am 28. Dezember 2020 fragte azu000, ob Spieler beim Fund eines Spinnen-Spawners eine Farm bauen dürften. はっくん erklärte, dass das damals erlaubt war. Im selben Gespräch bot bamoshi4869 Henapon an, eine Lohenfarm zu erklären. [Frage zu Spinnen-Spawnern](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Antwort von はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Angebot, die Lohenfarm zu erklären](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
 
@@ -1232,6 +1240,8 @@ Am 2. Oktober 2025 zeigte Take\_no\_niwa, dass die Lebenspunkte der Spieler nun 
 Am 6. und am 27. Oktober 2025 berichtete あすたん, eine Möglichkeit eingerichtet zu haben, die Minispieleinstellungen auf dem Bildschirm zu bündeln und einzusehen.
 
 Von Ende Oktober bis Anfang November 2025 ordnete ゆり die Regeln und veröffentlichte sie als einzelne Beiträge im offiziellen Discord-Regelforum. Die Beiträge behandelten die allgemeinen Regeln, den Survival-Server, Inhalte, Saisons, die Einrichtung von Konzeptservern, die Community und Discord. [Beitrag zu den allgemeinen Regeln](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Beitrag zu den Community-Regeln](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Beitrag zu den Discord-Regeln](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654)
+
+Am 1. November 2025 kündigte sekisei an, dass mit den Wartungsarbeiten an diesem Tag der Survival-, Saison- und Konzeptserver starten und ein neues System zur Kontoverknüpfung eingeführt würde. Zugleich bat sekisei um Vorschläge für den Konzeptserver. [Ankündigung der drei Serverstarts und Aufruf zu Vorschlägen](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
 Im November 2025 wurde ein von あすたん entwickeltes Chatsystem zur Verbindung von Minecraft und Discord eingeführt. [Ankündigung der Chatverbindung](https://discord.com/channels/737538781024092170/774152638450237460/1437973211961622670)
 
