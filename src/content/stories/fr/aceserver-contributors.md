@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
+sourceHash: sha256:036f278b2b55e9a72fc3d18c6d36b7a93a7d081a84ee0180463949483a1a01e2
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -562,6 +562,8 @@ En août 2026, sekisei et ふーや ont annoncé un CTF commun sous forme de cha
 Les 6, 20 et 30 septembre 2026, End&#12539;コッカー a soumis des images et des textes sur des constructions, la menuiserie et l’immobilier dans l’End, ainsi que le chemin de fer, en vue d’une éventuelle publication sur les réseaux sociaux.
 
 Le 1er novembre 2026, End&#12539;コッカー a annoncé Trick-or-run, un événement d’automne où les joueurs devaient concourir en livrant des objets sur le thème d’Halloween. Le 8 novembre, End&#12539;コッカー a invité les participants à se retrouver dans le lobby avant le départ et a communiqué les résultats le 9 novembre. [Annonce de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Résultats de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+Le 8 novembre, Golden Cocker Sub a publié six captures d’écran montrant les échanges d’objets et leur valeur en points dans le fil public des ressources de l’événement. Le message précisait que les joueurs pouvaient s’entraider pour collecter des matériaux et concourir pour le meilleur score total en déposant les objets dans leurs coffres respectifs. [Documents sur les échanges et le barème](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Entraide pour collecter les matériaux](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Règles de dépôt et de calcul des points](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 
 Le 18 novembre 2026, Take no Niwa a partagé sur le salon public d’art du Discord d’Aceserver une vidéo montrant la réalisation d’une illustration intitulée « Darts sekisei ». [Vidéo de dessin partagée par Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 

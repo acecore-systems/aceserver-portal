@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
+sourceHash: sha256:036f278b2b55e9a72fc3d18c6d36b7a93a7d081a84ee0180463949483a1a01e2
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -562,6 +562,8 @@ Im August 2026 kündigten sekisei und ふーや gemeinsam einen Online-CTF-Wettb
 Am 6., 20. und 30. September 2026 reichte End&#12539;コッカー Bilder und Texte zu Bauwerken, zu Zimmerei und Immobilien im Ende und zur Eisenbahn für eine mögliche Veröffentlichung in sozialen Medien ein.
 
 Am 1. November 2026 kündigte End&#12539;コッカー das Herbstevent Trick-or-run an, bei dem die Teilnehmenden durch das Abliefern von Halloween-Gegenständen gegeneinander antreten sollten. Am 8. November rief End&#12539;コッカー dazu auf, sich vor Beginn in der Lobby zu versammeln. Am 9. November folgte der Ergebnisbericht. [Ankündigung des Events](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Ergebnisse des Events](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+Am 8. November teilte Golden Cocker Sub im öffentlichen Materialthread zum Event sechs Screenshots zu den Tauschgeschäften und Punktwerten der Gegenstände. Beim Sammeln der Materialien durften sich die Teilnehmenden gegenseitig helfen. Mit den in der eigenen Truhe abgegebenen Gegenständen sammelten sie Punkte für die Gesamtwertung. [Material zu Tauschgeschäften und Punktwerten](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Zusammenarbeit beim Sammeln](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Regeln zur Abgabe und Wertung](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 
 Am 18. November 2026 teilte Take no Niwa im öffentlichen Kunstkanal von Aceserver auf Discord ein Video zur Entstehung der Zeichnung „Darts sekisei“. [Von Take no Niwa geteiltes Zeichenvideo](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 

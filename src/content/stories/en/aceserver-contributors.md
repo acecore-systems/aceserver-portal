@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
+sourceHash: sha256:036f278b2b55e9a72fc3d18c6d36b7a93a7d081a84ee0180463949483a1a01e2
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -562,6 +562,8 @@ In August 2026, sekisei and ふーや announced a jointly hosted online CTF trea
 On September 6, 20, and 30, 2026, End&#12539;コッカー submitted images and copy about builds, carpentry and real estate in the End, and railways for consideration for social media posts.
 
 On November 1, 2026, End&#12539;コッカー announced Trick-or-run, a fall event in which players would compete by delivering Halloween-themed items. On November 8, they asked participants to gather in the lobby before the start and reported the results on November 9. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Event results](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+On November 8, Golden Cocker Sub shared six screenshots showing item trades and point values in the public event materials thread. They explained that players could gather materials together and would compete for the highest total score by submitting items to their own chests. [Trading and scoring materials](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Cooperation when gathering materials](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Submission and scoring rules](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 
 On November 18, 2026, Take no Niwa shared a video showing the drawing process for an illustration titled “Darts sekisei” in Aceserver’s public Discord art channel. [Drawing video shared by Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
+sourceHash: sha256:036f278b2b55e9a72fc3d18c6d36b7a93a7d081a84ee0180463949483a1a01e2
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -562,6 +562,8 @@ Em agosto de 2026, sekisei e ふーや anunciaram um CTF conjunto de caça ao te
 Em 6, 20 e 30 de setembro de 2026, End&#12539;コッカー enviou imagens e textos sobre construções, carpintaria e imóveis no End e ferrovias para possível uso nas redes sociais.
 
 Em 1º de novembro de 2026, End&#12539;コッカー anunciou Trick-or-run, um evento de outono em que os jogadores competiriam entregando itens temáticos de Halloween. Em 8 de novembro, pediu que os participantes se reunissem no lobby antes do início e, no dia 9, divulgou os resultados. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Resultados do evento](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+Em 8 de novembro, Golden Cocker Sub compartilhou seis imagens com as trocas de itens e suas pontuações no tópico público de materiais do evento. Também explicou que os jogadores podiam colaborar na coleta de materiais e disputar a maior pontuação total depositando itens nos próprios baús. [Materiais sobre trocas e pontuação](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Cooperação na coleta de materiais](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Regras de entrega e pontuação](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 
 Em 18 de novembro de 2026, Take no Niwa compartilhou no canal público de arte do Aceserver no Discord um vídeo da criação da ilustração “Dardos sekisei”. [Vídeo do processo de desenho de Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 

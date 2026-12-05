@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a8520dca12de97bed6211f46ea862b95a2742022d580beb821f97f628cf240d4
+sourceHash: sha256:036f278b2b55e9a72fc3d18c6d36b7a93a7d081a84ee0180463949483a1a01e2
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -562,6 +562,8 @@ En agosto de 2026, sekisei y ふーや anunciaron un CTF conjunto de búsqueda d
 Los días 6, 20 y 30 de septiembre de 2026, End&#12539;コッカー envió imágenes y textos sobre construcciones, carpintería e inmuebles en el End y ferrocarriles para su posible uso en redes sociales.
 
 El 1 de noviembre de 2026, End&#12539;コッカー anunció Trick-or-run, un evento de otoño en el que los jugadores competirían entregando objetos de Halloween. El 8 de noviembre pidió a los participantes que se reunieran en el lobby antes del inicio y el día 9 informó de los resultados. [Anuncio del evento](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Resultados del evento](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+El 8 de noviembre, Golden Cocker Sub compartió seis capturas con los intercambios de objetos y su puntuación en el hilo público de materiales del evento. Explicó que los jugadores podían colaborar para reunir materiales y que competirían por la mayor puntuación total al entregar objetos en sus propios cofres. [Materiales sobre intercambios y puntos](https://discord.com/channels/737538781024092170/779569416438415421/1568894861288153170) [Colaboración para reunir materiales](https://discord.com/channels/737538781024092170/1568894861288153170/1568896398919733269) [Reglas de entrega y puntuación](https://discord.com/channels/737538781024092170/1568894861288153170/1568896644337115247)
 
 El 18 de noviembre de 2026, Take no Niwa compartió en el canal público de arte de Aceserver en Discord un vídeo del proceso de dibujo de una ilustración titulada «Dardos sekisei». [Vídeo del proceso de dibujo de Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
