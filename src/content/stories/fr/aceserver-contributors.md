@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
+sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -560,6 +560,8 @@ Le 28 février 2021, Hako_Otoko a demandé à Henapon de l'aider à aménager la
 Le 7 mars 2021, Hako_Otoko a signalé en jeu qu’il existait plusieurs autres dispositifs de récolte et en a présenté un qui utilisait des villageois. [Mention d’autres dispositifs de récolte](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Échange sur les dispositifs de récolte](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Dispositif de récolte avec des villageois](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 Le 12 mars 2021, mugishino a partagé une capture d’un circuit de redstone pour demander si ce montage convenait à une machine gacha. [Question sur le circuit de la machine gacha](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
+
+Le 14 mars 2021, mugishino a encodé et partagé une version de travail d’une animation au trait. La seconde moitié était encore en cours. [Animation au trait partagée par mugishino](https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828)
 
 Le 4 mars 2021, Mr Bokkusu a présenté en photo une nouvelle tour à monstres. Le système de fils de déclenchement permettait aux étages de fonctionner indépendamment et la tour disposait d’installations pour soigner et transporter des villageois. Le 9 mars, KITUNEKO a partagé une photo du sol en tatamis terminé. Le 14 mars, Mr Bokkusu a annoncé avoir terminé une seconde ferme à araignées venimeuses qui récoltait automatiquement de la ficelle. [Photo et fonctionnement de la tour à monstres](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo du sol en tatamis terminé](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Annonce de l’achèvement de la seconde ferme à araignées](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
+sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -560,6 +560,8 @@ Am 28. Februar 2021 bat Hako_Otoko Henapon um Mithilfe am Eisweg zur ersten Neth
 Am 7. März 2021 erwähnte Hako_Otoko im Spiel weitere Ernteanlagen und stellte eine Anlage mit Dorfbewohnern vor. [Hinweis auf weitere Ernteanlagen](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Gespräch über die Ernteanlagen](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Ernteanlage mit Dorfbewohnern](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 Am 12. März 2021 teilte mugishino einen Screenshot einer Redstone-Schaltung und fragte, ob der Aufbau für einen Gacha-Automaten geeignet sei. [Frage zur Schaltung des Gacha-Automaten](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
+
+Am 14. März 2021 kodierte und teilte mugishino eine Arbeitsfassung einer Animation aus Strichzeichnungen. Die zweite Hälfte war noch in Arbeit. [Von mugishino geteilte Animation](https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828)
 
 Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor. Stolperdrähte ließen jede Etage unabhängig arbeiten. Zur Anlage gehörten auch Einrichtungen zum Heilen und Transportieren von Dorfbewohnern. Am 9. März zeigte KITUNEKO ein Foto des fertigen Tatami-Bodens. Am 14. März meldete Mr Bokkusu die Fertigstellung einer zweiten Höhlenspinnenfarm, die automatisch Fäden sammelte. [Foto und Funktionsweise des Mobfarm-Turms](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto des fertigen Tatami-Bodens](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Fertigstellung der zweiten Höhlenspinnenfarm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

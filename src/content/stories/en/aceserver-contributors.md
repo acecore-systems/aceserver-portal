@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
+sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -560,6 +560,8 @@ On February 28, 2021, Hako_Otoko asked Henapon to help maintain the Nether ice r
 On March 7, 2021, Hako_Otoko pointed out in game that there were several other crop harvesters and mentioned one that used villagers. [Mention of other crop harvesters](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Discussion of the harvesters](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Villager-powered harvester](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 On March 12, 2021, mugishino shared a screenshot of a redstone circuit and asked whether the layout was right for a gacha machine. [Question about the gacha circuit](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
+
+On March 14, 2021, mugishino encoded and shared a work-in-progress line-art animation, noting that the second half was unfinished. [Line-art animation shared by mugishino](https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828)
 
 On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explained its tripwire system, which let each floor run independently, and its facilities for curing and moving villagers. On March 9, KITUNEKO shared a photo of the finished tatami floor. On March 14, Mr Bokkusu reported finishing a second cave spider farm that collected string automatically. [Mob farm tower photo and technical details](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo of the finished tatami floor](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Completion report for the second cave spider farm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

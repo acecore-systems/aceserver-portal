@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
+sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -560,6 +560,8 @@ Em 28 de fevereiro de 2021, Hako_Otoko pediu ajuda a Henapon para preparar a est
 Em 7 de março de 2021, Hako_Otoko comentou no jogo que havia outras máquinas de colheita e apresentou uma que usava aldeões. [Menção a outras máquinas de colheita](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Conversa sobre as máquinas de colheita](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Máquina de colheita que usava aldeões](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 Em 12 de março de 2021, mugishino compartilhou uma captura de um circuito de redstone e perguntou se a montagem serviria para uma máquina gacha. [Pergunta sobre o circuito da máquina gacha](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
+
+Em 14 de março de 2021, mugishino codificou e compartilhou uma versão preliminar de uma animação de desenho em linha. Explicou que a segunda metade ainda estava inacabada. [Animação compartilhada por mugishino](https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828)
 
 Em 4 de março de 2021, Mr Bokkusu compartilhou uma foto de uma nova torre de geração de criaturas. Explicou que o sistema de fios de tropeço deixava cada andar funcionar de forma independente e descreveu as instalações para curar e transportar aldeões. Em 9 de março, KITUNEKO compartilhou uma foto do piso de tatame pronto. Em 14 de março, Mr Bokkusu informou que concluiu a segunda fazenda de aranhas das cavernas, que coletava linha automaticamente. [Foto da torre e explicação dos mecanismos](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto do piso de tatame pronto](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Relato da conclusão da segunda fazenda de aranhas das cavernas](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

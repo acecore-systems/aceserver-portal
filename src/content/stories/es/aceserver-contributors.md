@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
+sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -560,6 +560,8 @@ El 28 de febrero de 2021, Hako_Otoko le pidió a Henapon ayuda para acondicionar
 El 7 de marzo de 2021, Hako_Otoko comentó en el juego que había otras máquinas para recoger cultivos y mencionó una que utilizaba aldeanos. [Mención de otras máquinas de cosecha](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Conversación sobre las cosechadoras](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Máquina de cosecha con aldeanos](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 El 12 de marzo de 2021, mugishino compartió una captura de un circuito de redstone y preguntó si el diseño era adecuado para una máquina gacha. [Consulta sobre el circuito de la máquina gacha](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
+
+El 14 de marzo de 2021, mugishino codificó y compartió una versión preliminar de una animación de dibujos de línea. Explicó que la segunda mitad seguía sin terminar. [Animación compartida por mugishino](https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828)
 
 El 4 de marzo de 2021, Mr Bokkusu compartió una foto de una nueva granja de criaturas en forma de torre y explicó cómo los cables trampa permitían que cada planta funcionara de forma independiente. También describió las instalaciones para curar y trasladar aldeanos. El 9 de marzo, KITUNEKO compartió una foto del suelo de tatami terminado. El 14 de marzo, Mr Bokkusu informó de que había terminado una segunda granja de arañas de cueva que recogía hilo automáticamente. [Foto y explicación del funcionamiento de la torre](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto del suelo de tatami terminado](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Finalización de la segunda granja de arañas de cueva](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
