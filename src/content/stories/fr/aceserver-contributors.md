@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:67074cf8fc95bc84f8613a2c51c5431fd3c81291d96d26bcbe2fc43b3db14f83
+sourceHash: sha256:8521ca8f9cfc4221a2734aff258dcc813ee257aeff7dc0a742ac976a1b6bee6f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -297,6 +297,8 @@ Le 9 décembre, AcrobatSniper a été annoncé en jeu comme tournoi PvP de l’�
 
 Pour le réveillon 2023–2024, l’annonce présentait l’équipe d’Ace Monorail Take (Take no Niwa, sekisei et Shino) comme organisatrice, avec l’aide de Taibon (\_BE_taibon0727), あすたん et l’équipe d’Aceserver. タケ a partagé le site de l’événement et signalé la correction d’un tampon du rallye. Le report d’Aguesser vol2 a également été annoncé à cette période.
 
+Le 30 décembre 2023, Take no Niwa a partagé un plan du monorail Ace et invité les passagers à prendre la ligne 2 au quai du deuxième étage. Le train devait passer par la gare de Tokai sans s’y arrêter. [Plan et indications d’embarquement](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
+
 Le 1er janvier 2024, タケ a annoncé la fin des festivités du Nouvel An et la distribution de porte-bonheur. [Compte rendu du réveillon](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
 Le 4 février 2024, ゆり a indiqué avoir composé la chanson thème officielle d’Aceserver. ゆり a précisé qu’il s’agissait d’une version courte et a proposé d’inviter les joueurs à soumettre des paroles. Plus tard dans la journée, ゆり a partagé une version provisoire intitulée « ACE&#12394;&#20882;&#38522; ». [Annonce de la composition de la chanson thème](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Précision sur la version provisoire](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Publication d’« ACE na Bōken »](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
@@ -311,13 +313,19 @@ Au printemps 2024, sekisei a annoncé l’heure de début d’Ace Guesser v2 et 
 
 En avril 2024, ゆり a annoncé un épisode d’E-ha Radio dont la distribution principale indiquait Master et Yuri-kun. La participation de コタ et はっ a été annoncée pour l’émission spéciale d’août. KOTA-SAN a indiqué avoir aménagé un étang de pêche et annoncé l’annulation de la diffusion prévue ce jour-là.
 
+Le 25 mai 2024, sh31415 a indiqué dans le chat du jeu avoir nivelé un terrain pour que d’autres personnes puissent s’y installer. [Compte rendu de la préparation du terrain](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
+
 Le 10 juin 2024, KOTA-SAN a annoncé que l’Ace Fest était prévu et a demandé des idées pour les activités. [Discussion sur la préparation de l’Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
 Le 24 juin 2024, &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; a proposé de demander aux joueurs des captures du jeu, puis de les publier sur les réseaux sociaux à tour de rôle. La proposition envisageait aussi que l’équipe et les bénévoles réalisent les captures.
 
+Le 30 mars 2024, Take no Niwa a partagé un plan dessiné à la main pour rejoindre l’accès au portail de l’End. Un canal et une route de glace servaient de repères. [Plan d’accès au portail de l’End](https://discord.com/channels/737538781024092170/737538781024092173/1223588234823602278)
+
 Le 14 juillet 2024, タケ a recommandé un monde téléchargeable vaste et détaillé pour donner une ambiance adaptée à un événement et a cité « &#20304;&#23665;&#30476; » comme exemple qui pourrait convenir à un cache-cache. Le 4 août, タケ a évoqué les préparatifs et la décoration d’un événement dans un autre message. [Proposition de monde téléchargeable](https://discord.com/channels/737538781024092170/773171457487929344/1262046391820353576) [Compte rendu des préparatifs et de la décoration](https://discord.com/channels/737538781024092170/773171457487929344/1269342768443031552)
 
 En juillet 2024, タケ a demandé sur le panneau d’affichage des images de constructions du serveur. Sous le nom Golden Cocker Sub, une personne a partagé une image de chacun des lieux suivants, Hitotoki no Sato, Deai no Restaurant et Tōgenkyō. [Appel à partager des images](https://discord.com/channels/737538781024092170/1264608467927302188/1265475520519340052) [Hitotoki no Sato](https://discord.com/channels/737538781024092170/1264608467927302188/1265927096719642624) [Deai no Restaurant](https://discord.com/channels/737538781024092170/1264608467927302188/1265927525008150589) [Tōgenkyō](https://discord.com/channels/737538781024092170/1264608467927302188/1265927832513675328)
+
+Le 25 juillet 2024, Take no Niwa a partagé des images des panneaux de la gare de Rumishi. Dans une autre discussion sur le chemin de fer, \_BE\_Vandalism303 a décrit une gare qui déboucherait depuis le sous-sol. Take no Niwa a dessiné deux options sur une carte et a indiqué que la seconde servirait de point de départ. [Panneau de la gare de Rumishi](https://discord.com/channels/737538781024092170/737538781024092173/1265718693636214897) [Panneau indiquant une destination](https://discord.com/channels/737538781024092170/737538781024092173/1265718469048008807) [Projet de gare débouchant du sous-sol](https://discord.com/channels/737538781024092170/737538781024092173/1265747339843207169) [Deux options tracées sur la carte](https://discord.com/channels/737538781024092170/737538781024092173/1265749533435101367) [Deuxième option retenue comme base](https://discord.com/channels/737538781024092170/737538781024092173/1265750915949006939)
 
 Le 2 août 2024, momiji9823 a indiqué dans le chat du jeu avoir rejoint l’équipe événementielle. Pendant les préparatifs du festival d’été, le 15 août, un message a indiqué qu’Ohagi aiderait à préparer les feux d’artifice pendant l’épreuve PvP. miin2000 a également proposé son aide. [Arrivée dans l’équipe événementielle](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Préparation des feux d’artifice](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [Offre d’aide de miin2000](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
@@ -364,6 +372,8 @@ L’annonce du festival d’été 2025 citait センチュリーズ pour la pré
 Le 29 août 2025, End&#12539;コッカー a expliqué comment rejoindre le circuit à l’aide de dix captures du jeu. Le guide montrait dans l’ordre le chemin à la surface, les portails du Nether et les passages dans le Nether.
 
 Le 28 juillet 2025, &#12486;&#12451;&#12512;&#12540; a partagé une capture du jeu où l’on voit des rails au-delà d’une rivière et dans un paysage herbeux. &#12415;&#12389;&#12364;&#12397; a précisé en réponse que cette ligne était son chantier en cours. [Capture des rails partagée par &#12486;&#12451;&#12512;&#12540;](https://discord.com/channels/737538781024092170/1395970979754278942/1399166418544623808) [Message de &#12415;&#12389;&#12364;&#12397; sur la construction](https://discord.com/channels/737538781024092170/1395970979754278942/1399191150597767238)
+
+Le 11 août 2025, Take no Niwa a partagé une carte en 3D d’un secteur bâti. Dans le chat du jeu, Take no Niwa a rappelé que la gare Ace avait déjà été rénovée environ quatre fois. [Carte en 3D du secteur](https://discord.com/channels/737538781024092170/737538781024092173/1404373811650101268) [Remarque sur les rénovations de la gare Ace](https://discord.com/channels/737538781024092170/737538781024092173/1404374182371917874)
 
 Le 12 août 2025, &#12415;&#12389;&#12364;&#12397; a invité les membres à proposer des noms pour quatre lignes du chemin de fer de &#34746;&#36794;. Une carte provisoire et quatre images de présentation accompagnaient l’appel, avec des captures d’écran des gares et des emplacements prévus pour d’autres gares. &#12454;&#12455;&#12531;&#12486;&#12451; (Hosttech255) a proposé des noms. Dans ses annonces des 30 août et 7 septembre, &#12415;&#12389;&#12364;&#12397; a présenté les noms &#20959;&#20958;&#32218; (&#12392;&#12367;&#12365;&#12379;&#12435;), &#20116;&#12484;&#23798;&#25903;&#32218;, &#21512;&#27700;&#28304;&#25903;&#32218; et &#27700;&#26332;&#25903;&#32218;.
 

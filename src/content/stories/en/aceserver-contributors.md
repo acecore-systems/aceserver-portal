@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:67074cf8fc95bc84f8613a2c51c5431fd3c81291d96d26bcbe2fc43b3db14f83
+sourceHash: sha256:8521ca8f9cfc4221a2734aff258dcc813ee257aeff7dc0a742ac976a1b6bee6f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -297,6 +297,8 @@ In winter 2023, edamameRex_java invited players to submit builds for a tag game 
 
 For the 2023–2024 New Year event, the Ace Monorail Take Company team (Take no Niwa, sekisei, and Shino) was named as organizer, with support from Taibon (\_BE_taibon0727), あすたん, and the Aceserver team. タケ shared the event website and reported fixing a stamp in the stamp rally. A postponement was also announced for Aguesser vol2 around that time.
 
+On December 30, 2023, Take no Niwa shared an Ace Monorail route map and directed passengers to Line 2 on the second-floor platform. The service was to skip Tokai Station. [Route map and boarding instructions](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
+
 On January 1, 2024, タケ reported that the New Year’s celebration had ended and that good-luck charms had been handed out. [New Year celebration report](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
 On February 4, 2024, ゆり reported composing Aceserver’s official theme song. ゆり noted that the version was short and suggested inviting people to submit lyrics. Later that day, ゆり shared a provisional version titled “ACE&#12394;&#20882;&#38522;”. [Theme song composition report](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Note on the provisional version](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Post sharing “ACE na Bōken”](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
@@ -311,13 +313,19 @@ In spring 2024, sekisei announced the start time and contact details for Ace Gue
 
 In April 2024, ゆり announced an E-ha Radio episode with “Master” and “Yuri-kun” listed in the lead credits. The August special was announced with appearances by コタ and はっ. KOTA-SAN reported setting up a fishing pond and announced that the stream scheduled for that day had been called off.
 
+On May 25, 2024, sh31415 said in the in-game chat that they had leveled land so others could settle there. [Report on preparing land for settlement](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
+
 On June 10, 2024, KOTA-SAN announced plans for Ace Fest and asked for input on what activities to include. [Ace Fest planning discussion](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
 On June 24, 2024, &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; suggested inviting players to submit in-game screenshots and having someone on rotation post them to social media. The proposal also suggested having staff and supporters take screenshots.
 
+On March 30, 2024, Take no Niwa shared a hand-drawn map to the gateway for the End portal. It used a waterway and an ice road as landmarks along the route. [Map to the End portal gateway](https://discord.com/channels/737538781024092170/737538781024092173/1223588234823602278)
+
 On July 14, 2024, タケ recommended a large, detailed downloadable world to set the mood for an event and mentioned “&#20304;&#23665;&#30476;” as a map that might work for hide-and-seek. On August 4, タケ reported on event preparations and decoration in a separate post. [Downloadable world suggestion](https://discord.com/channels/737538781024092170/773171457487929344/1262046391820353576) [Event preparation and decoration report](https://discord.com/channels/737538781024092170/773171457487929344/1269342768443031552)
 
 In July 2024, タケ asked for pictures of server builds on the bulletin board. Under the name Golden Cocker Sub, a contributor shared one picture each of Hitotoki no Sato, Deai no Restaurant, and Tōgenkyō. [Call for pictures](https://discord.com/channels/737538781024092170/1264608467927302188/1265475520519340052) [Hitotoki no Sato](https://discord.com/channels/737538781024092170/1264608467927302188/1265927096719642624) [Deai no Restaurant](https://discord.com/channels/737538781024092170/1264608467927302188/1265927525008150589) [Tōgenkyō](https://discord.com/channels/737538781024092170/1264608467927302188/1265927832513675328)
+
+On July 25, 2024, Take no Niwa shared images of the Rumishi station signs. In a separate railway discussion, \_BE\_Vandalism303 described a station that would emerge from underground. Take no Niwa drew two options on a map and said the second would be the starting point. [Rumishi station sign](https://discord.com/channels/737538781024092170/737538781024092173/1265718693636214897) [Station sign with a destination](https://discord.com/channels/737538781024092170/737538781024092173/1265718469048008807) [Station concept from underground](https://discord.com/channels/737538781024092170/737538781024092173/1265747339843207169) [Two options on the map](https://discord.com/channels/737538781024092170/737538781024092173/1265749533435101367) [Decision to start from option two](https://discord.com/channels/737538781024092170/737538781024092173/1265750915949006939)
 
 On August 2, 2024, momiji9823 said in game chat that they had joined the event staff. During summer festival preparations on August 15, a message said that Ohagi would help prepare fireworks while PvP was underway, and miin2000 offered to pitch in. [Joining the event staff](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Fireworks preparation](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [miin2000’s offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
@@ -364,6 +372,8 @@ The 2025 summer festival announcement named センチュリーズ for preparing 
 On August 29, 2025, End&#12539;コッカー explained how to reach the circuit using ten in-game screenshots. The guide showed the path on the surface, Nether portals, and passages through the Nether in order.
 
 On July 28, 2025, &#12486;&#12451;&#12512;&#12540; shared an in-game screenshot of railway tracks across a river and grassy terrain. &#12415;&#12389;&#12364;&#12397; replied that they were building the railway. [Screenshot of the tracks shared by &#12486;&#12451;&#12512;&#12540;](https://discord.com/channels/737538781024092170/1395970979754278942/1399166418544623808) [Railway construction update from &#12415;&#12389;&#12364;&#12397;](https://discord.com/channels/737538781024092170/1395970979754278942/1399191150597767238)
+
+On August 11, 2025, Take no Niwa shared a 3D map view of a built-up area. In the in-game chat, Take no Niwa recalled that Ace Station had been renovated about four times by then. [3D map of the area](https://discord.com/channels/737538781024092170/737538781024092173/1404373811650101268) [Comment on Ace Station renovations](https://discord.com/channels/737538781024092170/737538781024092173/1404374182371917874)
 
 On August 12, 2025, &#12415;&#12389;&#12364;&#12397; invited people to suggest names for four &#34746;&#36794; Railway lines. The call included a provisional route map and four images introducing the lines with screenshots of stations and planned station sites. &#12454;&#12455;&#12531;&#12486;&#12451; (Hosttech255) proposed candidates. In announcements on August 30 and September 7, &#12415;&#12389;&#12364;&#12397; named the lines &#20959;&#20958;&#32218; (&#12392;&#12367;&#12365;&#12379;&#12435;), &#20116;&#12484;&#23798;&#25903;&#32218;, &#21512;&#27700;&#28304;&#25903;&#32218;, and &#27700;&#26332;&#25903;&#32218;.
 

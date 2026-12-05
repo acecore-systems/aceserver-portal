@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:67074cf8fc95bc84f8613a2c51c5431fd3c81291d96d26bcbe2fc43b3db14f83
+sourceHash: sha256:8521ca8f9cfc4221a2734aff258dcc813ee257aeff7dc0a742ac976a1b6bee6f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -297,6 +297,8 @@ Im Winter 2023 suchte edamameRex_java nach Bauwerken für eine noch in Arbeit be
 
 Zum Jahreswechsel 2023–2024 wurde das Team der Ace Monorail Take Company (Take no Niwa, sekisei und Shino) als Veranstalter genannt, mit Unterstützung von Taibon (\_BE_taibon0727), あすたん und dem Aceserver-Team. タケ stellte die Veranstaltungswebsite vor und meldete die Korrektur eines Stempels in der Stempelrallye. Zu dieser Zeit wurde auch die Verschiebung von Aguesser vol2 bekannt gegeben.
 
+Am 30. Dezember 2023 teilte Take no Niwa einen Streckenplan der Ace-Einschienenbahn und verwies Fahrgäste auf Linie 2 am Bahnsteig im zweiten Stock. Die Bahn sollte den Bahnhof Tokai ohne Halt passieren. [Streckenplan und Einstiegshinweise](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
+
 Am 1. Januar 2024 meldete タケ das Ende der Neujahrsfeier und die Verteilung von Glücksbringern. [Bericht zur Neujahrsfeier](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
 Am 4. Februar 2024 berichtete ゆり, das offizielle Titellied von Aceserver komponiert zu haben. ゆり wies darauf hin, dass es sich um eine kurze Fassung handelte, und regte an, Vorschläge für den Liedtext zu sammeln. Später am selben Tag teilte ゆり eine vorläufige Fassung mit dem Titel „ACE&#12394;&#20882;&#38522;“. [Bericht zur Komposition des Titellieds](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Hinweis zur vorläufigen Fassung](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Beitrag zu „ACE na Bōken“](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
@@ -311,13 +313,19 @@ Im Frühjahr 2024 teilte sekisei die Startzeit und die Kontaktstelle für Ace Gu
 
 Im April 2024 kündigte ゆり eine Folge von E-ha Radio mit Master und Yuri-kun in der angekündigten Hauptbesetzung an. Für die Sondersendung im August wurden Auftritte von コタ und はっ angekündigt. KOTA-SAN berichtete, einen Angelteich vorbereitet zu haben, und sagte den für diesen Tag geplanten Stream ab.
 
+Am 25. Mai 2024 berichtete sh31415 im Spielchat, Gelände eingeebnet zu haben, damit sich andere dort ansiedeln konnten. [Bericht über die Vorbereitung des Geländes](https://discord.com/channels/737538781024092170/737538781024092173/1243904057358286878)
+
 Am 10. Juni 2024 teilte KOTA-SAN mit, dass das Ace Fest geplant war, und bat um Ideen für das Programm. [Planung und Programmideen für das Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
 Am 24. Juni 2024 regte &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; an, Screenshots der Spieler zu sammeln und sie abwechselnd in sozialen Medien zu veröffentlichen. Als weitere Möglichkeit sah der Vorschlag vor, dass das Serverteam und Unterstützer Screenshots aufnehmen.
 
+Am 30. März 2024 teilte Take no Niwa eine handgezeichnete Karte zum Zugang des Endportals. Ein Wasserlauf und ein Eisweg dienten als Orientierungspunkte. [Karte zum Zugang des Endportals](https://discord.com/channels/737538781024092170/737538781024092173/1223588234823602278)
+
 Am 14. Juli 2024 empfahl タケ eine große, detailliert gestaltete Welt zum Herunterladen, um eine passende Atmosphäre für eine Veranstaltung zu schaffen. Als mögliches Beispiel für ein Versteckspiel nannte タケ „&#20304;&#23665;&#30476;“. Am 4. August berichtete タケ in einem anderen Beitrag über Vorbereitungen und Dekoration für eine Veranstaltung. [Vorschlag für eine Welt zum Herunterladen](https://discord.com/channels/737538781024092170/773171457487929344/1262046391820353576) [Bericht über Vorbereitungen und Dekoration](https://discord.com/channels/737538781024092170/773171457487929344/1269342768443031552)
 
 Im Juli 2024 bat タケ am Schwarzen Brett um Bilder von Bauwerken auf dem Server. Unter dem Namen Golden Cocker Sub wurde je ein Bild von Hitotoki no Sato, Deai no Restaurant und Tōgenkyō veröffentlicht. [Aufruf zur Einsendung von Bildern](https://discord.com/channels/737538781024092170/1264608467927302188/1265475520519340052) [Hitotoki no Sato](https://discord.com/channels/737538781024092170/1264608467927302188/1265927096719642624) [Deai no Restaurant](https://discord.com/channels/737538781024092170/1264608467927302188/1265927525008150589) [Tōgenkyō](https://discord.com/channels/737538781024092170/1264608467927302188/1265927832513675328)
+
+Am 25. Juli 2024 teilte Take no Niwa Bilder der Schilder am Bahnhof Rumishi. In einem anderen Gespräch über die Bahn beschrieb \_BE\_Vandalism303 einen Bahnhof, der aus dem Untergrund an die Oberfläche führen sollte. Take no Niwa zeichnete zwei Varianten in eine Karte und wollte mit der zweiten weiterplanen. [Bahnhofsschild von Rumishi](https://discord.com/channels/737538781024092170/737538781024092173/1265718693636214897) [Schild mit Fahrtrichtung](https://discord.com/channels/737538781024092170/737538781024092173/1265718469048008807) [Bahnhofsidee mit Zugang aus dem Untergrund](https://discord.com/channels/737538781024092170/737538781024092173/1265747339843207169) [Zwei Varianten auf der Karte](https://discord.com/channels/737538781024092170/737538781024092173/1265749533435101367) [Zweite Variante als Planungsgrundlage](https://discord.com/channels/737538781024092170/737538781024092173/1265750915949006939)
 
 Am 2. August 2024 teilte momiji9823 im Spielchat den Beitritt zum Veranstaltungsteam mit. Bei den Vorbereitungen am 15. August hieß es, dass Ohagi parallel zum PvP beim Feuerwerk helfen sollte. Auch miin2000 bot Hilfe an. [Beitritt zum Veranstaltungsteam](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Vorbereitung des Feuerwerks](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [Hilfsangebot von miin2000](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
@@ -364,6 +372,8 @@ In der Ankündigung zum Sommerfest 2025 wurde センチュリーズ für die Vor
 Am 29. August 2025 erklärte End&#12539;コッカー anhand von zehn Screenshots aus dem Spiel, wie man zur Rennstrecke gelangt. Die Anleitung zeigte nacheinander den Weg an der Oberfläche, Netherportale und Durchgänge im Nether.
 
 Am 28. Juli 2025 teilte &#12486;&#12451;&#12512;&#12540; einen Screenshot aus dem Spiel. Darauf sind Gleise jenseits eines Flusses und einer Grasfläche zu sehen. &#12415;&#12389;&#12364;&#12397; antwortete, gerade selbst an dieser Bahnstrecke zu arbeiten. [Screenshot der Gleise von &#12486;&#12451;&#12512;&#12540;](https://discord.com/channels/737538781024092170/1395970979754278942/1399166418544623808) [Bericht zum Bau von &#12415;&#12389;&#12364;&#12397;](https://discord.com/channels/737538781024092170/1395970979754278942/1399191150597767238)
+
+Am 11. August 2025 teilte Take no Niwa eine 3D-Karte eines bebauten Gebiets. Im Spielchat erinnerte Take no Niwa daran, dass der Bahnhof Ace bis dahin ungefähr viermal umgebaut worden war. [3D-Karte des Gebiets](https://discord.com/channels/737538781024092170/737538781024092173/1404373811650101268) [Kommentar zu den Umbauten am Bahnhof Ace](https://discord.com/channels/737538781024092170/737538781024092173/1404374182371917874)
 
 Am 12. August 2025 bat &#12415;&#12389;&#12364;&#12397; um Namensvorschläge für vier Linien der &#34746;&#36794;-Bahn. Dazu teilte &#12415;&#12389;&#12364;&#12397; einen vorläufigen Streckenplan und vier Bilder, die die Linien anhand von Screenshots der Bahnhöfe und geplanter Bahnhofsstandorte vorstellten. &#12454;&#12455;&#12531;&#12486;&#12451; (Hosttech255) reichte Vorschläge ein. In den Ankündigungen am 30. August und 7. September nannte &#12415;&#12389;&#12364;&#12397; die Namen &#20959;&#20958;&#32218; (&#12392;&#12367;&#12365;&#12379;&#12435;), &#20116;&#12484;&#23798;&#25903;&#32218;, &#21512;&#27700;&#28304;&#25903;&#32218; und &#27700;&#26332;&#25903;&#32218;.
 
