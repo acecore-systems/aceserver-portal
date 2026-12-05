@@ -183,6 +183,27 @@ export const contributorProfiles = [
     playerName: 'shoooou',
     image: '/uploads/contributors/shoooou.png',
   },
+
+  {
+    id: 'animationEncoding',
+    name: 'mugishino',
+    month: '2021-03',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/mugishino.png
+    playerName: 'mugishino',
+    image: '/uploads/contributors/mugishino.png',
+  },
+  {
+    id: 'harvestFestivalGuide',
+    name: 'たいやき',
+    month: '2023-10',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/taiyaki5190.png
+    playerName: 'taiyaki5190',
+    image: '/uploads/contributors/taiyaki5190.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -264,6 +285,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      animationEncoding:
+        '後半が未完成だった線画アニメーションの途中版をエンコードし、Discordで共有しました。',
+      harvestFestivalGuide:
+        'Hatt大収穫祭2023のルールや日程を知らせ、参加方法を案内しました。',
       workGroup: '作業部を運営し、一緒に作業する人を募りました。',
       netherTracks:
         'ネザーの線路を敷くため、建設会社のメンバーに協力を呼びかけました。',
@@ -329,6 +354,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      animationEncoding:
+        'Encoded a work-in-progress line-art animation and shared it on Discord while its second half was still unfinished.',
+      harvestFestivalGuide:
+        'Announced the rules and schedule for the 2023 Hatt Harvest Festival and explained how to join.',
       workGroup: 'Ran the Work Group and invited players to join.',
       netherTracks:
         'Asked members of the construction company to help lay Nether tracks.',
@@ -405,6 +434,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      animationEncoding: '将后半段尚未完成的线稿动画编码后分享到 Discord。',
+      harvestFestivalGuide:
+        '公布了 2023 年 Hatt 大丰收节的规则和日程，并说明了参加方法。',
       workGroup: '负责运营作业部，并邀请玩家加入共同工作。',
       netherTracks: '向建设公司的成员招募帮手，一起铺设下界铁轨。',
       publicWorksGuide: '在游戏内介绍了公共事业部的路灯和共用设施建设。',
@@ -461,6 +493,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      animationEncoding:
+        'Codificó y compartió en Discord una animación de dibujos de línea cuya segunda mitad aún estaba en preparación.',
+      harvestFestivalGuide:
+        'Anunció las reglas y el calendario del Festival de la Cosecha de Hatt de 2023 y explicó cómo participar.',
       workGroup:
         'Dirigió el Grupo de Trabajo e invitó a otros jugadores a unirse.',
       netherTracks:
@@ -542,6 +578,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      animationEncoding:
+        'Codificou e compartilhou no Discord uma animação de desenho em linha com a segunda metade ainda em produção.',
+      harvestFestivalGuide:
+        'Divulgou as regras e o calendário do Festival da Colheita de Hatt de 2023 e explicou como participar.',
       workGroup:
         'Coordenou o Grupo de Trabalho e convidou jogadores a participar.',
       netherTracks:
@@ -623,6 +663,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      animationEncoding:
+        'A encodé et partagé sur Discord une animation au trait dont la seconde moitié était encore en cours.',
+      harvestFestivalGuide:
+        'A annoncé les règles et les dates de la Fête des récoltes de Hatt 2023 et expliqué comment y participer.',
       workGroup:
         "A dirigé l'équipe de travaux et invité des joueurs à la rejoindre.",
       netherTracks:
@@ -702,6 +746,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      animationEncoding:
+        '후반부가 미완성인 선화 애니메이션을 인코딩해 Discord에 공유했습니다.',
+      harvestFestivalGuide:
+        '2023년 Hatt 대수확제의 규칙과 일정을 알리고 참가 방법을 안내했습니다.',
       workGroup: '작업부를 운영하고 함께 작업할 플레이어를 모집했습니다.',
       netherTracks:
         '건설 회사 멤버들에게 네더 선로를 놓는 데 도움을 요청했습니다.',
@@ -773,6 +821,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      animationEncoding:
+        'Kodierte eine noch nicht fertiggestellte Animation aus Strichzeichnungen und teilte sie auf Discord.',
+      harvestFestivalGuide:
+        'Veröffentlichte Regeln und Termine für das Hatt-Erntefest 2023 und erklärte, wie man teilnehmen konnte.',
       workGroup: 'Leitete die Arbeitsgruppe und lud Spieler zur Mitarbeit ein.',
       netherTracks:
         'Bat Mitglieder der Baufirma, beim Verlegen von Gleisen im Nether zu helfen.',
@@ -852,6 +904,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      animationEncoding:
+        'Закодировал рабочую версию анимации с контурными рисунками и поделился ею в Discord. Вторая половина ещё не была готова.',
+      harvestFestivalGuide:
+        'Объявил правила и расписание фестиваля урожая Hatt 2023 и объяснил, как принять участие.',
       workGroup:
         'Руководил рабочей группой и приглашал игроков присоединиться.',
       netherTracks:
