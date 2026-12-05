@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1dc53c57c20a221566c3a628b5f19713e1ecdd051c9e9a8134c350f11ac5f7dc
+sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -143,7 +143,9 @@ El 2 de diciembre de 2020, syu\_kuri\_mu\_ invitó a otros jugadores a participa
 
 El 22 de febrero de 2021, Kuro neko dijo que pensaba grabar con shaders una vez instaladas las farolas. El 9 de marzo, schall\_pvp\_xd anunció un evento para ese día e indicó que los detalles estaban en el canal de eventos de Discord. [Plan de grabación después de instalar las farolas](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Anuncio del evento del día](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indicación del canal de eventos](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
-El 1 de abril de 2021, KITUNEKO0605 mostró en el juego el casino y el museo de arte y presentó un castillo de un jugador especializado en construcción. [Visita al casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visita al museo de arte](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Presentación del castillo](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+El 31 de marzo de 2021, KITUNEKO0605 mostró en el juego el casino y el museo de arte y presentó un castillo de un jugador especializado en construcción. [Visita al casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visita al museo de arte](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Presentación del castillo](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+
+Ese mismo día se publicó con el nombre KITUNEKO una captura del castillo visto desde abajo. En lo alto se aprecia un adorno dorado que parece la esfera de un reloj. [Captura del castillo desde abajo](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
 En abril de 2021 se compartió en Discord la serie de moko1128 sobre Ace Server. Mostró la aldea Suke y su biblioteca, el casino, un castillo de estilo occidental y la zona residencial. [Aldea Suke y biblioteca](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Episodio del casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Episodio del castillo](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Episodio de la zona residencial](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
@@ -515,7 +517,9 @@ El 24 de marzo de 2021, Jagdsolid explicó que construyó una granja de gólems 
 
 El 15 de abril de 2021, Kuro neko compartió una captura de una cara hecha con bloques que había quedado distinta del esqueleto que quería construir. [Captura de la obra de Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
 
-El 23 de mayo de 2021, Hexia6164 pidió voluntarios para ayudar a construir una granja de árboles. [Petición de ayuda para construir una granja de árboles](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+El 22 de mayo de 2021, Hexia6164 pidió voluntarios para ayudar a construir una granja de árboles. [Petición de ayuda para construir una granja de árboles](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+
+Otra publicación de ese día anunció una nueva granja de árboles porque el lag impedía usar la anterior, y mostró una captura de la entrada. Jagdsolid se ofreció a donar hachas y polvo de hueso. [Anuncio de la nueva granja y captura de la entrada](https://discord.com/channels/737538781024092170/737538781024092173/845647925355085824) [Oferta de Jagdsolid de donar hachas y polvo de hueso](https://discord.com/channels/737538781024092170/737538781024092173/845648201960914954)
 
 El 25 de junio de 2021, yanyan anunció E-Kore, un evento para que los jugadores construyeran juntos en un mismo lugar. El 2 de julio, てぃあ explicó que el evento había pasado a llamarse Yasuragi no Mori y yanyan invitó a participar. [Anuncio de construcción comunitaria](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Cambio de nombre del evento](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitación a participar](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
@@ -676,6 +680,8 @@ El 11 de septiembre de 2022, taka8621 propuso desbloquear los portales de enlace
 El 3 de octubre de 2022, yanyan propuso hacer coincidir el cambio al nuevo vestíbulo con la apertura del servidor de recursos. Gui respondió que le parecía buen momento si se podían confirmar las condiciones.
 
 El 17 de septiembre de 2022, taka8621 planteó opciones sobre quién podría construir granjas de shulkers en el servidor principal, incluida una en la que pudieran hacerlo tanto los jugadores como el equipo, y pidió opiniones sobre el equilibrio del juego.
+
+El 19 de septiembre de 2022, Asutan comentó en el juego que pronto pensaba despejar una zona grande del Nether y que había considerado pedir ayuda. [Mensaje en el juego sobre el plan de despejar el Nether](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
 Entre octubre de 2022 y enero de 2023, varios jugadores drenaron un monumento oceánico, trabajaron en una instalación para guardianes y excavaron en paralelo para otra de esqueletos del Wither. Según los registros del antiguo canal de Discord, taka8621 abrió un canal de trabajo. Moon_666 organizó el drenaje y la excavación, repuso materiales y trabajó en una zona asignada. Yukke pidió ayuda con la excavación y preparó un paso hacia la fortaleza. [Convocatoria para excavar en el Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 

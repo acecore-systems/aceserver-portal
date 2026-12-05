@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:1dc53c57c20a221566c3a628b5f19713e1ecdd051c9e9a8134c350f11ac5f7dc
+sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -143,7 +143,9 @@ Le 2 décembre 2020, syu\_kuri\_mu\_ a invité les autres joueurs à participer 
 
 Le 22 février 2021, Kuro neko a indiqué prévoir de filmer avec des shaders après l'installation des lampadaires. Le 9 mars, schall\_pvp\_xd a annoncé un événement pour le jour même et a orienté les joueurs vers le salon Discord dédié aux événements. [Projet de film après l'installation des lampadaires](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Annonce de l'événement du jour](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indication du salon Discord dédié aux événements](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
-Le 1er avril 2021, KITUNEKO0605 a fait visiter le casino et le musée d'art en jeu et a présenté un château construit par un joueur spécialisé dans la construction. [Visite du casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visite du musée d'art](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Présentation du château](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+Le 31 mars 2021, KITUNEKO0605 a fait visiter le casino et le musée d'art en jeu et a présenté un château construit par un joueur spécialisé dans la construction. [Visite du casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visite du musée d'art](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Présentation du château](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+
+Le même jour, une capture publiée sous le nom de KITUNEKO montrait le château vu d’en bas, avec au sommet un ornement doré qui évoque un cadran d’horloge. [Capture du château vu d’en bas](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
 En avril 2021, la série de moko1128 sur Ace Server a été partagée sur Discord. Elle présentait le village Suke et sa bibliothèque, le casino, un château de style occidental et le quartier résidentiel. [Village Suke et bibliothèque](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Épisode sur le casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Épisode sur le château](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Épisode sur le quartier résidentiel](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
@@ -515,7 +517,9 @@ Le 24 mars 2021, Jagdsolid a expliqué avoir construit une ferme à golems de fe
 
 Le 15 avril 2021, Kuro neko a partagé une capture d’un visage construit avec des blocs. Le résultat s’éloignait du squelette prévu. [Capture de la création de Kuro neko](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
 
-Le 23 mai 2021, Hexia6164 a demandé des volontaires pour construire une ferme d'arbres. [Appel à l'aide pour construire une ferme d'arbres](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+Le 22 mai 2021, Hexia6164 a demandé des volontaires pour construire une ferme d'arbres. [Appel à l'aide pour construire une ferme d'arbres](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+
+Un autre message publié le même jour annonçait la création d’une nouvelle ferme d’arbres, l’ancienne étant inutilisable à cause du lag, et montrait une capture de l’entrée. Jagdsolid a proposé de donner des haches et de la poudre d’os. [Annonce de la nouvelle ferme et capture de l’entrée](https://discord.com/channels/737538781024092170/737538781024092173/845647925355085824) [Proposition de Jagdsolid de donner des haches et de la poudre d’os](https://discord.com/channels/737538781024092170/737538781024092173/845648201960914954)
 
 Le 25 juin 2021, yanyan a annoncé E-Kore, un événement où les joueurs construisaient ensemble au même endroit. Le 2 juillet, てぃあ a indiqué que l'événement avait été renommé Yasuragi no Mori et yanyan a invité les joueurs à participer. [Annonce du projet de construction collective](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Changement de nom de l'événement](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitation à participer](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
@@ -676,6 +680,8 @@ Le 11 septembre 2022, taka8621 a proposé de débloquer les passerelles de l’E
 Le 3 octobre 2022, yanyan a proposé de passer au nouveau lobby au moment de l’ouverture du serveur de ressources. Gui a répondu que ce serait le bon moment si les conditions pouvaient être vérifiées.
 
 Le 17 septembre 2022, taka8621 a présenté plusieurs options sur les personnes qui pourraient construire des fermes à shulkers sur le serveur principal. L’une portait sur une autorisation pour les joueurs et l’équipe, et taka8621 a sollicité des avis sur l’équilibre du jeu.
+
+Le 19 septembre 2022, Asutan a expliqué en jeu avoir prévu de grands travaux de terrassement dans le Nether et envisagé de demander de l’aide. [Message en jeu sur le projet de terrassement dans le Nether](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
 D’octobre 2022 à janvier 2023, des joueurs ont travaillé à vider un monument océanique et à aménager une installation pour les gardiens tout en creusant pour une autre destinée aux squelettes Wither. Selon les archives de l’ancien salon Discord, taka8621 a ouvert un salon de travail. Moon_666 a organisé le drainage et le creusement, réapprovisionné les matériaux et travaillé dans une zone attribuée. Yukke a sollicité de l’aide pour le creusement et aménagé un passage vers la forteresse. [Appel à participer au creusement dans le Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 

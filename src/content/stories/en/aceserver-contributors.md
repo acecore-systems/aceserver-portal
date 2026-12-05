@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1dc53c57c20a221566c3a628b5f19713e1ecdd051c9e9a8134c350f11ac5f7dc
+sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -143,7 +143,9 @@ On December 2, 2020, syu\_kuri\_mu\_ invited other players to join a photo shoot
 
 On February 22, 2021, Kuro neko said they planned to film with shaders once the streetlights were in place. On March 9, schall\_pvp\_xd announced an event for that day and directed players to the Discord event room for details. [Plan to film after the streetlights were installed](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Same-day event announcement](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Directions to the Discord event room](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
-On April 1, 2021, KITUNEKO0605 showed players the casino and art museum in-game and introduced a castle built by a player who specialized in building. [Casino tour](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Art museum tour](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Castle introduction](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+On March 31, 2021, KITUNEKO0605 showed players the casino and art museum in-game and introduced a castle built by a player who specialized in building. [Casino tour](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Art museum tour](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Castle introduction](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+
+A screenshot posted the same day under the name KITUNEKO showed the castle from below, with a gold ornament resembling a clock face at the top. [Screenshot of the castle from below](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
 In April 2021, moko1128’s series about Ace Server was shared on Discord. It covered Suke Village and its library, the casino, a Western-style castle, and the residential area. [Suke Village and the library](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Casino episode](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Castle episode](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Residential area episode](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
@@ -515,7 +517,9 @@ On March 24, 2021, Jagdsolid said they had built an iron golem farm after the ea
 
 On April 15, 2021, Kuro neko shared a screenshot of a block-built face that had turned out differently from the skeleton they set out to make. [Kuro neko’s screenshot](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
 
-On May 23, 2021, Hexia6164 asked for volunteers to help build a tree farm. [Call for help building a tree farm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+On May 22, 2021, Hexia6164 asked for volunteers to help build a tree farm. [Call for help building a tree farm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+
+Another post that day reported that a new tree farm had been built because lag made the old one unusable, and included a screenshot of the entrance. Jagdsolid offered to donate axes and bone meal. [New tree farm report and entrance screenshot](https://discord.com/channels/737538781024092170/737538781024092173/845647925355085824) [Jagdsolid’s offer to donate axes and bone meal](https://discord.com/channels/737538781024092170/737538781024092173/845648201960914954)
 
 On June 25, 2021, yanyan announced E-Kore, an event where players built together in one place. On July 2, てぃあ said the event had been renamed Yasuragi no Mori, and yanyan invited players to join. [Community build announcement](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Event name change](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Invitation to join](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
@@ -676,6 +680,8 @@ On September 11, 2022, taka8621 proposed unlocking the End gateways by defeating
 On October 3, 2022, yanyan proposed switching to the new lobby when the resource server opened. Gui replied that the timing made sense if the conditions could be confirmed.
 
 On September 17, 2022, taka8621 outlined options for who could build shulker farms on the main server, including an option for both players and staff to build them, and asked for views on game balance.
+
+On September 19, 2022, Asutan said in game that they were planning a large Nether excavation soon and had been thinking of asking for help. [In-game post about the planned Nether excavation](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
 From October 2022 to January 2023, players worked on draining an ocean monument and building a guardian facility while also excavating for a wither skeleton facility. According to the old Discord work records, taka8621 opened a project channel. Moon_666 organized the drainage and excavation, replenished materials, and worked in an assigned area. Yukke called for help with the excavation and prepared a route to the fortress. [Call for Nether excavation volunteers](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 

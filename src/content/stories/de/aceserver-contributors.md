@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:1dc53c57c20a221566c3a628b5f19713e1ecdd051c9e9a8134c350f11ac5f7dc
+sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -143,7 +143,9 @@ Am 2. Dezember 2020 lud syu\_kuri\_mu\_ andere Spieler zu einem Fototermin in ei
 
 Am 22. Februar 2021 berichtete Kuro neko von dem Plan, nach der Installation der Straßenlampen mit Shadern zu filmen. Am 9. März kündigte schall\_pvp\_xd für denselben Tag eine Veranstaltung an und verwies für Einzelheiten auf den Veranstaltungskanal in Discord. [Aufnahmeplan nach der Installation der Straßenlampen](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Veranstaltungsankündigung für denselben Tag](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Hinweis zum Discord-Kanal](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
 
-Am 1. April 2021 zeigte KITUNEKO0605 im Spiel das Casino und das Kunstmuseum und stellte ein Schloss vor, das ein auf Bauprojekte spezialisierter Spieler errichtet hatte. [Führung durch das Casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Führung durch das Kunstmuseum](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Vorstellung des Schlosses](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+Am 31. März 2021 zeigte KITUNEKO0605 im Spiel das Casino und das Kunstmuseum und stellte ein Schloss vor, das ein auf Bauprojekte spezialisierter Spieler errichtet hatte. [Führung durch das Casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Führung durch das Kunstmuseum](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Vorstellung des Schlosses](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
+
+Am selben Tag zeigte ein unter dem Namen KITUNEKO veröffentlichter Screenshot das Schloss von unten. Oben ist ein goldener Schmuck zu sehen, der an ein Zifferblatt erinnert. [Screenshot des Schlosses von unten](https://discord.com/channels/737538781024092170/737538781024092173/826829339278180392)
 
 Im April 2021 wurde moko1128s Reihe über Ace Server auf Discord geteilt. Sie zeigte Suke Village und die Bibliothek, das Casino, ein Schloss im westlichen Stil und das Wohngebiet. [Suke Village und Bibliothek](https://discord.com/channels/737538781024092170/773171457487929344/827781707997642772) [Folge zum Casino](https://discord.com/channels/737538781024092170/773171457487929344/828540129403994132) [Folge zum Schloss](https://discord.com/channels/737538781024092170/773171457487929344/828621591037345832) [Folge zum Wohngebiet](https://discord.com/channels/737538781024092170/773171457487929344/828861245980934174)
 
@@ -515,7 +517,9 @@ Am 24. März 2021 erklärte Jagdsolid, nach der Stilllegung der früheren Eiseng
 
 Am 15. April 2021 teilte Kuro neko einen Screenshot eines Gesichts aus Blöcken. Es sah anders aus als das Skelett, das ursprünglich entstehen sollte. [Screenshot von Kuro nekos Bauwerk](https://discord.com/channels/737538781024092170/737538781024092173/832205266963267586)
 
-Am 23. Mai 2021 suchte Hexia6164 Freiwillige für den Bau einer Baumfarm. [Aufruf zur Mithilfe beim Bau einer Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+Am 22. Mai 2021 suchte Hexia6164 Freiwillige für den Bau einer Baumfarm. [Aufruf zur Mithilfe beim Bau einer Baumfarm](https://discord.com/channels/737538781024092170/737538781024092173/845631421557112832)
+
+Ein weiterer Beitrag vom selben Tag meldete den Bau einer neuen Baumfarm, weil die alte wegen Lags unbenutzbar war, und zeigte einen Screenshot des Eingangs. Jagdsolid bot an, Äxte und Knochenmehl zu spenden. [Meldung zur neuen Baumfarm und Screenshot des Eingangs](https://discord.com/channels/737538781024092170/737538781024092173/845647925355085824) [Jagdsolids Angebot, Äxte und Knochenmehl zu spenden](https://discord.com/channels/737538781024092170/737538781024092173/845648201960914954)
 
 Am 25. Juni 2021 kündigte yanyan E-Kore an, bei dem Spieler gemeinsam an einem Ort bauten. Am 2. Juli erklärte てぃあ, dass die Aktion nun Yasuragi no Mori hieß, und yanyan lud zur Teilnahme ein. [Ankündigung des gemeinsamen Bauens](https://discord.com/channels/737538781024092170/737538781024092173/857699408309518406) [Umbenennung der Aktion](https://discord.com/channels/737538781024092170/737538781024092173/860408678377324554) [Einladung zur Teilnahme](https://discord.com/channels/737538781024092170/737538781024092173/860408829538467850)
 
@@ -676,6 +680,8 @@ Am 11. September 2022 schlug taka8621 vor, den Enderdrachen wiederholt zu besieg
 Am 3. Oktober 2022 schlug yanyan vor, den Wechsel zur neuen Lobby mit der Eröffnung des Ressourcenservers zu verbinden. Gui antwortete, dass sich derselbe Zeitpunkt anbiete, sofern sich die Voraussetzungen bestätigen ließen.
 
 Am 17. September 2022 stellte taka8621 Möglichkeiten dazu vor, wer Shulker-Farmen auf dem Hauptserver bauen darf, darunter eine Variante für Spieler und das Serverteam, und bat um Meinungen zur Spielbalance.
+
+Am 19. September 2022 sagte Asutan im Spiel, dass bald ein größeres Abbauprojekt im Nether geplant sei und Hilfe dafür infrage komme. [Nachricht zum geplanten Abbauprojekt im Nether](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
 Von Oktober 2022 bis Januar 2023 arbeiteten Spieler daran, ein Ozeanmonument trockenzulegen und eine Anlage für Wächter zu errichten. Parallel liefen Ausgrabungen für eine Anlage für Witherskelette. Den Aufzeichnungen aus dem früheren Discord-Kanal zufolge eröffnete taka8621 einen Arbeitskanal. Moon_666 organisierte die Entwässerung und die Ausgrabungen, füllte Materialvorräte auf und arbeitete in einem zugeteilten Bereich. Yukke bat um Hilfe bei den Ausgrabungen und richtete einen Weg zur Festung ein. [Aufruf zur Mithilfe bei den Ausgrabungen im Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 
