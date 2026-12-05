@@ -222,7 +222,7 @@ export const festivalCredits = {
 
 interface RoadmapEntry {
   id: string
-  state: 'held' | 'mentioned' | 'proposals'
+  state: 'held' | 'postponed' | 'mentioned' | 'proposals'
   date: string | null
   source: string
 }
@@ -232,6 +232,13 @@ export const roadmapEntries = [
     id: 'trickOrRun',
     state: 'held',
     date: '2026-11-08',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160',
+  },
+  {
+    id: 'witherFestival',
+    state: 'postponed',
+    date: null,
     source:
       'https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160',
   },
@@ -251,7 +258,7 @@ export const roadmapEntries = [
 ] as const satisfies readonly RoadmapEntry[]
 
 type RoadmapId = (typeof roadmapEntries)[number]['id']
-export const roadmapCheckedDate = '2026-11-29'
+export const roadmapCheckedDate = '2026-12-05'
 
 export interface ContributorStoryCopy {
   navigation: string
@@ -322,13 +329,23 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     },
     checkedDate: '{date}時点',
     unscheduled: '日程未発表',
-    status: { held: '開催済み', mentioned: '言及あり', proposals: '提案受付' },
+    status: {
+      postponed: '延期',
+      held: '開催済み',
+      mentioned: '言及あり',
+      proposals: '提案受付',
+    },
     roadmapDetails: {
       trickOrRun: {
         title: 'Trick-or-run',
         description:
           '指定されたアイテムを集めて納品する秋のイベントを開催しました。',
         link: '開催結果',
+      },
+      witherFestival: {
+        title: 'ウィザー祭り',
+        description: '11月9日のTrick-or-run開催報告で延期が発表されました。',
+        link: '延期のお知らせ',
       },
       winterEvent: {
         title: '冬のイベント企画',
@@ -399,6 +416,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     checkedDate: 'As of {date}',
     unscheduled: 'Date not announced',
     status: {
+      postponed: 'Postponed',
       held: 'Held',
       mentioned: 'Mentioned',
       proposals: 'Open to proposals',
@@ -409,6 +427,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Players collected and delivered specified items at this autumn event.',
         link: 'Event results',
+      },
+      witherFestival: {
+        title: 'Wither Festival',
+        description:
+          'The November 9 Trick-or-run results post announced the postponement.',
+        link: 'Postponement notice',
       },
       winterEvent: {
         title: 'Winter event',
@@ -463,12 +487,22 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     },
     checkedDate: '截至 {date}',
     unscheduled: '日期尚未公布',
-    status: { held: '已举办', mentioned: '已提及', proposals: '征集提案' },
+    status: {
+      postponed: '已延期',
+      held: '已举办',
+      mentioned: '已提及',
+      proposals: '征集提案',
+    },
     roadmapDetails: {
       trickOrRun: {
         title: 'Trick-or-run',
         description: '在这场秋季活动中，玩家收集并提交了指定物品。',
         link: '活动结果',
+      },
+      witherFestival: {
+        title: '凋灵祭',
+        description: '11月9日的 Trick-or-run 活动结果帖公布了延期消息。',
+        link: '延期公告',
       },
       winterEvent: {
         title: '冬季活动',
@@ -542,6 +576,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     checkedDate: 'Al {date}',
     unscheduled: 'Fecha sin anunciar',
     status: {
+      postponed: 'Aplazado',
       held: 'Celebrado',
       mentioned: 'Mencionado',
       proposals: 'Se aceptan propuestas',
@@ -552,6 +587,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'En este evento de otoño, los jugadores reunieron y entregaron objetos específicos.',
         link: 'Resultados del evento',
+      },
+      witherFestival: {
+        title: 'Festival del Wither',
+        description:
+          'El informe de resultados de Trick-or-run del 9 de noviembre anunció el aplazamiento.',
+        link: 'Aviso de aplazamiento',
       },
       winterEvent: {
         title: 'Evento de invierno',
@@ -627,6 +668,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     checkedDate: 'Em {date}',
     unscheduled: 'Data ainda não anunciada',
     status: {
+      postponed: 'Adiado',
       held: 'Realizado',
       mentioned: 'Mencionado',
       proposals: 'Aberto a propostas',
@@ -637,6 +679,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Neste evento de outono, os jogadores coletaram e entregaram itens específicos.',
         link: 'Resultados do evento',
+      },
+      witherFestival: {
+        title: 'Festival do Wither',
+        description:
+          'O relatório de resultados do Trick-or-run de 9 de novembro anunciou o adiamento.',
+        link: 'Aviso de adiamento',
       },
       winterEvent: {
         title: 'Evento de inverno',
@@ -711,6 +759,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     checkedDate: 'Au {date}',
     unscheduled: 'Date non annoncée',
     status: {
+      postponed: 'Reporté',
       held: 'Terminé',
       mentioned: 'Évoqué',
       proposals: 'Propositions ouvertes',
@@ -721,6 +770,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Lors de cet événement d’automne, les joueurs ont récolté et livré des objets précis.',
         link: 'Résultats de l’événement',
+      },
+      witherFestival: {
+        title: 'Festival du Wither',
+        description:
+          'Le compte rendu du Trick-or-run du 9 novembre a annoncé le report.',
+        link: 'Annonce du report',
       },
       winterEvent: {
         title: 'Événement d’hiver',
@@ -786,6 +841,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     checkedDate: '{date} 기준',
     unscheduled: '일정 미발표',
     status: {
+      postponed: '연기',
       held: '개최 완료',
       mentioned: '언급됨',
       proposals: '제안 접수',
@@ -795,6 +851,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         title: 'Trick-or-run',
         description: '지정된 아이템을 모아 제출하는 가을 이벤트를 열었습니다.',
         link: '이벤트 결과',
+      },
+      witherFestival: {
+        title: '위더 축제',
+        description: '11월 9일 Trick-or-run 결과 보고에서 연기가 공지됐습니다.',
+        link: '연기 공지',
       },
       winterEvent: {
         title: '겨울 이벤트',
@@ -868,6 +929,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     checkedDate: 'Stand {date}',
     unscheduled: 'Termin noch offen',
     status: {
+      postponed: 'Verschoben',
       held: 'Fand statt',
       mentioned: 'Erwähnt',
       proposals: 'Vorschläge willkommen',
@@ -878,6 +940,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Bei diesem Herbstevent sammelten Spieler vorgegebene Gegenstände und lieferten sie ab.',
         link: 'Ergebnisse des Events',
+      },
+      witherFestival: {
+        title: 'Wither-Fest',
+        description:
+          'Die Verschiebung wurde im Ergebnisbericht zu Trick-or-run vom 9. November bekannt gegeben.',
+        link: 'Mitteilung zur Verschiebung',
       },
       winterEvent: {
         title: 'Winterevent',
@@ -950,6 +1018,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     checkedDate: 'По состоянию на {date}',
     unscheduled: 'Дата пока не объявлена',
     status: {
+      postponed: 'Перенесён',
       held: 'Состоялось',
       mentioned: 'Упомянуто',
       proposals: 'Приём предложений',
@@ -960,6 +1029,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'На этом осеннем событии игроки собирали и сдавали указанные предметы.',
         link: 'Итоги события',
+      },
+      witherFestival: {
+        title: 'Фестиваль визера',
+        description:
+          'О переносе сообщили 9 ноября в публикации с итогами Trick-or-run.',
+        link: 'Сообщение о переносе',
       },
       winterEvent: {
         title: 'Зимнее событие',

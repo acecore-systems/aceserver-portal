@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
+sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -500,6 +500,8 @@ En août 2026, sekisei et ふーや ont annoncé un CTF commun sous forme de cha
 Les 6, 20 et 30 septembre 2026, End&#12539;コッカー a soumis des images et des textes sur des constructions, la menuiserie et l’immobilier dans l’End, ainsi que le chemin de fer, en vue d’une éventuelle publication sur les réseaux sociaux.
 
 Le 1er novembre 2026, End&#12539;コッカー a annoncé Trick-or-run, un événement d’automne où les joueurs devaient concourir en livrant des objets sur le thème d’Halloween. Le 8 novembre, End&#12539;コッカー a invité les participants à se retrouver dans le lobby avant le départ et a communiqué les résultats le 9 novembre. [Annonce de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Résultats de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+Le 30 novembre 2026, Golden Cocker Sub a annoncé la pose du noyau d’une grande construction et une expédition dans l’End. Sept images ont été publiées sur le même tableau, et Yukke a suggéré en réponse une commande pour afficher ou masquer le plan. [Rapport sur la pose du noyau](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publication de sept images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Réponse sur l’affichage du plan](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 ## Construction et projets collectifs
 

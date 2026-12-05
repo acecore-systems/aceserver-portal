@@ -29,6 +29,7 @@ const dateFormat = new Intl.DateTimeFormat(dateLocale, {
 const [checkedPrefix, checkedSuffix] = copy.checkedDate.split('{date}')
 const statusIcons = {
   held: 'check',
+  postponed: 'calendar-clock',
   mentioned: 'calendar-days',
   proposals: 'message-square-plus',
 } as const
@@ -135,7 +136,9 @@ const statusIcons = {
               {date && (
                 <time datetime={date}>{dateFormat.format(new Date(date))}</time>
               )}
-              {state === 'mentioned' && <span>{copy.unscheduled}</span>}
+              {(state === 'mentioned' || state === 'postponed') && (
+                <span>{copy.unscheduled}</span>
+              )}
             </div>
             <h3>{entry.title}</h3>
             <p>{entry.description}</p>
@@ -188,9 +191,12 @@ const statusIcons = {
     list-style: none;
   }
 
-  .profile-list,
-  .roadmap-list {
+  .profile-list {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .roadmap-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .profile-card {
@@ -370,6 +376,11 @@ const statusIcons = {
   .roadmap-item[data-state='mentioned'] {
     --status-ink: #623c00;
     --status-fill: #ffecaa;
+  }
+
+  .roadmap-item[data-state='postponed'] {
+    --status-ink: #812d24;
+    --status-fill: #ffe1d7;
   }
 
   .roadmap-item[data-state='proposals'] {

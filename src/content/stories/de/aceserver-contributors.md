@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
+sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -500,6 +500,8 @@ Im August 2026 kündigten sekisei und ふーや gemeinsam einen Online-CTF-Wettb
 Am 6., 20. und 30. September 2026 reichte End&#12539;コッカー Bilder und Texte zu Bauwerken, zu Zimmerei und Immobilien im Ende und zur Eisenbahn für eine mögliche Veröffentlichung in sozialen Medien ein.
 
 Am 1. November 2026 kündigte End&#12539;コッカー das Herbstevent Trick-or-run an, bei dem die Teilnehmenden durch das Abliefern von Halloween-Gegenständen gegeneinander antreten sollten. Am 8. November rief End&#12539;コッカー dazu auf, sich vor Beginn in der Lobby zu versammeln. Am 9. November folgte der Ergebnisbericht. [Ankündigung des Events](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Ergebnisse des Events](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+Am 30. November 2026 berichtete Golden Cocker Sub, den Kern eines großen Bauwerks eingesetzt und eine Expedition ins Ende unternommen zu haben. Im selben Kanal wurden sieben Bilder geteilt. Yukke schlug in einer Antwort vor, wie sich die Bauplan-Einblendung umschalten lässt. [Bericht zum Einsetzen des Kerns](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Beitrag mit sieben Bilder](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Antwort zur Bauplan-Einblendung](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 ## Bau und gemeinsame Projekte
 

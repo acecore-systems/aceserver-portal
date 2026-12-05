@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
+sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -500,6 +500,8 @@ En agosto de 2026, sekisei y ふーや anunciaron un CTF conjunto de búsqueda d
 Los días 6, 20 y 30 de septiembre de 2026, End&#12539;コッカー envió imágenes y textos sobre construcciones, carpintería e inmuebles en el End y ferrocarriles para su posible uso en redes sociales.
 
 El 1 de noviembre de 2026, End&#12539;コッカー anunció Trick-or-run, un evento de otoño en el que los jugadores competirían entregando objetos de Halloween. El 8 de noviembre pidió a los participantes que se reunieran en el lobby antes del inicio y el día 9 informó de los resultados. [Anuncio del evento](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Resultados del evento](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+El 30 de noviembre de 2026, Golden Cocker Sub informó que instaló el núcleo de una gran construcción y realizó una incursión en el End. Compartió siete imágenes en el mismo tablón, y Yukke respondió con una sugerencia para activar o desactivar la superposición del plano. [Informe de instalación del núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicación con siete imágenes](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Respuesta sobre la superposición del plano](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 ## Construcción y proyectos en equipo
 

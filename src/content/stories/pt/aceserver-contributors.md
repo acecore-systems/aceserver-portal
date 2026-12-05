@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
+sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -500,6 +500,8 @@ Em agosto de 2026, sekisei e ふーや anunciaram um CTF conjunto de caça ao te
 Em 6, 20 e 30 de setembro de 2026, End&#12539;コッカー enviou imagens e textos sobre construções, carpintaria e imóveis no End e ferrovias para possível uso nas redes sociais.
 
 Em 1º de novembro de 2026, End&#12539;コッカー anunciou Trick-or-run, um evento de outono em que os jogadores competiriam entregando itens temáticos de Halloween. Em 8 de novembro, pediu que os participantes se reunissem no lobby antes do início e, no dia 9, divulgou os resultados. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Resultados do evento](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+Em 30 de novembro de 2026, Golden Cocker Sub informou que instalou o núcleo de uma construção de grande porte e fez uma incursão no End. Compartilhou sete imagens no mesmo mural, e Yukke sugeriu em resposta como alternar a exibição do esquema. [Relatório da instalação do núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicação com sete imagens](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Resposta sobre a exibição do esquema](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 ## Construção e projetos em equipe
 

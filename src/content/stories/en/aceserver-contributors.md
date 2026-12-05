@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:17ae7960acb991144435061bc2e8424e82d9a63bb96c4e4c1c850dbee89f71a9
+sourceHash: sha256:e7e2776e3322ba45773aaff85057108cf9885ca8b2273a2ff0333d1182e15502
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -500,6 +500,8 @@ In August 2026, sekisei and ふーや announced a jointly hosted online CTF trea
 On September 6, 20, and 30, 2026, End&#12539;コッカー submitted images and copy about builds, carpentry and real estate in the End, and railways for consideration for social media posts.
 
 On November 1, 2026, End&#12539;コッカー announced Trick-or-run, a fall event in which players would compete by delivering Halloween-themed items. On November 8, they asked participants to gather in the lobby before the start and reported the results on November 9. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Event results](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+On November 30, 2026, Golden Cocker Sub reported installing the core of a large build and carrying out an expedition in the End. They shared seven images on the same board, and Yukke replied with a suggestion for toggling the schematic overlay. [Core installation report](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Post with seven images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Reply about the schematic overlay](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 ## Building and joint projects
 
