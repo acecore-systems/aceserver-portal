@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
+sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -512,6 +512,8 @@ Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi 
 Am 11. Februar 2021 bot はっくん an, beim Bau des Bahnhofs Kisaragi mitzuhelfen und Material bereitzustellen. [Angebot zur Mitarbeit am Bahnhof Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Angebot, Material bereitzustellen](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Am 28. Februar 2021 bat Hako_Otoko Henapon um Mithilfe am Eisweg zur ersten Netherfestung und erklärte, dass der neue Abschnitt zum vorhandenen Weg passen sollte. [Bitte um Mithilfe am Eisweg](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Abschnitt des Eiswegs](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Hinweis zum bestehenden Weg](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+Am 7. März 2021 erwähnte Hako_Otoko im Spiel weitere Ernteanlagen und stellte eine Anlage mit Dorfbewohnern vor. [Hinweis auf weitere Ernteanlagen](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Gespräch über die Ernteanlagen](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Ernteanlage mit Dorfbewohnern](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor. Stolperdrähte ließen jede Etage unabhängig arbeiten. Zur Anlage gehörten auch Einrichtungen zum Heilen und Transportieren von Dorfbewohnern. Am 9. März zeigte KITUNEKO ein Foto des fertigen Tatami-Bodens. Am 14. März meldete Mr Bokkusu die Fertigstellung einer zweiten Höhlenspinnenfarm, die automatisch Fäden sammelte. [Foto und Funktionsweise des Mobfarm-Turms](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto des fertigen Tatami-Bodens](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Fertigstellung der zweiten Höhlenspinnenfarm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

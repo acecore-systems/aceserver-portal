@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
+sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -512,6 +512,8 @@ En juin 2021, KOTA-SAN a signalé le démarrage du projet de construction collec
 Le 11 février 2021, はっくん a proposé de participer à la construction de la gare Kisaragi et de fournir des matériaux. [Proposition de participer à la construction de la gare Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Proposition de fournir des matériaux](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Le 28 février 2021, Hako_Otoko a demandé à Henapon de l'aider à aménager la route de glace vers la première forteresse du Nether et lui a expliqué de reprendre le modèle de la route existante. [Demande d'aide pour la route de glace](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tronçon de la route](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Consigne pour suivre le modèle existant](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+Le 7 mars 2021, Hako_Otoko a signalé en jeu qu’il existait plusieurs autres dispositifs de récolte et en a présenté un qui utilisait des villageois. [Mention d’autres dispositifs de récolte](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Échange sur les dispositifs de récolte](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Dispositif de récolte avec des villageois](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 Le 4 mars 2021, Mr Bokkusu a présenté en photo une nouvelle tour à monstres. Le système de fils de déclenchement permettait aux étages de fonctionner indépendamment et la tour disposait d’installations pour soigner et transporter des villageois. Le 9 mars, KITUNEKO a partagé une photo du sol en tatamis terminé. Le 14 mars, Mr Bokkusu a annoncé avoir terminé une seconde ferme à araignées venimeuses qui récoltait automatiquement de la ficelle. [Photo et fonctionnement de la tour à monstres](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo du sol en tatamis terminé](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Annonce de l’achèvement de la seconde ferme à araignées](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

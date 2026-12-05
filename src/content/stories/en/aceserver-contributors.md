@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
+sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -512,6 +512,8 @@ In June 2021, KOTA-SAN reported the launch of the collaborative building project
 On February 11, 2021, はっくん offered to join the Kisaragi Station build and provide materials. [Offer to join the Kisaragi Station build](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Offer to provide materials](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 On February 28, 2021, Hako_Otoko asked Henapon to help maintain the Nether ice road toward the first fortress and explained how to match the existing design. [Request for help with the ice road](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Road section](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Guidance on matching the existing road](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+On March 7, 2021, Hako_Otoko pointed out in game that there were several other crop harvesters and mentioned one that used villagers. [Mention of other crop harvesters](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Discussion of the harvesters](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Villager-powered harvester](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explained its tripwire system, which let each floor run independently, and its facilities for curing and moving villagers. On March 9, KITUNEKO shared a photo of the finished tatami floor. On March 14, Mr Bokkusu reported finishing a second cave spider farm that collected string automatically. [Mob farm tower photo and technical details](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo of the finished tatami floor](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Completion report for the second cave spider farm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

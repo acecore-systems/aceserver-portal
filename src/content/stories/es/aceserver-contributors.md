@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
+sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -512,6 +512,8 @@ En junio de 2021, KOTA-SAN informó del inicio del proyecto de construcción col
 El 11 de febrero de 2021, はっくん se ofreció a colaborar en la construcción de la estación Kisaragi y aportar materiales. [Oferta para colaborar en la estación Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Oferta de aportar materiales](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 El 28 de febrero de 2021, Hako_Otoko le pidió a Henapon ayuda para acondicionar el camino de hielo hacia la primera fortaleza del Nether y explicó que debía seguir el diseño existente. [Petición de ayuda para el camino de hielo](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tramo del camino](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Indicaciones para seguir el diseño existente](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+El 7 de marzo de 2021, Hako_Otoko comentó en el juego que había otras máquinas para recoger cultivos y mencionó una que utilizaba aldeanos. [Mención de otras máquinas de cosecha](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Conversación sobre las cosechadoras](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Máquina de cosecha con aldeanos](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 El 4 de marzo de 2021, Mr Bokkusu compartió una foto de una nueva granja de criaturas en forma de torre y explicó cómo los cables trampa permitían que cada planta funcionara de forma independiente. También describió las instalaciones para curar y trasladar aldeanos. El 9 de marzo, KITUNEKO compartió una foto del suelo de tatami terminado. El 14 de marzo, Mr Bokkusu informó de que había terminado una segunda granja de arañas de cueva que recogía hilo automáticamente. [Foto y explicación del funcionamiento de la torre](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto del suelo de tatami terminado](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Finalización de la segunda granja de arañas de cueva](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 

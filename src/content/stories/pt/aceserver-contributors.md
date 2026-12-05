@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
+sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -512,6 +512,8 @@ Em junho de 2021, KOTA-SAN anunciou o início do projeto de construção coletiv
 Em 11 de fevereiro de 2021, はっくん se ofereceu para participar da construção da estação Kisaragi e fornecer materiais. [Oferta para colaborar na estação Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Oferta de fornecer materiais](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
 Em 28 de fevereiro de 2021, Hako_Otoko pediu ajuda a Henapon para preparar a estrada de gelo do Nether em direção à primeira fortaleza e orientou a seguir o padrão da via existente. [Pedido de ajuda para a estrada de gelo](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Trecho da estrada](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Orientação sobre o padrão existente](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
+
+Em 7 de março de 2021, Hako_Otoko comentou no jogo que havia outras máquinas de colheita e apresentou uma que usava aldeões. [Menção a outras máquinas de colheita](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Conversa sobre as máquinas de colheita](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Máquina de colheita que usava aldeões](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
 
 Em 4 de março de 2021, Mr Bokkusu compartilhou uma foto de uma nova torre de geração de criaturas. Explicou que o sistema de fios de tropeço deixava cada andar funcionar de forma independente e descreveu as instalações para curar e transportar aldeões. Em 9 de março, KITUNEKO compartilhou uma foto do piso de tatame pronto. Em 14 de março, Mr Bokkusu informou que concluiu a segunda fazenda de aranhas das cavernas, que coletava linha automaticamente. [Foto da torre e explicação dos mecanismos](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto do piso de tatame pronto](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Relato da conclusão da segunda fazenda de aranhas das cavernas](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
