@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
+sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -488,6 +488,8 @@ Em 14 de janeiro de 2021, KOTA-SAN convidou jogadores a ajudar nas construções
 Em 19 de janeiro de 2021, AristOf\_bird propôs que os visitantes do Beco Yokai, ainda em construção, encontrassem livros e lessem histórias pelo caminho. Também convidou outros jogadores a escrever histórias de terror para o local. [Proposta para o Beco Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Ideia de encontrar livros pelo caminho](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convite para escrever histórias de terror](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 Em 26 de janeiro de 2021, Jagdsolid informou que a cabana de pesca estava pronta. [Relato da conclusão da cabana de pesca](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
+Em 17 de janeiro de 2021, bamoshi4869 elogiou no chat do jogo o trabalho de Kuroneko ao nivelar o terreno. [Comentário de bamoshi4869 sobre o nivelamento do terreno](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 Em 12 de fevereiro de 2021, bamoshi4869 explicou que coordenava o Grupo de Trabalho e convidou quem quisesse trabalhar junto com outros jogadores a participar. [Convite para o Grupo de Trabalho](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 

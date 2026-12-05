@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
+sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -488,6 +488,8 @@ On January 14, 2021, KOTA-SAN invited players to help with Ace Server Tourism As
 On January 19, 2021, AristOf\_bird proposed turning the Yokai Alley build into a place where visitors could find books and read stories as they walked. They invited others to write ghost stories for it. [Yokai Alley proposal](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea for finding books on the walk](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Call for ghost stories](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 On January 26, 2021, Jagdsolid reported that the fishing hut was finished. [Fishing hut completion report](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
+On January 17, 2021, bamoshi4869 praised Kuroneko’s land clearing in the in-game chat. [bamoshi4869’s comment on the land clearing](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 On February 12, 2021, bamoshi4869 said they ran the Work Group and invited anyone who wanted to work alongside other players to join. [Invitation to the Work Group](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 

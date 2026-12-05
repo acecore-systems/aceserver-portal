@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
+sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -488,6 +488,8 @@ Merutak 发布了对阵表、中途比分和最终结果。最终对阵表显示
 2021年1月19日，AristOf\_bird 提议把正在建造的「妖怪小巷」做成让访客边走边找书读故事的地方，并向玩家征集供沿途阅读的怪谈。 [妖怪小巷构想](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [沿途找书的提议](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [怪谈征集](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 2021年1月26日，Jagdsolid 报告说钓鱼小屋已经完工。 [钓鱼小屋完工报告](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
+2021年1月17日，bamoshi4869在游戏聊天中称赞了Kuroneko的平整土地工作。 [bamoshi4869对整地工作的评价](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 2021年2月12日，bamoshi4869 介绍自己负责运营作业部，并邀请想和其他玩家一起工作的成员加入。 [作业部参与邀请](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
+sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -488,6 +488,8 @@ Am 14. Januar 2021 suchte KOTA-SAN Helfer für die Bauprojekte des Tourismusverb
 Am 19. Januar 2021 schlug AristOf\_bird vor, die im Bau befindliche Yokai-Gasse so zu gestalten, dass Besucher beim Rundgang Bücher finden und Geschichten lesen konnten. Dafür wurden Gruselgeschichten gesucht. [Entwurf für die Yokai-Gasse](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idee zur Büchersuche beim Rundgang](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Aufruf für Gruselgeschichten](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 Am 26. Januar 2021 meldete Jagdsolid, dass die Angelhütte fertig war. [Fertigstellung der Angelhütte](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
+Am 17. Januar 2021 lobte bamoshi4869 im Spielchat Kuronekos Arbeit beim Einebnen des Geländes. [Kommentar von bamoshi4869 zur Geländearbeit](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 Am 12. Februar 2021 erklärte bamoshi4869, die Arbeitsgruppe zu leiten, und lud alle ein, die sich an gemeinsamen Arbeiten beteiligen wollten. [Einladung zur Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 

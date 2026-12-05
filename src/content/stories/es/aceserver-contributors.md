@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
+sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -488,6 +488,8 @@ El 14 de enero de 2021, KOTA-SAN pidió ayuda con las construcciones de la Asoci
 El 19 de enero de 2021, AristOf\_bird propuso que los visitantes del Callejón Yokai, aún en construcción, encontraran libros y leyeran historias mientras paseaban. Invitó a otros jugadores a escribir relatos de miedo para el recorrido. [Propuesta del Callejón Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea para encontrar libros durante el paseo](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convocatoria de relatos de miedo](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 El 26 de enero de 2021, Jagdsolid informó de que la caseta de pesca estaba terminada. [Anuncio de la finalización de la caseta de pesca](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
+El 17 de enero de 2021, bamoshi4869 elogió en el chat del juego el trabajo de Kuroneko al nivelar el terreno. [Comentario de bamoshi4869 sobre la nivelación del terreno](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 El 12 de febrero de 2021, bamoshi4869 explicó que dirigía el Grupo de Trabajo e invitó a participar a quienes quisieran colaborar con otros jugadores. [Invitación al Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
+sourceHash: sha256:4fcf925861e84b9187af2dc26e1e0aa25e6be300fd7891eb015956bad13b71ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -488,6 +488,8 @@ Le 14 janvier 2021, KOTA-SAN a invité les joueurs à aider aux constructions de
 Le 19 janvier 2021, AristOf\_bird a proposé que les visiteurs de la ruelle des yōkai, encore en construction, puissent trouver des livres et lire des histoires en chemin. AristOf\_bird a invité les autres joueurs à écrire des histoires effrayantes pour le parcours. [Projet de la ruelle des yōkai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idée de chercher des livres en chemin](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Appel aux histoires effrayantes](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 Le 26 janvier 2021, Jagdsolid a annoncé que la cabane de pêche était terminée. [Annonce de l’achèvement de la cabane de pêche](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
+
+Le 17 janvier 2021, bamoshi4869 a salué dans le chat du jeu le travail de nivellement du terrain réalisé par Kuroneko. [Commentaire de bamoshi4869 sur le nivellement du terrain](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 Le 12 février 2021, bamoshi4869 a expliqué diriger l'équipe de travaux et a invité les personnes souhaitant travailler avec d'autres joueurs à la rejoindre. [Invitation à rejoindre l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
