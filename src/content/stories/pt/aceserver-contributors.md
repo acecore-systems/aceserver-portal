@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
+sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -519,6 +519,8 @@ Em 26 de janeiro de 2021, Jagdsolid informou que a cabana de pesca estava pronta
 
 Em 17 de janeiro de 2021, bamoshi4869 elogiou no chat do jogo o trabalho de Kuroneko ao nivelar o terreno. [Comentário de bamoshi4869 sobre o nivelamento do terreno](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
+Em 26 de janeiro de 2021, KOTA-SAN publicou uma imagem e relatou que parecia possível jogar junto nas edições Java e Bedrock. No dia 27, informou que havia trazido mais golfinhos e mostrou a placa da área de jogos Kogasu. No dia 31, mostrou um portal do Nether decorado e, em 23 de fevereiro, compartilhou uma imagem de um fogão feito sem mods. [Relato inicial sobre jogo entre edições](https://discord.com/channels/737538781024092170/737538781024092173/803577623916969984) [Relato sobre a chegada de mais golfinhos](https://discord.com/channels/737538781024092170/737538781024092173/803892848742629376) [Placa da área de jogos](https://discord.com/channels/737538781024092170/737538781024092173/803959903911018496) [Portal do Nether decorado](https://discord.com/channels/737538781024092170/737538781024092173/805422378028236820) [Fogão feito sem mods](https://discord.com/channels/737538781024092170/737538781024092173/813637032152662016)
+
 Em 12 de fevereiro de 2021, bamoshi4869 explicou que coordenava o Grupo de Trabalho e convidou quem quisesse trabalhar junto com outros jogadores a participar. [Convite para o Grupo de Trabalho](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 Em 14 de fevereiro de 2021, Game\_Tokumei contou que havia construído um atalho no jogo e compartilhou uma captura de tela. [Anúncio do atalho](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
@@ -552,6 +554,8 @@ Em 7 de março de 2021, Hako_Otoko comentou no jogo que havia outras máquinas d
 Em 12 de março de 2021, mugishino compartilhou uma captura de um circuito de redstone e perguntou se a montagem serviria para uma máquina gacha. [Pergunta sobre o circuito da máquina gacha](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 Em 4 de março de 2021, Mr Bokkusu compartilhou uma foto de uma nova torre de geração de criaturas. Explicou que o sistema de fios de tropeço deixava cada andar funcionar de forma independente e descreveu as instalações para curar e transportar aldeões. Em 9 de março, KITUNEKO compartilhou uma foto do piso de tatame pronto. Em 14 de março, Mr Bokkusu informou que concluiu a segunda fazenda de aranhas das cavernas, que coletava linha automaticamente. [Foto da torre e explicação dos mecanismos](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto do piso de tatame pronto](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Relato da conclusão da segunda fazenda de aranhas das cavernas](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
+
+Em 17 de janeiro de 2021, Jagdsolid contou que havia terminado uma etapa do trabalho em uma fazenda de criaturas. Em 22 de fevereiro, Melon\_pan0223 disse que queria construir uma área para PvP. Em 26 de fevereiro, Karamoro mostrou um terreno amplo preparado e disse que havia planejado fazer uma plantação ali. [Progresso da fazenda de criaturas](https://discord.com/channels/737538781024092170/737538781024092173/800061506829025310) [Proposta de uma área para PvP](https://discord.com/channels/737538781024092170/737538781024092173/813296143940321310) [Imagem do terreno preparado](https://discord.com/channels/737538781024092170/737538781024092173/814547651818291240) [Mensagem sobre o plano da plantação](https://discord.com/channels/737538781024092170/737538781024092173/814547445426028575)
 
 Em 12 de março de 2021, Mr Bokkusu mostrou a fazenda de blazes reformada em uma captura de tela. [Imagem da fazenda de blazes reformada](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
 
@@ -888,6 +892,8 @@ Em agosto de 2021, KOTA-SAN reuniu comandos úteis dos plugins instalados na ép
 Segundo os registros do antigo canal do Discord, em agosto de 2021 KOTA-SAN informou que havia criado e colocado em funcionamento o Ace-kun, um bot que enviava orientações automaticamente a quem acabava de entrar no lobby. Em janeiro de 2022, como um dos criadores de Ace-kun e Kutya, KOTA-SAN informou que havia restaurado o Ace-kun. Em maio, adicionou a publicação automática de um modelo de apresentação pessoal.
 
 Em 28 de dezembro de 2020, azu000 perguntou se era permitido fazer uma fazenda ao encontrar um gerador de aranhas. はっくん respondeu que isso era permitido na época. Na mesma conversa, bamoshi4869 se ofereceu para explicar uma fazenda de blazes a Henapon. [Pergunta sobre o gerador de aranhas](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Resposta de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Oferta de explicar a fazenda de blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+Em 16 de janeiro de 2021, akarin3050 se ofereceu no bate-papo do jogo para fazer uma skin. [Oferta para criar uma skin](https://discord.com/channels/737538781024092170/737538781024092173/799834303982600193)
 
 Em 2 de fevereiro de 2021, &#12464;&#12452;gui\_\_\_ explicou a &#12400;&#12418;&#12375; no bate-papo do jogo como escrever um comando para obter a cabeça de um jogador pelo nome de usuário. [Ajuda com o comando no jogo](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 

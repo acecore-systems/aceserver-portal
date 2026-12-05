@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
+sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -519,6 +519,8 @@ On January 26, 2021, Jagdsolid reported that the fishing hut was finished. [Fish
 
 On January 17, 2021, bamoshi4869 praised Kuroneko’s land clearing in the in-game chat. [bamoshi4869’s comment on the land clearing](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
+On January 26, 2021, KOTA-SAN shared an image and reported that Java and Bedrock players appeared able to play together. On January 27, KOTA-SAN reported bringing in more dolphins and showed the sign for the Kogasu game corner. On January 31, KOTA-SAN showed a decorated Nether portal, and on February 23, shared an image of a stove made without mods. [Early cross-play report](https://discord.com/channels/737538781024092170/737538781024092173/803577623916969984) [Report on bringing in more dolphins](https://discord.com/channels/737538781024092170/737538781024092173/803892848742629376) [Game corner sign](https://discord.com/channels/737538781024092170/737538781024092173/803959903911018496) [Decorated Nether portal](https://discord.com/channels/737538781024092170/737538781024092173/805422378028236820) [Stove made without mods](https://discord.com/channels/737538781024092170/737538781024092173/813637032152662016)
+
 On February 12, 2021, bamoshi4869 said they ran the Work Group and invited anyone who wanted to work alongside other players to join. [Invitation to the Work Group](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 On February 14, 2021, Game\_Tokumei reported building an in-game shortcut and shared a screenshot. [Shortcut announcement](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
@@ -552,6 +554,8 @@ On March 7, 2021, Hako_Otoko pointed out in game that there were several other c
 On March 12, 2021, mugishino shared a screenshot of a redstone circuit and asked whether the layout was right for a gacha machine. [Question about the gacha circuit](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explained its tripwire system, which let each floor run independently, and its facilities for curing and moving villagers. On March 9, KITUNEKO shared a photo of the finished tatami floor. On March 14, Mr Bokkusu reported finishing a second cave spider farm that collected string automatically. [Mob farm tower photo and technical details](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo of the finished tatami floor](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Completion report for the second cave spider farm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
+
+On January 17, 2021, Jagdsolid reported reaching a stopping point in work on a mob farm. On February 22, Melon\_pan0223 said they wanted to build a place for PvP. On February 26, Karamoro shared a screenshot of a large prepared area and said they had planned to make a farm there. [Mob farm progress](https://discord.com/channels/737538781024092170/737538781024092173/800061506829025310) [Proposal for a PvP area](https://discord.com/channels/737538781024092170/737538781024092173/813296143940321310) [Screenshot of the prepared site](https://discord.com/channels/737538781024092170/737538781024092173/814547651818291240) [Message about the farm plan](https://discord.com/channels/737538781024092170/737538781024092173/814547445426028575)
 
 On March 12, 2021, Mr Bokkusu shared a screenshot of the revamped blaze farm. [Screenshot of the revamped blaze farm](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
 
@@ -888,6 +892,8 @@ In August 2021, KOTA-SAN compiled a list of useful commands for the plugins inst
 According to old Discord records, in August 2021 KOTA-SAN reported creating and launching Ace-kun, a bot that automatically sent instructions to newcomers in the lobby. In January 2022, KOTA-SAN reported restoring Ace-kun as one of the co-creators of Ace-kun and Kutya. In May, KOTA-SAN added automatic posting of a self-introduction template.
 
 On December 28, 2020, azu000 asked whether players could build a farm if they found a spider spawner. はっくん said it was allowed at the time. In the same exchange, bamoshi4869 offered to teach Henapon about a blaze farm. [Question about spider spawners](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [はっくん’s reply](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Offer to explain the blaze farm](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+On January 16, 2021, akarin3050 offered in the in-game chat to make a skin. [Offer to make a skin](https://discord.com/channels/737538781024092170/737538781024092173/799834303982600193)
 
 On February 2, 2021, &#12464;&#12452;gui\_\_\_ showed &#12400;&#12418;&#12375; in the in-game chat how to write a command to get a player head by username. [In-game command help](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 

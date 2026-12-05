@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
+sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -519,6 +519,8 @@ Le 26 janvier 2021, Jagdsolid a annoncé que la cabane de pêche était terminé
 
 Le 17 janvier 2021, bamoshi4869 a salué dans le chat du jeu le travail de nivellement du terrain réalisé par Kuroneko. [Commentaire de bamoshi4869 sur le nivellement du terrain](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
+Le 26 janvier 2021, KOTA-SAN a partagé une image et indiqué qu’il semblait possible de jouer ensemble sur Java et Bedrock. Le 27, KOTA-SAN a annoncé avoir ajouté des dauphins et a montré le panneau du coin jeux Kogasu. Le 31, KOTA-SAN a montré un portail du Nether décoré, puis a partagé le 23 février l’image d’une cuisinière réalisée sans mods. [Premier compte rendu sur le jeu entre éditions](https://discord.com/channels/737538781024092170/737538781024092173/803577623916969984) [Annonce de l’ajout de dauphins](https://discord.com/channels/737538781024092170/737538781024092173/803892848742629376) [Panneau du coin jeux](https://discord.com/channels/737538781024092170/737538781024092173/803959903911018496) [Portail du Nether décoré](https://discord.com/channels/737538781024092170/737538781024092173/805422378028236820) [Cuisinière réalisée sans mods](https://discord.com/channels/737538781024092170/737538781024092173/813637032152662016)
+
 Le 12 février 2021, bamoshi4869 a expliqué diriger l'équipe de travaux et a invité les personnes souhaitant travailler avec d'autres joueurs à la rejoindre. [Invitation à rejoindre l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 Le 14 février 2021, Game\_Tokumei a annoncé avoir construit un raccourci en jeu et a partagé une capture d’écran. [Annonce du raccourci](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
@@ -552,6 +554,8 @@ Le 7 mars 2021, Hako_Otoko a signalé en jeu qu’il existait plusieurs autres d
 Le 12 mars 2021, mugishino a partagé une capture d’un circuit de redstone pour demander si ce montage convenait à une machine gacha. [Question sur le circuit de la machine gacha](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 Le 4 mars 2021, Mr Bokkusu a présenté en photo une nouvelle tour à monstres. Le système de fils de déclenchement permettait aux étages de fonctionner indépendamment et la tour disposait d’installations pour soigner et transporter des villageois. Le 9 mars, KITUNEKO a partagé une photo du sol en tatamis terminé. Le 14 mars, Mr Bokkusu a annoncé avoir terminé une seconde ferme à araignées venimeuses qui récoltait automatiquement de la ficelle. [Photo et fonctionnement de la tour à monstres](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo du sol en tatamis terminé](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Annonce de l’achèvement de la seconde ferme à araignées](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
+
+Le 17 janvier 2021, Jagdsolid a indiqué avoir terminé une étape des travaux sur une ferme à monstres. Le 22 février, Melon\_pan0223 a dit vouloir construire un espace de PvP. Le 26 février, Karamoro a montré un grand terrain aménagé et a indiqué avoir prévu d’y faire un champ. [Avancement de la ferme à monstres](https://discord.com/channels/737538781024092170/737538781024092173/800061506829025310) [Proposition d’un espace de PvP](https://discord.com/channels/737538781024092170/737538781024092173/813296143940321310) [Image du terrain aménagé](https://discord.com/channels/737538781024092170/737538781024092173/814547651818291240) [Message sur le projet de champ](https://discord.com/channels/737538781024092170/737538781024092173/814547445426028575)
 
 Le 12 mars 2021, Mr Bokkusu a présenté en image la ferme à blazes rénovée. [Image de la ferme à blazes rénovée](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
 
@@ -888,6 +892,8 @@ En août 2021, KOTA-SAN a recensé des commandes utiles des plugins installés �
 D’après les archives de l’ancien salon Discord, en août 2021, KOTA-SAN a indiqué avoir créé et mis en service Ace-kun, un bot qui envoyait automatiquement des consignes aux personnes qui venaient de rejoindre le hall. En janvier 2022, KOTA-SAN, l’un des créateurs d’Ace-kun et de Kutya, a annoncé la remise en service d’Ace-kun. En mai, KOTA-SAN a ajouté la publication automatique d’un modèle de présentation personnelle.
 
 Le 28 décembre 2020, azu000 a demandé s'il était permis de construire une ferme en trouvant un générateur d'araignées. はっくん a répondu que c'était autorisé à l'époque. Dans le même échange, bamoshi4869 a proposé d'expliquer une ferme à blazes à Henapon. [Question sur le générateur d'araignées](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Réponse de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Proposition d'expliquer la ferme à blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+Le 16 janvier 2021, akarin3050 a proposé dans le chat du jeu de créer un skin. [Proposition de création d’un skin](https://discord.com/channels/737538781024092170/737538781024092173/799834303982600193)
 
 Le 2 février 2021, &#12464;&#12452;gui\_\_\_ a expliqué à &#12400;&#12418;&#12375; dans le chat du jeu comment écrire une commande pour obtenir une tête de joueur à partir de son nom d’utilisateur. [Aide sur la commande dans le jeu](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
+sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -519,6 +519,8 @@ Am 26. Januar 2021 meldete Jagdsolid, dass die Angelhütte fertig war. [Fertigst
 
 Am 17. Januar 2021 lobte bamoshi4869 im Spielchat Kuronekos Arbeit beim Einebnen des Geländes. [Kommentar von bamoshi4869 zur Geländearbeit](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
+Am 26. Januar 2021 teilte KOTA-SAN ein Bild und berichtete, dass gemeinsames Spielen mit Java und Bedrock möglich schien. Am 27. Januar meldete KOTA-SAN, weitere Delfine hinzugebracht zu haben, und zeigte das Schild der Kogasu-Spielecke. Am 31. Januar zeigte KOTA-SAN ein dekoriertes Netherportal und am 23. Februar das Bild eines ohne Mods gebauten Herds. [Früher Bericht zum Zusammenspiel beider Editionen](https://discord.com/channels/737538781024092170/737538781024092173/803577623916969984) [Bericht über weitere Delfine](https://discord.com/channels/737538781024092170/737538781024092173/803892848742629376) [Schild der Spielecke](https://discord.com/channels/737538781024092170/737538781024092173/803959903911018496) [Dekoriertes Netherportal](https://discord.com/channels/737538781024092170/737538781024092173/805422378028236820) [Ohne Mods gebauter Herd](https://discord.com/channels/737538781024092170/737538781024092173/813637032152662016)
+
 Am 12. Februar 2021 erklärte bamoshi4869, die Arbeitsgruppe zu leiten, und lud alle ein, die sich an gemeinsamen Arbeiten beteiligen wollten. [Einladung zur Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 Am 14. Februar 2021 berichtete Game\_Tokumei, im Spiel eine Abkürzung gebaut zu haben, und teilte einen Screenshot. [Meldung zur Abkürzung](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
@@ -552,6 +554,8 @@ Am 7. März 2021 erwähnte Hako_Otoko im Spiel weitere Ernteanlagen und stellte 
 Am 12. März 2021 teilte mugishino einen Screenshot einer Redstone-Schaltung und fragte, ob der Aufbau für einen Gacha-Automaten geeignet sei. [Frage zur Schaltung des Gacha-Automaten](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor. Stolperdrähte ließen jede Etage unabhängig arbeiten. Zur Anlage gehörten auch Einrichtungen zum Heilen und Transportieren von Dorfbewohnern. Am 9. März zeigte KITUNEKO ein Foto des fertigen Tatami-Bodens. Am 14. März meldete Mr Bokkusu die Fertigstellung einer zweiten Höhlenspinnenfarm, die automatisch Fäden sammelte. [Foto und Funktionsweise des Mobfarm-Turms](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto des fertigen Tatami-Bodens](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Fertigstellung der zweiten Höhlenspinnenfarm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
+
+Am 17. Januar 2021 berichtete Jagdsolid, dass ein Arbeitsabschnitt an einer Mobfarm abgeschlossen war. Am 22. Februar sagte Melon\_pan0223, einen Bereich für PvP bauen zu wollen. Am 26. Februar zeigte Karamoro ein großes vorbereitetes Gelände und berichtete, dort ein Feld geplant zu haben. [Fortschritt an der Mobfarm](https://discord.com/channels/737538781024092170/737538781024092173/800061506829025310) [Vorschlag für einen PvP-Bereich](https://discord.com/channels/737538781024092170/737538781024092173/813296143940321310) [Screenshot des vorbereiteten Geländes](https://discord.com/channels/737538781024092170/737538781024092173/814547651818291240) [Nachricht zum geplanten Feld](https://discord.com/channels/737538781024092170/737538781024092173/814547445426028575)
 
 Am 12. März 2021 stellte Mr Bokkusu die erneuerte Lohenfarm mit einem Screenshot vor. [Screenshot der erneuerten Lohenfarm](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
 
@@ -888,6 +892,8 @@ Im August 2021 stellte KOTA-SAN nützliche Befehle für die damals installierten
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal berichtete KOTA-SAN im August 2021, den Bot Ace-kun erstellt und in Betrieb genommen zu haben. Der Bot schickte neuen Teilnehmern in der Lobby automatisch eine Anleitung. Im Januar 2022 meldete KOTA-SAN als einer der Mitentwickler von Ace-kun und Kutya, dass Ace-kun wieder lief. Im Mai ergänzte KOTA-SAN die automatische Veröffentlichung einer Vorlage für die persönliche Vorstellung.
 
 Am 28. Dezember 2020 fragte azu000, ob Spieler beim Fund eines Spinnen-Spawners eine Farm bauen dürften. はっくん erklärte, dass das damals erlaubt war. Im selben Gespräch bot bamoshi4869 Henapon an, eine Lohenfarm zu erklären. [Frage zu Spinnen-Spawnern](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Antwort von はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Angebot, die Lohenfarm zu erklären](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+Am 16. Januar 2021 bot akarin3050 im Spielchat an, einen Skin zu erstellen. [Angebot zur Erstellung eines Skins](https://discord.com/channels/737538781024092170/737538781024092173/799834303982600193)
 
 Am 2. Februar 2021 erklärte &#12464;&#12452;gui\_\_\_ im Spielchat &#12400;&#12418;&#12375;, wie sich der Kopf eines Spielers per Befehl anhand des Benutzernamens abrufen lässt. [Hilfe zum Befehl im Spiel](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 

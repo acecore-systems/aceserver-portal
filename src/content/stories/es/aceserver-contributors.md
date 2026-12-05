@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e61cbc00915b37f54b0ab2cd2551c1fc58f0450ca98118dbf4c37977244eb1c7
+sourceHash: sha256:cde1e1ea2e3bf320f5aaff04baaf156bb25bfde42adf2d79ada73c6c8fc7b3ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -519,6 +519,8 @@ El 26 de enero de 2021, Jagdsolid informó de que la caseta de pesca estaba term
 
 El 17 de enero de 2021, bamoshi4869 elogió en el chat del juego el trabajo de Kuroneko al nivelar el terreno. [Comentario de bamoshi4869 sobre la nivelación del terreno](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
+El 26 de enero de 2021, KOTA-SAN compartió una imagen e indicó que parecía posible jugar juntos desde Java y Bedrock. El 27, informó de que había traído más delfines y mostró el cartel de la zona de juegos Kogasu. El 31, mostró un portal del Nether decorado y el 23 de febrero compartió una imagen de una cocina hecha sin mods. [Informe inicial sobre el juego cruzado](https://discord.com/channels/737538781024092170/737538781024092173/803577623916969984) [Aviso sobre la llegada de más delfines](https://discord.com/channels/737538781024092170/737538781024092173/803892848742629376) [Cartel de la zona de juegos](https://discord.com/channels/737538781024092170/737538781024092173/803959903911018496) [Portal del Nether decorado](https://discord.com/channels/737538781024092170/737538781024092173/805422378028236820) [Cocina hecha sin mods](https://discord.com/channels/737538781024092170/737538781024092173/813637032152662016)
+
 El 12 de febrero de 2021, bamoshi4869 explicó que dirigía el Grupo de Trabajo e invitó a participar a quienes quisieran colaborar con otros jugadores. [Invitación al Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 El 14 de febrero de 2021, Game\_Tokumei anunció que había construido un atajo dentro del juego y compartió una captura de pantalla. [Anuncio del atajo](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
@@ -552,6 +554,8 @@ El 7 de marzo de 2021, Hako_Otoko comentó en el juego que había otras máquina
 El 12 de marzo de 2021, mugishino compartió una captura de un circuito de redstone y preguntó si el diseño era adecuado para una máquina gacha. [Consulta sobre el circuito de la máquina gacha](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 El 4 de marzo de 2021, Mr Bokkusu compartió una foto de una nueva granja de criaturas en forma de torre y explicó cómo los cables trampa permitían que cada planta funcionara de forma independiente. También describió las instalaciones para curar y trasladar aldeanos. El 9 de marzo, KITUNEKO compartió una foto del suelo de tatami terminado. El 14 de marzo, Mr Bokkusu informó de que había terminado una segunda granja de arañas de cueva que recogía hilo automáticamente. [Foto y explicación del funcionamiento de la torre](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto del suelo de tatami terminado](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Finalización de la segunda granja de arañas de cueva](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
+
+El 17 de enero de 2021, Jagdsolid informó de que había concluido una etapa del trabajo en una granja de criaturas. El 22 de febrero, Melon\_pan0223 dijo que quería construir una zona de PvP. El 26 de febrero, Karamoro mostró una gran superficie acondicionada y dijo que había pensado hacer allí un campo de cultivo. [Avance de la granja de criaturas](https://discord.com/channels/737538781024092170/737538781024092173/800061506829025310) [Propuesta de una zona de PvP](https://discord.com/channels/737538781024092170/737538781024092173/813296143940321310) [Captura del terreno acondicionado](https://discord.com/channels/737538781024092170/737538781024092173/814547651818291240) [Mensaje sobre el plan del campo de cultivo](https://discord.com/channels/737538781024092170/737538781024092173/814547445426028575)
 
 El 12 de marzo de 2021, Mr Bokkusu presentó con una captura la granja de blazes renovada. [Captura de la granja de blazes renovada](https://discord.com/channels/737538781024092170/737538781024092173/819704753310793759)
 
@@ -888,6 +892,8 @@ En agosto de 2021, KOTA-SAN recopiló comandos útiles de los plugins que estaba
 Según los registros del antiguo canal de Discord, en agosto de 2021 KOTA-SAN informó de que había creado y puesto en marcha Ace-kun, un bot que enviaba instrucciones automáticamente a quienes acababan de entrar en el vestíbulo. En enero de 2022, como uno de los creadores de Ace-kun y Kutya, KOTA-SAN anunció el restablecimiento de Ace-kun. En mayo, añadió la publicación automática de una plantilla de presentación personal.
 
 El 28 de diciembre de 2020, azu000 preguntó si se podía construir una granja al encontrar un generador de arañas. はっくん respondió que en aquella época estaba permitido. En la misma conversación, bamoshi4869 se ofreció a explicarle a Henapon una granja de blazes. [Pregunta sobre el generador de arañas](https://discord.com/channels/737538781024092170/737538781024092173/792641009472634910) [Respuesta de はっくん](https://discord.com/channels/737538781024092170/737538781024092173/792641119673384971) [Oferta de explicar la granja de blazes](https://discord.com/channels/737538781024092170/737538781024092173/792640983698898986)
+
+El 16 de enero de 2021, akarin3050 se ofreció en el chat del juego a crear una skin. [Ofrecimiento para crear una skin](https://discord.com/channels/737538781024092170/737538781024092173/799834303982600193)
 
 El 2 de febrero de 2021, &#12464;&#12452;gui\_\_\_ explicó a &#12400;&#12418;&#12375; en el chat del juego cómo escribir un comando para obtener la cabeza de un jugador indicando su nombre de usuario. [Ayuda con el comando en el juego](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
