@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:d59a007d55a2e549fc49bc4b58aa255548f0360a9393e1d529609a547745bc1c
+sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -287,7 +287,7 @@ On September 25, 2023, Pluto shared version 2.0 of the Minecraft map Only Up and
 
 On August 7, 2024, タケ reported that the second anniversary festival’s full program had concluded. The tour unveiled new station signage and introduced the Jiyūgaoka Line’s new station and extension. [Second anniversary festival report](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-The October 9, 2023 video “&#26032;A&#39894;PV&#25913;&#35330;&#29256;” is unlisted on the YouTube channel under ゆり’s name. A record of the video is also preserved in the old Discord. The video visits Ace Town, city hall, the former Sega Empire, and Eirin-tai’s Western-style district. Its closing section includes group pictures and a map of the old world. Some of the group photos and the map near the end carry an on-screen credit to the Aceserver website.
+The October 9, 2023 video “&#26032;A&#39894;PV&#25913;&#35330;&#29256;” is unlisted on the YouTube channel under ゆり’s name. A record of the video is also preserved in the old Discord. The video visits Ace Town, city hall, the A-Fes venue, the former Sega Empire, and Eirin-tai’s freestyle, Japanese-style, and Western-style districts. Near the end, the in-game names KITUNEKO0605, Moon_666, and \_BE\_Merutak appear in a group scene. The closing section also includes group photos and a map of the old world. Some of the group photos and the map near the end carry an on-screen credit to the Aceserver website.
 
 The closing staff credits list Buraki and Yuri (&#24736;) for editing, Yuri (&#24736;) for filming, Sousuke and Buraki for technical guidance, and Sega, take, Edamame, and Hatsu for support. The video also credits the server staff and supporters for their help. The old-world gallery credits Sega, take, Buraki, and Edamame with supplying photographs. [PV sharing post in the Discord archive](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 

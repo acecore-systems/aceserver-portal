@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:d59a007d55a2e549fc49bc4b58aa255548f0360a9393e1d529609a547745bc1c
+sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -287,7 +287,7 @@ Am 25. September 2023 teilte Pluto Version 2.0 der Minecraft-Karte Only Up und v
 
 Am 7. August 2024 meldete タケ den Abschluss des gesamten Programms zum zweiten Jubiläumsfest. Die Tour stellte die neue Stationsbeschilderung sowie den neuen Bahnhof und die Verlängerung der Jiyūgaoka-Linie vor. [Bericht zum zweiten Jubiläumsfest](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-Das Video „&#26032;A&#39894;PV&#25913;&#35330;&#29256;“ vom 9. Oktober 2023 ist auf dem YouTube-Kanal unter dem Namen ゆり als nicht gelistet gekennzeichnet. Im früheren Discord ist ebenfalls ein Eintrag dazu erhalten. Das Video zeigt Ace Town, das Rathaus, das frühere Sega-Reich und den westlich geprägten Bezirk von Eirin-tai. Am Ende sind Gruppenbilder und eine Karte der alten Welt zu sehen. Bei einigen Gruppenfotos und der Karte am Ende wird die Website von Aceserver als Bildquelle eingeblendet.
+Das Video „&#26032;A&#39894;PV&#25913;&#35330;&#29256;“ vom 9. Oktober 2023 ist auf dem YouTube-Kanal unter dem Namen ゆり als nicht gelistet gekennzeichnet. Im früheren Discord ist ebenfalls ein Eintrag dazu erhalten. Das Video zeigt Ace Town, das Rathaus, das A-Fes-Gelände, das frühere Sega-Reich und die Bezirke von Eirin-tai im freien, japanischen und westlichen Baustil. Gegen Ende sind in einer Gruppenszene die Spielernamen KITUNEKO0605, Moon_666 und \_BE\_Merutak zu sehen. Der Schluss zeigt auch Gruppenfotos und eine Karte der alten Welt. Bei einigen Gruppenfotos und der Karte am Ende wird die Website von Aceserver als Bildquelle eingeblendet.
 
 Im Abspann stehen Buraki und Yuri (&#24736;) für den Schnitt, Yuri (&#24736;) für die Aufnahmen, Sousuke und Buraki für die technische Anleitung sowie Sega, take, Edamame und Hatsu für die Unterstützung. Das Video dankt auch dem Serverteam und den Supportern für ihre Mithilfe. Als Fotobeiträge zur Galerie der alten Welt werden Sega, take, Buraki und Edamame genannt. [Videobeitrag im Discord-Archiv](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:d59a007d55a2e549fc49bc4b58aa255548f0360a9393e1d529609a547745bc1c
+sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -287,7 +287,7 @@ A 25 de setembro de 2023, Pluto partilhou a versão 2.0 do mapa de Minecraft Onl
 
 Em 7 de agosto de 2024, タケ informou que toda a programação da festa de dois anos havia terminado. O passeio apresentou a nova sinalização das estações, a nova estação e o trecho de extensão da linha Jiyūgaoka. [Relato da festa de dois anos](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-O vídeo “&#26032;A&#39894;PV&#25913;&#35330;&#29256;”, de 9 de outubro de 2023, está como não listado no canal do YouTube com o nome de ゆり. O antigo Discord também conserva um registro do vídeo. O vídeo mostra Ace Town, a prefeitura, o antigo Império Sega e o distrito de estilo ocidental de Eirin-tai. O trecho final inclui fotos de grupo e um mapa do mundo antigo. Algumas fotografias de grupo e o mapa no final creditam no ecrã o site do Aceserver.
+O vídeo “&#26032;A&#39894;PV&#25913;&#35330;&#29256;”, de 9 de outubro de 2023, está como não listado no canal do YouTube com o nome de ゆり. O antigo Discord também conserva um registro do vídeo. O vídeo mostra Ace Town, a prefeitura, o recinto do A-Fes, o antigo Império Sega e os distritos de estilo livre, japonês e ocidental de Eirin-tai. Perto do fim, uma cena de grupo mostra os nomes de jogador KITUNEKO0605, Moon_666 e \_BE\_Merutak. O trecho final também inclui fotos de grupo e um mapa do mundo antigo. Algumas fotografias de grupo e o mapa no final creditam no ecrã o site do Aceserver.
 
 Os créditos finais indicam Buraki e Yuri (&#24736;) na edição, Yuri (&#24736;) na gravação, Sousuke e Buraki na orientação técnica e Sega, take, Edamame e Hatsu no apoio. O vídeo também reconhece a colaboração da equipe do servidor e dos apoiadores. Na galeria do mundo antigo, as fotografias são creditadas a Sega, take, Buraki e Edamame. [Publicação do vídeo no arquivo do Discord](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 

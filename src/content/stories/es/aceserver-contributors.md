@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:d59a007d55a2e549fc49bc4b58aa255548f0360a9393e1d529609a547745bc1c
+sourceHash: sha256:b0ce28bd6a421e0f510f34b19926117068a5a2f19a53a48e9b206e96eff32ba7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -287,7 +287,7 @@ El 25 de septiembre de 2023, Pluto compartió la versión 2.0 del mapa de Minecr
 
 El 7 de agosto de 2024, タケ informó de que había concluido todo el programa del festival del segundo aniversario. En el recorrido se presentaron la nueva señalización de estaciones, la nueva estación y el tramo de ampliación de la línea Jiyūgaoka. [Informe del festival del segundo aniversario](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-El video «&#26032;A&#39894;PV&#25913;&#35330;&#29256;», fechado el 9 de octubre de 2023, figura como no listado en el canal de YouTube a nombre de ゆり. En el antiguo Discord también se conserva un registro del video. El video recorre Ace Town, el ayuntamiento, el antiguo Imperio Sega y el distrito de estilo occidental de Eirin-tai. Al final aparecen fotos de grupo y un mapa del mundo anterior. Algunas fotos de grupo y el mapa del cierre llevan una mención al sitio web de Aceserver como fuente.
+El video «&#26032;A&#39894;PV&#25913;&#35330;&#29256;», fechado el 9 de octubre de 2023, figura como no listado en el canal de YouTube a nombre de ゆり. En el antiguo Discord también se conserva un registro del video. El video recorre Ace Town, el ayuntamiento, el recinto de A-Fes, el antiguo Imperio Sega y los distritos de estilo libre, japonés y occidental de Eirin-tai. Cerca del final, en una escena de grupo se ven los nombres de jugador KITUNEKO0605, Moon_666 y \_BE\_Merutak. El cierre también incluye fotos de grupo y un mapa del mundo anterior. Algunas fotos de grupo y el mapa del cierre llevan una mención al sitio web de Aceserver como fuente.
 
 En los créditos finales figuran Buraki y Yuri (&#24736;) en edición, Yuri (&#24736;) en grabación, Sousuke y Buraki en asesoramiento técnico, y Sega, take, Edamame y Hatsu en apoyo. El vídeo también agradece la colaboración del equipo del servidor y de los colaboradores. En la galería del mundo antiguo, las fotografías se atribuyen a Sega, take, Buraki y Edamame. [Publicación del vídeo en el archivo de Discord](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
