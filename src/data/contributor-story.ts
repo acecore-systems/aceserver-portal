@@ -1,0 +1,1465 @@
+import type { Locale } from '../i18n/config'
+
+interface ContributorProfile {
+  id: string
+  name: string
+  month: string
+  source: string
+  playerName: string
+  image: string
+}
+
+const boatRaceAnnouncement =
+  'https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390'
+
+export const contributorProfiles = [
+  {
+    id: 'chatBridge',
+    name: 'あすたん',
+    month: '2025-11',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1437973211961622670',
+    // https://asv-wiki.acecore.net/article/asutan-kingdom/
+    // Java profile base and outer face, 2026-11-21.
+    playerName: 'asutarisucu',
+    image: '/uploads/contributors/asutarisucu.png',
+  },
+  {
+    id: 'raceAnnounce',
+    name: 'キツネコ',
+    month: '2022-05',
+    source: boatRaceAnnouncement,
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/KITUNEKO0605.png
+    playerName: 'KITUNEKO0605',
+    image: '/uploads/contributors/kituneko0605.png',
+  },
+  {
+    id: 'discordRoles',
+    name: 'Merutak',
+    month: '2026-02',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1477293143773810822',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Merutak.png
+    playerName: 'Merutak',
+    image: '/uploads/contributors/merutak.png',
+  },
+  {
+    id: 'technicalLecture',
+    name: 'sekisei',
+    month: '2026-07',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/sekisei0077.png
+    playerName: 'sekisei0077',
+    image: '/uploads/contributors/sekisei0077.png',
+  },
+  {
+    id: 'summerStall',
+    name: '枝豆',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1010359403259641856',
+    // Java profile base and outer face, 2026-11-22.
+    playerName: 'edamameRex_java',
+    image: '/uploads/contributors/edamamerex_java.png',
+  },
+  {
+    id: 'dungeonFloors',
+    name: 'Moon_666',
+    month: '2023-05',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1103975924241813525',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Moon_666.png
+    playerName: 'Moon_666',
+    image: '/uploads/contributors/moon_666.png',
+  },
+  {
+    id: 'monorailLoop',
+    name: 'タケ',
+    month: '2023-07',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Take_no_niwa.png
+    playerName: 'Take_no_niwa',
+    image: '/uploads/contributors/take_no_niwa.png',
+  },
+  {
+    id: 'pvpRecruitment',
+    name: 'いぬねこ',
+    month: '2023-07',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1124916858911477760',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/inuneko7777.png
+    playerName: 'inuneko7777',
+    image: '/uploads/contributors/inuneko7777.png',
+  },
+  {
+    id: 'potatoChallenge',
+    name: 'BURAKI_UTALOVE_',
+    month: '2023-09',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1149355639764688897',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/BURAKI_UTALOVE_.png
+    playerName: 'BURAKI_UTALOVE_',
+    image: '/uploads/contributors/buraki_utalove.png',
+  },
+  {
+    id: 'parkArchive',
+    name: 'SPdari',
+    month: '2022-06',
+    source:
+      'https://discord.com/channels/737538781024092170/981561783707906118/982174520121110560',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'SPdari',
+    image: '/uploads/contributors/spdari.png',
+  },
+  {
+    id: 'filmingMap',
+    name: 'nnn_percent',
+    month: '2023-03',
+    source:
+      'https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'nnn_percent',
+    image: '/uploads/contributors/nnn_percent.png',
+  },
+  {
+    id: 'stoneSupply',
+    name: 'n0gisu',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1009749480616230933',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'n0gisu',
+    image: '/uploads/contributors/n0gisu.png',
+  },
+  {
+    id: 'stoneNeeds',
+    name: 'NCGpoteti',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1009748865756434452',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'NCGpoteti',
+    image: '/uploads/contributors/ncgpoteti.png',
+  },
+  {
+    id: 'publicWorksGuide',
+    name: 'Jagdsolid',
+    month: '2021-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/815230159128363060',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'Jagdsolid',
+    image: '/uploads/contributors/jagdsolid.png',
+  },
+  {
+    id: 'filmingSample',
+    name: 'moko1128',
+    month: '2021-04',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/832669233238245416',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'moko1128',
+    image: '/uploads/contributors/moko1128.png',
+  },
+  {
+    id: 'workGroup',
+    name: 'bamoshi4869',
+    month: '2021-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'bamoshi4869',
+    image: '/uploads/contributors/bamoshi4869.png',
+  },
+  {
+    id: 'netherTracks',
+    name: 'shoooou',
+    month: '2020-11',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/781052990484119592',
+    // Java profile base and outer face, 2026-11-29.
+    playerName: 'shoooou',
+    image: '/uploads/contributors/shoooou.png',
+  },
+
+  {
+    id: 'animationEncoding',
+    name: 'mugishino',
+    month: '2021-03',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/mugishino.png
+    playerName: 'mugishino',
+    image: '/uploads/contributors/mugishino.png',
+  },
+  {
+    id: 'harvestFestivalGuide',
+    name: 'たいやき',
+    month: '2023-10',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/taiyaki5190.png
+    playerName: 'taiyaki5190',
+    image: '/uploads/contributors/taiyaki5190.png',
+  },
+  {
+    id: 'photoMeetup',
+    name: 'YM1529',
+    month: '2022-03',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/949567820822372372',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'YM1529',
+    image: '/uploads/contributors/ym1529.png',
+  },
+  {
+    id: 'housingWelcome',
+    name: 'Hagedokuro',
+    month: '2022-04',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/968470293171568651',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'Hagedokuro',
+    image: '/uploads/contributors/hagedokuro.png',
+  },
+  {
+    id: 'buildingOffer',
+    name: 'Barrel2next',
+    month: '2022-04',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/962334483879718922',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'Barrel2next',
+    image: '/uploads/contributors/barrel2next.png',
+  },
+  {
+    id: 'pvpTesting',
+    name: 'PillowKebap',
+    month: '2023-10',
+    source:
+      'https://discord.com/channels/737538781024092170/773171457487929344/1164527658013569135',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/PillowKebap.png
+    playerName: 'PillowKebap',
+    image: '/uploads/contributors/pillowkebap.png',
+  },
+  {
+    id: 'floatingIslandRules',
+    name: 'yanyan_fafnir',
+    month: '2022-06',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482',
+    // Java profile base and outer face, 2026-12-05.
+    playerName: 'yanyan_fafnir',
+    image: '/uploads/contributors/yanyan_fafnir.png',
+  },
+  {
+    id: 'lobbyHistoryProposal',
+    name: 'taka8621',
+    month: '2022-06',
+    source:
+      'https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'taka8621',
+    image: '/uploads/contributors/taka8621.png',
+  },
+  {
+    id: 'treeFarmMaterials',
+    name: 'ringoponn',
+    month: '2021-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/880025621185581077',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/ringoponn.png
+    playerName: 'ringoponn',
+    image: '/uploads/contributors/ringoponn.png',
+  },
+  {
+    id: 'largeBuildRecruitment',
+    name: 'shu8',
+    month: '2021-07',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'shu8',
+    image: '/uploads/contributors/shu8.png',
+  },
+  {
+    id: 'gameShortcut',
+    name: 'Game_Tokumei',
+    month: '2021-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'Game_Tokumei',
+    image: '/uploads/contributors/game_tokumei.png',
+  },
+  {
+    id: 'earlyLibraBuild',
+    name: 'LibraI',
+    month: '2020-12',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/787261013220917258',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'LibraI',
+    image: '/uploads/contributors/librai.png',
+  },
+  {
+    id: 'readingCafe',
+    name: 'Kuro neko',
+    month: '2021-05',
+    source:
+      'https://discord.com/channels/737538781024092170/773171457487929344/843002247506821131',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'kuroneko229',
+    image: '/uploads/contributors/kuroneko229.png',
+  },
+  {
+    id: 'summerGroupPhoto',
+    name: 'たいぼん',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1010903576312291428',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/_BE_taibon0727.png
+    playerName: '_BE_taibon0727',
+    image: '/uploads/contributors/taibon0727.png',
+  },
+  {
+    id: 'newAmagiMainLine',
+    name: '天城ぬ～ん',
+    month: '2026-04',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1494546435545497700',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Amagi_467.png
+    playerName: 'Amagi_467',
+    image: '/uploads/contributors/amagi_467.png',
+  },
+  {
+    id: 'summerFestivalProgram',
+    name: 'ゆりくん',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1010817999575449610',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/BM_tsukiyurikun_.png
+    playerName: 'BM_tsukiyurikun_',
+    image: '/uploads/contributors/bm_tsukiyurikun.png',
+  },
+  {
+    id: 'summerFireworksPreparation',
+    name: 'miin2000',
+    month: '2024-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'miin2000',
+    image: '/uploads/contributors/miin2000.png',
+  },
+  {
+    id: 'summerFireworksSupport',
+    name: 'usualparrot',
+    month: '2024-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'usualparrot',
+    image: '/uploads/contributors/usualparrot.png',
+  },
+] as const satisfies readonly ContributorProfile[]
+
+type ProfileId = (typeof contributorProfiles)[number]['id']
+
+export const boatCourseCredit = {
+  name: 'Hako_Otoko',
+  month: '2022-05',
+  source: boatRaceAnnouncement,
+}
+
+export const festivalCredits = {
+  year: '2025',
+  source:
+    'https://discord.com/channels/737538781024092170/779569416438415421/1411394624026710166',
+}
+
+interface RoadmapEntry {
+  id: string
+  state: 'held' | 'postponed' | 'mentioned' | 'proposals'
+  date: string | null
+  source: string
+}
+
+export const roadmapEntries = [
+  {
+    id: 'trickOrRun',
+    state: 'held',
+    date: '2026-11-08',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160',
+  },
+  {
+    id: 'witherFestival',
+    state: 'postponed',
+    date: null,
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160',
+  },
+  {
+    id: 'winterEvent',
+    state: 'mentioned',
+    date: null,
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160',
+  },
+  {
+    id: 'conceptServer',
+    state: 'proposals',
+    date: null,
+    source: 'https://asv-wiki.acecore.net/article/concept-server-guide/',
+  },
+] as const satisfies readonly RoadmapEntry[]
+
+type RoadmapId = (typeof roadmapEntries)[number]['id']
+export const roadmapCheckedDate = '2026-12-06'
+
+export interface ContributorStoryCopy {
+  navigation: string
+  contributors: string
+  roadmap: string
+  history: string
+  playerName: string
+  skinAlt: string
+  discordPostLink: string
+  discordNote: string
+  profileDetails: Record<ProfileId, string>
+  boatCourse: string
+  festival: { title: string; description: string; link: string }
+  checkedDate: string
+  unscheduled: string
+  status: Record<RoadmapEntry['state'], string>
+  roadmapDetails: Record<
+    RoadmapId,
+    { title: string; description: string; link: string }
+  >
+}
+
+export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
+  ja: {
+    navigation: 'この記事の目次',
+    contributors: '協力者紹介',
+    roadmap: 'ロードマップ',
+    history: '活動の記録',
+    playerName: 'Minecraft ID',
+    skinAlt: '{name}のMinecraftスキンの顔',
+    discordPostLink: 'Discordの元投稿',
+    discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
+    profileDetails: {
+      summerFestivalProgram:
+        '2022年の新夏祭りで、花火大会やPV試聴会など当日のプログラムを案内しました。',
+      summerFireworksPreparation:
+        '2024年の夏祭りで、花火の準備を手伝い、最初の3列がそろったと報告しました。',
+      summerFireworksSupport:
+        '2024年の夏祭りで大玉花火の準備を手伝い、miin2000から感謝を伝えられました。',
+      gameShortcut: 'ゲーム内に近道を作り、完成を画像付きで報告しました。',
+      earlyLibraBuild:
+        '開設初期に、ゲーム内チャットで建築の完成を報告しました。',
+      readingCafe: '駅チカに、本を自由に読める立ち読みカフェを作りました。',
+      summerGroupPhoto: 'ゲーム内で夏祭りの記念撮影への参加を呼びかけました。',
+      newAmagiMainLine:
+        '天城鉄道の新天城本線の開通を、公式Discordの公開掲示板で告知しました。',
+      lobbyHistoryProposal:
+        '新ロビーへの移行を世界の設定に組み込み、歴代のロビーを作る案を出しました。',
+      treeFarmMaterials:
+        'ツリーファームの資材集めをゲーム内で手伝ってほしいと呼びかけました。',
+      largeBuildRecruitment:
+        'クリエイティブで進めていた2,000×2,000規模の建築に協力する人を募りました。',
+      photoMeetup: 'ゲーム内で、記念撮影に集まる場所を案内しました。',
+      housingWelcome:
+        'ゲーム内で、建物の近くに家を建ててもよいと案内しました。',
+      buildingOffer: 'ほかの参加者に、建築を手伝うと申し出ました。',
+      pvpTesting: 'PvP企画を試すテスターを募集しました。',
+      floatingIslandRules:
+        '浮島コンテストのルールをまとめ、申し込み方法を案内しました。',
+      animationEncoding:
+        '後半が未完成だった線画アニメーションの途中版をエンコードし、Discordで共有しました。',
+      harvestFestivalGuide:
+        'Hatt大収穫祭2023のルールや日程を知らせ、参加方法を案内しました。',
+      workGroup: '作業部を運営し、一緒に作業する人を募りました。',
+      netherTracks:
+        'ネザーの線路を敷くため、建設会社のメンバーに協力を呼びかけました。',
+      publicWorksGuide:
+        '公共事業部の街灯と共用施設の整備をゲーム内で案内しました。',
+      filmingSample: '参考動画を共有し、影を付けた撮影を提案しました。',
+      parkArchive:
+        '遊園地周辺の地図や、ネザーの線路・ゲートを写真で記録しました。',
+      filmingMap: 'PV撮影に備えて、n城周辺の足場や木の位置を地図に示しました。',
+      stoneSupply: '建築のために石材を定期的に届けると申し出ました。',
+      stoneNeeds: '建築のために石系の素材が大量に必要だと伝えました。',
+      dungeonFloors:
+        'ダンジョンを共同制作し、階ごとに担当を分けていたことを伝えました。',
+      monorailLoop: 'エースモノレール1号線の環状化を報告しました。',
+      pvpRecruitment: '賞品のあるPvP大会の選手をゲーム内で募りました。',
+      potatoChallenge:
+        'エースフェスで、じゃがいもをいくつ集められるか試す企画を実施しました。',
+      chatBridge: 'MinecraftとDiscordのチャットをつなぐ仕組みを作りました。',
+      raceAnnounce: '代替のボートレースを告知し、使用する会場を案内しました。',
+      discordRoles: 'トラブルやサーバー停止の連絡用Discordロールを作りました。',
+      technicalLecture:
+        'サーバーとインターネットをテーマにした第1回技術講座を案内しました。',
+      summerStall: '2022年の夏祭りに出店することを案内しました。',
+    },
+    boatCourse: '代替ボートレースの会場として案内されたレース場を作りました。',
+    festival: {
+      title: '夏まつりをつくった人たち',
+      description:
+        '花火、サーキット、ゴルフ、PvP。参加者が企画や準備を分担しました。',
+      link: '開催後の謝辞',
+    },
+    checkedDate: '{date}時点',
+    unscheduled: '日程未発表',
+    status: {
+      postponed: '延期',
+      held: '開催済み',
+      mentioned: '言及あり',
+      proposals: '提案受付',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description:
+          '指定されたアイテムを集めて納品する秋のイベントを開催しました。',
+        link: '開催結果',
+      },
+      witherFestival: {
+        title: 'ウィザー祭り',
+        description: '11月9日のTrick-or-run開催報告で延期が発表されました。',
+        link: '延期のお知らせ',
+      },
+      winterEvent: {
+        title: '冬のイベント企画',
+        description:
+          '11月の開催結果の報告で、冬に大型企画を行う可能性に触れています。',
+        link: '冬の企画に触れた報告',
+      },
+      conceptServer: {
+        title: 'コンセプト鯖の提案',
+        description:
+          'プレイヤーが新しい遊び方を提案し、運営が内容を確認します。',
+        link: '提案方法を読む',
+      },
+    },
+  },
+  en: {
+    navigation: 'On this page',
+    contributors: 'Contributors',
+    roadmap: 'Roadmap',
+    history: 'Activity record',
+    playerName: 'Minecraft ID',
+    skinAlt: 'Face of {name}’s Minecraft skin',
+    discordPostLink: 'Original Discord post',
+    discordNote: 'Join the official Discord server to read its posts.',
+    profileDetails: {
+      summerFestivalProgram:
+        'Announced the program for the 2022 summer festival, including the fireworks show and PV screening.',
+      summerFireworksPreparation:
+        'Helped prepare the fireworks for the 2024 summer festival and reported that the first three rows were ready.',
+      summerFireworksSupport:
+        'Helped prepare the large fireworks at the 2024 summer festival and received thanks from miin2000.',
+      gameShortcut:
+        'Built an in-game shortcut and shared a picture of the completed route.',
+      earlyLibraBuild:
+        'Reported the completion of a build in the early days of the server.',
+      readingCafe: 'Built a café in Ekichika where visitors could read books.',
+      summerGroupPhoto:
+        'Invited players in-game to join the summer festival group photo.',
+      newAmagiMainLine:
+        'Announced the opening of Amagi Railway’s new main line on the public board.',
+      lobbyHistoryProposal:
+        'Proposed making the move to the new lobby part of the world’s story and building versions of earlier lobbies.',
+      treeFarmMaterials:
+        'Asked other players in-game to help gather materials for a tree farm.',
+      largeBuildRecruitment:
+        'Recruited helpers for a 2,000 × 2,000 build in Creative mode.',
+      photoMeetup:
+        'Directed players to the in-game meeting point for a group photo.',
+      housingWelcome:
+        'Let players know they could build homes near the building.',
+      buildingOffer: 'Offered to help another player with construction.',
+      pvpTesting: 'Recruited players to test a PvP activity.',
+      floatingIslandRules:
+        'Published the floating island contest rules and explained how to enter.',
+      animationEncoding:
+        'Encoded a work-in-progress line-art animation and shared it on Discord while its second half was still unfinished.',
+      harvestFestivalGuide:
+        'Announced the rules and schedule for the 2023 Hatt Harvest Festival and explained how to join.',
+      workGroup: 'Ran the Work Group and invited players to join.',
+      netherTracks:
+        'Asked members of the construction company to help lay Nether tracks.',
+      publicWorksGuide:
+        'Introduced the Public Works Department’s streetlights and shared facilities in-game.',
+      filmingSample:
+        'Shared sample footage and suggested filming with shadows enabled.',
+      parkArchive:
+        'Shared images documenting the area around the amusement park, along with Nether tracks and portals.',
+      filmingMap:
+        'Marked scaffolding and trees around n Castle on a map to prepare for filming the promotional video.',
+      stoneSupply: 'Offered to deliver stone regularly for a build.',
+      stoneNeeds:
+        'Explained that a build needed a large quantity of stone materials.',
+      dungeonFloors:
+        'Explained how contributors divided dungeon construction between floors.',
+      monorailLoop:
+        'Reported that Ace Monorail Line 1 had been completed as a loop.',
+      pvpRecruitment:
+        'Invited players in-game to enter a PvP tournament with prizes.',
+      potatoChallenge: 'Ran a potato-collecting challenge during Ace Fest.',
+      chatBridge: 'Built the system that links in-game chat to Discord.',
+      raceAnnounce:
+        'Announced the alternate boat race and introduced its venue.',
+      discordRoles:
+        'Created Discord roles for reporting problems and server outages.',
+      technicalLecture:
+        'Announced the first technical talk on servers and the internet.',
+      summerStall: 'Announced a stall at the 2022 Summer Festival.',
+    },
+    boatCourse:
+      'Built the course announced as the venue for the alternate boat race.',
+    festival: {
+      title: 'The people behind the Summer Festival',
+      description:
+        'Players shared planning and preparation for fireworks, circuit racing, golf, and PvP.',
+      link: 'Post-event acknowledgments',
+    },
+    checkedDate: 'As of {date}',
+    unscheduled: 'Date not announced',
+    status: {
+      postponed: 'Postponed',
+      held: 'Held',
+      mentioned: 'Mentioned',
+      proposals: 'Open to proposals',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description:
+          'Players collected and delivered specified items at this autumn event.',
+        link: 'Event results',
+      },
+      witherFestival: {
+        title: 'Wither Festival',
+        description:
+          'The November 9 Trick-or-run results post announced the postponement.',
+        link: 'Postponement notice',
+      },
+      winterEvent: {
+        title: 'Winter event',
+        description:
+          'The November results post mentioned the possibility of a major winter event.',
+        link: 'Report mentioning the winter event',
+      },
+      conceptServer: {
+        title: 'Propose a concept server',
+        description:
+          'Players can pitch a new way to play for the server team to review.',
+        link: 'How to submit a proposal',
+      },
+    },
+  },
+  'zh-cn': {
+    navigation: '本页目录',
+    contributors: '贡献者',
+    roadmap: '路线图',
+    history: '活动记录',
+    playerName: 'Minecraft ID',
+    skinAlt: '{name} 的 Minecraft 皮肤头像',
+    discordPostLink: 'Discord 原帖',
+    discordNote: '加入官方 Discord 服务器即可查看帖子。',
+    profileDetails: {
+      summerFestivalProgram:
+        '公布了 2022 年夏祭当天的节目，包括烟花大会和宣传片试映。',
+      summerFireworksPreparation:
+        '协助准备 2024 年夏祭的烟花，并报告前三排已经备好。',
+      summerFireworksSupport:
+        '协助准备 2024 年夏祭的大型烟花，miin2000 为此向其致谢。',
+      gameShortcut: '在游戏中修建了一条近路，并附图报告完工。',
+      earlyLibraBuild: '在服务器开设初期，通过游戏聊天报告一项建筑完工。',
+      readingCafe: '在站区 Ekichika 建造了供访客读书的阅读咖啡馆。',
+      summerGroupPhoto: '在游戏中号召玩家参加夏祭纪念合照。',
+      newAmagiMainLine: '在公开公告板上宣布天城铁道新天城本线开通。',
+      lobbyHistoryProposal: '提议把迁往新大厅写进世界设定，并重建历代大厅。',
+      treeFarmMaterials: '在游戏中邀请其他玩家协助收集树场的建筑材料。',
+      largeBuildRecruitment:
+        '为正在创造模式中进行的 2,000 × 2,000 大型建造项目招募帮手。',
+      photoMeetup: '在游戏内为玩家指明了合影集合地点。',
+      housingWelcome: '在游戏内告诉玩家可以在该建筑附近盖房。',
+      buildingOffer: '主动提出协助另一名玩家建造。',
+      pvpTesting: '为 PvP 活动招募了测试玩家。',
+      floatingIslandRules: '整理了浮空岛比赛的规则，并说明了报名方式。',
+      animationEncoding: '将后半段尚未完成的线稿动画编码后分享到 Discord。',
+      harvestFestivalGuide:
+        '公布了 2023 年 Hatt 大丰收节的规则和日程，并说明了参加方法。',
+      workGroup: '负责运营作业部，并邀请玩家加入共同工作。',
+      netherTracks: '向建设公司的成员招募帮手，一起铺设下界铁轨。',
+      publicWorksGuide: '在游戏内介绍了公共事业部的路灯和共用设施建设。',
+      filmingSample: '分享了参考视频，并建议开启阴影效果拍摄。',
+      parkArchive: '用图片记录了游乐园周边以及下界的轨道和传送门。',
+      filmingMap: '为宣传片拍摄做准备，在地图上标出了 n 城周边的脚手架和树木。',
+      stoneSupply: '提出定期为建设工程送来石料。',
+      stoneNeeds: '说明建筑工程需要大量石质建材。',
+      dungeonFloors: '介绍了多人合作建造地下城并按楼层分工的做法。',
+      monorailLoop: '报告 Ace 单轨列车 1 号线已连成环线。',
+      pvpRecruitment: '在游戏内为设有奖品的 PvP 比赛招募选手。',
+      potatoChallenge: '在 Ace Fest 期间举办了土豆收集挑战。',
+      chatBridge: '制作了连接游戏内聊天与 Discord 的系统。',
+      raceAnnounce: '发布了替代赛艇比赛的公告，并介绍了比赛场地。',
+      discordRoles: '创建了用于通报故障和服务器停机的 Discord 身份组。',
+      technicalLecture: '发布了首场技术讲座的通知，主题是服务器和互联网。',
+      summerStall: '发布了将在 2022 年夏日祭摆摊的消息。',
+    },
+    boatCourse: '建造了公告中介绍的替代赛艇比赛场地。',
+    festival: {
+      title: '夏日祭的幕后贡献者',
+      description: '玩家分工筹备烟花、赛道竞速、高尔夫和 PvP。',
+      link: '活动结束后的致谢',
+    },
+    checkedDate: '截至 {date}',
+    unscheduled: '日期尚未公布',
+    status: {
+      postponed: '已延期',
+      held: '已举办',
+      mentioned: '已提及',
+      proposals: '征集提案',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description: '在这场秋季活动中，玩家收集并提交了指定物品。',
+        link: '活动结果',
+      },
+      witherFestival: {
+        title: '凋灵祭',
+        description: '11月9日的 Trick-or-run 活动结果帖公布了延期消息。',
+        link: '延期公告',
+      },
+      winterEvent: {
+        title: '冬季活动',
+        description: '11 月发布的活动结果提到了举办冬季大型活动的可能性。',
+        link: '提及冬季活动的公告',
+      },
+      conceptServer: {
+        title: '玩法概念服提案',
+        description: '玩家可以提出新的玩法，由服务器运营团队审核。',
+        link: '查看提交流程',
+      },
+    },
+  },
+  es: {
+    navigation: 'En esta página',
+    contributors: 'Colaboradores',
+    roadmap: 'Hoja de ruta',
+    history: 'Historial de actividades',
+    playerName: 'ID de Minecraft',
+    skinAlt: 'Cara de la skin de Minecraft de {name}',
+    discordPostLink: 'Publicación original en Discord',
+    discordNote:
+      'Para leer las publicaciones, únete al servidor oficial de Discord.',
+    profileDetails: {
+      summerFestivalProgram:
+        'Anunció el programa del festival de verano de 2022, con los fuegos artificiales y la proyección del vídeo promocional.',
+      summerFireworksPreparation:
+        'Ayudó a preparar los fuegos artificiales del festival de verano de 2024 e informó de que las tres primeras filas estaban listas.',
+      summerFireworksSupport:
+        'Ayudó a preparar los fuegos artificiales de gran tamaño del festival de verano de 2024 y recibió el agradecimiento de miin2000.',
+      gameShortcut:
+        'Construyó un atajo en el juego y compartió una imagen de la ruta terminada.',
+      earlyLibraBuild:
+        'Comunicó en el chat del juego el fin de una construcción durante los primeros meses del servidor.',
+      readingCafe:
+        'Construyó en Ekichika un café donde los visitantes podían leer libros.',
+      summerGroupPhoto:
+        'Invitó a los jugadores a participar en la foto de grupo del festival de verano.',
+      newAmagiMainLine:
+        'Anunció en el tablón público la apertura de la nueva línea principal del Ferrocarril de Amagi.',
+      lobbyHistoryProposal:
+        'Propuso integrar el traslado al nuevo vestíbulo en la historia del mundo y recrear los anteriores.',
+      treeFarmMaterials:
+        'Pidió ayuda en el juego para reunir materiales para una granja de árboles.',
+      largeBuildRecruitment:
+        'Buscó colaboradores para una construcción de 2.000 × 2.000 en modo Creativo.',
+      photoMeetup: 'Indicó en el juego dónde reunirse para una foto de grupo.',
+      housingWelcome:
+        'Avisó en el juego de que se podían construir casas cerca del edificio.',
+      buildingOffer: 'Se ofreció a ayudar a otro jugador con una construcción.',
+      pvpTesting: 'Buscó jugadores para probar una actividad de PvP.',
+      floatingIslandRules:
+        'Publicó las reglas del concurso de islas flotantes y explicó cómo inscribirse.',
+      animationEncoding:
+        'Codificó y compartió en Discord una animación de dibujos de línea cuya segunda mitad aún estaba en preparación.',
+      harvestFestivalGuide:
+        'Anunció las reglas y el calendario del Festival de la Cosecha de Hatt de 2023 y explicó cómo participar.',
+      workGroup:
+        'Dirigió el Grupo de Trabajo e invitó a otros jugadores a unirse.',
+      netherTracks:
+        'Pidió a los miembros de la constructora que ayudaran a tender vías en el Nether.',
+      publicWorksGuide:
+        'Presentó en el juego el alumbrado y las instalaciones compartidas del Departamento de Obras Públicas.',
+      filmingSample:
+        'Compartió un vídeo de referencia y propuso grabar con sombras.',
+      parkArchive:
+        'Documentó con imágenes el entorno del parque de atracciones y las vías y portales del Nether.',
+      filmingMap:
+        'Marcó en un mapa los andamios y árboles alrededor del castillo n para preparar la grabación del vídeo promocional.',
+      stoneSupply:
+        'Se ofreció a entregar piedra con regularidad para una construcción.',
+      stoneNeeds:
+        'Explicó que una construcción necesitaba muchos materiales de piedra.',
+      dungeonFloors:
+        'Explicó cómo se repartió por pisos la construcción conjunta de una mazmorra.',
+      monorailLoop:
+        'Anunció que la línea 1 del monorraíl Ace se había completado como línea circular.',
+      pvpRecruitment:
+        'Reclutó en el juego a participantes para un torneo PvP con premios.',
+      potatoChallenge:
+        'Organizó un reto de recoger patatas durante el Ace Fest.',
+      chatBridge: 'Creó el sistema que conecta el chat del juego con Discord.',
+      raceAnnounce:
+        'Anunció la carrera de botes alternativa y presentó su recinto.',
+      discordRoles:
+        'Creó roles de Discord para avisar sobre problemas y caídas del servidor.',
+      technicalLecture:
+        'Anunció la primera charla técnica sobre servidores e Internet.',
+      summerStall:
+        'Anunció que tendría un puesto en el Festival de Verano de 2022.',
+    },
+    boatCourse:
+      'Construyó el circuito anunciado como sede de la carrera de botes alternativa.',
+    festival: {
+      title: 'Quienes hicieron posible el festival de verano',
+      description:
+        'Los jugadores se repartieron la preparación de los fuegos artificiales, las carreras, el golf y el PvP.',
+      link: 'Agradecimientos tras el festival',
+    },
+    checkedDate: 'Al {date}',
+    unscheduled: 'Fecha sin anunciar',
+    status: {
+      postponed: 'Aplazado',
+      held: 'Celebrado',
+      mentioned: 'Mencionado',
+      proposals: 'Se aceptan propuestas',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description:
+          'En este evento de otoño, los jugadores reunieron y entregaron objetos específicos.',
+        link: 'Resultados del evento',
+      },
+      witherFestival: {
+        title: 'Festival del Wither',
+        description:
+          'El informe de resultados de Trick-or-run del 9 de noviembre anunció el aplazamiento.',
+        link: 'Aviso de aplazamiento',
+      },
+      winterEvent: {
+        title: 'Evento de invierno',
+        description:
+          'El informe de resultados de noviembre mencionó la posibilidad de celebrar un gran evento de invierno.',
+        link: 'Informe que menciona el evento de invierno',
+      },
+      conceptServer: {
+        title: 'Propuestas de servidores temáticos',
+        description:
+          'Los jugadores pueden proponer nuevas formas de jugar para que las evalúe el equipo del servidor.',
+        link: 'Cómo enviar una propuesta',
+      },
+    },
+  },
+  pt: {
+    navigation: 'Nesta página',
+    contributors: 'Colaboradores',
+    roadmap: 'Roteiro',
+    history: 'Histórico de atividades',
+    playerName: 'ID do Minecraft',
+    skinAlt: 'Rosto da skin de Minecraft de {name}',
+    discordPostLink: 'Publicação original no Discord',
+    discordNote:
+      'Entre no servidor oficial do Discord para ler as publicações.',
+    profileDetails: {
+      summerFestivalProgram:
+        'Divulgou o programa da festa de verão de 2022, incluindo o fogo de artifício e a exibição do vídeo promocional.',
+      summerFireworksPreparation:
+        'Ajudou a preparar o fogo de artifício da festa de verão de 2024 e informou que as três primeiras filas estavam prontas.',
+      summerFireworksSupport:
+        'Ajudou a preparar os foguetes maiores da festa de verão de 2024 e recebeu o agradecimento de miin2000.',
+      gameShortcut:
+        'Construiu um atalho no jogo e compartilhou uma imagem do caminho pronto.',
+      earlyLibraBuild:
+        'Relatou no chat do jogo o fim de uma construção nos primeiros meses do servidor.',
+      readingCafe:
+        'Construiu em Ekichika um café onde os visitantes podiam ler livros.',
+      summerGroupPhoto:
+        'Convidou os jogadores a participar da foto em grupo do festival de verão.',
+      newAmagiMainLine:
+        'Anunciou no quadro público a abertura da nova linha principal da Ferrovia Amagi.',
+      lobbyHistoryProposal:
+        'Sugeriu incluir a mudança para o novo lobby na história do mundo e recriar os lobbies anteriores.',
+      treeFarmMaterials:
+        'Pediu ajuda no jogo para juntar materiais para uma fazenda de árvores.',
+      largeBuildRecruitment:
+        'Recrutou colaboradores para uma construção de 2.000 × 2.000 no modo Criativo.',
+      photoMeetup:
+        'Indicou no jogo o ponto de encontro para uma foto em grupo.',
+      housingWelcome:
+        'Avisou no jogo que era possível construir casas perto do edifício.',
+      buildingOffer: 'Ofereceu ajuda a outro jogador com uma construção.',
+      pvpTesting: 'Convidou jogadores para testar uma atividade de PvP.',
+      floatingIslandRules:
+        'Publicou as regras do concurso de ilhas flutuantes e explicou como se inscrever.',
+      animationEncoding:
+        'Codificou e compartilhou no Discord uma animação de desenho em linha com a segunda metade ainda em produção.',
+      harvestFestivalGuide:
+        'Divulgou as regras e o calendário do Festival da Colheita de Hatt de 2023 e explicou como participar.',
+      workGroup:
+        'Coordenou o Grupo de Trabalho e convidou jogadores a participar.',
+      netherTracks:
+        'Pediu aos integrantes da construtora ajuda para instalar trilhos no Nether.',
+      publicWorksGuide:
+        'Apresentou no jogo a iluminação das ruas e as instalações compartilhadas do Departamento de Obras Públicas.',
+      filmingSample:
+        'Compartilhou um vídeo de referência e sugeriu filmar com sombras.',
+      parkArchive:
+        'Registrou em imagens os arredores do parque de diversões e os trilhos e portais do Nether.',
+      filmingMap:
+        'Marcou no mapa os andaimes e as árvores ao redor do castelo n para preparar a gravação do vídeo promocional.',
+      stoneSupply:
+        'Ofereceu-se para entregar pedra regularmente para uma construção.',
+      stoneNeeds:
+        'Explicou que uma construção precisava de bastante material de pedra.',
+      dungeonFloors:
+        'Explicou como foi dividido por pisos o trabalho de construção de uma masmorra.',
+      monorailLoop:
+        'Anunciou que a linha 1 do Monocarril Ace tinha sido concluída como linha circular.',
+      pvpRecruitment:
+        'Convidou jogadores no jogo para um torneio PvP com prémios.',
+      potatoChallenge:
+        'Realizou um desafio de apanhar batatas durante o Ace Fest.',
+      chatBridge: 'Criou o sistema que conecta o chat do jogo ao Discord.',
+      raceAnnounce:
+        'Anunciou a corrida alternativa de barcos e apresentou a pista.',
+      discordRoles:
+        'Criou cargos no Discord para avisar sobre problemas e quedas do servidor.',
+      technicalLecture:
+        'Anunciou a primeira palestra técnica sobre servidores e internet.',
+      summerStall:
+        'Anunciou que teria uma barraca no Festival de Verão de 2022.',
+    },
+    boatCourse:
+      'Construiu a pista anunciada como local da corrida alternativa de barcos.',
+    festival: {
+      title: 'Quem fez o festival de verão acontecer',
+      description:
+        'Jogadores dividiram a preparação dos fogos de artifício, das corridas, do golfe e do PvP.',
+      link: 'Agradecimentos após o festival',
+    },
+    checkedDate: 'Em {date}',
+    unscheduled: 'Data ainda não anunciada',
+    status: {
+      postponed: 'Adiado',
+      held: 'Realizado',
+      mentioned: 'Mencionado',
+      proposals: 'Aberto a propostas',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description:
+          'Neste evento de outono, os jogadores coletaram e entregaram itens específicos.',
+        link: 'Resultados do evento',
+      },
+      witherFestival: {
+        title: 'Festival do Wither',
+        description:
+          'O relatório de resultados do Trick-or-run de 9 de novembro anunciou o adiamento.',
+        link: 'Aviso de adiamento',
+      },
+      winterEvent: {
+        title: 'Evento de inverno',
+        description:
+          'A publicação de resultados de novembro mencionou a possibilidade de realizar um grande evento de inverno.',
+        link: 'Publicação que menciona o evento de inverno',
+      },
+      conceptServer: {
+        title: 'Propostas de servidores temáticos',
+        description:
+          'Jogadores podem sugerir novas formas de jogar para a equipe do servidor avaliar.',
+        link: 'Como enviar uma proposta',
+      },
+    },
+  },
+  fr: {
+    navigation: 'Sur cette page',
+    contributors: 'Contributeurs',
+    roadmap: 'Feuille de route',
+    history: 'Historique des activités',
+    playerName: 'ID Minecraft',
+    skinAlt: 'Visage du skin Minecraft de {name}',
+    discordPostLink: 'Publication originale sur Discord',
+    discordNote:
+      'Rejoignez le serveur Discord officiel pour lire les publications.',
+    profileDetails: {
+      summerFestivalProgram:
+        'A annoncé le programme du festival d’été 2022, dont le feu d’artifice et la projection de la vidéo promotionnelle.',
+      summerFireworksPreparation:
+        'A aidé à préparer le feu d’artifice du festival d’été 2024 et a indiqué que les trois premières rangées étaient prêtes.',
+      summerFireworksSupport:
+        'A aidé à préparer les gros feux d’artifice du festival d’été 2024 et a reçu les remerciements de miin2000.',
+      gameShortcut:
+        'A construit un raccourci dans le jeu et partagé une image du passage terminé.',
+      earlyLibraBuild:
+        'A annoncé dans le chat du jeu la fin d’une construction aux débuts du serveur.',
+      readingCafe:
+        'A aménagé à Ekichika un café où les visiteurs pouvaient lire des livres.',
+      summerGroupPhoto:
+        'A invité les joueurs à participer à la photo de groupe du festival d’été.',
+      newAmagiMainLine:
+        'A annoncé sur le tableau public l’ouverture de la nouvelle ligne principale du chemin de fer d’Amagi.',
+      lobbyHistoryProposal:
+        'A proposé d’intégrer le déménagement vers le nouveau hall à l’histoire du monde et de recréer les anciens halls.',
+      treeFarmMaterials:
+        'A demandé dans le jeu de l’aide pour réunir des matériaux destinés à une ferme d’arbres.',
+      largeBuildRecruitment:
+        'A recruté des volontaires pour une construction de 2 000 × 2 000 en mode Créatif.',
+      photoMeetup:
+        'A indiqué dans le jeu où se réunir pour une photo de groupe.',
+      housingWelcome:
+        'A précisé dans le jeu que les joueurs pouvaient construire des maisons près du bâtiment.',
+      buildingOffer:
+        'A proposé son aide à un autre joueur pour une construction.',
+      pvpTesting: 'A recruté des joueurs pour tester une activité PvP.',
+      floatingIslandRules:
+        'A publié les règles du concours d’îles flottantes et expliqué comment s’inscrire.',
+      animationEncoding:
+        'A encodé et partagé sur Discord une animation au trait dont la seconde moitié était encore en cours.',
+      harvestFestivalGuide:
+        'A annoncé les règles et les dates de la Fête des récoltes de Hatt 2023 et expliqué comment y participer.',
+      workGroup:
+        "A dirigé l'équipe de travaux et invité des joueurs à la rejoindre.",
+      netherTracks:
+        "A demandé aux membres de l'entreprise de construction d'aider à poser des voies dans le Nether.",
+      publicWorksGuide:
+        'A présenté en jeu les lampadaires et les installations communes du service des travaux publics.',
+      filmingSample:
+        'A partagé une vidéo de référence et proposé de filmer avec les ombres activées.',
+      parkArchive:
+        'A documenté en images les environs du parc d’attractions ainsi que des rails et des portails du Nether.',
+      filmingMap:
+        'A indiqué sur une carte les échafaudages et les arbres autour du château n en vue du tournage de la vidéo promotionnelle.',
+      stoneSupply:
+        'A proposé de livrer régulièrement de la pierre pour une construction.',
+      stoneNeeds:
+        'A expliqué qu’une construction nécessitait beaucoup de matériaux en pierre.',
+      dungeonFloors:
+        'A expliqué comment les personnes qui construisaient un donjon s’étaient réparti les étages.',
+      monorailLoop:
+        'A annoncé l’achèvement de la ligne 1 du monorail Ace sous forme de boucle.',
+      pvpRecruitment:
+        'A invité les joueurs en jeu à participer à un tournoi PvP doté de prix.',
+      potatoChallenge:
+        'A organisé un défi de récolte de pommes de terre pendant l’Ace Fest.',
+      chatBridge: 'A créé le système qui relie le chat du jeu à Discord.',
+      raceAnnounce:
+        'A annoncé la course de bateaux de remplacement et présenté son parcours.',
+      discordRoles:
+        'A créé des rôles Discord pour signaler les problèmes et les arrêts du serveur.',
+      technicalLecture:
+        'A annoncé la première présentation technique sur les serveurs et Internet.',
+      summerStall: 'A annoncé la tenue d’un stand au festival d’été de 2022.',
+    },
+    boatCourse:
+      'A construit le parcours annoncé pour la course de bateaux de remplacement.',
+    festival: {
+      title: 'Les personnes derrière le festival d’été',
+      description:
+        'Les joueurs se sont partagé la préparation des feux d’artifice, des courses, du golf et du PvP.',
+      link: 'Remerciements après le festival',
+    },
+    checkedDate: 'Au {date}',
+    unscheduled: 'Date non annoncée',
+    status: {
+      postponed: 'Reporté',
+      held: 'Terminé',
+      mentioned: 'Évoqué',
+      proposals: 'Propositions ouvertes',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description:
+          'Lors de cet événement d’automne, les joueurs ont récolté et livré des objets précis.',
+        link: 'Résultats de l’événement',
+      },
+      witherFestival: {
+        title: 'Festival du Wither',
+        description:
+          'Le compte rendu du Trick-or-run du 9 novembre a annoncé le report.',
+        link: 'Annonce du report',
+      },
+      winterEvent: {
+        title: 'Événement d’hiver',
+        description:
+          'La publication des résultats de novembre a évoqué la possibilité d’un grand événement d’hiver.',
+        link: 'Compte rendu évoquant l’événement d’hiver',
+      },
+      conceptServer: {
+        title: 'Proposer un serveur thématique',
+        description:
+          'Les joueurs peuvent proposer de nouvelles façons de jouer à l’équipe du serveur.',
+        link: 'Comment soumettre une proposition',
+      },
+    },
+  },
+  ko: {
+    navigation: '이 페이지의 목차',
+    contributors: '기여자',
+    roadmap: '로드맵',
+    history: '활동 기록',
+    playerName: 'Minecraft ID',
+    skinAlt: '{name}의 Minecraft 스킨 얼굴',
+    discordPostLink: 'Discord 원문',
+    discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
+    profileDetails: {
+      summerFestivalProgram:
+        '2022년 여름 축제에서 불꽃놀이와 홍보 영상 시사회 등 당일 프로그램을 안내했습니다.',
+      summerFireworksPreparation:
+        '2024년 여름 축제의 불꽃놀이 준비를 돕고 첫 세 줄의 준비를 마쳤다고 알렸습니다.',
+      summerFireworksSupport:
+        '2024년 여름 축제에서 대형 폭죽을 준비하는 데 도움을 주었고, miin2000이 감사를 전했습니다.',
+      gameShortcut:
+        '게임 속 지름길을 만들고 완성한 모습의 사진을 공유했습니다.',
+      earlyLibraBuild:
+        '서버 개설 초기에 게임 채팅으로 건축물의 완공을 알렸습니다.',
+      readingCafe: '에키치카에 방문객이 책을 읽을 수 있는 카페를 지었습니다.',
+      summerGroupPhoto:
+        '게임 안에서 여름 축제 단체 기념사진에 참여할 사람을 모집했습니다.',
+      newAmagiMainLine:
+        '공개 게시판에서 아마기 철도 신아마기 본선 개통을 알렸습니다.',
+      lobbyHistoryProposal:
+        '새 로비로 이사하는 과정을 세계관에 담고 역대 로비를 재현하자고 제안했습니다.',
+      treeFarmMaterials:
+        '게임 안에서 나무 농장에 필요한 재료를 함께 모아 달라고 요청했습니다.',
+      largeBuildRecruitment:
+        '크리에이티브 모드에서 진행 중인 2,000×2,000 규모의 건축에 함께할 사람을 모집했습니다.',
+      photoMeetup: '게임 안에서 단체 기념사진을 찍을 집결 장소를 안내했습니다.',
+      housingWelcome:
+        '게임 안에서 건물 근처에 집을 지어도 된다고 안내했습니다.',
+      buildingOffer: '다른 참가자에게 건축을 돕겠다고 제안했습니다.',
+      pvpTesting: 'PvP 콘텐츠를 시험해 볼 참가자를 모집했습니다.',
+      floatingIslandRules:
+        '떠 있는 섬 콘테스트의 규칙을 정리하고 참가 신청 방법을 안내했습니다.',
+      animationEncoding:
+        '후반부가 미완성인 선화 애니메이션을 인코딩해 Discord에 공유했습니다.',
+      harvestFestivalGuide:
+        '2023년 Hatt 대수확제의 규칙과 일정을 알리고 참가 방법을 안내했습니다.',
+      workGroup: '작업부를 운영하고 함께 작업할 플레이어를 모집했습니다.',
+      netherTracks:
+        '건설 회사 멤버들에게 네더 선로를 놓는 데 도움을 요청했습니다.',
+      publicWorksGuide:
+        '게임에서 공공사업부의 가로등과 공용 시설 정비 활동을 소개했습니다.',
+      filmingSample:
+        '참고 영상을 공유하고 그림자 효과를 켠 촬영을 제안했습니다.',
+      parkArchive:
+        '놀이공원 주변과 네더의 철도 및 포털을 이미지로 기록했습니다.',
+      filmingMap:
+        '홍보 영상 촬영을 준비하며 n성 주변의 발판과 나무 위치를 지도에 표시했습니다.',
+      stoneSupply: '건축을 위해 돌을 정기적으로 가져다주겠다고 제안했습니다.',
+      stoneNeeds: '건축에 석재가 많이 필요하다고 설명했습니다.',
+      dungeonFloors:
+        '여러 사람이 던전을 공동 제작하며 층마다 담당을 나눴다고 설명했습니다.',
+      monorailLoop: '에이스 모노레일 1호선이 순환선으로 완성됐다고 알렸습니다.',
+      pvpRecruitment:
+        '상품이 있는 PvP 대회의 참가자를 게임 안에서 모집했습니다.',
+      potatoChallenge: '에이스 페스티벌에서 감자 모으기 행사를 진행했습니다.',
+      chatBridge: '게임 안의 채팅과 Discord를 연동하는 시스템을 만들었습니다.',
+      raceAnnounce: '대체 보트 경주를 공지하고 경기장을 안내했습니다.',
+      discordRoles: '문제나 서버 중단을 알리는 Discord 역할을 만들었습니다.',
+      technicalLecture:
+        '서버와 인터넷을 주제로 한 첫 기술 강연을 안내했습니다.',
+      summerStall: '2022년 여름 축제에 부스를 연다고 안내했습니다.',
+    },
+    boatCourse: '대체 보트 경주의 경기장으로 안내된 코스를 지었습니다.',
+    festival: {
+      title: '여름 축제를 만든 사람들',
+      description:
+        '플레이어들이 불꽃놀이, 서킷 경주, 골프, PvP 준비를 나누어 맡았습니다.',
+      link: '축제 후기와 감사 인사',
+    },
+    checkedDate: '{date} 기준',
+    unscheduled: '일정 미발표',
+    status: {
+      postponed: '연기',
+      held: '개최 완료',
+      mentioned: '언급됨',
+      proposals: '제안 접수',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description: '지정된 아이템을 모아 제출하는 가을 이벤트를 열었습니다.',
+        link: '이벤트 결과',
+      },
+      witherFestival: {
+        title: '위더 축제',
+        description: '11월 9일 Trick-or-run 결과 보고에서 연기가 공지됐습니다.',
+        link: '연기 공지',
+      },
+      winterEvent: {
+        title: '겨울 이벤트',
+        description:
+          '11월 결과 보고에서 대규모 겨울 이벤트를 열 가능성을 언급했습니다.',
+        link: '겨울 이벤트가 언급된 보고',
+      },
+      conceptServer: {
+        title: '콘셉트 서버 제안',
+        description:
+          '플레이어가 새로운 플레이 방식을 제안하면 운영팀이 내용을 검토합니다.',
+        link: '제안 방법 안내',
+      },
+    },
+  },
+  de: {
+    navigation: 'Auf dieser Seite',
+    contributors: 'Mitwirkende',
+    roadmap: 'Roadmap',
+    history: 'Chronik',
+    playerName: 'Minecraft-ID',
+    skinAlt: 'Gesicht des Minecraft-Skins von {name}',
+    discordPostLink: 'Originalbeitrag auf Discord',
+    discordNote:
+      'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
+    profileDetails: {
+      summerFestivalProgram:
+        'Kündigte das Programm des Sommerfests 2022 mit Feuerwerk und Vorführung des Werbevideos an.',
+      summerFireworksPreparation:
+        'Half beim Feuerwerk für das Sommerfest 2024 und meldete, dass die ersten drei Reihen bereit waren.',
+      summerFireworksSupport:
+        'Half beim Vorbereiten der großen Feuerwerkskörper für das Sommerfest 2024 und erhielt dafür Dank von miin2000.',
+      gameShortcut:
+        'Baute im Spiel eine Abkürzung und zeigte den fertigen Weg auf einem Bild.',
+      earlyLibraBuild:
+        'Meldete in der Anfangszeit des Servers im Spielchat die Fertigstellung eines Bauwerks.',
+      readingCafe:
+        'Baute im Bahnhofsviertel Ekichika ein Café, in dem Besucher Bücher lesen konnten.',
+      summerGroupPhoto:
+        'Lud die Spielenden im Spiel zum Gruppenfoto des Sommerfests ein.',
+      newAmagiMainLine:
+        'Kündigte im öffentlichen Discord-Brett die Eröffnung der neuen Hauptstrecke der Amagi-Bahn an.',
+      lobbyHistoryProposal:
+        'Schlug vor, den Umzug in die neue Lobby in die Geschichte der Welt einzubinden und frühere Lobbys nachzubauen.',
+      treeFarmMaterials:
+        'Bat im Spiel um Hilfe beim Sammeln von Material für eine Baumfarm.',
+      largeBuildRecruitment:
+        'Suchte Mitstreiter für ein Bauprojekt im Kreativmodus mit einer Größe von 2.000 × 2.000.',
+      photoMeetup: 'Nannte im Spiel den Treffpunkt für ein Gruppenfoto.',
+      housingWelcome:
+        'Erklärte im Spiel, dass in der Nähe des Gebäudes Häuser gebaut werden durften.',
+      buildingOffer:
+        'Bot einem anderen Spieler an, bei einem Bauprojekt zu helfen.',
+      pvpTesting: 'Suchte Spieler zum Testen eines PvP-Angebots.',
+      floatingIslandRules:
+        'Veröffentlichte die Regeln des Wettbewerbs für schwebende Inseln und erklärte die Anmeldung.',
+      animationEncoding:
+        'Kodierte eine noch nicht fertiggestellte Animation aus Strichzeichnungen und teilte sie auf Discord.',
+      harvestFestivalGuide:
+        'Veröffentlichte Regeln und Termine für das Hatt-Erntefest 2023 und erklärte, wie man teilnehmen konnte.',
+      workGroup: 'Leitete die Arbeitsgruppe und lud Spieler zur Mitarbeit ein.',
+      netherTracks:
+        'Bat Mitglieder der Baufirma, beim Verlegen von Gleisen im Nether zu helfen.',
+      publicWorksGuide:
+        'Stellte im Spiel die Straßenbeleuchtung und Gemeinschaftseinrichtungen der Abteilung für öffentliche Arbeiten vor.',
+      filmingSample:
+        'Teilte eine Beispielaufnahme und schlug vor, mit aktivierten Schatten zu filmen.',
+      parkArchive:
+        'Dokumentierte die Umgebung des Vergnügungsparks sowie Schienen und Portale im Nether mit Bildern.',
+      filmingMap:
+        'Markierte für die Dreharbeiten zum Werbevideo Gerüste und Bäume rund um n Castle auf einer Karte.',
+      stoneSupply: 'Bot an, regelmäßig Stein für ein Bauprojekt zu liefern.',
+      stoneNeeds:
+        'Erklärte, dass für ein Bauprojekt eine große Menge Stein benötigt wurde.',
+      dungeonFloors:
+        'Erklärte, wie sich die Mitwirkenden beim Bau eines Dungeons die Stockwerke aufteilten.',
+      monorailLoop:
+        'Meldete den Abschluss der Ace-Monorail-Linie 1 als Ringlinie.',
+      pvpRecruitment:
+        'Suchte im Spiel Teilnehmende für ein PvP-Turnier mit Preisen.',
+      potatoChallenge:
+        'Veranstaltete beim Ace Fest eine Aktion zum Kartoffelsammeln.',
+      chatBridge:
+        'Entwickelte das System, das den Spielchat mit Discord verbindet.',
+      raceAnnounce:
+        'Kündigte das alternative Bootsrennen an und stellte die Strecke vor.',
+      discordRoles:
+        'Erstellte Discord-Rollen für Meldungen über Probleme und Serverausfälle.',
+      technicalLecture:
+        'Kündigte den ersten technischen Vortrag über Server und das Internet an.',
+      summerStall: 'Kündigte einen Stand auf dem Sommerfest 2022 an.',
+    },
+    boatCourse:
+      'Baute die Strecke, die für das alternative Bootsrennen angekündigt wurde.',
+    festival: {
+      title: 'Die Menschen hinter dem Sommerfest',
+      description:
+        'Spieler teilten sich die Vorbereitung von Feuerwerk, Rundstreckenrennen, Golf und PvP.',
+      link: 'Danksagung nach dem Fest',
+    },
+    checkedDate: 'Stand {date}',
+    unscheduled: 'Termin noch offen',
+    status: {
+      postponed: 'Verschoben',
+      held: 'Fand statt',
+      mentioned: 'Erwähnt',
+      proposals: 'Vorschläge willkommen',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description:
+          'Bei diesem Herbstevent sammelten Spieler vorgegebene Gegenstände und lieferten sie ab.',
+        link: 'Ergebnisse des Events',
+      },
+      witherFestival: {
+        title: 'Wither-Fest',
+        description:
+          'Die Verschiebung wurde im Ergebnisbericht zu Trick-or-run vom 9. November bekannt gegeben.',
+        link: 'Mitteilung zur Verschiebung',
+      },
+      winterEvent: {
+        title: 'Winterevent',
+        description:
+          'Im Ergebnisbericht vom November wurde die Möglichkeit eines großen Winterevents erwähnt.',
+        link: 'Bericht mit dem Hinweis auf das Winterevent',
+      },
+      conceptServer: {
+        title: 'Vorschläge für Konzeptserver',
+        description:
+          'Spieler können dem Serverteam neue Spielkonzepte zur Prüfung vorschlagen.',
+        link: 'So reichst du einen Vorschlag ein',
+      },
+    },
+  },
+  ru: {
+    navigation: 'На этой странице',
+    contributors: 'Участники',
+    roadmap: 'Дорожная карта',
+    history: 'Хроника',
+    playerName: 'ID в Minecraft',
+    skinAlt: 'Лицо скина {name} в Minecraft',
+    discordPostLink: 'Исходная запись в Discord',
+    discordNote:
+      'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
+    profileDetails: {
+      summerFestivalProgram:
+        'Объявил программу летнего фестиваля 2022 года, в том числе фейерверк и показ рекламного ролика.',
+      summerFireworksPreparation:
+        'Помогал готовить фейерверк к летнему фестивалю 2024 года и сообщил, что первые три ряда готовы.',
+      summerFireworksSupport:
+        'Помогал готовить крупные фейерверки к летнему фестивалю 2024 года, за что miin2000 поблагодарил его.',
+      gameShortcut:
+        'Построил в игре короткий проход и поделился снимком готового маршрута.',
+      earlyLibraBuild:
+        'Сообщил в игровом чате о завершении постройки в первые месяцы работы сервера.',
+      readingCafe:
+        'Построил в районе Экичика кафе, где посетители могли читать книги.',
+      summerGroupPhoto:
+        'Пригласил игроков принять участие в общей фотографии летнего фестиваля.',
+      newAmagiMainLine:
+        'Объявил на открытой доске об открытии новой главной линии железной дороги Амаги.',
+      lobbyHistoryProposal:
+        'Предложил включить переезд в новое лобби в историю мира и воссоздать прежние лобби.',
+      treeFarmMaterials:
+        'Попросил игроков помочь собрать материалы для древесной фермы.',
+      largeBuildRecruitment:
+        'Искал помощников для постройки размером 2 000 × 2 000 в творческом режиме.',
+      photoMeetup: 'Указал в игре место сбора для группового снимка.',
+      housingWelcome:
+        'Объяснил в игре, что рядом с постройкой можно возводить дома.',
+      buildingOffer: 'Предложил другому игроку помощь со строительством.',
+      pvpTesting: 'Пригласил игроков протестировать PvP-мероприятие.',
+      floatingIslandRules:
+        'Опубликовал правила конкурса летающих островов и объяснил, как подать заявку.',
+      animationEncoding:
+        'Закодировал рабочую версию анимации с контурными рисунками и поделился ею в Discord. Вторая половина ещё не была готова.',
+      harvestFestivalGuide:
+        'Объявил правила и расписание фестиваля урожая Hatt 2023 и объяснил, как принять участие.',
+      workGroup:
+        'Руководил рабочей группой и приглашал игроков присоединиться.',
+      netherTracks:
+        'Попросил участников строительной компании помочь проложить рельсы в Нижнем мире.',
+      publicWorksGuide:
+        'Рассказал в игре о фонарях и общих объектах, которыми занимался отдел общественных работ.',
+      filmingSample:
+        'Поделился примером видео и предложил снимать с включёнными тенями.',
+      parkArchive:
+        'Запечатлел на изображениях окрестности парка аттракционов, рельсы и порталы в Нижнем мире.',
+      filmingMap:
+        'При подготовке к съёмкам проморолика отметил на карте строительные леса и деревья вокруг замка n.',
+      stoneSupply: 'Предложил регулярно поставлять камень для стройки.',
+      stoneNeeds:
+        'Объяснил, что для стройки требовалось много каменных материалов.',
+      dungeonFloors:
+        'Рассказал о том, как участники строительства подземелья распределили между собой этажи.',
+      monorailLoop:
+        'Сообщил, что первую линию монорельса Ace замкнули в кольцо.',
+      pvpRecruitment: 'Пригласил игроков на PvP-турнир с призами.',
+      potatoChallenge: 'Провёл на Ace Fest испытание по сбору картофеля.',
+      chatBridge: 'Создал систему, которая связывает игровой чат с Discord.',
+      raceAnnounce:
+        'Объявил об альтернативной гонке на лодках и представил трассу.',
+      discordRoles:
+        'Создал роли Discord для сообщений о неполадках и остановках сервера.',
+      technicalLecture:
+        'Анонсировал первую техническую лекцию о серверах и Интернете.',
+      summerStall:
+        'Объявил об участии со своим прилавком на летнем фестивале 2022 года.',
+    },
+    boatCourse:
+      'Построил трассу, которую объявили местом проведения альтернативной гонки на лодках.',
+    festival: {
+      title: 'Кто помог провести летний фестиваль',
+      description:
+        'Игроки разделили подготовку фейерверков, гонок, гольфа и PvP.',
+      link: 'Благодарности после фестиваля',
+    },
+    checkedDate: 'По состоянию на {date}',
+    unscheduled: 'Дата пока не объявлена',
+    status: {
+      postponed: 'Перенесён',
+      held: 'Состоялось',
+      mentioned: 'Упомянуто',
+      proposals: 'Приём предложений',
+    },
+    roadmapDetails: {
+      trickOrRun: {
+        title: 'Trick-or-run',
+        description:
+          'На этом осеннем событии игроки собирали и сдавали указанные предметы.',
+        link: 'Итоги события',
+      },
+      witherFestival: {
+        title: 'Фестиваль визера',
+        description:
+          'О переносе сообщили 9 ноября в публикации с итогами Trick-or-run.',
+        link: 'Сообщение о переносе',
+      },
+      winterEvent: {
+        title: 'Зимнее событие',
+        description:
+          'В ноябрьской публикации об итогах упоминалась возможность провести крупное зимнее событие.',
+        link: 'Публикация с упоминанием зимнего события',
+      },
+      conceptServer: {
+        title: 'Предложения для тематических серверов',
+        description:
+          'Игроки могут предлагать новые способы игры, а команда сервера рассмотрит идеи.',
+        link: 'Как отправить предложение',
+      },
+    },
+  },
+}
