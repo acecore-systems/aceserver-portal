@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
+sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -1082,6 +1082,8 @@ En noviembre de 2025, ゆり explicó cómo se vinculaban Minecraft y Discord en
 En noviembre de 2025, sekisei propuso una tienda vinculada a las Ace Coins para roles y objetos cosméticos, además de una función para personalizar perfiles.
 
 En diciembre de 2025, sekisei explicó cómo usar Season Creative, un servidor temático. En enero de 2026, informó de que había traspasado su administración a sh31415. [Guía de Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Informe del traspaso de la administración](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+El 4 de diciembre de 2025, sekisei explicó cómo se entraba entonces a Season Creative tomando un bloque de mena de oro como referencia. La captura adjunta mostraba una plaza con mena de oro y raíles. [Indicaciones de acceso de la época](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [Captura adjunta a las indicaciones](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 
 El 14 de diciembre de 2025, sekisei propuso que el servidor planteado anteriormente para el mapa de temporada también cumpliera la función de vestíbulo. [Propuesta para el servidor del mapa de temporada y el vestíbulo](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 

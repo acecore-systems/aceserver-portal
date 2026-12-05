@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
+sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -1082,6 +1082,8 @@ Em novembro de 2025, ゆり explicou como vincular Minecraft e Discord na época
 Em novembro de 2025, sekisei propôs uma loja vinculada às Ace Coins para cargos e itens cosméticos, além de um recurso para personalizar perfis.
 
 Em dezembro de 2025, sekisei publicou orientações para usar o servidor temático Season Creative. Em janeiro de 2026, informou que havia transferido a gestão do servidor para sh31415. [Guia do Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Relato da transferência da gestão](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+Em 4 de dezembro de 2025, sekisei mostrou como se entrava no Season Creative na época, usando um bloco de minério de ouro como referência. A imagem que acompanhava o aviso mostrava uma praça com minério de ouro e trilhos. [Orientação de acesso da época](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [Imagem que acompanhava a orientação](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 
 Em 14 de dezembro de 2025, sekisei propôs que o servidor anteriormente sugerido para o mapa da temporada também funcionasse como lobby. [Proposta para o servidor do mapa da temporada e o lobby](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 

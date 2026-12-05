@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
+sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -1082,6 +1082,8 @@ En novembre 2025, ゆり a expliqué comment lier Minecraft et Discord à l’é
 En novembre 2025, sekisei a proposé une boutique liée aux Ace Coins pour des rôles et des objets cosmétiques, ainsi qu’une fonction de personnalisation du profil.
 
 En décembre 2025, sekisei a publié un guide pour utiliser le serveur thématique Season Creative. En janvier 2026, sekisei a indiqué en avoir transmis la gestion à sh31415. [Guide de Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Compte rendu du transfert de gestion](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+Le 4 décembre 2025, sekisei a expliqué comment accéder à l’époque à Season Creative en prenant un bloc de minerai d’or comme repère. La capture jointe montrait une place avec du minerai d’or et des rails. [Indications de l’époque pour trouver l’entrée](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [Capture accompagnant les indications](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 
 Le 14 décembre 2025, sekisei a proposé que le serveur envisagé pour la carte de saison serve aussi de hall. [Proposition de serveur pour la carte de saison et le hall](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 

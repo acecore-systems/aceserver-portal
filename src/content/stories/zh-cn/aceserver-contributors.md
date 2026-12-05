@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
+sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -1082,6 +1082,8 @@ YM画了一张把浮岛、地面、地下与水下区域结合起来的折衷方
 2025年11月，sekisei提议开设与 Ace Coins 联动、提供身份组和外观道具的商店，并增加自定义个人资料的功能。
 
 2025 年 12 月，sekisei 介绍了概念服 Season Creative 的使用方法。2026 年 1 月，sekisei 报告已将该服务器的管理工作交给 sh31415。 [Season Creative 使用指南](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [管理交接报告](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+2025年12月4日，sekisei 以金矿石方块为地标，说明了当时进入赛季创造服的方法。配图展示了一个有金矿石和铁轨的广场。 [当时的入口说明](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [入口说明所附的广场截图](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 
 2025 年 12 月 14 日，sekisei 提议让之前设想为赛季地图建立的服务器也具备大厅功能。 [赛季地图服务器兼大厅的提案](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
+sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -1082,6 +1082,8 @@ In November 2025, ゆり explained how to link Minecraft and Discord at the time
 In November 2025, sekisei proposed an Ace Coin-linked shop for roles and cosmetic items, along with a feature for customizing profiles.
 
 In December 2025, sekisei posted a guide to using the Season Creative concept server. In January 2026, sekisei reported handing its management over to sh31415. [Season Creative guide](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Management handover report](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+On December 4, 2025, sekisei explained how to enter Season Creative at the time, using a gold ore block as a landmark. The accompanying screenshot showed a plaza with gold ore and rails. [Historical entrance guidance](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [Screenshot accompanying the entrance guidance](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 
 On December 14, 2025, sekisei suggested giving the previously proposed season-map server a lobby function as well. [Season-map server and lobby proposal](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:05e342a5350c59f1a7a77aaf1c0610b0f8da8e6c1a437ec1409d2ec5dc172fc8
+sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -1082,6 +1082,8 @@ Im November 2025 erklärte ゆり, wie man Minecraft und Discord damals verknüp
 Im November 2025 schlug sekisei einen an Ace Coins gekoppelten Shop für Rollen und kosmetische Gegenstände sowie eine Funktion zur Anpassung des Profils vor.
 
 Im Dezember 2025 veröffentlichte sekisei eine Anleitung zur Nutzung des Konzeptservers Season Creative. Im Januar 2026 meldete sekisei, die Verwaltung an sh31415 übergeben zu haben. [Anleitung zu Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Bericht zur Übergabe der Verwaltung](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+Am 4. Dezember 2025 erklärte sekisei den damaligen Zugang zu Season Creative und nannte einen Golderzblock als Orientierungspunkt. Der beigefügte Screenshot zeigte einen Platz mit Golderz und Schienen. [Damals veröffentlichter Hinweis zum Eingang](https://discord.com/channels/737538781024092170/1445004286793879602/1446002104090099843) [Screenshot zum Hinweis auf den Eingang](https://discord.com/channels/737538781024092170/1445004286793879602/1446002145030570015)
 
 Am 14. Dezember 2025 schlug sekisei vor, den zuvor angedachten Server für die Saisonkarte auch als Lobby zu nutzen. [Vorschlag für Saisonkartenserver und Lobby](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 
