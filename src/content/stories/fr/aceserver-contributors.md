@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
+sourceHash: sha256:34a4453a349193d005c333736bcc024436bd9f45bbabc1cb8b218636ccd392bb
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -103,7 +103,9 @@ Le 5 février 2023, b9d08b a proposé de développer le RPG en chapitres courts 
 
 En juillet 2023, ゆり a présenté, dans une annonce d’Ace Lab, l’alliance entre le Village du dieu de la Lune et le groupe de création RPG. L’annonce indiquait BM\_yurikun et \_BE\_golden\_cokka comme responsables à l’époque, et amya7238 et \_BE\_golden\_cokka parmi les premiers membres. La course de bateaux sur glace ACE1GP et la création de RPG figuraient parmi les activités envisagées.
 
-En juillet 2023, あすたん a présenté le royaume d’Asutan comme une communauté qui fournissait des matériaux et aidait à niveler le terrain et à creuser à ciel ouvert. En août, Yukke a montré des photos des installations et équipements du royaume de Kuwa et expliqué que les membres pouvaient les utiliser.
+Le royaume d’Asutan a été fondé le 18 décembre 2022. Selon la chronologie du wiki officiel, il a fusionné avec l’Empire Sega le 3 janvier 2023. Le 22 février, il a quitté l’empire et commencé à collaborer avec le royaume de Kuwa. [Chronologie du royaume d’Asutan](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
+
+En juillet 2023, あすたん a présenté le royaume d’Asutan comme une communauté qui fournissait des matériaux et aidait à niveler le terrain et à creuser à ciel ouvert. En août, Yukke a montré des photos des installations et équipements du royaume de Kuwa et expliqué que les membres pouvaient les utiliser. Le 1er août, le royaume d’Asutan a aussi commencé à construire une boutique pour distribuer les matériaux qu’il produisait. [Début de la construction de la boutique](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
 
 En septembre 2023, タケ a présenté la Compagnie Take du monorail Ace. La présentation indiquait Take\_no\_niwa comme responsable et sekisei0077 et HeroTree comme premiers membres. Elle expliquait aussi le fonctionnement du groupe et comment le contacter. タケ a aussi annoncé que le monorail Ace avait été reconnu comme communauté et précisé comment utiliser ses services.
 

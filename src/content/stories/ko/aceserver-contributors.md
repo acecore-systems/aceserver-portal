@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
+sourceHash: sha256:34a4453a349193d005c333736bcc024436bd9f45bbabc1cb8b218636ccd392bb
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -103,7 +103,9 @@ taka8621은 피글린과의 물물교환으로 자갈을 얻을 수 있다고 �
 
 2023년 7월, ゆり는 Ace Lab 발표에서 달의 신 마을과 RPG 제작부의 동맹을 소개했습니다. 당시 책임자로 BM\_yurikun과 \_BE\_golden\_cokka, 초기 구성원으로 amya7238과 \_BE\_golden\_cokka를 소개했습니다. 활동 계획에는 얼음 위 보트 경주 ACE1GP와 RPG 제작이 포함됐습니다.
 
-2023년 7월, あすたん은 Asutan 왕국을 자재를 공급하고 정지 작업과 노천 굴착을 돕는 커뮤니티로 소개했습니다. 8월에 Yukke는 쿠와 왕국의 시설과 장치를 사진으로 소개하고 구성원들이 이용할 수 있다고 알렸습니다.
+Asutan 왕국은 2022년 12월 18일에 설립됐습니다. 공식 위키의 연표에 따르면 2023년 1월 3일 세가 제국과 통합했고, 2월 22일 제국을 떠나 같은 날 쿠와 왕국과 협력하기 시작했습니다. [Asutan 왕국 활동 연표](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
+
+2023년 7월, あすたん은 Asutan 왕국을 자재를 공급하고 정지 작업과 노천 굴착을 돕는 커뮤니티로 소개했습니다. 8월에 Yukke는 쿠와 왕국의 시설과 장치를 사진으로 소개하고 구성원들이 이용할 수 있다고 알렸습니다. 8월 1일에는 왕국에서 생산한 자재를 배포할 상점의 공사도 시작했습니다. [상점 공사 시작 기록](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
 
 2023년 9월, タケ는 에이스 모노레일 타케 회사를 소개하며 책임자로 Take\_no\_niwa, 초기 구성원으로 sekisei0077과 HeroTree를 적었습니다. 운영 및 문의 방법도 안내했습니다. タケ는 당시 에이스 모노레일이 커뮤니티로 인정받았다는 소식과 서비스 이용 방법도 안내했습니다.
 

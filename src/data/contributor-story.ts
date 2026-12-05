@@ -338,7 +338,7 @@ export const roadmapEntries = [
 ] as const satisfies readonly RoadmapEntry[]
 
 type RoadmapId = (typeof roadmapEntries)[number]['id']
-export const roadmapCheckedDate = '2026-12-05'
+export const roadmapCheckedDate = '2026-12-06'
 
 export interface ContributorStoryCopy {
   navigation: string

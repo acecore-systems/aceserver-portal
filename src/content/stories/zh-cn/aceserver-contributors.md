@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
+sourceHash: sha256:34a4453a349193d005c333736bcc024436bd9f45bbabc1cb8b218636ccd392bb
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -103,7 +103,9 @@ taka8621 提醒大家可以通过与猪灵以物易物获得沙砾。KOTA-SAN �
 
 2023 年 7 月，ゆり 在 Ace Lab 的公告中介绍了月神村与 RPG 制作部的联盟。公告记载，当时的负责人为 BM\_yurikun 和 \_BE\_golden\_cokka，早期成员包括 amya7238 和 \_BE\_golden\_cokka。公告列出的活动方向包括冰上划船比赛 ACE1GP 和 RPG 制作。
 
-2023年7月，あすたん将 Asutan 王国介绍为提供材料并协助整地和露天挖掘的社区。8月，Yukke配图介绍 Kuwa 王国的设施与装置，并说明成员可以使用它们。
+Asutan 王国成立于 2022 年 12 月 18 日。官方 Wiki 的年表记载，该王国于 2023 年 1 月 3 日并入 Sega 帝国，2 月 22 日退出，并于同一天开始与 Kuwa 王国合作。 [Asutan 王国活动年表](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
+
+2023年7月，あすたん将 Asutan 王国介绍为提供材料并协助整地和露天挖掘的社区。8月，Yukke配图介绍 Kuwa 王国的设施与装置，并说明成员可以使用它们。 8 月 1 日，Asutan 王国还启动了商店建设，计划在这里分发王国生产的材料。 [商店动工记录](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
 
 2023年9月，タケ介绍了 Ace Monorail Take 公司，列出负责人 Take\_no\_niwa 和初期成员 sekisei0077、HeroTree，并说明了运营和咨询方式。タケ还告知大家，Ace Monorail 当时已被认定为社区，并说明如何使用其服务。
 

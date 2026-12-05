@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:37f73ac179a6fb535dbc6f88e76e63dfb0cb6ccb925fa354b9a1373eb3e7e00f
+sourceHash: sha256:34a4453a349193d005c333736bcc024436bd9f45bbabc1cb8b218636ccd392bb
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -103,7 +103,9 @@ On February 5, 2023, b9d08b proposed developing the RPG in short chapters so pla
 
 In July 2023, ゆり introduced an alliance between the Village of the Moon God and the RPG Creation Group in an Ace Lab announcement. It named BM\_yurikun and \_BE\_golden\_cokka as the leaders at the time, and amya7238 and \_BE\_golden\_cokka as early members. The activities outlined included ACE1GP ice boat racing and RPG creation.
 
-In July 2023, あすたん introduced Asutan Kingdom as a community that supplied materials and helped with land clearing and open-pit excavation. In August, Yukke shared photos of Kuwa Kingdom’s facilities and equipment and explained that members could use them.
+Asutan Kingdom was founded on December 18, 2022. Its official wiki timeline records that it merged with the Sega Empire on January 3, 2023, then left the empire and began working with Kuwa Kingdom on February 22. [Asutan Kingdom timeline](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
+
+In July 2023, あすたん introduced Asutan Kingdom as a community that supplied materials and helped with land clearing and open-pit excavation. In August, Yukke shared photos of Kuwa Kingdom’s facilities and equipment and explained that members could use them. On August 1, Asutan Kingdom also began building a shop to distribute materials it produced. [Record of the shop construction](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
 
 In September 2023, タケ introduced the Ace Monorail Take Company, listing Take\_no\_niwa as leader and sekisei0077 and HeroTree as early members. The introduction also covered how the group operated and how to contact it. タケ also announced that Ace Monorail had been recognized as a community at the time and explained how to use its services.
 
