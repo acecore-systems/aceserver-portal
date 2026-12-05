@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:5dff04128f9d16fae4aa5414e47b7a40c8230d0139422bb737c30124bfe02bad
+sourceHash: sha256:0a3114a00a5be6b94342d29bd4fbb6f168626b5f869de932056877316d9d42de
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -492,6 +492,8 @@ Le 17 janvier 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; a expliqué commen
 En février et en août 2026, sh a présenté les activités de préparation d’événements et de communication non officielle du comité de revitalisation d’Aceserver et a lancé un appel à de nouveaux membres.
 
 En février 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; a sollicité des photos pour des publications promotionnelles sur les réseaux sociaux. LuMiSIA\_&#26376;&#31070;&#24736;&#33673;, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;, Amagi\_467, Moon\_666, CP-sinzin, Yukke et あすたん ont proposé des photos pour des publications promotionnelles sur les réseaux sociaux.
+
+Le 12 février 2026, KITUNEKO0605 a publié sur le Discord public d’Aceserver une animation de dix secondes montrant le mot Ace et un personnage à un seul œil. [Animation partagée par KITUNEKO0605](https://discord.com/channels/737538781024092170/882222021617012756/1471351366537580628)
 
 En février 2026, End&#12539;コッカー a annoncé le concours photo d’Aceserver et indiqué que les candidatures étaient prévues du 16 au 28 février. Des exemples ont été préparés par End&#12539;コッカー pour la catégorie générale et celle de l’équipe de gestion. キツネコ a présenté une photo de travaux de drainage en cours. [Annonce du concours photo de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 

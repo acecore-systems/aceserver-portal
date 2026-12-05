@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:5dff04128f9d16fae4aa5414e47b7a40c8230d0139422bb737c30124bfe02bad
+sourceHash: sha256:0a3114a00a5be6b94342d29bd4fbb6f168626b5f869de932056877316d9d42de
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -492,6 +492,8 @@ Am 17. Januar 2026 erklärte LuMiSIA\_&#26376;&#31070;&#24736;&#33673; im Discor
 Im Februar und im August 2026 stellte sh die Veranstaltungsplanung und die inoffizielle Öffentlichkeitsarbeit des Belebungskomitees von Aceserver vor und suchte neue Mitglieder.
 
 Im Februar 2026 bat LuMiSIA\_&#26376;&#31070;&#24736;&#33673; um Fotos für Werbebeiträge in sozialen Medien. LuMiSIA\_&#26376;&#31070;&#24736;&#33673;, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;, Amagi\_467, Moon\_666, CP-sinzin, Yukke und あすたん reichten Fotos zur Auswahl für Werbebeiträge in den sozialen Medien ein.
+
+Am 12. Februar 2026 veröffentlichte KITUNEKO0605 im öffentlichen Discord von Aceserver eine zehnsekündige Animation mit dem Schriftzug Ace und einer einäugigen Figur. [Von KITUNEKO0605 geteilte Animation](https://discord.com/channels/737538781024092170/882222021617012756/1471351366537580628)
 
 Im Februar 2026 kündigte End&#12539;コッカー den Aceserver-Fotowettbewerb an und gab den 16. bis 28. Februar als Einreichungszeitraum an. End&#12539;コッカー bereitete Beispiele für die allgemeine Kategorie und die Kategorie für das Serverteam vor. キツネコ reichte ein Foto von laufenden Entwässerungsarbeiten ein. [Ankündigung des Fotowettbewerbs 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 

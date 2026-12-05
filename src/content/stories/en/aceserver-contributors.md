@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:5dff04128f9d16fae4aa5414e47b7a40c8230d0139422bb737c30124bfe02bad
+sourceHash: sha256:0a3114a00a5be6b94342d29bd4fbb6f168626b5f869de932056877316d9d42de
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -492,6 +492,8 @@ On January 17, 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; explained how to 
 In February and August 2026, sh introduced the Aceserver Revitalization Committee’s event planning and unofficial promotional activities and invited people to join.
 
 In February 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; asked players to submit photos for social media posts. LuMiSIA\_&#26376;&#31070;&#24736;&#33673;, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;, Amagi\_467, Moon\_666, CP-sinzin, Yukke, and あすたん submitted photos for consideration for social media posts.
+
+On February 12, 2026, KITUNEKO0605 posted a ten-second animation featuring the word Ace and a one-eyed character in Aceserver’s public Discord. [Animation shared by KITUNEKO0605](https://discord.com/channels/737538781024092170/882222021617012756/1471351366537580628)
 
 In February 2026, End&#12539;コッカー announced the Aceserver Photo Contest and listed February 16 to 28 as the submission period. End&#12539;コッカー provided sample submissions for both the general and staff categories. キツネコ entered a photo showing drainage work in progress. [2026 Photo Contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 

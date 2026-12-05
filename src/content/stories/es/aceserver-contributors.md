@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:5dff04128f9d16fae4aa5414e47b7a40c8230d0139422bb737c30124bfe02bad
+sourceHash: sha256:0a3114a00a5be6b94342d29bd4fbb6f168626b5f869de932056877316d9d42de
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -492,6 +492,8 @@ El 17 de enero de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; explicó cómo
 En febrero y agosto de 2026, sh presentó las actividades de organización de eventos y difusión no oficial del Comité de Revitalización de Aceserver, y buscó nuevos miembros.
 
 En febrero de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; solicitó fotos para publicaciones promocionales en redes sociales. LuMiSIA\_&#26376;&#31070;&#24736;&#33673;, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;, Amagi\_467, Moon\_666, CP-sinzin, Yukke y あすたん enviaron fotos para que se consideraran para publicaciones promocionales en redes sociales.
+
+El 12 de febrero de 2026, KITUNEKO0605 publicó en el Discord público de Aceserver una animación de diez segundos con la palabra Ace y un personaje de un solo ojo. [Animación compartida por KITUNEKO0605](https://discord.com/channels/737538781024092170/882222021617012756/1471351366537580628)
 
 En febrero de 2026, End&#12539;コッカー anunció el Concurso de Fotografía de Aceserver e indicó que las fotos podían enviarse del 16 al 28 de febrero. Preparó ejemplos de participación para las categorías general y del equipo de gestión. キツネコ presentó una foto de un trabajo de drenaje en curso. [Anuncio del Concurso de Fotografía de 2026](https://discord.com/channels/737538781024092170/774152638450237460/1471148847119208731)
 
