@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
+sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -139,9 +139,11 @@ Dans les archives de l’ancien salon Discord d’E-ha Radio, KOTA-SAN a soutenu
 
 À l’automne 2021, てぃあ a aménagé un espace pour les décorations de Noël à côté de l’hôtel de ville, construit le sapin et invité les joueurs à participer à la décoration. YM a annoncé avoir construit une maison de Noël.
 
-Le 2 décembre 2020, syu\_kuri\_mu\_ a invité les autres joueurs à participer à une séance photo dans les bains du jeu. [Invitation à la séance photo dans les bains](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
+Le 1er décembre 2020, syu\_kuri\_mu\_ a invité les autres joueurs à participer à une séance photo dans les bains du jeu. [Invitation à la séance photo dans les bains](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
-Le 22 février 2021, Kuro neko a indiqué prévoir de filmer avec des shaders après l'installation des lampadaires. Le 9 mars, schall\_pvp\_xd a annoncé un événement pour le jour même et a orienté les joueurs vers le salon Discord dédié aux événements. [Projet de film après l'installation des lampadaires](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Annonce de l'événement du jour](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indication du salon Discord dédié aux événements](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+Le 21 février 2021, Kuro neko a indiqué prévoir de filmer avec des shaders après l'installation des lampadaires. Le 9 mars, schall\_pvp\_xd a annoncé un événement pour le jour même et a orienté les joueurs vers le salon Discord dédié aux événements. [Projet de film après l'installation des lampadaires](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Annonce de l'événement du jour](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indication du salon Discord dédié aux événements](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+
+Le 21 février 2021, Kuro neko a partagé cinq captures de la ville, du crépuscule à la nuit. On y voit des rues éclairées, une place et une grande carte bordée de lumières. [Place au crépuscule](https://discord.com/channels/737538781024092170/737538781024092173/812929264072392716) [Rue bordée de lampadaires](https://discord.com/channels/737538781024092170/737538781024092173/812930054111756288) [Rue bordée de bâtiments en bois la nuit](https://discord.com/channels/737538781024092170/737538781024092173/812930085014994994) [Rue vue dans l’autre sens](https://discord.com/channels/737538781024092170/737538781024092173/812930170091864064) [Carte bordée de lumières](https://discord.com/channels/737538781024092170/737538781024092173/812930328427495444)
 
 Le 31 mars 2021, KITUNEKO0605 a fait visiter le casino et le musée d'art en jeu et a présenté un château construit par un joueur spécialisé dans la construction. [Visite du casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visite du musée d'art](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Présentation du château](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
 
@@ -487,7 +489,7 @@ Le 19 janvier 2021, AristOf\_bird a proposé que les visiteurs de la ruelle des 
 
 Le 26 janvier 2021, Jagdsolid a annoncé que la cabane de pêche était terminée. [Annonce de l’achèvement de la cabane de pêche](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 
-Le 13 février 2021, bamoshi4869 a expliqué diriger l'équipe de travaux et a invité les personnes souhaitant travailler avec d'autres joueurs à la rejoindre. [Invitation à rejoindre l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+Le 12 février 2021, bamoshi4869 a expliqué diriger l'équipe de travaux et a invité les personnes souhaitant travailler avec d'autres joueurs à la rejoindre. [Invitation à rejoindre l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 En janvier 2021, bamoshi4869 a préparé et annoncé le démantèlement d’une forteresse du Nether. Le même mois, yizu\_TrPf a réalisé en mode Créatif un prototype de maison à mécanismes et a également réuni des matériaux.
 

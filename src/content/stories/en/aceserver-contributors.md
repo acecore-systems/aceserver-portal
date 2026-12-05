@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
+sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -139,9 +139,11 @@ In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 b
 
 In autumn 2021, てぃあ prepared a spot for a Christmas display beside the town hall, built the tree, and invited people to help decorate. YM reported building a Christmas house.
 
-On December 2, 2020, syu\_kuri\_mu\_ invited other players to join a photo shoot at an in-game bathhouse. [Invitation to the bathhouse photo shoot](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
+On December 1, 2020, syu\_kuri\_mu\_ invited other players to join a photo shoot at an in-game bathhouse. [Invitation to the bathhouse photo shoot](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
-On February 22, 2021, Kuro neko said they planned to film with shaders once the streetlights were in place. On March 9, schall\_pvp\_xd announced an event for that day and directed players to the Discord event room for details. [Plan to film after the streetlights were installed](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Same-day event announcement](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Directions to the Discord event room](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+On February 21, 2021, Kuro neko said they planned to film with shaders once the streetlights were in place. On March 9, schall\_pvp\_xd announced an event for that day and directed players to the Discord event room for details. [Plan to film after the streetlights were installed](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Same-day event announcement](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Directions to the Discord event room](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+
+On February 21, 2021, Kuro neko shared five screenshots showing the town from dusk into night. The scenes include illuminated streets, a square, and a large map bordered by lights. [Square at dusk](https://discord.com/channels/737538781024092170/737538781024092173/812929264072392716) [Street lined with lamps](https://discord.com/channels/737538781024092170/737538781024092173/812930054111756288) [Wooden buildings along the street at night](https://discord.com/channels/737538781024092170/737538781024092173/812930085014994994) [Street from another direction](https://discord.com/channels/737538781024092170/737538781024092173/812930170091864064) [Map bordered by lights](https://discord.com/channels/737538781024092170/737538781024092173/812930328427495444)
 
 On March 31, 2021, KITUNEKO0605 showed players the casino and art museum in-game and introduced a castle built by a player who specialized in building. [Casino tour](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Art museum tour](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Castle introduction](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
 
@@ -487,7 +489,7 @@ On January 19, 2021, AristOf\_bird proposed turning the Yokai Alley build into a
 
 On January 26, 2021, Jagdsolid reported that the fishing hut was finished. [Fishing hut completion report](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 
-On February 13, 2021, bamoshi4869 said they ran the Work Group and invited anyone who wanted to work alongside other players to join. [Invitation to the Work Group](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+On February 12, 2021, bamoshi4869 said they ran the Work Group and invited anyone who wanted to work alongside other players to join. [Invitation to the Work Group](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 In January 2021, bamoshi4869 announced a plan to dismantle a Nether fortress. That month, yizu\_TrPf prototyped a house with mechanical contraptions in Creative mode and also gathered materials.
 

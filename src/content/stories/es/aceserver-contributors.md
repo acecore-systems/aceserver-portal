@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
+sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -139,9 +139,11 @@ En los registros del antiguo canal de Discord de E-ha Radio, KOTA-SAN colaboró 
 
 En otoño de 2021, てぃあ preparó un espacio para las decoraciones navideñas al lado del ayuntamiento, construyó el árbol e invitó a colaborar con la decoración. YM informó de que había construido una casa navideña.
 
-El 2 de diciembre de 2020, syu\_kuri\_mu\_ invitó a otros jugadores a participar en una sesión de fotos en unos baños del juego. [Invitación a la sesión de fotos en los baños](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
+El 1 de diciembre de 2020, syu\_kuri\_mu\_ invitó a otros jugadores a participar en una sesión de fotos en unos baños del juego. [Invitación a la sesión de fotos en los baños](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
-El 22 de febrero de 2021, Kuro neko dijo que pensaba grabar con shaders una vez instaladas las farolas. El 9 de marzo, schall\_pvp\_xd anunció un evento para ese día e indicó que los detalles estaban en el canal de eventos de Discord. [Plan de grabación después de instalar las farolas](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Anuncio del evento del día](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indicación del canal de eventos](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+El 21 de febrero de 2021, Kuro neko dijo que pensaba grabar con shaders una vez instaladas las farolas. El 9 de marzo, schall\_pvp\_xd anunció un evento para ese día e indicó que los detalles estaban en el canal de eventos de Discord. [Plan de grabación después de instalar las farolas](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Anuncio del evento del día](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indicación del canal de eventos](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+
+El 21 de febrero de 2021, Kuro neko compartió cinco capturas de la ciudad desde el atardecer hasta la noche. Las imágenes muestran calles iluminadas, una plaza y un mapa grande rodeado de luces. [Plaza al atardecer](https://discord.com/channels/737538781024092170/737538781024092173/812929264072392716) [Calle con farolas](https://discord.com/channels/737538781024092170/737538781024092173/812930054111756288) [Calle con edificios de madera por la noche](https://discord.com/channels/737538781024092170/737538781024092173/812930085014994994) [La calle desde otra dirección](https://discord.com/channels/737538781024092170/737538781024092173/812930170091864064) [Mapa rodeado de luces](https://discord.com/channels/737538781024092170/737538781024092173/812930328427495444)
 
 El 31 de marzo de 2021, KITUNEKO0605 mostró en el juego el casino y el museo de arte y presentó un castillo de un jugador especializado en construcción. [Visita al casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Visita al museo de arte](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Presentación del castillo](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
 
@@ -487,7 +489,7 @@ El 19 de enero de 2021, AristOf\_bird propuso que los visitantes del Callejón Y
 
 El 26 de enero de 2021, Jagdsolid informó de que la caseta de pesca estaba terminada. [Anuncio de la finalización de la caseta de pesca](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 
-El 13 de febrero de 2021, bamoshi4869 explicó que dirigía el Grupo de Trabajo e invitó a participar a quienes quisieran colaborar con otros jugadores. [Invitación al Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+El 12 de febrero de 2021, bamoshi4869 explicó que dirigía el Grupo de Trabajo e invitó a participar a quienes quisieran colaborar con otros jugadores. [Invitación al Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 En enero de 2021, bamoshi4869 planificó y anunció el desmantelamiento de una fortaleza del Nether. Ese mes, yizu\_TrPf hizo un prototipo de una casa con mecanismos en modo creativo y también reunió materiales.
 

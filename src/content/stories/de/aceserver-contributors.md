@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:5d399c8e0ef5f8a192a12f6375a39bffce3d74ce7fdae21d4bf5072e9479081a
+sourceHash: sha256:9e9c531018a88a11c1978dda9c64bf554066bf2f763c33e734653a8634c756ba
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -139,9 +139,11 @@ Laut den Aufzeichnungen aus dem früheren Discord-Kanal von E-ha Radio unterstü
 
 Im Herbst 2021 richtete てぃあ neben dem Rathaus einen Platz für Weihnachtsschmuck ein, baute den Baum und lud zum Schmücken ein. YM berichtete, ein Weihnachtshaus gebaut zu haben.
 
-Am 2. Dezember 2020 lud syu\_kuri\_mu\_ andere Spieler zu einem Fototermin in einem Badehaus im Spiel ein. [Einladung zu einem Fototermin im Badehaus](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
+Am 1. Dezember 2020 lud syu\_kuri\_mu\_ andere Spieler zu einem Fototermin in einem Badehaus im Spiel ein. [Einladung zu einem Fototermin im Badehaus](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
-Am 22. Februar 2021 berichtete Kuro neko von dem Plan, nach der Installation der Straßenlampen mit Shadern zu filmen. Am 9. März kündigte schall\_pvp\_xd für denselben Tag eine Veranstaltung an und verwies für Einzelheiten auf den Veranstaltungskanal in Discord. [Aufnahmeplan nach der Installation der Straßenlampen](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Veranstaltungsankündigung für denselben Tag](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Hinweis zum Discord-Kanal](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+Am 21. Februar 2021 berichtete Kuro neko von dem Plan, nach der Installation der Straßenlampen mit Shadern zu filmen. Am 9. März kündigte schall\_pvp\_xd für denselben Tag eine Veranstaltung an und verwies für Einzelheiten auf den Veranstaltungskanal in Discord. [Aufnahmeplan nach der Installation der Straßenlampen](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Veranstaltungsankündigung für denselben Tag](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Hinweis zum Discord-Kanal](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+
+Am 21. Februar 2021 teilte Kuro neko fünf Screenshots der Stadt in der Dämmerung und bei Nacht. Darauf sind beleuchtete Straßen, ein Platz und eine große, von Lichtern eingefasste Karte zu sehen. [Platz in der Dämmerung](https://discord.com/channels/737538781024092170/737538781024092173/812929264072392716) [Straße mit Laternen](https://discord.com/channels/737538781024092170/737538781024092173/812930054111756288) [Straße mit Holzgebäuden bei Nacht](https://discord.com/channels/737538781024092170/737538781024092173/812930085014994994) [Straße aus der Gegenrichtung](https://discord.com/channels/737538781024092170/737538781024092173/812930170091864064) [Von Lichtern eingefasste Karte](https://discord.com/channels/737538781024092170/737538781024092173/812930328427495444)
 
 Am 31. März 2021 zeigte KITUNEKO0605 im Spiel das Casino und das Kunstmuseum und stellte ein Schloss vor, das ein auf Bauprojekte spezialisierter Spieler errichtet hatte. [Führung durch das Casino](https://discord.com/channels/737538781024092170/737538781024092173/826826587571355708) [Führung durch das Kunstmuseum](https://discord.com/channels/737538781024092170/737538781024092173/826827386817085451) [Vorstellung des Schlosses](https://discord.com/channels/737538781024092170/737538781024092173/826828860741386261)
 
@@ -487,7 +489,7 @@ Am 19. Januar 2021 schlug AristOf\_bird vor, die im Bau befindliche Yokai-Gasse 
 
 Am 26. Januar 2021 meldete Jagdsolid, dass die Angelhütte fertig war. [Fertigstellung der Angelhütte](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 
-Am 13. Februar 2021 erklärte bamoshi4869, die Arbeitsgruppe zu leiten, und lud alle ein, die sich an gemeinsamen Arbeiten beteiligen wollten. [Einladung zur Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+Am 12. Februar 2021 erklärte bamoshi4869, die Arbeitsgruppe zu leiten, und lud alle ein, die sich an gemeinsamen Arbeiten beteiligen wollten. [Einladung zur Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
 
 Im Januar 2021 kündigte bamoshi4869 an, eine Netherfestung abbauen zu wollen. Im selben Monat entwarf yizu\_TrPf im Kreativmodus einen Prototyp für ein Haus mit Mechanismen und sammelte auch Materialien.
 
