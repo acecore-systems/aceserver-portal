@@ -2,9 +2,9 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
+sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-05T00:00:00+09:00
+lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -61,7 +61,7 @@ Le 12 février 2021, kuroneko229 a annoncé que le tronçon reliant la gare de C
 
 En mars 2021, kuroneko229 a présenté le service des travaux publics en indiquant que Kuro neko2229 en était alors le responsable. En novembre 2022, kuroneko229 a fait le point sur les réalisations du groupe, devenu le service des travaux privés, dont un métro, des routes dans le Nether, des lampadaires, un quartier commerçant et des appartements.
 
-En décembre 2020, Mugi a construit le local du club technique des circuits RS et en a annoncé l’achèvement. Mugi a présenté les activités du club technique des circuits RS et son responsable, sousuke3018. Dans la présentation de l’Empire SEGA, segarikihiro était cité comme responsable à l’époque.
+En décembre 2020, Mugi a construit le local du club technique des circuits RS et en a annoncé l’achèvement. Mugi a présenté les activités du club technique des circuits RS et son responsable, sousuke3018.
 
 Le responsable du groupe du parc d’attractions, kurenohachi (Hachi), a annoncé qu’un emplacement avait été choisi pour le projet avec l’aide d’autres personnes. Dans une publication sur le royaume de Kuwa, Yukke a indiqué que yukke40901 en était le responsable et invité les joueurs à participer à la construction du château et de la capitale. Nishikino Sega a annoncé que le groupe Eirin-tai soutiendrait les activités du royaume de Kuwa.
 

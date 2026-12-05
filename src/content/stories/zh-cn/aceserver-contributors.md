@@ -2,9 +2,9 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
+sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-05T00:00:00+09:00
+lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -61,7 +61,7 @@ KOTA-SAN 在旧 Discord 发布的 Aceserver 观光协会介绍中，将 MKOTA_SA
 
 2021 年 3 月，kuroneko229 介绍了公共事业部，并在帖子中将 Kuro neko2229 列为当时的负责人。2022 年 11 月，kuroneko229 报告了更名为民间事业部后参与的项目，包括地铁、下界道路、路灯、商业街和公寓。
 
-2020 年 12 月，Mugi 建造了 RS 电路技术部的活动室，并报告已完工。 Mugi 介绍了 RS 电路技术部的活动及负责人 sousuke3018。SEGA 帝国的介绍记载，当时的负责人为 segarikihiro。
+2020 年 12 月，Mugi 建造了 RS 电路技术部的活动室，并报告已完工。 Mugi 介绍了 RS 电路技术部的活动及负责人 sousuke3018。
 
 游乐园组负责人 kurenohachi（Hachi）报告称，在其他人的帮助下确定了拟建地点。Yukke 在介绍 Kuwa 王国的帖子中将 yukke40901 列为负责人，并招募玩家参与城堡和王都的建造。Nishikino Sega 表示，永琳队将支持 Kuwa 王国的活动。
 

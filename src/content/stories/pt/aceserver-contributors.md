@@ -2,9 +2,9 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
+sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-05T00:00:00+09:00
+lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -61,7 +61,7 @@ Em 12 de fevereiro de 2021, kuroneko229 informou que o trecho entre a estação 
 
 Em março de 2021, kuroneko229 apresentou o Departamento de Obras Públicas, citando Kuro neko2229 como líder na época. Em novembro de 2022, relatou obras do grupo, que então se chamava Departamento de Obras Privadas, como metrô, estradas no Nether, iluminação pública, uma área comercial e apartamentos.
 
-Em dezembro de 2020, Mugi construiu a sede do Clube Técnico de Circuitos RS e informou que a obra estava concluída. Mugi apresentou as atividades do Clube Técnico de Circuitos RS e seu líder, sousuke3018. Na apresentação do Império SEGA, segarikihiro foi citado como líder na época.
+Em dezembro de 2020, Mugi construiu a sede do Clube Técnico de Circuitos RS e informou que a obra estava concluída. Mugi apresentou as atividades do Clube Técnico de Circuitos RS e seu líder, sousuke3018.
 
 O líder do Grupo do Parque de Diversões, kurenohachi (Hachi), informou que o terreno para o projeto havia sido escolhido com a ajuda de outras pessoas. Em uma publicação sobre o Reino de Kuwa, Yukke citou yukke40901 como líder e convidou jogadores a participar da construção do castelo e da capital. Nishikino Sega anunciou que o grupo Eirin-tai apoiaria as atividades do Reino de Kuwa.
 

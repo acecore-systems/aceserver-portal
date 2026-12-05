@@ -254,6 +254,36 @@ export const contributorProfiles = [
     playerName: 'yanyan_fafnir',
     image: '/uploads/contributors/yanyan_fafnir.png',
   },
+  {
+    id: 'lobbyHistoryProposal',
+    name: 'taka8621',
+    month: '2022-06',
+    source:
+      'https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'taka8621',
+    image: '/uploads/contributors/taka8621.png',
+  },
+  {
+    id: 'treeFarmMaterials',
+    name: 'ringoponn',
+    month: '2021-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/880025621185581077',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/ringoponn.png
+    playerName: 'ringoponn',
+    image: '/uploads/contributors/ringoponn.png',
+  },
+  {
+    id: 'largeBuildRecruitment',
+    name: 'shu8',
+    month: '2021-07',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/865557677844725760',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'shu8',
+    image: '/uploads/contributors/shu8.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -342,6 +372,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      lobbyHistoryProposal:
+        '新ロビーへの移行を世界の設定に組み込み、歴代のロビーを作る案を出しました。',
+      treeFarmMaterials:
+        'ツリーファームの資材集めをゲーム内で手伝ってほしいと呼びかけました。',
+      largeBuildRecruitment:
+        'クリエイティブで進めていた2,000×2,000規模の建築に協力する人を募りました。',
       photoMeetup: 'ゲーム内で、記念撮影に集まる場所を案内しました。',
       housingWelcome:
         'ゲーム内で、建物の近くに家を建ててもよいと案内しました。',
@@ -428,6 +464,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      lobbyHistoryProposal:
+        'Proposed making the move to the new lobby part of the world’s story and building versions of earlier lobbies.',
+      treeFarmMaterials:
+        'Asked other players in-game to help gather materials for a tree farm.',
+      largeBuildRecruitment:
+        'Recruited helpers for a 2,000 × 2,000 build in Creative mode.',
       photoMeetup:
         'Directed players to the in-game meeting point for a group photo.',
       housingWelcome:
@@ -523,6 +565,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      lobbyHistoryProposal: '提议把迁往新大厅写进世界设定，并重建历代大厅。',
+      treeFarmMaterials: '在游戏中邀请其他玩家协助收集树场的建筑材料。',
+      largeBuildRecruitment:
+        '为正在创造模式中进行的 2,000 × 2,000 大型建造项目招募帮手。',
       photoMeetup: '在游戏内为玩家指明了合影集合地点。',
       housingWelcome: '在游戏内告诉玩家可以在该建筑附近盖房。',
       buildingOffer: '主动提出协助另一名玩家建造。',
@@ -597,6 +643,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      lobbyHistoryProposal:
+        'Propuso integrar el traslado al nuevo vestíbulo en la historia del mundo y recrear los anteriores.',
+      treeFarmMaterials:
+        'Pidió ayuda en el juego para reunir materiales para una granja de árboles.',
+      largeBuildRecruitment:
+        'Buscó colaboradores para una construcción de 2.000 × 2.000 en modo Creativo.',
       photoMeetup: 'Indicó en el juego dónde reunirse para una foto de grupo.',
       housingWelcome:
         'Avisó en el juego de que se podían construir casas cerca del edificio.',
@@ -696,6 +748,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      lobbyHistoryProposal:
+        'Sugeriu incluir a mudança para o novo lobby na história do mundo e recriar os lobbies anteriores.',
+      treeFarmMaterials:
+        'Pediu ajuda no jogo para juntar materiais para uma fazenda de árvores.',
+      largeBuildRecruitment:
+        'Recrutou colaboradores para uma construção de 2.000 × 2.000 no modo Criativo.',
       photoMeetup:
         'Indicou no jogo o ponto de encontro para uma foto em grupo.',
       housingWelcome:
@@ -796,6 +854,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      lobbyHistoryProposal:
+        'A proposé d’intégrer le déménagement vers le nouveau hall à l’histoire du monde et de recréer les anciens halls.',
+      treeFarmMaterials:
+        'A demandé dans le jeu de l’aide pour réunir des matériaux destinés à une ferme d’arbres.',
+      largeBuildRecruitment:
+        'A recruté des volontaires pour une construction de 2 000 × 2 000 en mode Créatif.',
       photoMeetup:
         'A indiqué dans le jeu où se réunir pour une photo de groupe.',
       housingWelcome:
@@ -895,6 +959,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      lobbyHistoryProposal:
+        '새 로비로 이사하는 과정을 세계관에 담고 역대 로비를 재현하자고 제안했습니다.',
+      treeFarmMaterials:
+        '게임 안에서 나무 농장에 필요한 재료를 함께 모아 달라고 요청했습니다.',
+      largeBuildRecruitment:
+        '크리에이티브 모드에서 진행 중인 2,000×2,000 규모의 건축에 함께할 사람을 모집했습니다.',
       photoMeetup: '게임 안에서 단체 기념사진을 찍을 집결 장소를 안내했습니다.',
       housingWelcome:
         '게임 안에서 건물 근처에 집을 지어도 된다고 안내했습니다.',
@@ -983,6 +1053,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      lobbyHistoryProposal:
+        'Schlug vor, den Umzug in die neue Lobby in die Geschichte der Welt einzubinden und frühere Lobbys nachzubauen.',
+      treeFarmMaterials:
+        'Bat im Spiel um Hilfe beim Sammeln von Material für eine Baumfarm.',
+      largeBuildRecruitment:
+        'Suchte Mitstreiter für ein Bauprojekt im Kreativmodus mit einer Größe von 2.000 × 2.000.',
       photoMeetup: 'Nannte im Spiel den Treffpunkt für ein Gruppenfoto.',
       housingWelcome:
         'Erklärte im Spiel, dass in der Nähe des Gebäudes Häuser gebaut werden durften.',
@@ -1081,6 +1157,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      lobbyHistoryProposal:
+        'Предложил включить переезд в новое лобби в историю мира и воссоздать прежние лобби.',
+      treeFarmMaterials:
+        'Попросил игроков помочь собрать материалы для древесной фермы.',
+      largeBuildRecruitment:
+        'Искал помощников для постройки размером 2 000 × 2 000 в творческом режиме.',
       photoMeetup: 'Указал в игре место сбора для группового снимка.',
       housingWelcome:
         'Объяснил в игре, что рядом с постройкой можно возводить дома.',

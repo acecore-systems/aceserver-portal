@@ -2,9 +2,9 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
+sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-05T00:00:00+09:00
+lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -61,7 +61,7 @@ On February 12, 2021, kuroneko229 reported that the section of track connecting 
 
 In March 2021, kuroneko229 introduced the Public Works Department, naming Kuro neko2229 as its leader at the time. In November 2022, kuroneko229 reported what the group, by then the Private Works Department, had worked on, including a subway, Nether roads, streetlights, a shopping district, and apartments.
 
-In December 2020, Mugi built the RS Circuit Engineering Club’s clubhouse and reported its completion. Mugi introduced the RS Circuit Engineering Club’s work and its leader, sousuke3018. Introductions to the SEGA Empire named segarikihiro as its leader at the time.
+In December 2020, Mugi built the RS Circuit Engineering Club’s clubhouse and reported its completion. Mugi introduced the RS Circuit Engineering Club’s work and its leader, sousuke3018.
 
 The Amusement Park Group’s leader, kurenohachi (Hachi), reported choosing a site for the planned build with help from others. In a post about the Kuwa Kingdom, Yukke listed yukke40901 as its leader and invited players to help build its castle and capital. Nishikino Sega said that the Eirin-tai group would support the Kuwa Kingdom’s work.
 

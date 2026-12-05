@@ -2,9 +2,9 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
+sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-05T00:00:00+09:00
+lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -61,7 +61,7 @@ KOTA-SAN이 이전 Discord에 올린 에이스서버 관광협회 소개에서�
 
 2021년 3월, kuroneko229는 공공사업부를 소개하며 당시 책임자를 Kuro neko2229라고 적었습니다. 2022년 11월에는 민간사업부로 이름이 바뀐 모임에서 진행한 지하철, 네더 도로, 가로등, 상점가, 아파트 등의 작업을 보고했습니다.
 
-2020년 12월, Mugi는 RS 회로 기술부의 동아리방을 짓고 완공을 보고했습니다. Mugi는 RS 회로 기술부의 활동과 책임자 sousuke3018을 소개했습니다. SEGA 제국 소개에는 당시 책임자로 segarikihiro가 소개됐습니다.
+2020년 12월, Mugi는 RS 회로 기술부의 동아리방을 짓고 완공을 보고했습니다. Mugi는 RS 회로 기술부의 활동과 책임자 sousuke3018을 소개했습니다.
 
 놀이공원 모임의 책임자 kurenohachi(Hachi)는 협력을 얻어 건설 예정지를 정했다고 알렸습니다. Yukke는 Kuwa 왕국을 소개하는 글에 책임자를 yukke40901이라고 적고 성과 왕도 건축에 참여할 사람을 모집했습니다. Nishikino Sega는 Eirin-tai가 Kuwa 왕국의 활동을 지원한다고 밝혔습니다.
 

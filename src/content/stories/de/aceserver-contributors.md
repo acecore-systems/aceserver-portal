@@ -2,9 +2,9 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:53f5ac35c00a2459c0e061ce9deae71ac657cf2307ba66736242a51c03bf7f64
+sourceHash: sha256:14c1296462dcae8e70470b668ef748f8a8c6fab268b806912b1c68642f2fdba7
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-05T00:00:00+09:00
+lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -61,7 +61,7 @@ Am 12. Februar 2021 berichtete kuroneko229, dass der Streckenabschnitt zwischen 
 
 Im März 2021 stellte kuroneko229 die Abteilung für öffentliche Bauprojekte vor und nannte Kuro neko2229 als damaligen Leiter. Im November 2022 berichtete kuroneko229 über die Arbeit der inzwischen als Abteilung für private Bauprojekte geführten Gruppe, etwa an einer U-Bahn, Wegen im Nether, Straßenlaternen, einem Einkaufsviertel und Wohnungen.
 
-Im Dezember 2020 baute Mugi den Clubraum des RS-Schaltungstechnikclubs und meldete seine Fertigstellung. Mugi stellte die Arbeit des RS-Schaltungstechnikclubs und dessen Leiter sousuke3018 vor. In der Vorstellung des SEGA-Imperiums wurde segarikihiro als damaliger Leiter genannt.
+Im Dezember 2020 baute Mugi den Clubraum des RS-Schaltungstechnikclubs und meldete seine Fertigstellung. Mugi stellte die Arbeit des RS-Schaltungstechnikclubs und dessen Leiter sousuke3018 vor.
 
 Der Leiter der Vergnügungsparkgruppe, kurenohachi (Hachi), berichtete, dass mit Unterstützung anderer ein Standort für das geplante Bauprojekt gefunden worden war. In einem Beitrag über das Königreich Kuwa nannte Yukke yukke40901 als Leiter und bat um Mithilfe beim Bau der Burg und der Hauptstadt. Nishikino Sega erklärte, dass die Gruppe Eirin-tai die Aktivitäten des Königreichs Kuwa unterstützen werde.
 
