@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:b5432bcb60efacc5bfa684c9e78765cc2523eae617f8bd1af6a49734b4aece45
+sourceHash: sha256:e91b50c3506bd5fef3201fb724fc31f2868d0d5c6b477cff12c0e40fafe20daf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -290,6 +290,8 @@ Im archivierten Aufruf zur Namenssuche schlug ゆり „Wall Maria und Frieden�
 Am 23. Juli 2023 meldete タケ, dass die Linie 1 der Ace Monorail als Ringlinie fertiggestellt war und die neue Station nach Edamames Vorschlag „Katto Cake“ den Namen „Kattoke“ erhielt. Am 7. August meldete タケ auch die Fertigstellung des Betriebswerks und erklärte, dass dort das Feuerwerk zum ersten Jubiläum stattgefunden hatte. [Fertigstellung der Ringlinie](https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202) [Fertigstellung des Betriebswerks](https://discord.com/channels/737538781024092170/779569416438415421/1137779370627453038)
 
 Am 16. August 2023 suchte ゆり nach Interessierten für eine benutzerdefinierte Partie in Apex Legends. Mugi bat Interessierte an Rainbow Six Siege (R6S) um eine Reaktion, und PillowKebap tat dasselbe für League of Legends. [Interessenabfrage für Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Interessenabfrage für Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Interessenabfrage für League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
+
+Am 20. August 2023 veröffentlichte der offizielle YouTube-Kanal von Aceserver eine Lektion von Hatt darüber, wie man Meinungen freundlich äußert. Laut Videobeschreibung half Hatt damals dabei, Kommunikationsprobleme auf dem Server zu lösen. [Kommunikationslektion mit Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Auf Discord geteiltes Video](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
 
 Am 25. August 2023 bot &#26570; an, beim Abbau von Rohstoffen und bei anderen Aufgaben zu helfen, wenn es während des Spielens möglich war. [Hilfsangebot](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details zum Rohstoffabbau und anderen Aufgaben](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 

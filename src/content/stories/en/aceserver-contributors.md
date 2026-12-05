@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:b5432bcb60efacc5bfa684c9e78765cc2523eae617f8bd1af6a49734b4aece45
+sourceHash: sha256:e91b50c3506bd5fef3201fb724fc31f2868d0d5c6b477cff12c0e40fafe20daf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -290,6 +290,8 @@ In the archived station naming thread, ゆり proposed “Wall Maria and Peace,�
 On July 23, 2023, タケ reported that Ace Monorail Line 1 was complete as a loop and that the new station was named “Kattoke” after Edamame’s “Katto Cake” proposal. On August 7, タケ announced the completion of the rail depot and shared that it had hosted the first anniversary festival fireworks. [Line 1 loop completion](https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202) [Rail depot completion report](https://discord.com/channels/737538781024092170/779569416438415421/1137779370627453038)
 
 On August 16, 2023, ゆり asked who was interested in a custom Apex Legends match. Mugi invited people interested in Rainbow Six Siege (R6S) to react, and PillowKebap did the same for League of Legends. [Apex Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Rainbow Six Siege interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [League of Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
+
+On August 20, 2023, Aceserver’s official YouTube channel published a communication lesson on expressing opinions kindly, taught by Hatt. The description identifies Hatt as someone who helped resolve communication problems on the server at the time. [Communication lesson with Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Video shared on Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
 
 On August 25, 2023, &#26570; offered to help with mining and other tasks when online and able to pitch in. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details about mining and other tasks](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 

@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b5432bcb60efacc5bfa684c9e78765cc2523eae617f8bd1af6a49734b4aece45
+sourceHash: sha256:e91b50c3506bd5fef3201fb724fc31f2868d0d5c6b477cff12c0e40fafe20daf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -290,6 +290,8 @@ En el hilo archivado para elegir el nombre de la estación, ゆり propuso «Mur
 El 23 de julio de 2023, タケ anunció que la línea 1 del Monorraíl Ace se había completado como línea circular y que la nueva estación se llamaría «Kattoke», a partir de la propuesta «Katto Cake» de Edamame. El 7 de agosto anunció también que el depósito ferroviario estaba terminado y explicó que allí se habían celebrado los fuegos artificiales del festival del primer aniversario. [Finalización de la línea circular](https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202) [Anuncio de la finalización del depósito](https://discord.com/channels/737538781024092170/779569416438415421/1137779370627453038)
 
 El 16 de agosto de 2023, ゆり preguntó a quién le interesaba una partida personalizada de Apex Legends. Mugi pidió que reaccionara quien tuviera interés en Rainbow Six Siege (R6S), y PillowKebap hizo lo mismo para League of Legends. [Sondeo de interés en Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Sondeo de interés en Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Sondeo de interés en League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
+
+El 20 de agosto de 2023, el canal oficial de YouTube de Aceserver publicó una lección de Hatt sobre cómo expresar opiniones con amabilidad. La descripción indica que en esa época Hatt ayudaba a resolver problemas de comunicación en el servidor. [Lección de comunicación con Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Vídeo compartido en Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
 
 El 25 de agosto de 2023, &#26570; se ofreció a ayudar con la minería y otras tareas que pudiera hacer mientras estuviera en línea. [Oferta de ayuda](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Detalles sobre la minería y otras tareas](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:b5432bcb60efacc5bfa684c9e78765cc2523eae617f8bd1af6a49734b4aece45
+sourceHash: sha256:e91b50c3506bd5fef3201fb724fc31f2868d0d5c6b477cff12c0e40fafe20daf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -290,6 +290,8 @@ Dans le fil archivé consacré au nom de la gare, ゆり a proposé « Mur Maria
 Le 23 juillet 2023, タケ a annoncé que la ligne 1 du monorail Ace formait désormais une boucle et que la nouvelle gare portait le nom « Kattoke », inspiré de la proposition « Katto Cake » d’Edamame. Le 7 août, タケ a également annoncé que le dépôt ferroviaire était terminé et précisé que le feu d’artifice du premier anniversaire avait eu lieu à cet endroit. [Achèvement de la boucle de la ligne 1](https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202) [Annonce de l’achèvement du dépôt](https://discord.com/channels/737538781024092170/779569416438415421/1137779370627453038)
 
 Le 16 août 2023, ゆり a cherché des personnes intéressées par une partie personnalisée d’Apex Legends. Mugi a invité les personnes intéressées par Rainbow Six Siege (R6S) à réagir, et PillowKebap a fait de même pour League of Legends. [Appel aux joueurs intéressés par Apex Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Appel aux joueurs intéressés par Rainbow Six Siege](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [Appel aux joueurs intéressés par League of Legends](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
+
+Le 20 août 2023, la chaîne YouTube officielle d’Aceserver a publié un cours de Hatt sur la manière d’exprimer son avis avec bienveillance. La description indique qu’à l’époque, Hatt aidait à résoudre les problèmes de communication sur le serveur. [Cours de communication avec Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Vidéo partagée sur Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
 
 Le 25 août 2023, &#26570; a proposé d’aider à extraire des ressources et à accomplir d’autres tâches dans la mesure de ses possibilités pendant ses connexions. [Proposition d’aide](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Précisions sur l’extraction et les autres tâches](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 

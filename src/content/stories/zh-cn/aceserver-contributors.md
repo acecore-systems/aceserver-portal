@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:b5432bcb60efacc5bfa684c9e78765cc2523eae617f8bd1af6a49734b4aece45
+sourceHash: sha256:e91b50c3506bd5fef3201fb724fc31f2868d0d5c6b477cff12c0e40fafe20daf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -290,6 +290,8 @@ Take no Niwa 在当时的公告里记录了 2022 年 8 月 6 日服务器中央�
 2023年7月23日，タケ 报告 Ace 单轨铁路 1 号线已建成环线，新站以枝豆的「Katto Cake」提议为灵感，命名为「Kattoke 站」。8月7日，タケ 又宣布车辆基地完工，并说明一周年庆典的烟花表演就在该基地举行。[1 号线环线建成报告](https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202) [车辆基地完工报告](https://discord.com/channels/737538781024092170/779569416438415421/1137779370627453038)
 
 2023年8月16日，ゆり征集对 Apex Legends 自定义对局有兴趣的玩家。Mugi邀请对 Rainbow Six Siege（R6S）有兴趣的人作出回应，PillowKebap也为 League of Legends 征求回应。 [Apex Legends 意向征集](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Rainbow Six Siege 意向征集](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [League of Legends 意向征集](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
+
+2023 年 8 月 20 日，Aceserver 官方 YouTube 频道发布了由 Hatt 讲授的沟通课程，主题是如何友善地表达意见。视频简介介绍说，Hatt 当时负责协助解决服务器内的沟通问题。 [Hatt 的沟通课程](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Discord 上的视频分享](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
 
 2023年8月25日，柊表示，自己在线时可以帮忙采矿或做其他力所能及的工作。 [主动提出协助](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [关于采矿等工作的补充](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 
