@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e903687c08e7bca7ab4af6daa92bc4446ee7277bd3fc21f3edbcf103ca1bf8f7
+sourceHash: sha256:c0c9c2bf76d8e3667b0d11e127a286c4cbb63a487cef79a04da1fe895a169705
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -50,6 +50,8 @@ In August 2021, Gui said the server began so anyone could visit はっ and play 
 In August 2021, KOTA-SAN previewed a call for first-anniversary logo designs. In September, Mugi reported reorganizing Discord and opened submissions. On October 2, Mugi opened voting on five candidate designs. On November 4, てぃあ announced that YM’s design had been selected and applied on Discord, and thanked YM, J&#27663;, Mea, and Café Mocha for their work. [Call preview](https://discord.com/channels/737538781024092170/774152638450237460/881193662321684601) [Submissions open](https://discord.com/channels/737538781024092170/774152638450237460/882433940621758474) [Voting announcement](https://discord.com/channels/737538781024092170/882218927055331369/893689014039765053) [Selection and thanks to the designers](https://discord.com/channels/737538781024092170/882218927055331369/905494118606725131) [Selected logo announcement](https://discord.com/channels/737538781024092170/774152638450237460/905830523761487872)
 
 The call asked for a logo based on the letter A, with a standard version and a first-anniversary version if possible. The ballot showed five designs, two by Murabito J and one each by YM1529, Café Mocha, and Mea (Kabushiki Gaisha Teiō). YM shared both versions, and Café Mocha shared a garden-inspired entry. [Call for designs](https://discord.com/channels/737538781024092170/882218927055331369/882247121120669726) [Murabito J’s first design](https://discord.com/channels/737538781024092170/882218927055331369/893689129550897182) [Murabito J’s second design](https://discord.com/channels/737538781024092170/882218927055331369/893689149155053618) [YM1529’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689164510408735) [Café Mocha’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689183535783936) [Mea’s design](https://discord.com/channels/737538781024092170/882218927055331369/893689200107479060) [YM’s standard version](https://discord.com/channels/737538781024092170/882218927055331369/883267632369922068) [YM’s anniversary version](https://discord.com/channels/737538781024092170/882218927055331369/883267683947257867) [Café Mocha’s submission](https://discord.com/channels/737538781024092170/882218927055331369/891347455298400326)
+
+Mea also shared the anniversary version that appeared on the ballot before voting began. [Anniversary version shared by Mea](https://discord.com/channels/737538781024092170/882218927055331369/893103868563570688)
 
 On August 30, 2021, &#38646; asked for players who could take pandas and foxes home in the game on their own. KOTA-SAN backed the call on behalf of the server staff. [&#38646;’s call for adopters](https://discord.com/channels/737538781024092170/881827499074539611/882286204320624671) [KOTA-SAN’s call](https://discord.com/channels/737538781024092170/881827499074539611/882286206757535826) [Original adoption post from August 30](https://discord.com/channels/737538781024092170/773171457487929344/881827499074539611)
 
@@ -552,6 +554,8 @@ In August 2026, sekisei and ふーや announced a jointly hosted online CTF trea
 On September 6, 20, and 30, 2026, End&#12539;コッカー submitted images and copy about builds, carpentry and real estate in the End, and railways for consideration for social media posts.
 
 On November 1, 2026, End&#12539;コッカー announced Trick-or-run, a fall event in which players would compete by delivering Halloween-themed items. On November 8, they asked participants to gather in the lobby before the start and reported the results on November 9. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Event results](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160)
+
+On November 18, 2026, Take no Niwa shared a video showing the drawing process for an illustration titled “Darts sekisei” in Aceserver’s public Discord art channel. [Drawing video shared by Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 On November 30, 2026, Golden Cocker Sub reported installing the core of a large build and carrying out an expedition in the End. They shared seven images on the same board, and Yukke replied with a suggestion for toggling the schematic overlay. [Core installation report](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Post with seven images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Reply about the schematic overlay](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
@@ -1198,6 +1202,8 @@ In December 2023, after winning a PvP competition, taiyaki5190 asked for ideas f
 In January 2024, あすたん opened a Discord server, the Ace Server Leaderboard Archive (ASLA), to collect records from Aceserver. They explained the participation rules and how to submit records. あすたん also posted lists covering mining, statistics, and ingots. キツネコ, Feruno, and Taiyaki sent statistics to the submissions channel, and Tabekirareta Potechi proposed candidates for records such as the first castle. [ASLA launch announcement](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
 
 On March 26, 2024, Mugi explained that supporters at the time helped the server team and guided newcomers. [Supporter responsibilities at the time](https://discord.com/channels/737538781024092170/773171457487929344/1222193389349372005)
+
+On March 25 and 27, 2024, sekisei shared videos of a Minecraft data pack in development on the public Discord. After sekisei mentioned lag in the follow-up, End Cocker commented that the motion appeared to stutter slightly partway through the clip. [Work-in-progress video](https://discord.com/channels/737538781024092170/882218927055331369/1221698340375367751) [Data pack follow-up](https://discord.com/channels/737538781024092170/882218927055331369/1222544378300465312) [Feedback from End Cocker](https://discord.com/channels/737538781024092170/882218927055331369/1222545569990316134)
 
 On April 4, 2024, a post asked players to suggest useful shared facilities and places to visit for the guide channel, with coordinates and a description. [Call for facility suggestions](https://discord.com/channels/737538781024092170/1225371645196107906/1225371648023072820)
 
