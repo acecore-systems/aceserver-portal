@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
+sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -518,6 +518,8 @@ El 26 de enero de 2021, Jagdsolid informó de que la caseta de pesca estaba term
 El 17 de enero de 2021, bamoshi4869 elogió en el chat del juego el trabajo de Kuroneko al nivelar el terreno. [Comentario de bamoshi4869 sobre la nivelación del terreno](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 El 12 de febrero de 2021, bamoshi4869 explicó que dirigía el Grupo de Trabajo e invitó a participar a quienes quisieran colaborar con otros jugadores. [Invitación al Grupo de Trabajo](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
+El 14 de febrero de 2021, Game\_Tokumei anunció que había construido un atajo dentro del juego y compartió una captura de pantalla. [Anuncio del atajo](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
 
 En enero de 2021, bamoshi4869 planificó y anunció el desmantelamiento de una fortaleza del Nether. Ese mes, yizu\_TrPf hizo un prototipo de una casa con mecanismos en modo creativo y también reunió materiales.
 

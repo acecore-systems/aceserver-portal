@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
+sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -518,6 +518,8 @@ Le 26 janvier 2021, Jagdsolid a annoncé que la cabane de pêche était terminé
 Le 17 janvier 2021, bamoshi4869 a salué dans le chat du jeu le travail de nivellement du terrain réalisé par Kuroneko. [Commentaire de bamoshi4869 sur le nivellement du terrain](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 Le 12 février 2021, bamoshi4869 a expliqué diriger l'équipe de travaux et a invité les personnes souhaitant travailler avec d'autres joueurs à la rejoindre. [Invitation à rejoindre l'équipe de travaux](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
+Le 14 février 2021, Game\_Tokumei a annoncé avoir construit un raccourci en jeu et a partagé une capture d’écran. [Annonce du raccourci](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
 
 En janvier 2021, bamoshi4869 a préparé et annoncé le démantèlement d’une forteresse du Nether. Le même mois, yizu\_TrPf a réalisé en mode Créatif un prototype de maison à mécanismes et a également réuni des matériaux.
 

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
+sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -518,6 +518,8 @@ Am 26. Januar 2021 meldete Jagdsolid, dass die Angelhütte fertig war. [Fertigst
 Am 17. Januar 2021 lobte bamoshi4869 im Spielchat Kuronekos Arbeit beim Einebnen des Geländes. [Kommentar von bamoshi4869 zur Geländearbeit](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 Am 12. Februar 2021 erklärte bamoshi4869, die Arbeitsgruppe zu leiten, und lud alle ein, die sich an gemeinsamen Arbeiten beteiligen wollten. [Einladung zur Arbeitsgruppe](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
+Am 14. Februar 2021 berichtete Game\_Tokumei, im Spiel eine Abkürzung gebaut zu haben, und teilte einen Screenshot. [Meldung zur Abkürzung](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
 
 Im Januar 2021 kündigte bamoshi4869 an, eine Netherfestung abbauen zu wollen. Im selben Monat entwarf yizu\_TrPf im Kreativmodus einen Prototyp für ein Haus mit Mechanismen und sammelte auch Materialien.
 

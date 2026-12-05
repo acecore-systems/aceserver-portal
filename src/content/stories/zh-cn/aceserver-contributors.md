@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
+sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -518,6 +518,8 @@ Merutak 发布了对阵表、中途比分和最终结果。最终对阵表显示
 2021年1月17日，bamoshi4869在游戏聊天中称赞了Kuroneko的平整土地工作。 [bamoshi4869对整地工作的评价](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 2021年2月12日，bamoshi4869 介绍自己负责运营作业部，并邀请想和其他玩家一起工作的成员加入。 [作业部参与邀请](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
+2021 年 2 月 14 日，Game\_Tokumei 发帖说自己在游戏中修了一条近路，并附上了截图。 [近路建成的消息](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
 
 2021年1月，bamoshi4869策划并介绍了拆除下界要塞的项目。同月，yizu\_TrPf在创造模式中试作了机关屋，还着手收集材料。
 

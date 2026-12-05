@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:b962a9dd34fbf6f3e30250bb5080711d421493dec0ec7f4381da9ff1476174c4
+sourceHash: sha256:08ccb52450b8e5fe003b76975cfdcb7987a124ac418a25ccb3a569da2bffec0c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -518,6 +518,8 @@ On January 26, 2021, Jagdsolid reported that the fishing hut was finished. [Fish
 On January 17, 2021, bamoshi4869 praised Kuroneko’s land clearing in the in-game chat. [bamoshi4869’s comment on the land clearing](https://discord.com/channels/737538781024092170/737538781024092173/800112121232883753)
 
 On February 12, 2021, bamoshi4869 said they ran the Work Group and invited anyone who wanted to work alongside other players to join. [Invitation to the Work Group](https://discord.com/channels/737538781024092170/737538781024092173/809794459927445555)
+
+On February 14, 2021, Game\_Tokumei reported building an in-game shortcut and shared a screenshot. [Shortcut announcement](https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389)
 
 In January 2021, bamoshi4869 announced a plan to dismantle a Nether fortress. That month, yizu\_TrPf prototyped a house with mechanical contraptions in Creative mode and also gathered materials.
 
