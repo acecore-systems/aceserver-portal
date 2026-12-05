@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:184c4128de6baed2ff433a3bc769776609804031a1d8b2b5071f75728a1011d0
+sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ Em 19 de agosto de 2021, durante os preparativos do festival de verão, yanyan p
 Em 30 de agosto de 2021, Sega falou sobre preparar barracas para o festival do império e disse que pretendia anunciá-lo para receber também jogadores de fora do império. [Preparação das barracas](https://discord.com/channels/737538781024092170/737538781024092173/881765369528860682) [Plano de convidar jogadores de fora do império](https://discord.com/channels/737538781024092170/737538781024092173/881766836365049906)
 
 Em 24 de novembro de 2021, Game\_Tokumei sugeriu realizar um encontro para os participantes interagirem. [Proposta de encontro entre participantes](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
+
+Em 14 de janeiro de 2022, \_BE\_nikumaru514 disse no bate-papo do jogo que começaria a preparar o local do festival. [Mensagem sobre o início dos trabalhos](https://discord.com/channels/737538781024092170/737538781024092173/931545901237956668)
 
 ### **2022 e primeiro semestre de 2023**
 
@@ -916,6 +918,8 @@ Em 21 de abril de 2022, &#12414;&#12356;&#12369;&#12427; propôs organizar por f
 Em 21 de novembro de 2021, durante uma conversa sobre replantar as culturas, てぃあ agradeceu a ajuda de \_BE\_FibroidBugle. [Agradecimento pela ajuda](https://discord.com/channels/737538781024092170/737538781024092173/911821558635442196) [Resposta de quem ajudou](https://discord.com/channels/737538781024092170/737538781024092173/911821776495976448)
 
 Em 28 de dezembro de 2021, はっくん explicou a um jogador a função do bot de vinculação de contas do Discord. No dia seguinte, ofereceu-se para mostrar onde ficavam os terrenos preparados. [Explicação do bot de vinculação](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Oferta de mostrar os terrenos](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
+
+Em 7 de janeiro de 2022, uma tabela com as plataformas compatíveis na época foi compartilhada no bate-papo público do jogo. Em 10 de janeiro, YM compartilhou uma imagem do livro de boas-vindas do jogo, que orientava novos jogadores a entrar no Discord. [Plataformas compatíveis na época](https://discord.com/channels/737538781024092170/737538781024092173/928879904509034576) [Imagem do livro compartilhada por YM](https://discord.com/channels/737538781024092170/737538781024092173/929927801006588025)
 
 Em 31 de janeiro de 2022, Hachi explicou que havia áreas destinadas à coleta de materiais e se ofereceu para mostrar o caminho. [Explicação sobre as áreas de coleta](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Oferta de indicar o caminho](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
 

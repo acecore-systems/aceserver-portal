@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:184c4128de6baed2ff433a3bc769776609804031a1d8b2b5071f75728a1011d0
+sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ El 19 de agosto de 2021, durante los preparativos del festival de verano, yanyan
 El 30 de agosto de 2021, Sega habló de preparar puestos para el festival del imperio y dijo que se anunciaría para que también pudieran visitarlo quienes no pertenecían al imperio. [Preparación de los puestos](https://discord.com/channels/737538781024092170/737538781024092173/881765369528860682) [Plan de invitar a jugadores de fuera del imperio](https://discord.com/channels/737538781024092170/737538781024092173/881766836365049906)
 
 El 24 de noviembre de 2021, Game\_Tokumei propuso celebrar un encuentro social. [Propuesta de un encuentro social](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
+
+El 14 de enero de 2022, \_BE\_nikumaru514 dijo en el chat del juego que empezaría a trabajar en el recinto del festival. [Mensaje sobre el inicio de los trabajos](https://discord.com/channels/737538781024092170/737538781024092173/931545901237956668)
 
 ### **2022 y primera mitad de 2023**
 
@@ -916,6 +918,8 @@ El 21 de abril de 2022, &#12414;&#12356;&#12369;&#12427; propuso repartir la ate
 El 21 de noviembre de 2021, durante una conversación sobre replantar cultivos, てぃあ agradeció la ayuda de \_BE\_FibroidBugle. [Agradecimiento por la ayuda](https://discord.com/channels/737538781024092170/737538781024092173/911821558635442196) [Respuesta de quien colaboró](https://discord.com/channels/737538781024092170/737538781024092173/911821776495976448)
 
 El 28 de diciembre de 2021, はっくん explicó a un jugador la función del bot que enlazaba cuentas con Discord. Al día siguiente, se ofreció a mostrar dónde había parcelas preparadas. [Explicación del bot de enlace](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Oferta para mostrar las parcelas](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
+
+El 7 de enero de 2022 se compartió en el chat público del juego una tabla con las plataformas compatibles en aquel momento. El 10 de enero, YM compartió una imagen del libro de bienvenida del juego, en el que se explicaba a los nuevos jugadores cómo unirse a Discord. [Plataformas compatibles en aquel momento](https://discord.com/channels/737538781024092170/737538781024092173/928879904509034576) [Imagen del libro compartida por YM](https://discord.com/channels/737538781024092170/737538781024092173/929927801006588025)
 
 El 31 de enero de 2022, Hachi explicó que los materiales se recogían en lugares designados y se ofreció a mostrar cómo llegar. [Zonas de recogida de materiales](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Oferta de enseñar la ubicación](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
 

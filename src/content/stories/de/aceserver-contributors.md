@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:184c4128de6baed2ff433a3bc769776609804031a1d8b2b5071f75728a1011d0
+sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ Am 19. August 2021 schlug yanyan bei den Vorbereitungen für das Sommerfest ein 
 Am 30. August 2021 sprach Sega über die Standvorbereitungen für das Fest des Imperiums. Eine Ankündigung sollte auch Spielenden außerhalb des Imperiums den Besuch ermöglichen. [Vorbereitung der Stände](https://discord.com/channels/737538781024092170/737538781024092173/881765369528860682) [Geplante Einladung an Gäste außerhalb des Imperiums](https://discord.com/channels/737538781024092170/737538781024092173/881766836365049906)
 
 Am 24. November 2021 schlug Game\_Tokumei vor, ein Treffen zum Austausch zu veranstalten. [Vorschlag für ein Treffen zum Austausch](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
+
+Am 14. Januar 2022 kündigte \_BE\_nikumaru514 im Spielchat an, mit der Vorbereitung des Festgeländes zu beginnen. [Nachricht zur Vorbereitung des Festgeländes](https://discord.com/channels/737538781024092170/737538781024092173/931545901237956668)
 
 ### **2022 bis erstes Halbjahr 2023**
 
@@ -916,6 +918,8 @@ Am 21. April 2022 schlug &#12414;&#12356;&#12369;&#12427; vor, die Betreuung neu
 Am 21. November 2021 bedankte sich てぃあ bei \_BE\_FibroidBugle für die Hilfe, als es um das Nachpflanzen von Feldfrüchten ging. [Dank für die Hilfe](https://discord.com/channels/737538781024092170/737538781024092173/911821558635442196) [Antwort des Mitwirkenden](https://discord.com/channels/737538781024092170/737538781024092173/911821776495976448)
 
 Am 28. Dezember 2021 erklärte はっくん einem Spieler den Discord-Bot zur Kontoverknüpfung. Am folgenden Tag bot はっくん an, vorbereitete Baugrundstücke zu zeigen. [Erklärung zum Verknüpfungsbot](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Angebot einer Führung zu den Grundstücken](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
+
+Am 7. Januar 2022 wurde im öffentlichen Spielchat eine Tabelle mit den damals unterstützten Plattformen geteilt. Am 10. Januar teilte YM ein Bild aus dem Willkommensbuch im Spiel, das neuen Spielern erklärte, wie sie Discord beitreten konnten. [Damals unterstützte Plattformen](https://discord.com/channels/737538781024092170/737538781024092173/928879904509034576) [Von YM geteiltes Bild des Willkommensbuchs](https://discord.com/channels/737538781024092170/737538781024092173/929927801006588025)
 
 Am 31. Januar 2022 erklärte Hachi, dass Materialien an vorgesehenen Orten gesammelt wurden, und bot an, den Weg dorthin zu zeigen. [Hinweis zu den Sammelgebieten](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Angebot einer Führung](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
 

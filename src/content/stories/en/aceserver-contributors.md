@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:184c4128de6baed2ff433a3bc769776609804031a1d8b2b5071f75728a1011d0
+sourceHash: sha256:7505f57fb535181cfe37317031d815152376ead89bcb521aed23b2e2b0715b48
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ On August 19, 2021, while preparing for the summer festival, yanyan proposed a m
 On August 30, 2021, Sega discussed preparing stalls for the empire’s festival and said the plan was to announce it so players outside the empire could visit as well. [Stall preparations](https://discord.com/channels/737538781024092170/737538781024092173/881765369528860682) [Plan to invite players outside the empire](https://discord.com/channels/737538781024092170/737538781024092173/881766836365049906)
 
 On November 24, 2021, Game\_Tokumei suggested holding a social event. [Social event proposal](https://discord.com/channels/737538781024092170/773171457487929344/912960327329656832)
+
+On January 14, 2022, \_BE\_nikumaru514 said in the in-game chat that they would start work on the festival venue. [Message about starting work on the venue](https://discord.com/channels/737538781024092170/737538781024092173/931545901237956668)
 
 ### **2022 to the first half of 2023**
 
@@ -916,6 +918,8 @@ On April 21, 2022, &#12414;&#12356;&#12369;&#12427; proposed dividing responsibi
 On November 21, 2021, while discussing replanting crops, てぃあ thanked \_BE\_FibroidBugle for helping. [Thanks for helping](https://discord.com/channels/737538781024092170/737538781024092173/911821558635442196) [Reply from the contributor](https://discord.com/channels/737538781024092170/737538781024092173/911821776495976448)
 
 On December 28, 2021, はっくん explained the role of the Discord account-linking bot to a player. The following day, はっくん offered to show a player where prepared building plots were available. [Explanation of the account-linking bot](https://discord.com/channels/737538781024092170/737538781024092173/925283239042613278) [Offer to show the building plots](https://discord.com/channels/737538781024092170/737538781024092173/925656128417857556)
+
+On January 7, 2022, a chart of the platforms supported at the time was shared in the public in-game chat. On January 10, YM shared an image of the in-game welcome book, showing how new players were directed to join Discord. [Platforms listed at the time](https://discord.com/channels/737538781024092170/737538781024092173/928879904509034576) [Welcome book image shared by YM](https://discord.com/channels/737538781024092170/737538781024092173/929927801006588025)
 
 On January 31, 2022, Hachi explained that materials were gathered in designated areas and offered to show where to go. [Explanation of material gathering areas](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Offer to show the location](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
 
