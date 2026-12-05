@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e91b50c3506bd5fef3201fb724fc31f2868d0d5c6b477cff12c0e40fafe20daf
+sourceHash: sha256:5dff04128f9d16fae4aa5414e47b7a40c8230d0139422bb737c30124bfe02bad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -308,6 +308,8 @@ Le 7 août 2024, タケ a annoncé la fin de l’ensemble du programme de la fê
 La vidéo « &#26032;A&#39894;PV&#25913;&#35330;&#29256; », datée du 9 octobre 2023, est non répertoriée sur la chaîne YouTube au nom de ゆり. L’ancien Discord conserve aussi une trace de cette vidéo. La vidéo montre Ace Town, l’hôtel de ville, le site d’A-Fes, l’ancien empire de Sega et les quartiers de style libre, japonais et occidental d’Eirin-tai. La vidéo montre aussi le tunnel d’Eirin. Vers la fin, une scène de groupe laisse voir les noms de joueur KITUNEKO0605, Moon_666, nnn_percent et \_BE\_Merutak. La fin présente aussi des photos de groupe et une carte de l’ancien monde. Certaines photos de groupe et la carte de fin portent une mention attribuant ces images au site d’Aceserver.
 
 Le générique présente les joueurs d’Aceserver en tête d’affiche, Yuri (&#24736;) à la conception et à la réalisation, et Buraki en tant que producteur. Le générique de fin indique Buraki et Yuri (&#24736;) au montage, Yuri (&#24736;) à la prise de vues, Sousuke et Buraki au conseil technique, et Sega, take, Edamame et Hatsu au soutien. La vidéo remercie aussi l’équipe du serveur et ses soutiens pour leur aide. Dans la galerie de l’ancien monde, les photos sont attribuées à Sega, take, Buraki et Edamame. Le générique cite DOVA-SYNDROME et Maou Damashii (&#39764;&#29579;&#39746;) comme sources musicales. [Publication de la vidéo dans les archives Discord](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
+
+La vidéo montre aussi le dirigeable Karomiru, la rue des Lampadaires et la ferme d’Aceserver. Le château de Sega, proposé par taiyaki5190 comme lieu de tournage, apparaît vers 13 min 19 s. Le quartier général de l’équipe Eirin, une reproduction du Parlement hongrois achevée par Buraki après avoir repris les travaux, apparaît vers 17 min 43 s. La scène du château affiche le titre du morceau « &#31070;&#27005;&#35617; » de &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853;. [Écouter le morceau à la source](https://opentracks.com/bgm/detail/4193) [Message proposant de filmer le château de Sega](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
 
 Pour la fête des récoltes de Hatt en 2023, taiyaki5190 a présenté les règles et le programme. La date prévue a été déplacée du 15 au 29 octobre. Le 28 octobre, Taiyaki a annoncé la tenue de l’événement le lendemain et expliqué comment participer. Des messages publiés après la fête évoquent les récompenses de participation et les impressions de participants. [Annonce du changement de date](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Annonce de participation](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 

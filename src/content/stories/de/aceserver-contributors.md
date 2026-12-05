@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e91b50c3506bd5fef3201fb724fc31f2868d0d5c6b477cff12c0e40fafe20daf
+sourceHash: sha256:5dff04128f9d16fae4aa5414e47b7a40c8230d0139422bb737c30124bfe02bad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -308,6 +308,8 @@ Am 7. August 2024 meldete タケ den Abschluss des gesamten Programms zum zweite
 Das Video „&#26032;A&#39894;PV&#25913;&#35330;&#29256;“ vom 9. Oktober 2023 ist auf dem YouTube-Kanal unter dem Namen ゆり als nicht gelistet gekennzeichnet. Im früheren Discord ist ebenfalls ein Eintrag dazu erhalten. Das Video zeigt Ace Town, das Rathaus, das A-Fes-Gelände, das frühere Sega-Reich und die Bezirke von Eirin-tai im freien, japanischen und westlichen Baustil. Das Video zeigt auch den Eirin-Tunnel. Gegen Ende sind in einer Gruppenszene die Spielernamen KITUNEKO0605, Moon_666, nnn_percent und \_BE\_Merutak zu sehen. Der Schluss zeigt auch Gruppenfotos und eine Karte der alten Welt. Bei einigen Gruppenfotos und der Karte am Ende wird die Website von Aceserver als Bildquelle eingeblendet.
 
 Im Abspann werden die Spieler von Aceserver als Hauptdarsteller, Yuri (&#24736;) für Planung und Umsetzung und Buraki als Produzent genannt. Im Abspann stehen Buraki und Yuri (&#24736;) für den Schnitt, Yuri (&#24736;) für die Aufnahmen, Sousuke und Buraki für die technische Anleitung sowie Sega, take, Edamame und Hatsu für die Unterstützung. Das Video dankt auch dem Serverteam und den Supportern für ihre Mithilfe. Als Fotobeiträge zur Galerie der alten Welt werden Sega, take, Buraki und Edamame genannt. Als Musikquellen nennt der Abspann DOVA-SYNDROME und Maou Damashii (&#39764;&#29579;&#39746;). [Videobeitrag im Discord-Archiv](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
+
+Das Video zeigt auch das Luftschiff Karomiru, die Straßenlaternenstraße und die Farm von Aceserver. Die von taiyaki5190 als Drehort vorgeschlagene Burg Sega erscheint bei etwa 13:19. Das Hauptquartier des Eirin-Teams, ein Nachbau des ungarischen Parlamentsgebäudes, dessen Bau Buraki übernahm und abschloss, erscheint bei etwa 17:43. In der Szene an der Burg wird der Titel „&#31070;&#27005;&#35617;“ des Stücks von &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853; eingeblendet. [Offizielle Hörprobe des Stücks](https://opentracks.com/bgm/detail/4193) [Beitrag mit dem Vorschlag, Burg Sega zu filmen](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
 
 Für das Hatt-Erntefest 2023 stellte taiyaki5190 Regeln und Zeitplan vor. Der geplante Termin wurde vom 15. auf den 29. Oktober verschoben. Am 28. Oktober kündigte Taiyaki das Fest für den folgenden Tag an und erläuterte die Teilnahme. Beiträge nach dem Fest enthalten Hinweise zu den Teilnahmebelohnungen und Eindrücke von Teilnehmern. [Ankündigung des neuen Termins](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Ankündigung zur Teilnahme](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
