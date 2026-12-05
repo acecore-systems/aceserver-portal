@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
+sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -716,6 +716,10 @@ At the end of December 2022, edamameRex_java reported that construction of the h
 In February 2023, あすたん shared how to organize a group excavation for a zombified piglin facility.
 
 On February 4, 2023, Moon\_666 recalled that the event base did not work until a bell was placed during construction. [Event base adjustments](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
+
+The Ace Monorail noticeboard reported on November 23, 2022 that the section from Colosseum-mae to a new station had opened. On February 4, 2023, タケ introduced another new station, a three-story building over a river in a snowy area. The steep roof was designed to shed snow. The post included three station photos and a floor-by-floor plan. [Opening announcement for the section from Colosseum-mae](https://discord.com/channels/737538781024092170/779569416438415421/1044860698662031390) [Photos and plans of the new station in the snow](https://discord.com/channels/737538781024092170/779569416438415421/1071406636536709140)
+
+On February 4, 2023, タケ asked for names for both stations and said a review group would consider the submissions. Edamame proposed Ibaraki for the first station and Shirakawa for the second. KITUNEKO0605 suggested Kashino and Tokimi, drawing on trees near the stations. はっ also proposed a name. On February 11, タケ closed submissions and said the chosen names would be posted on the noticeboard. [Call for names for two stations](https://discord.com/channels/737538781024092170/1071412204798234636/1071412211282624582) [Edamame’s proposal for the first station](https://discord.com/channels/737538781024092170/1071412204798234636/1071507304131854516) [Edamame’s proposal for the second station](https://discord.com/channels/737538781024092170/1071412204798234636/1071420153054638110) [KITUNEKO0605’s proposals](https://discord.com/channels/737538781024092170/1071412204798234636/1072074772801912842) [はっ’s proposal](https://discord.com/channels/737538781024092170/1071412204798234636/1073619318237052978) [Close of submissions](https://discord.com/channels/737538781024092170/1071412204798234636/1073619589658841170)
 
 On February 4, 2023, AGE_inari reported completing a build of Gundam Barbatos in its fourth form, the first model by the Gundam Corporation group, and invited visitors to see it. [Barbatos completion report](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 

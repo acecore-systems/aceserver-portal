@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
+sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -716,6 +716,10 @@ Fin décembre 2022, edamameRex_java a annoncé l’achèvement de la constructio
 En février 2023, あすたん a expliqué comment organiser le creusement collectif pour une installation destinée aux piglins zombifiés.
 
 Le 4 février 2023, Moon\_666 a rappelé que, pendant sa construction, la base de l’événement n’avait fonctionné qu’une fois une cloche installée. [Réglages de la base de l’événement](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
+
+Le 23 novembre 2022, le tableau d’affichage du monorail Ace a annoncé l’ouverture du tronçon entre Colosseum-mae et une nouvelle gare. Le 4 février 2023, タケ a présenté une autre gare de trois étages construite au-dessus d’une rivière dans une région très enneigée. Son toit pentu permettait à la neige de glisser. Le message comprenait trois images et un plan des étages. [Annonce de l’ouverture du tronçon depuis Colosseum-mae](https://discord.com/channels/737538781024092170/779569416438415421/1044860698662031390) [Images et plan de la nouvelle gare dans la neige](https://discord.com/channels/737538781024092170/779569416438415421/1071406636536709140)
+
+Le 4 février 2023, タケ a sollicité des idées de noms pour les deux gares et annoncé qu’un groupe examinerait les propositions. Edamame a proposé Ibaraki pour la première gare et Shirakawa pour la seconde. KITUNEKO0605 a suggéré Kashino et Tokimi en s’inspirant des arbres des alentours. はっ a également proposé un nom. Le 11 février, タケ a clos l’appel et indiqué que les noms retenus seraient publiés sur le tableau d’affichage. [Appel à proposer des noms pour les deux gares](https://discord.com/channels/737538781024092170/1071412204798234636/1071412211282624582) [Proposition d’Edamame pour la première gare](https://discord.com/channels/737538781024092170/1071412204798234636/1071507304131854516) [Proposition d’Edamame pour la seconde gare](https://discord.com/channels/737538781024092170/1071412204798234636/1071420153054638110) [Propositions de KITUNEKO0605](https://discord.com/channels/737538781024092170/1071412204798234636/1072074772801912842) [Proposition de はっ](https://discord.com/channels/737538781024092170/1071412204798234636/1073619318237052978) [Clôture de l’appel](https://discord.com/channels/737538781024092170/1071412204798234636/1073619589658841170)
 
 Le 4 février 2023, AGE_inari a annoncé avoir terminé une construction représentant le Gundam Barbatos dans sa quatrième forme, le premier modèle du groupe Gundam Corporation, et a invité les joueurs à venir le voir. [Annonce de l’achèvement du Barbatos](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 

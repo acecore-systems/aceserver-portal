@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
+sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -716,6 +716,10 @@ A finales de diciembre de 2022, edamameRex_java informó de que había concluido
 En febrero de 2023, あすたん explicó cómo coordinar la excavación colectiva para una instalación de piglins zombificados.
 
 El 4 de febrero de 2023, Moon\_666 recordó que, al construir la base del evento, no funcionó hasta que colocaron una campana. [Ajustes en la base del evento](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
+
+El 23 de noviembre de 2022, el tablón del monorraíl Ace anunció la apertura del tramo entre Colosseum-mae y una estación nueva. El 4 de febrero de 2023, タケ presentó otra estación nueva de tres plantas, levantada sobre un río en una zona de fuertes nevadas. La cubierta inclinada permitía que resbalara la nieve. La publicación incluía tres imágenes y un plano por plantas. [Anuncio de apertura del tramo desde Colosseum-mae](https://discord.com/channels/737538781024092170/779569416438415421/1044860698662031390) [Imágenes y planos de la nueva estación en la nieve](https://discord.com/channels/737538781024092170/779569416438415421/1071406636536709140)
+
+El 4 de febrero de 2023, タケ pidió propuestas de nombres para ambas estaciones e indicó que un grupo las revisaría. Edamame propuso Ibaraki para la primera estación y Shirakawa para la segunda. KITUNEKO0605 sugirió Kashino y Tokimi a partir de los árboles de los alrededores. はっ también propuso un nombre. El 11 de febrero, タケ cerró la convocatoria y anunció que los nombres elegidos se publicarían en el tablón. [Convocatoria de nombres para dos estaciones](https://discord.com/channels/737538781024092170/1071412204798234636/1071412211282624582) [Propuesta de Edamame para la primera estación](https://discord.com/channels/737538781024092170/1071412204798234636/1071507304131854516) [Propuesta de Edamame para la segunda estación](https://discord.com/channels/737538781024092170/1071412204798234636/1071420153054638110) [Propuestas de KITUNEKO0605](https://discord.com/channels/737538781024092170/1071412204798234636/1072074772801912842) [Propuesta de はっ](https://discord.com/channels/737538781024092170/1071412204798234636/1073619318237052978) [Cierre de la convocatoria](https://discord.com/channels/737538781024092170/1071412204798234636/1073619589658841170)
 
 El 4 de febrero de 2023, AGE_inari anunció que había terminado la construcción del Gundam Barbatos en su cuarta forma, el primer modelo del grupo Gundam Corporation, e invitó a visitarla. [Anuncio de la finalización del Barbatos](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 

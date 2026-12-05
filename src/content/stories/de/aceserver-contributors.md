@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:813ac190e554290e259aac7d4e4c887894919432760763ef94cdc6327064ca5e
+sourceHash: sha256:7ca3d8427e8383473305c8005c7e6ba3c108e0feeae1471c7375c170e3af6c3d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -716,6 +716,10 @@ Ende Dezember 2022 meldete edamameRex_java laut den Aufzeichnungen des Bauprojek
 Im Februar 2023 erklärte あすたん, wie die gemeinsamen Ausgrabungen für eine Anlage für zombifizierte Piglins ablaufen sollten.
 
 Am 4. Februar 2023 erinnerte Moon\_666 daran, dass die Basis für das Event während des Baus erst nach dem Aufstellen einer Glocke funktionierte. [Anpassungen an der Eventbasis](https://discord.com/channels/737538781024092170/737538781024092173/1071404079001112696)
+
+Am 23. November 2022 meldete die Pinnwand der Ace-Monorail die Eröffnung des Abschnitts von Colosseum-mae bis zu einem neuen Bahnhof. Am 4. Februar 2023 stellte タケ einen weiteren neuen Bahnhof in einer schneereichen Gegend vor. Das dreistöckige Gebäude stand über einem Fluss. Das steile Dach ließ Schnee abrutschen. Der Beitrag enthielt drei Bilder und einen Plan der Stockwerke. [Meldung zur Eröffnung des Abschnitts ab Colosseum-mae](https://discord.com/channels/737538781024092170/779569416438415421/1044860698662031390) [Bilder und Plan des neuen Bahnhofs im Schnee](https://discord.com/channels/737538781024092170/779569416438415421/1071406636536709140)
+
+Am 4. Februar 2023 bat タケ um Namensvorschläge für die beiden Bahnhöfe und kündigte eine Beratung über die Vorschläge an. Edamame schlug Ibaraki für den ersten und Shirakawa für den zweiten Bahnhof vor. KITUNEKO0605 leitete Kashino und Tokimi von den Bäumen in der Umgebung ab. Auch はっ schlug einen Namen vor. Am 11. Februar beendete タケ die Sammlung und kündigte an, die gewählten Namen an der Pinnwand zu veröffentlichen. [Aufruf für Namen für zwei Bahnhöfe](https://discord.com/channels/737538781024092170/1071412204798234636/1071412211282624582) [Edamames Vorschlag für den ersten Bahnhof](https://discord.com/channels/737538781024092170/1071412204798234636/1071507304131854516) [Edamames Vorschlag für den zweiten Bahnhof](https://discord.com/channels/737538781024092170/1071412204798234636/1071420153054638110) [Vorschläge von KITUNEKO0605](https://discord.com/channels/737538781024092170/1071412204798234636/1072074772801912842) [Vorschlag von はっ](https://discord.com/channels/737538781024092170/1071412204798234636/1073619318237052978) [Ende der Vorschlagsrunde](https://discord.com/channels/737538781024092170/1071412204798234636/1073619589658841170)
 
 Am 4. Februar 2023 meldete AGE_inari die Fertigstellung eines Bauwerks nach dem Vorbild des Gundam Barbatos in seiner vierten Form. Es war das erste Modell der Gruppe Gundam Corporation. AGE_inari lud zur Besichtigung ein. [Fertigstellung des Barbatos](https://discord.com/channels/737538781024092170/779569416438415421/1071438739072630854)
 
