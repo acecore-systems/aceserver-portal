@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:debcb3ebed454b484b2262ce6790b77d602db8d740f1328d4725467dd0a585fe
+sourceHash: sha256:d0c3940719894cde6a5ef407cb48cb2330192816d03f27d608d2983786c197a0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -291,7 +291,7 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 
 日期标为2023年10月9日的“&#26032;A&#39894;PV&#25913;&#35330;&#29256;”，在 ゆり 名下的 YouTube 频道目前设为不公开列出。旧 Discord 也留有这段视频的存档记录。 视频展示了 Ace 镇、市政厅、A-Fes 会场、旧 Sega 帝国，以及永琳队的自由建造区、日式街区和西式街区。视频还展示了永琳隧道。 接近片尾的集合镜头中，可以看到 KITUNEKO0605、Moon_666、nnn_percent 和 \_BE\_Merutak 的游戏内显示名。片尾还收录了旧世界的玩家合照和地图。 片尾部分合照和地图标注取自 Aceserver 网站。
 
-影片将 Ace 服务器的玩家列为主演，Yuri（悠）负责策划和制作，Buraki 担任制片人。 片尾工作人员名单中，Buraki 和 Yuri（悠）负责剪辑，Yuri（悠）负责拍摄，Sousuke 和 Buraki 提供技术指导，濑贺、take、枝豆和 Hatsu 提供支援。片中也感谢了服务器运营团队和支持者的协助。旧世界画廊注明照片由濑贺、take、Buraki 和枝豆提供。 [Discord 档案中的宣传片分享帖](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
+影片将 Ace 服务器的玩家列为主演，Yuri（悠）负责策划和制作，Buraki 担任制片人。 片尾工作人员名单中，Buraki 和 Yuri（悠）负责剪辑，Yuri（悠）负责拍摄，Sousuke 和 Buraki 提供技术指导，濑贺、take、枝豆和 Hatsu 提供支援。片中也感谢了服务器运营团队和支持者的协助。旧世界画廊注明照片由濑贺、take、Buraki 和枝豆提供。 影片注明音乐素材来自 DOVA-SYNDROME 和魔王魂。 [Discord 档案中的宣传片分享帖](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
 在 2023 年 Hatt 大丰收祭中，taiyaki5190 介绍了规则和日程。活动原定 10 月 15 日举行，后来改到 10 月 29 日。10 月 28 日，Taiyaki 预告活动次日举办，并介绍了参与方式。活动结束后的帖子还记载了参与奖励的公告和参与者的感想。 [活动日期变更公告](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [活动前一天的参与说明](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 

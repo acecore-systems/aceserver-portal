@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:debcb3ebed454b484b2262ce6790b77d602db8d740f1328d4725467dd0a585fe
+sourceHash: sha256:d0c3940719894cde6a5ef407cb48cb2330192816d03f27d608d2983786c197a0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -291,7 +291,7 @@ On August 7, 2024, タケ reported that the second anniversary festival’s full
 
 The October 9, 2023 video “&#26032;A&#39894;PV&#25913;&#35330;&#29256;” is unlisted on the YouTube channel under ゆり’s name. A record of the video is also preserved in the old Discord. The video visits Ace Town, city hall, the A-Fes venue, the former Sega Empire, and Eirin-tai’s freestyle, Japanese-style, and Western-style districts. The video also shows the Eirin Tunnel. Near the end, the in-game names KITUNEKO0605, Moon_666, nnn_percent, and \_BE\_Merutak appear in a group scene. The closing section also includes group photos and a map of the old world. Some of the group photos and the map near the end carry an on-screen credit to the Aceserver website.
 
-The video credits Aceserver’s players as the cast, Yuri (&#24736;) for planning and production, and Buraki as producer. The closing staff credits list Buraki and Yuri (&#24736;) for editing, Yuri (&#24736;) for filming, Sousuke and Buraki for technical guidance, and Sega, take, Edamame, and Hatsu for support. The video also credits the server staff and supporters for their help. The old-world gallery credits Sega, take, Buraki, and Edamame with supplying photographs. [PV sharing post in the Discord archive](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
+The video credits Aceserver’s players as the cast, Yuri (&#24736;) for planning and production, and Buraki as producer. The closing staff credits list Buraki and Yuri (&#24736;) for editing, Yuri (&#24736;) for filming, Sousuke and Buraki for technical guidance, and Sega, take, Edamame, and Hatsu for support. The video also credits the server staff and supporters for their help. The old-world gallery credits Sega, take, Buraki, and Edamame with supplying photographs. The credits list DOVA-SYNDROME and Maou Damashii (&#39764;&#29579;&#39746;) as music sources. [PV sharing post in the Discord archive](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
 For the 2023 Hatt Harvest Festival, taiyaki5190 shared the rules and schedule. The planned date moved from October 15 to October 29. On October 28, Taiyaki confirmed the festival was due the following day and explained how to join. Posts after the event include information about participation rewards and comments from people who took part. [Date change announcement](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Participation announcement](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
