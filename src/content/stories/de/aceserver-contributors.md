@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
+sourceHash: sha256:1eb78c645fdf59a3fcf580b6945e363c18150f34bf8096a40301cff7cab54553
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -142,6 +142,8 @@ Im Herbst 2021 richtete てぃあ neben dem Rathaus einen Platz für Weihnachtss
 Am 1. Dezember 2020 lud syu\_kuri\_mu\_ andere Spieler zu einem Fototermin in einem Badehaus im Spiel ein. [Einladung zu einem Fototermin im Badehaus](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
 Am 21. Februar 2021 berichtete Kuro neko von dem Plan, nach der Installation der Straßenlampen mit Shadern zu filmen. Am 9. März kündigte schall\_pvp\_xd für denselben Tag eine Veranstaltung an und verwies für Einzelheiten auf den Veranstaltungskanal in Discord. [Aufnahmeplan nach der Installation der Straßenlampen](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Veranstaltungsankündigung für denselben Tag](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Hinweis zum Discord-Kanal](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+
+Am 13. Februar 2021 teilte JagdFeind(jp) eine Spielaufnahme des Gebiets vor dem Bau der Skelettstatue. Hinter einem Lavabecken ist ein Gebäude aus Holz und Stein zu sehen. [Ansicht vor dem Bau der Skelettstatue](https://discord.com/channels/737538781024092170/737538781024092173/809950033659166741)
 
 Am 21. Februar 2021 teilte Kuro neko fünf Screenshots der Stadt in der Dämmerung und bei Nacht. Darauf sind beleuchtete Straßen, ein Platz und eine große, von Lichtern eingefasste Karte zu sehen. [Platz in der Dämmerung](https://discord.com/channels/737538781024092170/737538781024092173/812929264072392716) [Straße mit Laternen](https://discord.com/channels/737538781024092170/737538781024092173/812930054111756288) [Straße mit Holzgebäuden bei Nacht](https://discord.com/channels/737538781024092170/737538781024092173/812930085014994994) [Straße aus der Gegenrichtung](https://discord.com/channels/737538781024092170/737538781024092173/812930170091864064) [Von Lichtern eingefasste Karte](https://discord.com/channels/737538781024092170/737538781024092173/812930328427495444)
 
@@ -515,9 +517,13 @@ Im Juni 2021 berichtete KOTA-SAN vom Start des gemeinsamen Bauprojekts Yasuragi 
 
 Am 11. Februar 2021 bot はっくん an, beim Bau des Bahnhofs Kisaragi mitzuhelfen und Material bereitzustellen. [Angebot zur Mitarbeit am Bahnhof Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Angebot, Material bereitzustellen](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
+Am 13. Februar 2021 stellte Hako_Otoko im Spiel eine Seetang-Erntemaschine vor, die für die damalige Welt gebaut worden war. [Vorstellung der Seetang-Erntemaschine](https://discord.com/channels/737538781024092170/737538781024092173/809950592259588096)
+
 Am 28. Februar 2021 bat Hako_Otoko Henapon um Mithilfe am Eisweg zur ersten Netherfestung und erklärte, dass der neue Abschnitt zum vorhandenen Weg passen sollte. [Bitte um Mithilfe am Eisweg](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Abschnitt des Eiswegs](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Hinweis zum bestehenden Weg](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 
 Am 7. März 2021 erwähnte Hako_Otoko im Spiel weitere Ernteanlagen und stellte eine Anlage mit Dorfbewohnern vor. [Hinweis auf weitere Ernteanlagen](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Gespräch über die Ernteanlagen](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Ernteanlage mit Dorfbewohnern](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
+
+Am 12. März 2021 teilte mugishino einen Screenshot einer Redstone-Schaltung und fragte, ob der Aufbau für einen Gacha-Automaten geeignet sei. [Frage zur Schaltung des Gacha-Automaten](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor. Stolperdrähte ließen jede Etage unabhängig arbeiten. Zur Anlage gehörten auch Einrichtungen zum Heilen und Transportieren von Dorfbewohnern. Am 9. März zeigte KITUNEKO ein Foto des fertigen Tatami-Bodens. Am 14. März meldete Mr Bokkusu die Fertigstellung einer zweiten Höhlenspinnenfarm, die automatisch Fäden sammelte. [Foto und Funktionsweise des Mobfarm-Turms](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto des fertigen Tatami-Bodens](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Fertigstellung der zweiten Höhlenspinnenfarm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
@@ -545,7 +551,7 @@ Am 12. September 2021 meldete JagdFeind(jp), dass der Umbau der erhöhten Monste
 
 Am 30. Januar 2022 sagte \_BE\_kurenohachi, dass einige Personen helfen wollten, und stellte einen Plan für einen größeren Vergnügungspark vor. Eine Vorrichtung sollte nachts einmal ein Feuerwerk auslösen.
 
-Am 27. Januar 2022 stellte Yamada ein Bauwerk von vandalism vor und kündigte an, es zum Verkauf anzubieten. Der Beitrag beschrieb Räume vom zweiten Obergeschoss bis zum zweiten Untergeschoss, einen mit einem Teich verbundenen Angelplatz und eine Werkstatt mit vielen Öfen. [Yamadas Vorstellung des Bauwerks](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
+Am 27. Januar 2022 stellte Yamada ein Bauwerk von vandalism vor und kündigte an, es zum Verkauf anzubieten. Der Beitrag beschrieb Räume vom zweiten Obergeschoss bis zum zweiten Untergeschoss, einen mit einem Teich verbundenen Angelplatz und eine Werkstatt mit vielen Öfen. [Yamadas Vorstellung des Bauwerks](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522) Die Aufnahme zeigt das Gebäude aus Holz und Stein am Wasser. Der Thread Landschaften von Aceserver verlinkte später auf den Beitrag. [Verweis aus Landschaften von Aceserver](https://discord.com/channels/737538781024092170/981561783707906118/1442062957495189516)
 
 Am 20. Februar 2022 bat &#12414;&#12356;&#12369;&#12427; um Hilfe beim Einebnen des Geländes für ein Labyrinth. [Aufruf zur Mithilfe bei der Vorbereitung des Labyrinthgeländes](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
+sourceHash: sha256:1eb78c645fdf59a3fcf580b6945e363c18150f34bf8096a40301cff7cab54553
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -142,6 +142,8 @@ In autumn 2021, てぃあ prepared a spot for a Christmas display beside the tow
 On December 1, 2020, syu\_kuri\_mu\_ invited other players to join a photo shoot at an in-game bathhouse. [Invitation to the bathhouse photo shoot](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
 On February 21, 2021, Kuro neko said they planned to film with shaders once the streetlights were in place. On March 9, schall\_pvp\_xd announced an event for that day and directed players to the Discord event room for details. [Plan to film after the streetlights were installed](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Same-day event announcement](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Directions to the Discord event room](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+
+On February 13, 2021, JagdFeind(jp) shared an in-game view of the area before the skeleton statue was built. The image shows a wood-and-stone building beyond a lava pool. [View before the skeleton statue was built](https://discord.com/channels/737538781024092170/737538781024092173/809950033659166741)
 
 On February 21, 2021, Kuro neko shared five screenshots showing the town from dusk into night. The scenes include illuminated streets, a square, and a large map bordered by lights. [Square at dusk](https://discord.com/channels/737538781024092170/737538781024092173/812929264072392716) [Street lined with lamps](https://discord.com/channels/737538781024092170/737538781024092173/812930054111756288) [Wooden buildings along the street at night](https://discord.com/channels/737538781024092170/737538781024092173/812930085014994994) [Street from another direction](https://discord.com/channels/737538781024092170/737538781024092173/812930170091864064) [Map bordered by lights](https://discord.com/channels/737538781024092170/737538781024092173/812930328427495444)
 
@@ -515,9 +517,13 @@ In June 2021, KOTA-SAN reported the launch of the collaborative building project
 
 On February 11, 2021, はっくん offered to join the Kisaragi Station build and provide materials. [Offer to join the Kisaragi Station build](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Offer to provide materials](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
+On February 13, 2021, Hako_Otoko introduced a kelp harvester they had built for the world in use at the time. [Kelp harvester introduction](https://discord.com/channels/737538781024092170/737538781024092173/809950592259588096)
+
 On February 28, 2021, Hako_Otoko asked Henapon to help maintain the Nether ice road toward the first fortress and explained how to match the existing design. [Request for help with the ice road](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Road section](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Guidance on matching the existing road](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 
 On March 7, 2021, Hako_Otoko pointed out in game that there were several other crop harvesters and mentioned one that used villagers. [Mention of other crop harvesters](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Discussion of the harvesters](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Villager-powered harvester](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
+
+On March 12, 2021, mugishino shared a screenshot of a redstone circuit and asked whether the layout was right for a gacha machine. [Question about the gacha circuit](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explained its tripwire system, which let each floor run independently, and its facilities for curing and moving villagers. On March 9, KITUNEKO shared a photo of the finished tatami floor. On March 14, Mr Bokkusu reported finishing a second cave spider farm that collected string automatically. [Mob farm tower photo and technical details](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo of the finished tatami floor](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Completion report for the second cave spider farm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
@@ -545,7 +551,7 @@ On September 12, 2021, JagdFeind(jp) said renovation had begun on the elevated m
 
 On January 30, 2022, \_BE\_kurenohachi said people had offered to help and shared a plan to build a sizable amusement park with a mechanism that would set off fireworks just once at night.
 
-On January 27, 2022, Yamada introduced a building by vandalism and announced plans to offer it for sale. The post described rooms from the second floor to the second basement level, a fishing spot connected to a pond, and a workshop lined with furnaces. [Yamada’s introduction to the building](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
+On January 27, 2022, Yamada introduced a building by vandalism and announced plans to offer it for sale. The post described rooms from the second floor to the second basement level, a fishing spot connected to a pond, and a workshop lined with furnaces. [Yamada’s introduction to the building](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522) The screenshot shows the wood-and-stone building beside the water. The Aceserver Landscapes thread later linked back to the post. [Reference from Aceserver Landscapes](https://discord.com/channels/737538781024092170/981561783707906118/1442062957495189516)
 
 On February 20, 2022, &#12414;&#12356;&#12369;&#12427; asked for help leveling the ground for a maze. [Call for help preparing the maze site](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 

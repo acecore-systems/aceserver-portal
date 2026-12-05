@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:7afa17c829bcdc4c4b757ca8a5a133888ada4af5d7fb6f377bc2d4fec8e38717
+sourceHash: sha256:1eb78c645fdf59a3fcf580b6945e363c18150f34bf8096a40301cff7cab54553
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-05T00:00:00+09:00
 tags:
@@ -142,6 +142,8 @@ Dans les archives de l’ancien salon Discord d’E-ha Radio, KOTA-SAN a soutenu
 Le 1er décembre 2020, syu\_kuri\_mu\_ a invité les autres joueurs à participer à une séance photo dans les bains du jeu. [Invitation à la séance photo dans les bains](https://discord.com/channels/737538781024092170/737538781024092173/783326431533858816)
 
 Le 21 février 2021, Kuro neko a indiqué prévoir de filmer avec des shaders après l'installation des lampadaires. Le 9 mars, schall\_pvp\_xd a annoncé un événement pour le jour même et a orienté les joueurs vers le salon Discord dédié aux événements. [Projet de film après l'installation des lampadaires](https://discord.com/channels/737538781024092170/737538781024092173/812928635328790558) [Annonce de l'événement du jour](https://discord.com/channels/737538781024092170/737538781024092173/818653118882512937) [Indication du salon Discord dédié aux événements](https://discord.com/channels/737538781024092170/737538781024092173/818653168081698846)
+
+Le 13 février 2021, JagdFeind(jp) a partagé une image des lieux avant la construction de la statue de squelette. Un bâtiment en bois et en pierre apparaît au-delà d’une mare de lave. [Vue des lieux avant la statue de squelette](https://discord.com/channels/737538781024092170/737538781024092173/809950033659166741)
 
 Le 21 février 2021, Kuro neko a partagé cinq captures de la ville, du crépuscule à la nuit. On y voit des rues éclairées, une place et une grande carte bordée de lumières. [Place au crépuscule](https://discord.com/channels/737538781024092170/737538781024092173/812929264072392716) [Rue bordée de lampadaires](https://discord.com/channels/737538781024092170/737538781024092173/812930054111756288) [Rue bordée de bâtiments en bois la nuit](https://discord.com/channels/737538781024092170/737538781024092173/812930085014994994) [Rue vue dans l’autre sens](https://discord.com/channels/737538781024092170/737538781024092173/812930170091864064) [Carte bordée de lumières](https://discord.com/channels/737538781024092170/737538781024092173/812930328427495444)
 
@@ -515,9 +517,13 @@ En juin 2021, KOTA-SAN a signalé le démarrage du projet de construction collec
 
 Le 11 février 2021, はっくん a proposé de participer à la construction de la gare Kisaragi et de fournir des matériaux. [Proposition de participer à la construction de la gare Kisaragi](https://discord.com/channels/737538781024092170/737538781024092173/808959559170785310) [Proposition de fournir des matériaux](https://discord.com/channels/737538781024092170/737538781024092173/808959655132004382)
 
+Le 13 février 2021, Hako_Otoko a présenté en jeu une machine à récolter le varech que cette personne avait construite pour le monde utilisé à l’époque. [Présentation de la machine à récolter le varech](https://discord.com/channels/737538781024092170/737538781024092173/809950592259588096)
+
 Le 28 février 2021, Hako_Otoko a demandé à Henapon de l'aider à aménager la route de glace vers la première forteresse du Nether et lui a expliqué de reprendre le modèle de la route existante. [Demande d'aide pour la route de glace](https://discord.com/channels/737538781024092170/737538781024092173/815434288194387978) [Tronçon de la route](https://discord.com/channels/737538781024092170/737538781024092173/815434451836338206) [Consigne pour suivre le modèle existant](https://discord.com/channels/737538781024092170/737538781024092173/815435436477644820)
 
 Le 7 mars 2021, Hako_Otoko a signalé en jeu qu’il existait plusieurs autres dispositifs de récolte et en a présenté un qui utilisait des villageois. [Mention d’autres dispositifs de récolte](https://discord.com/channels/737538781024092170/737538781024092173/817872456005582868) [Échange sur les dispositifs de récolte](https://discord.com/channels/737538781024092170/737538781024092173/817874009655607317) [Dispositif de récolte avec des villageois](https://discord.com/channels/737538781024092170/737538781024092173/817875522658107423)
+
+Le 12 mars 2021, mugishino a partagé une capture d’un circuit de redstone pour demander si ce montage convenait à une machine gacha. [Question sur le circuit de la machine gacha](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 Le 4 mars 2021, Mr Bokkusu a présenté en photo une nouvelle tour à monstres. Le système de fils de déclenchement permettait aux étages de fonctionner indépendamment et la tour disposait d’installations pour soigner et transporter des villageois. Le 9 mars, KITUNEKO a partagé une photo du sol en tatamis terminé. Le 14 mars, Mr Bokkusu a annoncé avoir terminé une seconde ferme à araignées venimeuses qui récoltait automatiquement de la ficelle. [Photo et fonctionnement de la tour à monstres](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo du sol en tatamis terminé](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Annonce de l’achèvement de la seconde ferme à araignées](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
@@ -545,7 +551,7 @@ Le 12 septembre 2021, JagdFeind(jp) a annoncé le début de la rénovation de la
 
 Le 30 janvier 2022, \_BE\_kurenohachi a dit que des personnes étaient disposées à aider et a partagé un projet de parc d’attractions assez grand, avec un mécanisme qui tirerait des feux d’artifice une seule fois la nuit.
 
-Le 27 janvier 2022, Yamada a présenté un bâtiment réalisé par vandalism et annoncé son intention de le mettre en vente. Le message décrivait des pièces du deuxième étage au deuxième sous-sol, un coin de pêche relié à un étang et un atelier bordé de fours. [Présentation du bâtiment par Yamada](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522)
+Le 27 janvier 2022, Yamada a présenté un bâtiment réalisé par vandalism et annoncé son intention de le mettre en vente. Le message décrivait des pièces du deuxième étage au deuxième sous-sol, un coin de pêche relié à un étang et un atelier bordé de fours. [Présentation du bâtiment par Yamada](https://discord.com/channels/737538781024092170/773171457487929344/936139689168105522) La capture montre le bâtiment en bois et en pierre au bord de l’eau. Le fil Paysages d’Aceserver a ensuite renvoyé vers ce message. [Référence dans Paysages d’Aceserver](https://discord.com/channels/737538781024092170/981561783707906118/1442062957495189516)
 
 Le 20 février 2022, &#12414;&#12356;&#12369;&#12427; a demandé de l’aide pour niveler le terrain destiné à un labyrinthe. [Appel à préparer le terrain du labyrinthe](https://discord.com/channels/737538781024092170/773171457487929344/944771522348843008)
 
