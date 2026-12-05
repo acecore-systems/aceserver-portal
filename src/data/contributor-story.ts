@@ -284,6 +284,56 @@ export const contributorProfiles = [
     playerName: 'shu8',
     image: '/uploads/contributors/shu8.png',
   },
+  {
+    id: 'gameShortcut',
+    name: 'Game_Tokumei',
+    month: '2021-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/810506828270010389',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'Game_Tokumei',
+    image: '/uploads/contributors/game_tokumei.png',
+  },
+  {
+    id: 'earlyLibraBuild',
+    name: 'LibraI',
+    month: '2020-12',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/787261013220917258',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'LibraI',
+    image: '/uploads/contributors/librai.png',
+  },
+  {
+    id: 'readingCafe',
+    name: 'Kuro neko',
+    month: '2021-05',
+    source:
+      'https://discord.com/channels/737538781024092170/773171457487929344/843002247506821131',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'kuroneko229',
+    image: '/uploads/contributors/kuroneko229.png',
+  },
+  {
+    id: 'summerGroupPhoto',
+    name: 'たいぼん',
+    month: '2022-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1010903576312291428',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/_BE_taibon0727.png
+    playerName: '_BE_taibon0727',
+    image: '/uploads/contributors/taibon0727.png',
+  },
+  {
+    id: 'newAmagiMainLine',
+    name: '天城ぬ～ん',
+    month: '2026-04',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1494546435545497700',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Amagi_467.png
+    playerName: 'Amagi_467',
+    image: '/uploads/contributors/amagi_467.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -372,6 +422,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      gameShortcut: 'ゲーム内に近道を作り、完成を画像付きで報告しました。',
+      earlyLibraBuild:
+        '開設初期に、ゲーム内チャットで建築の完成を報告しました。',
+      readingCafe: '駅チカに、本を自由に読める立ち読みカフェを作りました。',
+      summerGroupPhoto: 'ゲーム内で夏祭りの記念撮影への参加を呼びかけました。',
+      newAmagiMainLine:
+        '天城鉄道の新天城本線の開通を、公式Discordの公開掲示板で告知しました。',
       lobbyHistoryProposal:
         '新ロビーへの移行を世界の設定に組み込み、歴代のロビーを作る案を出しました。',
       treeFarmMaterials:
@@ -464,6 +521,15 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      gameShortcut:
+        'Built an in-game shortcut and shared a picture of the completed route.',
+      earlyLibraBuild:
+        'Reported the completion of a build in the early days of the server.',
+      readingCafe: 'Built a café in Ekichika where visitors could read books.',
+      summerGroupPhoto:
+        'Invited players in-game to join the summer festival group photo.',
+      newAmagiMainLine:
+        'Announced the opening of Amagi Railway’s new main line on the public board.',
       lobbyHistoryProposal:
         'Proposed making the move to the new lobby part of the world’s story and building versions of earlier lobbies.',
       treeFarmMaterials:
@@ -565,6 +631,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      gameShortcut: '在游戏中修建了一条近路，并附图报告完工。',
+      earlyLibraBuild: '在服务器开设初期，通过游戏聊天报告一项建筑完工。',
+      readingCafe: '在站区 Ekichika 建造了供访客读书的阅读咖啡馆。',
+      summerGroupPhoto: '在游戏中号召玩家参加夏祭纪念合照。',
+      newAmagiMainLine: '在公开公告板上宣布天城铁道新天城本线开通。',
       lobbyHistoryProposal: '提议把迁往新大厅写进世界设定，并重建历代大厅。',
       treeFarmMaterials: '在游戏中邀请其他玩家协助收集树场的建筑材料。',
       largeBuildRecruitment:
@@ -643,6 +714,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      gameShortcut:
+        'Construyó un atajo en el juego y compartió una imagen de la ruta terminada.',
+      earlyLibraBuild:
+        'Comunicó en el chat del juego el fin de una construcción durante los primeros meses del servidor.',
+      readingCafe:
+        'Construyó en Ekichika un café donde los visitantes podían leer libros.',
+      summerGroupPhoto:
+        'Invitó a los jugadores a participar en la foto de grupo del festival de verano.',
+      newAmagiMainLine:
+        'Anunció en el tablón público la apertura de la nueva línea principal del Ferrocarril de Amagi.',
       lobbyHistoryProposal:
         'Propuso integrar el traslado al nuevo vestíbulo en la historia del mundo y recrear los anteriores.',
       treeFarmMaterials:
@@ -748,6 +829,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      gameShortcut:
+        'Construiu um atalho no jogo e compartilhou uma imagem do caminho pronto.',
+      earlyLibraBuild:
+        'Relatou no chat do jogo o fim de uma construção nos primeiros meses do servidor.',
+      readingCafe:
+        'Construiu em Ekichika um café onde os visitantes podiam ler livros.',
+      summerGroupPhoto:
+        'Convidou os jogadores a participar da foto em grupo do festival de verão.',
+      newAmagiMainLine:
+        'Anunciou no quadro público a abertura da nova linha principal da Ferrovia Amagi.',
       lobbyHistoryProposal:
         'Sugeriu incluir a mudança para o novo lobby na história do mundo e recriar os lobbies anteriores.',
       treeFarmMaterials:
@@ -854,6 +945,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      gameShortcut:
+        'A construit un raccourci dans le jeu et partagé une image du passage terminé.',
+      earlyLibraBuild:
+        'A annoncé dans le chat du jeu la fin d’une construction aux débuts du serveur.',
+      readingCafe:
+        'A aménagé à Ekichika un café où les visiteurs pouvaient lire des livres.',
+      summerGroupPhoto:
+        'A invité les joueurs à participer à la photo de groupe du festival d’été.',
+      newAmagiMainLine:
+        'A annoncé sur le tableau public l’ouverture de la nouvelle ligne principale du chemin de fer d’Amagi.',
       lobbyHistoryProposal:
         'A proposé d’intégrer le déménagement vers le nouveau hall à l’histoire du monde et de recréer les anciens halls.',
       treeFarmMaterials:
@@ -959,6 +1060,15 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      gameShortcut:
+        '게임 속 지름길을 만들고 완성한 모습의 사진을 공유했습니다.',
+      earlyLibraBuild:
+        '서버 개설 초기에 게임 채팅으로 건축물의 완공을 알렸습니다.',
+      readingCafe: '에키치카에 방문객이 책을 읽을 수 있는 카페를 지었습니다.',
+      summerGroupPhoto:
+        '게임 안에서 여름 축제 단체 기념사진에 참여할 사람을 모집했습니다.',
+      newAmagiMainLine:
+        '공개 게시판에서 아마기 철도 신아마기 본선 개통을 알렸습니다.',
       lobbyHistoryProposal:
         '새 로비로 이사하는 과정을 세계관에 담고 역대 로비를 재현하자고 제안했습니다.',
       treeFarmMaterials:
@@ -1053,6 +1163,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      gameShortcut:
+        'Baute im Spiel eine Abkürzung und zeigte den fertigen Weg auf einem Bild.',
+      earlyLibraBuild:
+        'Meldete in der Anfangszeit des Servers im Spielchat die Fertigstellung eines Bauwerks.',
+      readingCafe:
+        'Baute im Bahnhofsviertel Ekichika ein Café, in dem Besucher Bücher lesen konnten.',
+      summerGroupPhoto:
+        'Lud die Spielenden im Spiel zum Gruppenfoto des Sommerfests ein.',
+      newAmagiMainLine:
+        'Kündigte im öffentlichen Discord-Brett die Eröffnung der neuen Hauptstrecke der Amagi-Bahn an.',
       lobbyHistoryProposal:
         'Schlug vor, den Umzug in die neue Lobby in die Geschichte der Welt einzubinden und frühere Lobbys nachzubauen.',
       treeFarmMaterials:
@@ -1157,6 +1277,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      gameShortcut:
+        'Построил в игре короткий проход и поделился снимком готового маршрута.',
+      earlyLibraBuild:
+        'Сообщил в игровом чате о завершении постройки в первые месяцы работы сервера.',
+      readingCafe:
+        'Построил в районе Экичика кафе, где посетители могли читать книги.',
+      summerGroupPhoto:
+        'Пригласил игроков принять участие в общей фотографии летнего фестиваля.',
+      newAmagiMainLine:
+        'Объявил на открытой доске об открытии новой главной линии железной дороги Амаги.',
       lobbyHistoryProposal:
         'Предложил включить переезд в новое лобби в историю мира и воссоздать прежние лобби.',
       treeFarmMaterials:
