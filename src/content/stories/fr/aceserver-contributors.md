@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:34a4453a349193d005c333736bcc024436bd9f45bbabc1cb8b218636ccd392bb
+sourceHash: sha256:debcb3ebed454b484b2262ce6790b77d602db8d740f1328d4725467dd0a585fe
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -289,9 +289,9 @@ Le 25 septembre 2023, Pluto a partagé la version 2.0 de la carte Minecraft Only
 
 Le 7 août 2024, タケ a annoncé la fin de l’ensemble du programme de la fête du deuxième anniversaire. La visite a dévoilé la nouvelle signalétique des stations et présenté la nouvelle station ainsi que le prolongement de la ligne Jiyūgaoka. [Compte rendu du deuxième anniversaire](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
-La vidéo « &#26032;A&#39894;PV&#25913;&#35330;&#29256; », datée du 9 octobre 2023, est non répertoriée sur la chaîne YouTube au nom de ゆり. L’ancien Discord conserve aussi une trace de cette vidéo. La vidéo montre Ace Town, l’hôtel de ville, le site d’A-Fes, l’ancien empire de Sega et les quartiers de style libre, japonais et occidental d’Eirin-tai. Vers la fin, une scène de groupe laisse voir les noms de joueur KITUNEKO0605, Moon_666 et \_BE\_Merutak. La fin présente aussi des photos de groupe et une carte de l’ancien monde. Certaines photos de groupe et la carte de fin portent une mention attribuant ces images au site d’Aceserver.
+La vidéo « &#26032;A&#39894;PV&#25913;&#35330;&#29256; », datée du 9 octobre 2023, est non répertoriée sur la chaîne YouTube au nom de ゆり. L’ancien Discord conserve aussi une trace de cette vidéo. La vidéo montre Ace Town, l’hôtel de ville, le site d’A-Fes, l’ancien empire de Sega et les quartiers de style libre, japonais et occidental d’Eirin-tai. La vidéo montre aussi le tunnel d’Eirin. Vers la fin, une scène de groupe laisse voir les noms de joueur KITUNEKO0605, Moon_666, nnn_percent et \_BE\_Merutak. La fin présente aussi des photos de groupe et une carte de l’ancien monde. Certaines photos de groupe et la carte de fin portent une mention attribuant ces images au site d’Aceserver.
 
-Le générique de fin indique Buraki et Yuri (&#24736;) au montage, Yuri (&#24736;) à la prise de vues, Sousuke et Buraki au conseil technique, et Sega, take, Edamame et Hatsu au soutien. La vidéo remercie aussi l’équipe du serveur et ses soutiens pour leur aide. Dans la galerie de l’ancien monde, les photos sont attribuées à Sega, take, Buraki et Edamame. [Publication de la vidéo dans les archives Discord](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
+Le générique présente les joueurs d’Aceserver en tête d’affiche, Yuri (&#24736;) à la conception et à la réalisation, et Buraki en tant que producteur. Le générique de fin indique Buraki et Yuri (&#24736;) au montage, Yuri (&#24736;) à la prise de vues, Sousuke et Buraki au conseil technique, et Sega, take, Edamame et Hatsu au soutien. La vidéo remercie aussi l’équipe du serveur et ses soutiens pour leur aide. Dans la galerie de l’ancien monde, les photos sont attribuées à Sega, take, Buraki et Edamame. [Publication de la vidéo dans les archives Discord](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
 Pour la fête des récoltes de Hatt en 2023, taiyaki5190 a présenté les règles et le programme. La date prévue a été déplacée du 15 au 29 octobre. Le 28 octobre, Taiyaki a annoncé la tenue de l’événement le lendemain et expliqué comment participer. Des messages publiés après la fête évoquent les récompenses de participation et les impressions de participants. [Annonce du changement de date](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Annonce de participation](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
