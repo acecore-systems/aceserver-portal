@@ -364,6 +364,56 @@ export const contributorProfiles = [
     playerName: 'usualparrot',
     image: '/uploads/contributors/usualparrot.png',
   },
+  {
+    id: 'guiEarlyCommandHelp',
+    name: 'gui___',
+    month: '2021-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209',
+    // https://mc-map-lobby.acecore.net/tiles/faces/8x8/gui___.png
+    playerName: 'gui___',
+    image: '/uploads/contributors/gui.png',
+  },
+  {
+    id: 'cokkaRecreationContest',
+    name: 'golden_cokka',
+    month: '2024-12',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1321764465976279084',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/golden_cokka.png
+    playerName: 'golden_cokka',
+    image: '/uploads/contributors/golden_cokka.png',
+  },
+  {
+    id: 'hattRecreationContest',
+    name: 'My_name_is_hatt',
+    month: '2024-12',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1321764465976279084',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/My_name_is_hatt.png
+    playerName: 'My_name_is_hatt',
+    image: '/uploads/contributors/my_name_is_hatt.png',
+  },
+  {
+    id: 'harubiePveMap',
+    name: 'Harubie',
+    month: '2024-03',
+    source:
+      'https://discord.com/channels/737538781024092170/1216934048719442030/1216934602510307328',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Harubie.png
+    playerName: 'Harubie',
+    image: '/uploads/contributors/harubie.png',
+  },
+  {
+    id: 'sinzinRecreationContest',
+    name: 'CPsinzin',
+    month: '2024-12',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1321764465976279084',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/CPsinzin.png
+    playerName: 'CPsinzin',
+    image: '/uploads/contributors/cpsinzin.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -452,6 +502,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      guiEarlyCommandHelp:
+        'ゲーム内チャットで、プレイヤーの頭を出すコマンドの書き方を案内しました。',
+      cokkaRecreationContest:
+        '「つなぐASF」の再現建築コンテストに参加し、結果発表に名前が載りました。',
+      hattRecreationContest:
+        '「つなぐASF」の再現建築コンテストで2位に入りました。',
+      harubiePveMap:
+        'PvEマップを制作し、公開スレッドに配布データが掲載されました。',
+      sinzinRecreationContest:
+        '「つなぐASF」の再現建築コンテストに途中から参加し、結果発表に名前が載りました。',
       summerFestivalProgram:
         '2022年の新夏祭りで、花火大会やPV試聴会など当日のプログラムを案内しました。',
       summerFireworksPreparation:
@@ -557,6 +617,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      guiEarlyCommandHelp:
+        'Explained in game chat how to write a command that gives you a player head.',
+      cokkaRecreationContest:
+        'Took part in the recreation build contest at Tsunagu ASF and was listed in the results.',
+      hattRecreationContest:
+        'Placed second in the recreation build contest at Tsunagu ASF.',
+      harubiePveMap:
+        'Created a PvE map whose download was shared in a public thread.',
+      sinzinRecreationContest:
+        'Joined the recreation build contest at Tsunagu ASF after it began and was listed in the results.',
       summerFestivalProgram:
         'Announced the program for the 2022 summer festival, including the fireworks show and PV screening.',
       summerFireworksPreparation:
@@ -673,6 +743,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      guiEarlyCommandHelp: '在游戏聊天中说明了获取玩家头颅的命令写法。',
+      cokkaRecreationContest:
+        '参加了 Tsunagu ASF 的复刻建筑比赛，名字出现在结果公告中。',
+      hattRecreationContest: '在 Tsunagu ASF 的复刻建筑比赛中获得第二名。',
+      harubiePveMap: '制作了 PvE 地图，下载文件在公开讨论串中分享。',
+      sinzinRecreationContest:
+        '在 Tsunagu ASF 的复刻建筑比赛开始后加入，名字出现在结果公告中。',
       summerFestivalProgram:
         '公布了 2022 年夏祭当天的节目，包括烟花大会和宣传片试映。',
       summerFireworksPreparation:
@@ -762,6 +839,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      guiEarlyCommandHelp:
+        'Explicó en el chat del juego cómo escribir el comando para obtener una cabeza de jugador.',
+      cokkaRecreationContest:
+        'Participó en el concurso de recreación de construcciones de Tsunagu ASF y figuró en los resultados.',
+      hattRecreationContest:
+        'Quedó en segundo lugar en el concurso de recreación de construcciones de Tsunagu ASF.',
+      harubiePveMap:
+        'Creó un mapa PvE que se compartió para descarga en un hilo público.',
+      sinzinRecreationContest:
+        'Se incorporó al concurso de recreación de construcciones de Tsunagu ASF una vez iniciado y figuró en los resultados.',
       summerFestivalProgram:
         'Anunció el programa del festival de verano de 2022, con los fuegos artificiales y la proyección del vídeo promocional.',
       summerFireworksPreparation:
@@ -883,6 +970,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      guiEarlyCommandHelp:
+        'Explicou no bate-papo do jogo como escrever o comando para obter a cabeça de um jogador.',
+      cokkaRecreationContest:
+        'Participou do concurso de recriação de construções do Tsunagu ASF e apareceu nos resultados.',
+      hattRecreationContest:
+        'Ficou em segundo lugar no concurso de recriação de construções do Tsunagu ASF.',
+      harubiePveMap:
+        'Criou um mapa PvE que foi disponibilizado para download em uma conversa pública.',
+      sinzinRecreationContest:
+        'Entrou no concurso de recriação de construções do Tsunagu ASF após o início e apareceu nos resultados.',
       summerFestivalProgram:
         'Divulgou o programa da festa de verão de 2022, incluindo o fogo de artifício e a exibição do vídeo promocional.',
       summerFireworksPreparation:
@@ -1005,6 +1102,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      guiEarlyCommandHelp:
+        'A expliqué dans le chat du jeu comment écrire la commande pour obtenir une tête de joueur.',
+      cokkaRecreationContest:
+        'A participé au concours de reproduction de constructions du Tsunagu ASF et figure dans les résultats.',
+      hattRecreationContest:
+        'A terminé deuxième du concours de reproduction de constructions du Tsunagu ASF.',
+      harubiePveMap:
+        'A créé une carte PvE mise à disposition dans un fil public.',
+      sinzinRecreationContest:
+        'A rejoint le concours de reproduction de constructions du Tsunagu ASF après son lancement et figure dans les résultats.',
       summerFestivalProgram:
         'A annoncé le programme du festival d’été 2022, dont le feu d’artifice et la projection de la vidéo promotionnelle.',
       summerFireworksPreparation:
@@ -1126,6 +1233,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      guiEarlyCommandHelp:
+        '게임 채팅에서 플레이어 머리를 얻는 명령어를 어떻게 작성하는지 안내했습니다.',
+      cokkaRecreationContest:
+        'Tsunagu ASF의 건축 재현 대회에 참가해 결과 발표에 이름이 올랐습니다.',
+      hattRecreationContest:
+        'Tsunagu ASF의 건축 재현 대회에서 2위를 차지했습니다.',
+      harubiePveMap:
+        'PvE 맵을 제작했고 공개 스레드에 다운로드 파일이 공유됐습니다.',
+      sinzinRecreationContest:
+        'Tsunagu ASF의 건축 재현 대회에 중간부터 참가했고 결과 발표에 이름이 올랐습니다.',
       summerFestivalProgram:
         '2022년 여름 축제에서 불꽃놀이와 홍보 영상 시사회 등 당일 프로그램을 안내했습니다.',
       summerFireworksPreparation:
@@ -1235,6 +1352,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      guiEarlyCommandHelp:
+        'Erklärte im Spielchat, wie man einen Befehl schreibt, um einen Spielerkopf zu erhalten.',
+      cokkaRecreationContest:
+        'Nahm beim Tsunagu ASF am Wettbewerb für nachgebaute Bauwerke teil und wurde in den Ergebnissen genannt.',
+      hattRecreationContest:
+        'Belegte beim Tsunagu ASF den zweiten Platz im Wettbewerb für nachgebaute Bauwerke.',
+      harubiePveMap:
+        'Erstellte eine PvE-Karte, die in einem öffentlichen Thread zum Download bereitgestellt wurde.',
+      sinzinRecreationContest:
+        'Stieg nach dem Start in den Wettbewerb für nachgebaute Bauwerke beim Tsunagu ASF ein und wurde in den Ergebnissen genannt.',
       summerFestivalProgram:
         'Kündigte das Programm des Sommerfests 2022 mit Feuerwerk und Vorführung des Werbevideos an.',
       summerFireworksPreparation:
@@ -1355,6 +1482,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      guiEarlyCommandHelp:
+        'Объяснил в игровом чате, как написать команду для получения головы игрока.',
+      cokkaRecreationContest:
+        'Участвовал в конкурсе воссоздания построек на Tsunagu ASF и был упомянут в итогах.',
+      hattRecreationContest:
+        'Занял второе место в конкурсе воссоздания построек на Tsunagu ASF.',
+      harubiePveMap:
+        'Создал PvE-карту, которую разместили для скачивания в открытой ветке.',
+      sinzinRecreationContest:
+        'Подключился к конкурсу воссоздания построек на Tsunagu ASF после его начала и был упомянут в итогах.',
       summerFestivalProgram:
         'Объявил программу летнего фестиваля 2022 года, в том числе фейерверк и показ рекламного ролика.',
       summerFireworksPreparation:
