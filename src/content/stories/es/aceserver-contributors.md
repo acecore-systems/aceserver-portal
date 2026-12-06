@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a128983fcb7b51b110038a844c2bd1b335e8b7c3149d3c77c35a62a0d79eb47f
+sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -475,7 +475,7 @@ El 12 de marzo de 2024 se anunció en Discord un mapa PvE descargable creado por
 
 En la publicación de la versión 3.0, Pluto anunció que el mundo incluía un paquete de recursos y recomendó grupos de unas tres a cinco personas. La versión 3.1 amplió las instrucciones y corrigió errores. Las publicaciones de las versiones 3.2 y 3.3 informaron de ajustes de dificultad y mejoras del mapa. La descarga de la versión 3.3 incluía los datos del mundo «&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;» y su paquete de recursos. Las descargas de las versiones 3.0 a 3.2 también incluían los datos del mundo y un paquete de recursos comprimido en ZIP. [Anuncio de la versión 3.0](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Cambios en la versión 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Cambios en la versión 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Cambios en la versión 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
 
-En la primavera de 2024, sekisei anunció la hora de inicio y el contacto de Ace Guesser v2. En verano, Pluto anunció un evento de parkour.
+El 5 de mayo de 2024, sekisei explicó que preparaba una versión mejorada de Ace Guesser, que ya se había jugado en un evento anterior. Take, creador de la primera edición, colaboró en los preparativos. Más tarde, sekisei anunció la hora de inicio y el contacto de Ace Guesser v2. En verano, Pluto anunció un evento de parkour. [Preparación y colaboradores de Ace Guesser v2](https://discord.com/channels/737538781024092170/779569416438415421/1236504660987220100)
 
 En abril de 2024, ゆり anunció un episodio de E-ha Radio con Master y Yuri-kun en los créditos principales. Para el especial de agosto se anunció la participación de コタ y はっ. KOTA-SAN informó de que había preparado un estanque de pesca y anunció la cancelación de la transmisión prevista para aquel día.
 
@@ -1080,6 +1080,8 @@ El 2 de mayo de 2023, KOTA-SAN anunció que planeaba iniciar al día siguiente l
 El 30 de julio de 2023, sinragi\_lce\_1019 compartió fotos de una casa terminada y agradeció a quienes ayudaron a reunir materiales y con otras tareas. [Fotos de la casa terminada y agradecimientos](https://discord.com/channels/737538781024092170/779569416438415421/1135139794280775741)
 
 En enero de 2023, Yukke anunció una granja temporal de esqueletos del Wither hasta que reabriera el servidor de recursos y Buraki informó de su prueba. En febrero, Asutan terminó una granja de incursiones. En marzo, Moon construyó granjas de piglins zombificados y hoglins sobre la bedrock, y mostró otra de guardianes aún en excavación. En abril, Asutan añadió una granja de blazes y en mayo KITUNEKO hizo una pública de lepismas. En julio, Moon terminó una granja elevada de experiencia en el servidor de recursos, y Asutan empezó una granja de shulkers y ofreció los planos a quienes ayudaran. [Anuncio de la granja temporal](https://discord.com/channels/737538781024092170/779569416438415421/1065647688055529613) [Prueba de la granja temporal](https://discord.com/channels/737538781024092170/779569416438415421/1065648119808806912) [Granja de incursiones](https://discord.com/channels/737538781024092170/779569416438415421/1071842527143006239) [Granja de piglins zombificados](https://discord.com/channels/737538781024092170/779569416438415421/1084857990894596227) [Granja de guardianes en excavación](https://discord.com/channels/737538781024092170/779569416438415421/1087567435336519680) [Granja de hoglins](https://discord.com/channels/737538781024092170/779569416438415421/1088282802870550528) [Granja adicional de blazes](https://discord.com/channels/737538781024092170/779569416438415421/1095321833798115398) [Granja de lepismas](https://discord.com/channels/737538781024092170/779569416438415421/1102455020315754536) [Granja elevada de experiencia](https://discord.com/channels/737538781024092170/779569416438415421/1129316365589823550) [Convocatoria para la granja de shulkers](https://discord.com/channels/737538781024092170/779569416438415421/1132839277491916810)
+
+El 22 de marzo, Moon informó de que la granja de guardianes funcionaba con toda su superficie de aparición de criaturas. [Informe de funcionamiento de la granja de guardianes](https://discord.com/channels/737538781024092170/779569416438415421/1088006050466238496)
 
 El 1 de septiembre de 2023, Buraki anunció con fotos que él y Asutan habían terminado juntos la granja del puesto de saqueadores, versión 2. [Trabajo conjunto de Buraki y Asutan](https://discord.com/channels/737538781024092170/779569416438415421/1146824040024121414)
 

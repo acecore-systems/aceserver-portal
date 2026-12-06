@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a128983fcb7b51b110038a844c2bd1b335e8b7c3149d3c77c35a62a0d79eb47f
+sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -475,7 +475,7 @@ Em 12 de março de 2024, um mapa PvE criado por Harubie foi anunciado no Discord
 
 Na publicação da versão 3.0, Pluto informou que o mundo incluía um pacote de recursos e recomendou grupos de cerca de três a cinco jogadores. A versão 3.1 complementou as instruções e corrigiu erros. As notas das versões 3.2 e 3.3 relataram ajustes de dificuldade e melhorias no mapa. O download da versão 3.3 incluía os dados do mundo “&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;” e seu pacote de recursos. Os ficheiros das versões 3.0 a 3.2 também incluíam os dados do mundo e um pacote de recursos em ZIP. [Anúncio da versão 3.0](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Alterações da versão 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Alterações da versão 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Alterações da versão 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
 
-Na primavera de 2024, sekisei informou o horário de início e o contato do Ace Guesser v2. No verão, Pluto anunciou um evento de parkour.
+Em 5 de maio de 2024, sekisei informou que preparava uma versão melhorada do Ace Guesser, que já havia sido jogado em um evento anterior. Take, responsável pela primeira edição, ajudou nos preparativos. Mais tarde, sekisei informou o horário de início e o contato do Ace Guesser v2. No verão, Pluto anunciou um evento de parkour. [Preparação e colaboradores do Ace Guesser v2](https://discord.com/channels/737538781024092170/779569416438415421/1236504660987220100)
 
 Em abril de 2024, ゆり anunciou um episódio da E-ha Radio com Master e Yuri-kun no elenco principal divulgado. Para o especial de agosto, foi anunciada a participação de コタ e はっ. KOTA-SAN informou que havia preparado um lago para pesca e anunciou o cancelamento da transmissão prevista para aquele dia.
 
@@ -1080,6 +1080,8 @@ Em 2 de maio de 2023, KOTA-SAN anunciou que pretendia começar no dia seguinte a
 Em 30 de julho de 2023, sinragi\_lce\_1019 compartilhou fotos da casa pronta e agradeceu a quem ajudou a reunir os materiais e com outras tarefas. [Fotos da casa pronta e agradecimentos](https://discord.com/channels/737538781024092170/779569416438415421/1135139794280775741)
 
 Em janeiro de 2023, Yukke anunciou uma farm provisória de esqueletos do Wither até a reabertura do servidor de recursos e Buraki relatou o teste. Em fevereiro, Asutan terminou uma farm de invasões. Em março, Moon fez farms de piglins-zumbis e hoglins acima da bedrock e mostrou uma farm de guardiões ainda em escavação. Em abril, Asutan acrescentou uma farm de blazes. Em maio, KITUNEKO fez uma farm pública de traças. Em julho, Moon concluiu uma farm aérea de XP no servidor de recursos, e Asutan iniciou uma de shulkers e ofereceu os planos a quem ajudasse. [Anúncio da farm provisória](https://discord.com/channels/737538781024092170/779569416438415421/1065647688055529613) [Teste da farm provisória](https://discord.com/channels/737538781024092170/779569416438415421/1065648119808806912) [Farm de invasões](https://discord.com/channels/737538781024092170/779569416438415421/1071842527143006239) [Farm de piglins-zumbis](https://discord.com/channels/737538781024092170/779569416438415421/1084857990894596227) [Farm de guardiões em escavação](https://discord.com/channels/737538781024092170/779569416438415421/1087567435336519680) [Farm de hoglins](https://discord.com/channels/737538781024092170/779569416438415421/1088282802870550528) [Farm extra de blazes](https://discord.com/channels/737538781024092170/779569416438415421/1095321833798115398) [Farm pública de traças](https://discord.com/channels/737538781024092170/779569416438415421/1102455020315754536) [Farm aérea de XP](https://discord.com/channels/737538781024092170/779569416438415421/1129316365589823550) [Convite para ajudar na farm de shulkers](https://discord.com/channels/737538781024092170/779569416438415421/1132839277491916810)
+
+Em 22 de março, Moon informou que a farm de guardiões operava em toda a área de geração das criaturas. [Relato do funcionamento da farm de guardiões](https://discord.com/channels/737538781024092170/779569416438415421/1088006050466238496)
 
 Em 1º de setembro de 2023, Buraki publicou fotos para anunciar que ele e Asutan haviam concluído juntos a versão 2 da farm do posto de saqueadores. [Projeto conjunto de Buraki e Asutan](https://discord.com/channels/737538781024092170/779569416438415421/1146824040024121414)
 

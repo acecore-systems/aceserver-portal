@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:a128983fcb7b51b110038a844c2bd1b335e8b7c3149d3c77c35a62a0d79eb47f
+sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -475,7 +475,7 @@ Am 12. März 2024 wurde eine von Harubie erstellte PvE-Karte auf Discord zum Dow
 
 Im Beitrag zu Version 3.0 teilte Pluto mit, dass ein Ressourcenpaket für die Welt enthalten sei, und empfahl Gruppen von etwa drei bis fünf Personen. Version 3.1 erweiterte die Anleitung und behob Fehler. In den Beiträgen zu Version 3.2 und 3.3 wurden Anpassungen am Schwierigkeitsgrad und Verbesserungen der Karte genannt. Die herunterladbare Version 3.3 enthielt die Weltdaten für „&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;“ und das Ressourcenpaket für diese Welt. Die Downloads für die Versionen 3.0 bis 3.2 enthielten ebenfalls die Weltdaten und ein Ressourcenpaket als ZIP-Datei. [Ankündigung von Version 3.0](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Änderungen in Version 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Änderungen in Version 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Änderungen in Version 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
 
-Im Frühjahr 2024 teilte sekisei die Startzeit und die Kontaktstelle für Ace Guesser v2 mit. Im Sommer kündigte Pluto ein Parkour-Event an.
+Am 5. Mai 2024 berichtete sekisei, dass er eine verbesserte Version von Ace Guesser vorbereitete. Das Spiel war bereits bei einer früheren Veranstaltung gespielt worden. Take, der die erste Ausgabe geplant hatte, half bei der Vorbereitung. Später teilte sekisei die Startzeit und die Kontaktstelle für Ace Guesser v2 mit. Im Sommer kündigte Pluto ein Parkour-Event an. [Vorbereitung und Mitwirkende von Ace Guesser v2](https://discord.com/channels/737538781024092170/779569416438415421/1236504660987220100)
 
 Im April 2024 kündigte ゆり eine Folge von E-ha Radio mit Master und Yuri-kun in der angekündigten Hauptbesetzung an. Für die Sondersendung im August wurden Auftritte von コタ und はっ angekündigt. KOTA-SAN berichtete, einen Angelteich vorbereitet zu haben, und sagte den für diesen Tag geplanten Stream ab.
 
@@ -1080,6 +1080,8 @@ Am 2. Mai 2023 kündigte KOTA-SAN an, am nächsten Tag mit dem Bau des Gefängni
 Am 30. Juli 2023 meldete sinragi\_lce\_1019 die Fertigstellung eines Hauses mit Fotos und bedankte sich bei allen, die beim Sammeln von Materialien oder bei anderen Arbeiten geholfen hatten. [Fotos des fertigen Hauses und Danksagung](https://discord.com/channels/737538781024092170/779569416438415421/1135139794280775741)
 
 Im Januar 2023 kündigte Yukke eine vorübergehende Witherskelett-Farm bis zur Wiedereröffnung des Ressourcenservers an, und Buraki meldete einen Test. Im Februar stellte Asutan eine Überfallfarm fertig. Im März baute Moon über dem Grundgestein Farmen für zombifizierte Piglins und Hoglins und zeigte eine Wächterfarm, deren Grube noch im Bau war. Im April baute Asutan eine weitere Lohenfarm, im Mai eröffnete KITUNEKO eine öffentliche Silberfischfarm. Im Juli stellte Moon eine hoch gelegene XP-Farm auf dem Ressourcenserver fertig, während Asutan eine Shulker-Farm begann und Helfern Pläne anbot. [Vorübergehende Farm](https://discord.com/channels/737538781024092170/779569416438415421/1065647688055529613) [Test der vorübergehenden Farm](https://discord.com/channels/737538781024092170/779569416438415421/1065648119808806912) [Überfallfarm](https://discord.com/channels/737538781024092170/779569416438415421/1071842527143006239) [Farm für zombifizierte Piglins](https://discord.com/channels/737538781024092170/779569416438415421/1084857990894596227) [Wächterfarm im Bau](https://discord.com/channels/737538781024092170/779569416438415421/1087567435336519680) [Hoglinfarm](https://discord.com/channels/737538781024092170/779569416438415421/1088282802870550528) [Weitere Lohenfarm](https://discord.com/channels/737538781024092170/779569416438415421/1095321833798115398) [Öffentliche Silberfischfarm](https://discord.com/channels/737538781024092170/779569416438415421/1102455020315754536) [XP-Farm auf dem Ressourcenserver](https://discord.com/channels/737538781024092170/779569416438415421/1129316365589823550) [Aufruf zum Bau der Shulker-Farm](https://discord.com/channels/737538781024092170/779569416438415421/1132839277491916810)
+
+Am 22. März meldete Moon, dass die Wächterfarm auf der gesamten Spawnfläche in Betrieb war. [Meldung zum vollständigen Betrieb der Wächterfarm](https://discord.com/channels/737538781024092170/779569416438415421/1088006050466238496)
 
 Am 1. September 2023 meldete Buraki mit Fotos, dass Asutan und er gemeinsam Version 2 der Plünderer-Außenpostenfarm fertiggestellt hatten. [Gemeinschaftsarbeit von Buraki und Asutan](https://discord.com/channels/737538781024092170/779569416438415421/1146824040024121414)
 

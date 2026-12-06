@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:a128983fcb7b51b110038a844c2bd1b335e8b7c3149d3c77c35a62a0d79eb47f
+sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -475,7 +475,7 @@ On March 12, 2024, a downloadable PvE map made by Harubie was announced on Disco
 
 In the version 3.0 post, Pluto said that a resource pack was included for the world and recommended groups of about three to five players. Version 3.1 added to the instructions and fixed bugs. The notes for versions 3.2 and 3.3 reported difficulty adjustments and map improvements. The version 3.3 download contained the world data for “&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;” (Stampede) and its resource pack. The downloads for versions 3.0 through 3.2 also contained the world data and a zipped resource pack. [Version 3.0 announcement](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Changes in version 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Changes in version 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Changes in version 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
 
-In spring 2024, sekisei announced the start time and contact details for Ace Guesser v2. In summer, Pluto announced a parkour event.
+On May 5, 2024, sekisei said he was preparing an improved version of Ace Guesser, which had been played at an earlier event. Take, who planned the original, helped prepare the new version. sekisei later announced the start time and contact details for Ace Guesser v2. In summer, Pluto announced a parkour event. [Preparation and contributors for Ace Guesser v2](https://discord.com/channels/737538781024092170/779569416438415421/1236504660987220100)
 
 In April 2024, ゆり announced an E-ha Radio episode with “Master” and “Yuri-kun” listed in the lead credits. The August special was announced with appearances by コタ and はっ. KOTA-SAN reported setting up a fishing pond and announced that the stream scheduled for that day had been called off.
 
@@ -1080,6 +1080,8 @@ On May 2, 2023, KOTA-SAN announced plans to start building the provisionally nam
 On July 30, 2023, sinragi\_lce\_1019 shared photos of a finished home and thanked the players who helped gather materials and with other work. [Photos of the finished home and acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1135139794280775741)
 
 In January 2023, Yukke announced a temporary wither skeleton farm for use until the resource server reopened, and Buraki reported trying it. Asutan finished a raid farm in February. In March, Moon built zombified piglin and hoglin farms above the bedrock roof and showed a guardian farm with excavation still in progress. Asutan added a blaze farm in April, and KITUNEKO built a public silverfish farm in May. In July, Moon finished a sky XP farm on the resource server, and Asutan began a shulker farm and offered plans to helpers. [Temporary farm announcement](https://discord.com/channels/737538781024092170/779569416438415421/1065647688055529613) [Temporary farm trial](https://discord.com/channels/737538781024092170/779569416438415421/1065648119808806912) [Raid farm](https://discord.com/channels/737538781024092170/779569416438415421/1071842527143006239) [Zombified piglin farm](https://discord.com/channels/737538781024092170/779569416438415421/1084857990894596227) [Guardian farm during excavation](https://discord.com/channels/737538781024092170/779569416438415421/1087567435336519680) [Hoglin farm](https://discord.com/channels/737538781024092170/779569416438415421/1088282802870550528) [Additional blaze farm](https://discord.com/channels/737538781024092170/779569416438415421/1095321833798115398) [Public silverfish farm](https://discord.com/channels/737538781024092170/779569416438415421/1102455020315754536) [Resource server sky XP farm](https://discord.com/channels/737538781024092170/779569416438415421/1129316365589823550) [Shulker farm recruitment](https://discord.com/channels/737538781024092170/779569416438415421/1132839277491916810)
+
+On March 22, Moon reported that the guardian farm was operating across its entire spawning floor. [Report of the guardian farm’s full operation](https://discord.com/channels/737538781024092170/779569416438415421/1088006050466238496)
 
 On September 1, 2023, Buraki reported with photos that he and Asutan had completed Pillager Outpost Farm ver. 2 together. [Joint project by Buraki and Asutan](https://discord.com/channels/737538781024092170/779569416438415421/1146824040024121414)
 
