@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:03c6a57fd1b14cca358465e50a87b41dc204c6872861de1ac3b5ed142b9eff0e
+sourceHash: sha256:20839f204a5e6a460be4d964b1654c237bf48678ecfc83791b70974dfaeb785f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -116,6 +116,8 @@ The next day, Braki asked for help collecting 20 stacks of andesite for construc
 taka8621 pointed out that gravel could be obtained by bartering with piglins. KOTA-SAN said most of the requested items would be considered, and はっ replied that the missing arrows would be added to the trades. [How to obtain gravel](https://discord.com/channels/737538781024092170/973722800294596608/973784342348328971) [KOTA-SAN’s reply](https://discord.com/channels/737538781024092170/973722800294596608/973803543788134410) [はっ’s reply](https://discord.com/channels/737538781024092170/973722800294596608/973929434266628097)
 
 In January 2023, ゆり outlined the groundwork, plugin testing, and building steps for developing an RPG server. In February, ゆり shared the results of connection tests.
+
+On January 7, 2023, the RPG Creation Group called for help with building towns and writing stories on the public noticeboard. It also proposed setting up temporary dungeons in community areas. [RPG Creation Group introduction and call](https://discord.com/channels/737538781024092170/779569416438415421/1061248691295502356)
 
 On February 5, 2023, b9d08b proposed developing the RPG in short chapters so players could alternate between it and the main server. ゆり explained that the server staff and the creators would need to agree on what to make. [Proposal to develop the RPG in chapters](https://discord.com/channels/737538781024092170/1071731995375308840/1071734174098137159) [ゆり’s explanation of how projects would be agreed](https://discord.com/channels/737538781024092170/1071731995375308840/1071737376860291153)
 
@@ -311,6 +313,8 @@ On July 2, 2023, inuneko7777 invited players in-game to enter a PvP tournament p
 
 In July 2023, タケ announced that Ace Monorail had adopted a logo and invited station name suggestions for Line 1. [Logo announcement and call for station names](https://discord.com/channels/737538781024092170/779569416438415421/1124669241182920714)
 
+On July 17, 2023, Edamame shared the official Aceserver announcement video in public chat ahead of its premiere. [Official announcement video](https://www.youtube.com/watch?v=AyDoNaEpXKA) [Premiere link shared by Edamame](https://discord.com/channels/737538781024092170/773171457487929344/1130465997434916944)
+
 In summer 2023, タケ announced the first anniversary festival organized by Ace Monorail Take Company and thanked the people who helped expand the line. In 2024, タケ announced the company’s second anniversary festival.
 
 An in-game guide on August 6, 2023, explained that Ibaraki Colosseum Station initially had a provisional name meaning “In Front of the Colosseum.” It was renamed after the colosseum received its name during a PvP event on the station’s opening night. [Station introduction](https://discord.com/channels/737538781024092170/737538781024092173/1137704934440185857) [How the station was renamed](https://discord.com/channels/737538781024092170/737538781024092173/1137705264452206682)
@@ -337,6 +341,8 @@ On July 23, 2023, タケ reported that Ace Monorail Line 1 was complete as a loo
 
 On August 16, 2023, ゆり asked who was interested in a custom Apex Legends match. Mugi invited people interested in Rainbow Six Siege (R6S) to react, and PillowKebap did the same for League of Legends. [Apex Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141256368351891506) [Rainbow Six Siege interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141265485644693524) [League of Legends interest check](https://discord.com/channels/737538781024092170/882222121135251486/1141272275816042497)
 
+On August 16, 2023, Take reported the founding of the Ace Monorail Bamboo Company in issue six of AMN, ahead of the September introduction of the community. [AMN report on the company’s founding](https://discord.com/channels/737538781024092170/779569416438415421/1141356075296239636)
+
 On August 20, 2023, Aceserver’s official YouTube channel published a communication lesson on expressing opinions kindly, taught by Hatt. The description identifies Hatt as someone who helped resolve communication problems on the server at the time. [Communication lesson with Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Video shared on Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
 
 On August 25, 2023, &#26570; offered to help with mining and other tasks when online and able to pitch in. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details about mining and other tasks](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -353,11 +359,15 @@ Ahead of the Ace Monorail’s second anniversary, sekisei posted Take’s announ
 
 On August 7, 2024, タケ reported that the second anniversary festival’s full program had concluded. The tour unveiled new station signage and introduced the Jiyūgaoka Line’s new station and extension. [Second anniversary festival report](https://discord.com/channels/737538781024092170/779569416438415421/1270424971667308565)
 
+On August 10, 2024, Gui shared two links to public discussions about planning the in-person meetup. Both recordings remain available on the official channel. [First discussion recording](https://www.youtube.com/watch?v=_P7Z9PGE-uc) [Second discussion recording](https://www.youtube.com/watch?v=TPsbwbmuRa4) [Post sharing the first discussion](https://discord.com/channels/737538781024092170/773171457487929344/1271690673237786687) [Post sharing the second discussion](https://discord.com/channels/737538781024092170/773171457487929344/1271694142094704670)
+
 The October 9, 2023 video “&#26032;A&#39894;PV&#25913;&#35330;&#29256;” is unlisted on the YouTube channel under ゆり’s name. A record of the video is also preserved in the old Discord. The video visits Ace Town, city hall, the A-Fes venue, the former Sega Empire, and Eirin-tai’s freestyle, Japanese-style, and Western-style districts. The video also shows the Eirin Tunnel. Near the end, the in-game names KITUNEKO0605, Moon_666, nnn_percent, and \_BE\_Merutak appear in a group scene. The closing section also includes group photos and a map of the old world. Some of the group photos and the map near the end carry an on-screen credit to the Aceserver website.
 
 The video credits Aceserver’s players as the cast, Yuri (&#24736;) for planning and production, and Buraki as producer. The closing staff credits list Buraki and Yuri (&#24736;) for editing, Yuri (&#24736;) for filming, Sousuke and Buraki for technical guidance, and Sega, take, Edamame, and Hatsu for support. The video also credits the server staff and supporters for their help. The old-world gallery credits Sega, take, Buraki, and Edamame with supplying photographs. The credits list DOVA-SYNDROME and Maou Damashii (&#39764;&#29579;&#39746;) as music sources. [PV sharing post in the Discord archive](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
 The footage also shows the Karomiru airship, Streetlamp Street, and the Aceserver farm. Sega Castle, proposed for filming by taiyaki5190, appears at about 13:19. The Eirin Team’s headquarters, a recreation of the Hungarian Parliament Building completed by Buraki after taking over construction, appears at about 17:43. The Sega Castle scene displays the title of the track “&#31070;&#27005;&#35617;” by &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853;. [Official preview for the track](https://opentracks.com/bgm/detail/4193) [Post proposing Sega Castle for filming](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
+
+On September 27, 2023, Take shared an Ace Monorail quiz in public chat. Asutan and Hiiragi each reported getting three answers right. [Ace Monorail quiz shared by Take](https://discord.com/channels/737538781024092170/773171457487929344/1156435508684128267) [Asutan’s result](https://discord.com/channels/737538781024092170/773171457487929344/1156460375244546068) [Hiiragi’s result](https://discord.com/channels/737538781024092170/773171457487929344/1156499596437106710)
 
 For the 2023 Hatt Harvest Festival, taiyaki5190 shared the rules and schedule. The planned date moved from October 15 to October 29. On October 28, Taiyaki confirmed the festival was due the following day and explained how to join. Posts after the event include information about participation rewards and comments from people who took part. [Date change announcement](https://discord.com/channels/737538781024092170/779569416438415421/1161919748074917900) [Participation announcement](https://discord.com/channels/737538781024092170/779569416438415421/1167836013142495353)
 
@@ -386,6 +396,8 @@ On December 30, 2023, edamameRex_java said they planned to hide New Year’s gif
 On October 6, 2023, Asutan announced that the old main world would reopen for a limited time. On October 8, Take shared screenshots of the old buildings and said they intended to help restore the central area. [Old main world reopening announcement](https://discord.com/channels/737538781024092170/774152638450237460/1159810605801295953) [Take’s building screenshots](https://discord.com/channels/737538781024092170/773171457487929344/1160333190330851339) [Offer to help restore the center](https://discord.com/channels/737538781024092170/773171457487929344/1160334515047235716)
 
 On January 1, 2024, タケ reported that the New Year’s celebration had ended and that good-luck charms had been handed out. [New Year celebration report](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
+
+On November 23, 2023, Take proposed reusing the Tōgenkyō countdown device Taibon had worked on. The next day, Take pointed to the previous year’s official stream and suggested another broadcast that could bring in new players. [Official New Year’s stream recording](https://www.youtube.com/watch?v=U1YbIpRy9Xk) [Proposal to reuse the countdown device](https://discord.com/channels/737538781024092170/773171457487929344/1177254249848111207) [Post sharing the previous stream](https://discord.com/channels/737538781024092170/773171457487929344/1177581278674030603)
 
 On February 4, 2024, ゆり reported composing Aceserver’s official theme song. ゆり noted that the version was short and suggested inviting people to submit lyrics. Later that day, ゆり shared a provisional version titled “ACE&#12394;&#20882;&#38522;”. [Theme song composition report](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Note on the provisional version](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Post sharing “ACE na Bōken”](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
 
@@ -485,6 +497,8 @@ In summer 2025, End&#12539;コッカー started a discussion about an Among Us t
 
 In July 2025, End&#12539;コッカー reported preparing a proposal for the summer festival.
 
+On April 1, 2025, Ferno shared the official channel’s Death Spiral episode about Aceserver’s future in public chat. [Aceserver future episode on the official channel](https://www.youtube.com/watch?v=VVY_CEImZRU) [Video shared by Ferno](https://discord.com/channels/737538781024092170/773171457487929344/1356598851414523905)
+
 The 2025 summer festival announcement named センチュリーズ for preparing and providing the fireworks display. The post-event thanks named セガ, リンゴポン, あまぎ, 新人, ジェスター, ホステッチ and イザイザ for the fireworks, and コッカー and sh for overall coordination. エント worked on the circuit, and moon and セキセイ on golf. ハルビィ, セキセイ and sh worked on survival PvP, and &#12495;&#12483;&#12469;&#12531; and sh on the Hassan event. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1408390549370572880) [Post-event thanks](https://discord.com/channels/737538781024092170/779569416438415421/1411394624026710166)
 
 On August 29, 2025, End&#12539;コッカー explained how to reach the circuit using ten in-game screenshots. The guide showed the path on the surface, Nether portals, and passages through the Nether in order.
@@ -542,6 +556,8 @@ For the event at the end of 2025, ハルビィ, セキセイ and タケ helped w
 A December 2025 announcement explained how players could join a planned photo shoot for a new header image at Tōgenkyō Shrine. [Photo shoot invitation](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 
 On October 17, 2025, sekisei launched the Concept Server Contest and called for players to submit ideas for servers they wanted to build. On January 2, 2026, End Cocker announced a timed event in which players would work together to defeat three bosses. [Call for Concept Server Contest entries](https://discord.com/channels/737538781024092170/774152638450237460/1428682221631443067) [Three-boss time attack announcement](https://discord.com/channels/737538781024092170/774152638450237460/1456593939447676968)
+
+On October 25, 2025, sekisei extended the Concept Server Contest and clarified that entrants could submit ideas without committing to run a server themselves. On November 23, sekisei encouraged players to turn ideas inspired by the contest into formal concept server proposals. [Extension and clarification](https://discord.com/channels/737538781024092170/774152638450237460/1431452539043451091) [Call for formal concept server proposals](https://discord.com/channels/737538781024092170/773171457487929344/1442164044210503834)
 
 For the concept server contest in autumn 2025, sekisei prepared a submission template. At the end of December, sekisei presented four finalists and held a vote. The finalists were 山田’s liminal spaces, Mugi’s AceTechModPvP, Yukke’s creative server, and タケ’s old main server. In the January 3, 2026 tally, 山田’s liminal-space proposal received the most votes, at 38%.
 
@@ -1131,6 +1147,8 @@ On December 28, 2021, はっくん explained the role of the Discord account-lin
 
 On January 7, 2022, a chart of the platforms supported at the time was shared in the public in-game chat. On January 10, YM shared an image of the in-game welcome book, showing how new players were directed to join Discord. [Platforms listed at the time](https://discord.com/channels/737538781024092170/737538781024092173/928879904509034576) [Welcome book image shared by YM](https://discord.com/channels/737538781024092170/737538781024092173/929927801006588025)
 
+On January 25, 2022, Gui announced a trial launch of the Dynmap world map. The announcement directed readers to the world guide on the official site to see what players had created. [World map trial announcement](https://discord.com/channels/737538781024092170/774152638450237460/935342573042688020)
+
 On January 31, 2022, Hachi explained that materials were gathered in designated areas and offered to show where to go. [Explanation of material gathering areas](https://discord.com/channels/737538781024092170/737538781024092173/937662461337829436) [Offer to show the location](https://discord.com/channels/737538781024092170/737538781024092173/937662725708988457)
 
 On January 28, 2022, YM shared a marked overview map of the world. On February 26, YM asked for donations of feathers and ink sacs and showed where to find the donation chest at city hall. On February 1, Hachi shared the ore distribution chart they used as a mining reference. [Map shared by YM](https://discord.com/channels/737538781024092170/737538781024092173/936503282040447047) [Call for material donations](https://discord.com/channels/737538781024092170/737538781024092173/947002079522730014) [City hall donation chest](https://discord.com/channels/737538781024092170/737538781024092173/947002623964356638) [Ore chart shared by Hachi](https://discord.com/channels/737538781024092170/737538781024092173/938073468577132615)
@@ -1160,6 +1178,8 @@ On 29 April 2022, Edamame proposed a plugin that would let players sit on stairs
 On 29 and 30 April 2022, a guide for welcoming new players was posted in public chat. The draft and revised version cover joining Discord, connecting through Minecraft, collecting starter equipment, and touring the shared facilities. [Draft welcome guide](https://discord.com/channels/737538781024092170/773171457487929344/969570291959349248) [Revised guide with expanded steps](https://discord.com/channels/737538781024092170/773171457487929344/969831242105245707)
 
 On May 2, 2022, KOTA-SAN showed Mutsuki\_WTR, who was looking for building materials, where wool was stored and said it was free to use. [Guidance at the wool storage area](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
+
+On May 4, 2022, KOTA-SAN shared the download page for a resource pack that changed the appearance of books according to their enchantments and explained how it worked. [Resource pack shared by KOTA-SAN](https://discord.com/channels/737538781024092170/773171457487929344/971273338079027211) [Explanation of the book textures](https://discord.com/channels/737538781024092170/773171457487929344/971273468702257232)
 
 On May 4, 2022, KOTA-SAN reported fixing the world map and disabling chat through the map. [Map fix report](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Map chat change report](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
 
@@ -1333,6 +1353,8 @@ On January 7, 2025, Asutan announced a trial of the new text-to-speech bot Kutya
 
 In January 2025, sekisei announced that the grass crafting recipe was unavailable following an update.
 
+On March 7, 2025, Hatt announced a drawing workshop for the following day. Paper and a pen were enough to join, and Hatt listed colored pencils and a piece of fruit among the suggested supplies. [Hatt drawing workshop announcement](https://discord.com/channels/737538781024092170/774152638450237460/1347327698992889898)
+
 On March 11, 2025, End&#12539;コッカー drafted a guide for first-time players that covered visiting the official website and wiki, joining Discord, and linking it with Minecraft. [Draft guide for first-time players](https://discord.com/channels/737538781024092170/773171457487929344/1348935788095737869)
 
 On March 11 and 12, 2025, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; pointed to the Wiki’s server philosophy during discussions about the server’s direction and shared an Aceserver community model diagram showing how players, the lobby, and the different servers connect. [Server philosophy in the official Wiki](https://asv-wiki.acecore.net/article/rinen/)
@@ -1372,6 +1394,8 @@ In November 2025, ゆり explained how to link Minecraft and Discord at the time
 In November 2025, sekisei proposed an Ace Coin-linked shop for roles and cosmetic items, along with a feature for customizing profiles.
 
 On December 31, 2025, sekisei extended access to the “Season Creative” concept server through January 7 and called for someone to take over its management. The same announcement set January 5 as the planned deadline for voting in the concept server contest final. [Access extension, call for a manager, and contest final announcement](https://discord.com/channels/737538781024092170/774152638450237460/1455755990103494741)
+
+On January 1, 2026, Merutak shared a world map link and noted that the entry marked “nointo” appeared to show the old world. [Merutak’s note about finding the old map](https://discord.com/channels/737538781024092170/773171457487929344/1456146540187095152)
 
 In December 2025, sekisei posted a guide to using the Season Creative concept server. In January 2026, sekisei reported handing its management over to sh31415. [Season Creative guide](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Management handover report](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
 
