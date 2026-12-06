@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:32ede7e40cb49107f4343c80e7624fe2d8d06b6c4deda43c6c0d45985906d00d
+sourceHash: sha256:e4d7755e100003fefe95eefd415fab5b7f7e3d25e7e19b081302004e4b88655e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -41,9 +41,13 @@ Am 5. Dezember 2020 brachte Youlinji12 die Idee eines Vogelmuseums auf, falls di
 
 Im Dezember 2020 kündigte てぃあ die Veröffentlichung eines frühen Wikis mit den Regeln an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
+Am 24. November 2020 meldete Nein die Fertigstellung des eigenen Entwurfs „Verzerrtes Herrenhaus“ und lud zum Besuch ein. Am 12. Dezember eröffnete Nein den Kirisame-Zauberladen, gestaltete ihn innen und außen und teilte Screenshots. [Fertigstellung des Verzerrten Herrenhauses](https://discord.com/channels/737538781024092170/773171457487929344/780588599778213918) [Eröffnung und Bilder des Kirisame-Zauberladens](https://discord.com/channels/737538781024092170/773171457487929344/787278536205139998)
+
 Am 21. Dezember 2020 eröffnete Gui einen Kanal, über den neue Communitys einen eigenen Bereich beantragen konnten. Am 3. Juli 2021 gab KOTA-SAN bekannt, dass Tia ins Administrationsteam zurückgekehrt war. [Kanal für Community-Anträge](https://discord.com/channels/737538781024092170/774152638450237460/790447066290847764) [Tias Rückkehr ins Administrationsteam](https://discord.com/channels/737538781024092170/774152638450237460/860813579187388426)
 
 Im Januar 2021 stellte Gui zwei Gruppen vor. Der Tourismusverein von Aceserver unter KotaMizuno wollte Attraktionen wie Aquarien und Freizeitparks bauen, und Between Tower unter Master_Yinfe konzentrierte sich auf Pixelkunst. In der Ankündigung wurden auch 6nuts, \_Dont_Stop\_, none_violet, taisa68 und Flare1011 als frühe Beteiligte genannt. [Vorstellung der Gruppen](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+
+Am 24. Januar 2021 meldete KOTA-SAN den Bau eines Krans im Unterirdischen Reich und teilte einen Screenshot des Krans mit Holzstützen und Steinblöcken. [Screenshot des Krans im Unterirdischen Reich](https://discord.com/channels/737538781024092170/773171457487929344/802836379482456074)
 
 Laut den Berichten aus dem früheren Discord-Kanal von Between Tower meldete PillowKebap im Januar 2021 die Fertigstellung des ersten Pixelkunstwerks „Imker“ und im August die des zweiten Werks aus rund 65 000 Blöcken. PillowKebap dankte den Helfern, die Material gesammelt und platziert hatten. dont_stop berichtete stellvertretend für die Gruppe über das dritte Projekt. 2022 steuerte izaiza Tonblöcke bei. Im März wurden naop5 und Ivalaidea in Anerkennung ihrer Beiträge offizielle Mitglieder. Im April meldete PillowKebap den Beginn einer Ausstellung von Kartenkunst im Museum.
 
@@ -98,6 +102,8 @@ Am 26. April 2022 stellte Hagedokuro den oberirdischen Bereich des vorläufig �
 Am 2. Mai 2022 sprach \_BE\_taiki200514 die Mitglieder der Eirin-Gruppe an, die am Bambushain bauten. taka8621 bat sie, mit dem Bau zu warten. [Abstimmung zum Bambushain](https://discord.com/channels/737538781024092170/737538781024092173/970674545193275402) [Hinweis zum Baubeginn](https://discord.com/channels/737538781024092170/737538781024092173/970674760444960810)
 
 Am nächsten Tag teilte &#12496;&#12523;&#12469;&#12511;&#12467;&#37218;&#37240; dem Eientei-Bauteam mit, dass die Planungswelt erneut bereitgestellt worden war. [Hinweis zur erneuten Bereitstellung der Planungswelt](https://discord.com/channels/737538781024092170/737538781024092173/970724018653102181)
+
+Am 8. Mai 2022 verkaufte Kabushiki Gaisha Teio im Spiel Banner und gemusterte Schilde. Da die Muster in der Bedrock Edition damals nicht angezeigt wurden, richtete sich das Schildangebot an Spielende der Java Edition. Bereits gekaufte Banner konnten gegen die neu hinzugekommenen Farben getauscht werden. [Ankündigung der gemusterten Schilde](https://discord.com/channels/737538781024092170/773171457487929344/972738841863667722) [Neue Bannerfarben und Umtausch](https://discord.com/channels/737538781024092170/773171457487929344/972850690248572979)
 
 Am 11. Mai 2022 bat KOTA-SAN um Vorschläge für zusätzliche Handelswaren. [Aufruf zu Vorschlägen für Handelswaren](https://discord.com/channels/737538781024092170/773171457487929344/973722800294596608)
 
@@ -373,6 +379,8 @@ Am 30. Dezember 2023 teilte Take no Niwa einen Streckenplan der Ace-Einschienenb
 
 Am 30. Dezember 2023 kündigte edamameRex_java an, Neujahrsgeschenke für die Spielenden verstecken zu wollen, und fragte nach ihren Wünschen. Take no Niwa teilte einen Screenshot der Gruppe, die an diesem Abend im Spiel zusammengekommen war. [Pläne für die Neujahrssuche](https://discord.com/channels/737538781024092170/737538781024092173/1190647732600328192) [Screenshot der versammelten Spielenden](https://discord.com/channels/737538781024092170/737538781024092173/1190647991229497405)
 
+Am 6. Oktober 2023 kündigte Asutan die vorübergehende Wiedereröffnung der alten Hauptwelt an. Am 8. Oktober teilte Take Screenshots der alten Gebäude und erklärte, bei der Wiederherstellung des Zentrums helfen zu wollen. [Ankündigung zur Wiedereröffnung der alten Hauptwelt](https://discord.com/channels/737538781024092170/774152638450237460/1159810605801295953) [Gebäudebilder von Take](https://discord.com/channels/737538781024092170/773171457487929344/1160333190330851339) [Angebot zur Hilfe beim Wiederaufbau](https://discord.com/channels/737538781024092170/773171457487929344/1160334515047235716)
+
 Am 1. Januar 2024 meldete タケ das Ende der Neujahrsfeier und die Verteilung von Glücksbringern. [Bericht zur Neujahrsfeier](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
 Am 4. Februar 2024 berichtete ゆり, das offizielle Titellied von Aceserver komponiert zu haben. ゆり wies darauf hin, dass es sich um eine kurze Fassung handelte, und regte an, Vorschläge für den Liedtext zu sammeln. Später am selben Tag teilte ゆり eine vorläufige Fassung mit dem Titel „ACE&#12394;&#20882;&#38522;“. [Bericht zur Komposition des Titellieds](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Hinweis zur vorläufigen Fassung](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Beitrag zu „ACE na Bōken“](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
@@ -438,6 +446,8 @@ Am 7. Dezember 2024 stellte Take die Pläne für das Jahresendevent Tsunagu ASF 
 Am 20. Dezember 2024 eröffnete Yukke das Anmeldeforum für den PvP Ace Cup. Am selben Tag änderte Take no Niwa die Wertung des Nachbauwettbewerbs, für die das Zeitlimit, die benötigte Bauzeit und der Grad der Fertigstellung zählten. [Eröffnung des Anmeldeforums](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Wertung des Nachbauwettbewerbs](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
 
 タケ gestaltete das Plakat für das Ace Summer Festival 2024. Beim Jahresendevent „つなぐASF“ half taibon mit der Countdown-Vorrichtung. タケ meldete im Januar 2025 das Ende des gesamten Programms. [Plakatankündigung](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Countdown-Ankündigung](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Abschlussbericht](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
+
+Am 4. Januar 2025 veröffentlichte Take Hinweise zum Ace-Monorail-Quiz von Tsunagu ASF und lud neue und zurückkehrende Spielende zur Teilnahme ein. Am 6. Januar erklärte Take, dass für die Auslosung die Würfelfunktion von Hirai Shin genutzt werde, und gab ncgpoteti als ausgeloste Person bekannt. [Hinweise zum Monorail-Quiz](https://discord.com/channels/737538781024092170/773171457487929344/1325099469292699803) [Ablauf der Auslosung](https://discord.com/channels/737538781024092170/773171457487929344/1325796316273709077) [Ergebnis der Auslosung](https://discord.com/channels/737538781024092170/773171457487929344/1325797159064440923)
 
 Am 26. Dezember 2024 kündigte Yuri „Aceservers Initial D“ an, ein für Silvester geplantes Eisbootturnier. Yuri suchte bis zu acht Teilnehmende und erklärte die Duellregel: Wer zuerst drei Runden absolvierte, sollte gewinnen. [Aufruf zur Teilnahme am Eisbootturnier](https://discord.com/channels/737538781024092170/774152638450237460/1321720130027130941)
 
@@ -672,6 +682,8 @@ Am 7. März 2021 erwähnte Hako_Otoko im Spiel weitere Ernteanlagen und stellte 
 Am 12. März 2021 teilte mugishino einen Screenshot einer Redstone-Schaltung und fragte, ob der Aufbau für einen Gacha-Automaten geeignet sei. [Frage zur Schaltung des Gacha-Automaten](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 Am 14. März 2021 kodierte und teilte mugishino eine Arbeitsfassung einer Animation aus Strichzeichnungen. Die zweite Hälfte war noch in Arbeit. [Von mugishino geteilte Animation](https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828)
+
+Am 16. März 2021 bot Chizu an, Banner im Spiel zur Abholung anzufertigen, und erklärte, dass je nach Material eine Bezahlung mit Smaragden anfallen könne. [Chizus Ankündigung zur Bannerherstellung](https://discord.com/channels/737538781024092170/773171457487929344/821181791070060544)
 
 Am 4. März 2021 stellte Mr Bokkusu einen neuen Mobfarm-Turm mit einem Foto vor. Stolperdrähte ließen jede Etage unabhängig arbeiten. Zur Anlage gehörten auch Einrichtungen zum Heilen und Transportieren von Dorfbewohnern. Am 9. März zeigte KITUNEKO ein Foto des fertigen Tatami-Bodens. Am 14. März meldete Mr Bokkusu die Fertigstellung einer zweiten Höhlenspinnenfarm, die automatisch Fäden sammelte. [Foto und Funktionsweise des Mobfarm-Turms](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Foto des fertigen Tatami-Bodens](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Fertigstellung der zweiten Höhlenspinnenfarm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
@@ -935,6 +947,8 @@ Am 1. September 2023 meldete Buraki mit Fotos, dass Asutan und er gemeinsam Vers
 
 Im April 2023 zeigte JagdFeind(jp) einen Automaten, der den ausgestellten Gegenstand gegen einen vorgegebenen Gegenstand ausgab. Im September zeigte Asutan die vorläufige Warenliste des Königreichsladens und sammelte Vorschläge. Im Dezember teilte Taiyaki das Ergebnis der Beratungen über Gebäude und Land des früheren Reichs mit. Im Januar 2024 bot Asutan im Königreichsladen ockerfarbene Froschlichter kostenlos an. [Warenautomat](https://discord.com/channels/737538781024092170/779569416438415421/1094271866966900916) [Warenliste und Vorschläge](https://discord.com/channels/737538781024092170/779569416438415421/1151662091632128100) [Beratungsergebnis zu Gebäuden und Land](https://discord.com/channels/737538781024092170/779569416438415421/1181219301995331604) [Kostenlose ockerfarbene Froschlichter](https://discord.com/channels/737538781024092170/779569416438415421/1192496303792468061)
 
+Am 21. April 2023 schlug Moon vor, die Umgebung für Spielende zu ebnen, die dort Häuser bauen wollten. Im Beitrag ist eine große freie Fläche mit Fackeln zu sehen. [Plan und Screenshot des Wohngebiets](https://discord.com/channels/737538781024092170/773171457487929344/1098790759198629989)
+
 In einem Fotowettbewerbsbeitrag vom November 2023 erinnerte sich Yukke daran, 256 Chunks für die Witherskelettanlage ausgehoben und Maßnahmen gegen das Spawnen getroffen zu haben. In einem Beitrag vom Dezember beschrieb あすたん, wie die Gruppe in Yukkes Anlage Wither besiegte und mit mehr als 200 Leuchtfeuern einen Regenbogen baute.
 
 Am 17. Januar 2024 meldete KITUNEKO0605 den Nachbau eines früheren Aceservers und erklärte, dass man ihn durch ein Portal auf der Hauptinsel im Ende besuchen konnte. Am 23. März empfahl &#12479;&#12465;, Kartenkunst abseits viel besuchter Orte zu bauen und die fertige Karte mit einer Glasscheibe zu sperren und zu erhalten. [Nachbau und Wegbeschreibung](https://discord.com/channels/737538781024092170/779569416438415421/1197088107082821662) [Tipps für Kartenkunst](https://discord.com/channels/737538781024092170/779569416438415421/1221082086954504202)
@@ -945,7 +959,13 @@ Am 4. Mai 2024 berichtete sh, im Spiel ein Denkmal für einen Spieler gebaut zu 
 
 Im Mai 2024 reichte PillowKebap einen Antrag für ein großes Kartenkunstprojekt ein. Im August legte Amagi\_467 einen Plan für eine Golemfarm für öffentliche Einrichtungen vor. Im November beantragte タケ den Bau von Einrichtungen wie einem Bahnbetriebshof und Lagerhäusern.
 
+Am 14. Juni 2024 zeigte Mamii einen Schaltkreis, der Knochenmehl zu einem Knochenblock verarbeitet, sobald alle neun Felder des Werkers gefüllt sind. Mamii erklärte außerdem, dass eine Truhe oder ein Fass vor dem Werker das fertige Produkt aufnehmen kann. [Mamiis Schaltkreis mit Werker und Screenshots](https://discord.com/channels/737538781024092170/773171457487929344/1251076639966756987)
+
+Am 25. Juli 2024 teilte Yamada ein Bild des eingeebneten Grundstücks und seiner Umgebung. Yamada erklärte, dass dort eine japanisch gestaltete Burgstadt entstehen sollte. [Bild des eingeebneten Grundstücks](https://discord.com/channels/737538781024092170/773171457487929344/1265930414636142693) [Plan für die japanische Burgstadt](https://discord.com/channels/737538781024092170/773171457487929344/1265931854670860288)
+
 Im August 2024 berichtete Take no Niwa im Bautagebuch, eine Fahne vom eigenen Stand auf dem ASSF2024 im Gebäude von Bahnhof A ausgestellt und im darüberliegenden A Station Tower eine Aussichtsplattform eingerichtet zu haben. Im September zeigte Take no Niwa Fotos eines Schleusentors, mit dem ein durch Bauarbeiten abgetrennter Flussabschnitt zur Bucht umgestaltet werden sollte. [Ausstellung der Standfahne](https://discord.com/channels/737538781024092170/773171457487929344/1275500995924852736) [Vorstellung und Fotos der Aussichtsplattform](https://discord.com/channels/737538781024092170/773171457487929344/1277670725318348904) [Baubericht und Fotos des Schleusentors](https://discord.com/channels/737538781024092170/773171457487929344/1282725495556804740)
+
+Am 17. November 2024 teilte atarimesurume einen Screenshot vom Bau eines Bunkers aus Bruchstein am Wasser und meldete noch am selben Tag, dass eine erste Fassung fertig war. [Baufortschritt am Wasser](https://discord.com/channels/737538781024092170/773171457487929344/1307609047452880968) [Bericht zur ersten fertigen Fassung](https://discord.com/channels/737538781024092170/773171457487929344/1307650605916880987)
 
 Am 29. Dezember 2024 lud sh31415 dazu ein, auf einer abgelegenen Insel im Ende gemeinsam eine Stadt von Grund auf zu bauen. Ein weiterer Beitrag an diesem Tag suchte Personen, die im Ende ein Land gründen und dort Bewohner aufnehmen wollten. [Einladung zum Städtebau im Ende](https://discord.com/channels/737538781024092170/779569416438415421/1322737207856988241) [Aufruf an Interessierte für eine Landesgründung](https://discord.com/channels/737538781024092170/779569416438415421/1322756768585089105)
 
@@ -987,6 +1007,8 @@ Am 17. Januar 2026 suchte 山田 Interessierte, die in ein großes Wohngebiet zi
 
 Am 2. Februar 2026 schlug Merutak vor, das Bauwerk aus der früheren Lobby zu erhalten, deren Bau Maro 2022 geleitet hatte. Dazu sollte es in die damals genutzte Lobby verlegt werden.
 
+Am 18. Februar 2026 meldete Timu, dass die Burg fertig war, und teilte zwei Screenshots aus dem Spiel, auf denen die Türme und die umliegenden Gebäude zu sehen sind. Am nächsten Tag kündigte Timu die Fertigstellung am öffentlichen Schwarzen Brett unter dem Namen Timu-Burg an. [Bericht zur Fertigstellung der Burg](https://discord.com/channels/737538781024092170/773171457487929344/1473689001805218024) [Zwei Screenshots der Burg](https://discord.com/channels/737538781024092170/773171457487929344/1473689219812823201) [Ankündigung der Timu-Burg am Schwarzen Brett](https://discord.com/channels/737538781024092170/779569416438415421/1473854263519346781)
+
 Am 11. März 2026 bat Merutak um Ideen für das Gelände und nannte ein Ozeanmonument im sechsfachen Maßstab als Möglichkeit. Pluto schlug andere Bauwerke vor, darunter eine riesige Bibliothek. sekisei regte an, nur für die Außenseite die Materialien des ursprünglichen Ozeanmonuments zu verwenden. [Aufruf zu Ideen für das Gelände](https://discord.com/channels/737538781024092170/1476561093244620913/1481297210389041334) [Materialvorschlag für das Ozeanmonument](https://discord.com/channels/737538781024092170/1476561093244620913/1481298053309661275)
 
 Am 16. März 2026 berichtete Merutak mit Fotos, dass die Lage der Fundamente des Ozeanmonuments festgelegt war. Merutak erwähnte dabei die Hilfe von Harubie und Timū. [Bericht zum Fundament und zur Mithilfe](https://discord.com/channels/737538781024092170/779569416438415421/1483047092296482897)
@@ -1000,6 +1022,8 @@ Merutak bot Helfern beim Bau des Ozeanmonuments und beim Ausheben der Grube Elyt
 Merutak berichtete im März 2026 auch von einem unterirdischen Leuchtfeuer und vom Bau einer XP-Speicheranlage während der Ausgrabung und Materialsammlung. [Unterirdisches Leuchtfeuer](https://discord.com/channels/737538781024092170/779569416438415421/1484235876551753756) [Fortschritt bei der XP-Speicheranlage](https://discord.com/channels/737538781024092170/779569416438415421/1484940313293357157)
 
 Am 30. März meldete Merutak die Fertigstellung des ×6-Ozeanmonuments. Der offene Aushub war zu diesem Zeitpunkt noch im Gange. [Bericht über die Fertigstellung des Monuments](https://discord.com/channels/737538781024092170/779569416438415421/1488001468970827896)
+
+Am 26. Juni 2026 berichtete End Cokka von einem Besuch bei Merutaks riesigem Ozeanmonument, um Bilder zu machen. Merutak führte die Fertigstellung auf die Hilfe aller zurück und zeigte anhand eines Screenshots, dass die Weltkarte den ganzen Server darstellen konnte. [Besuch von End Cokka zum Fotografieren](https://discord.com/channels/737538781024092170/773171457487929344/1519987067462090834) [Merutaks Beitrag über die Hilfe bei der Fertigstellung](https://discord.com/channels/737538781024092170/773171457487929344/1519993061453725817) [Screenshot der Weltkarte](https://discord.com/channels/737538781024092170/773171457487929344/1519993483056648272)
 
 Im August 2025 stellte &#12415;&#12389;&#12364;&#12397; einen Bahnhof der Shiwasu-Linie im Stil traditioneller japanischer Häuser vor. Take no Niwa meldete den Abschluss des Umbaus von Ibaraki Coliseum und die Wiederaufnahme des Betriebs zwischen Bahnhof A und Kashino. Im November meldete &#12415;&#12389;&#12364;&#12397; die ersten beiden eröffneten Bahnhöfe der &#25110;&#24220;&#26412;&#32218; in Saison Alpha. Am 17. April 2026 kündigte &#22825;&#22478;&#12396;&#65374;&#12435; die Eröffnung der neuen Hauptstrecke der Amagi-Bahn an. [Bahnhof der Shiwasu-Linie](https://discord.com/channels/737538781024092170/779569416438415421/1405070130903388282) [Umbau von Ibaraki Coliseum und Wiederaufnahme des Betriebs](https://discord.com/channels/737538781024092170/779569416438415421/1402486470920638545) [Erster Abschnitt in Saison Alpha](https://discord.com/channels/737538781024092170/779569416438415421/1434852149053096012) [Eröffnung der neuen Amagi-Hauptstrecke](https://discord.com/channels/737538781024092170/779569416438415421/1494546435545497700)
 

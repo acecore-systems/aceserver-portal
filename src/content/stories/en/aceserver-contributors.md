@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:32ede7e40cb49107f4343c80e7624fe2d8d06b6c4deda43c6c0d45985906d00d
+sourceHash: sha256:e4d7755e100003fefe95eefd415fab5b7f7e3d25e7e19b081302004e4b88655e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -41,9 +41,13 @@ On December 5, 2020, Youlinji12 floated the idea of building a bird museum if th
 
 In December 2020, てぃあ announced the launch of an early Wiki containing the rules. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/784929714296193034)
 
+On November 24, 2020, Nein announced the completion of the original build known as the Distorted Manor and invited players to visit. On December 12, Nein opened the Kirisame Magic Shop, shared screenshots, and pointed out the work put into both its interior and exterior. [Distorted Manor completion report](https://discord.com/channels/737538781024092170/773171457487929344/780588599778213918) [Kirisame Magic Shop opening and screenshots](https://discord.com/channels/737538781024092170/773171457487929344/787278536205139998)
+
 On December 21, 2020, Gui opened a channel for new communities to apply for their own dedicated spaces. On July 3, 2021, KOTA-SAN announced that Tia had returned to the administration team. [Community application channel](https://discord.com/channels/737538781024092170/774152638450237460/790447066290847764) [Tia’s return to the administration team](https://discord.com/channels/737538781024092170/774152638450237460/860813579187388426)
 
 In January 2021, Gui introduced two groups. The Aceserver Tourism Association, led by KotaMizuno, aimed to build attractions such as aquariums and amusement parks, while Master_Yinfe’s Between Tower focused on pixel art. The announcement also named 6nuts, \_Dont_Stop\_, none_violet, taisa68, and Flare1011 as early participants. [Community group announcement](https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643)
+
+On January 24, 2021, KOTA-SAN reported building a crane in the Underground Empire and shared a screenshot of it with timber supports and stone blocks. [Underground Empire crane screenshot](https://discord.com/channels/737538781024092170/773171457487929344/802836379482456074)
 
 In Between Tower’s old Discord reports, PillowKebap announced the completion of the first pixel artwork, “Beekeeper,” in January 2021 and a second work of about 65,000 blocks in August. PillowKebap thanked the people who gathered and placed materials. dont_stop reported on the third project on the group’s behalf. In 2022, izaiza contributed clay blocks, and in March naop5 and Ivalaidea became official members in recognition of their contributions. In April, PillowKebap announced the opening of a map art display at the museum.
 
@@ -98,6 +102,8 @@ On April 26, 2022, Hagedokuro introduced the surface area of the build provision
 On May 2, 2022, \_BE\_taiki200514 called out to the Eirin Group members working on a bamboo grove build, and taka8621 asked them to hold off on building. [Bamboo grove coordination](https://discord.com/channels/737538781024092170/737538781024092173/970674545193275402) [Guidance on when to build](https://discord.com/channels/737538781024092170/737538781024092173/970674760444960810)
 
 The next day, &#12496;&#12523;&#12469;&#12511;&#12467;&#37218;&#37240; told the Eientei building team that the design world had been shared again. [Notice that the design world was shared again](https://discord.com/channels/737538781024092170/737538781024092173/970724018653102181)
+
+On May 8, 2022, Kabushiki Gaisha Teio sold banners and patterned shields in-game. They explained that the shields were for Java Edition players at the time because the patterns did not show in Bedrock Edition, and offered to exchange previously purchased banners for newly added colors. [Patterned shield announcement](https://discord.com/channels/737538781024092170/773171457487929344/972738841863667722) [New banner colors and exchanges](https://discord.com/channels/737538781024092170/773171457487929344/972850690248572979)
 
 On May 11, 2022, KOTA-SAN asked players what additional items they wanted available for trading. [Call for trading item suggestions](https://discord.com/channels/737538781024092170/773171457487929344/973722800294596608)
 
@@ -373,6 +379,8 @@ On December 30, 2023, Take no Niwa shared an Ace Monorail route map and directed
 
 On December 30, 2023, edamameRex_java said they planned to hide New Year’s gifts for players to find and asked what they would like. Take no Niwa shared a screenshot of players gathered in the game that evening. [Plans for the New Year’s gift hunt](https://discord.com/channels/737538781024092170/737538781024092173/1190647732600328192) [Screenshot of the players gathered in-game](https://discord.com/channels/737538781024092170/737538781024092173/1190647991229497405)
 
+On October 6, 2023, Asutan announced that the old main world would reopen for a limited time. On October 8, Take shared screenshots of the old buildings and said they intended to help restore the central area. [Old main world reopening announcement](https://discord.com/channels/737538781024092170/774152638450237460/1159810605801295953) [Take’s building screenshots](https://discord.com/channels/737538781024092170/773171457487929344/1160333190330851339) [Offer to help restore the center](https://discord.com/channels/737538781024092170/773171457487929344/1160334515047235716)
+
 On January 1, 2024, タケ reported that the New Year’s celebration had ended and that good-luck charms had been handed out. [New Year celebration report](https://discord.com/channels/737538781024092170/779569416438415421/1191037263002488872)
 
 On February 4, 2024, ゆり reported composing Aceserver’s official theme song. ゆり noted that the version was short and suggested inviting people to submit lyrics. Later that day, ゆり shared a provisional version titled “ACE&#12394;&#20882;&#38522;”. [Theme song composition report](https://discord.com/channels/737538781024092170/882218642459205672/1203626958861377548) [Note on the provisional version](https://discord.com/channels/737538781024092170/882218642459205672/1203659498804355072) [Post sharing “ACE na Bōken”](https://discord.com/channels/737538781024092170/882218642459205672/1203659448992792658)
@@ -438,6 +446,8 @@ On December 7, 2024, Take shared the plans for the year-end Tsunagu ASF event an
 On December 20, 2024, Yukke opened the player registration forum for the PvP Ace Cup. The same day, Take no Niwa revised the recreation building contest scoring, which used the time limit, time taken to build, and how complete the build was. [Opening of the player registration forum](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Recreation building contest scoring](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
 
 タケ made the poster for Ace Summer Festival in 2024. For the year-end “つなぐASF” event, taibon helped with the New Year countdown device. タケ reported the end of the full program in January 2025. [Poster announcement](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Countdown announcement](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Closing report](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
+
+On January 4, 2025, Take posted hints for the Ace Monorail quiz at Tsunagu ASF and invited newcomers and returning players to take part. On January 6, Take explained that the draw would use the dice feature of Hirai Shin and announced that ncgpoteti was drawn. [Monorail quiz hints](https://discord.com/channels/737538781024092170/773171457487929344/1325099469292699803) [How the quiz draw worked](https://discord.com/channels/737538781024092170/773171457487929344/1325796316273709077) [Draw result](https://discord.com/channels/737538781024092170/773171457487929344/1325797159064440923)
 
 On December 26, 2024, Yuri announced “Aceserver’s Initial D,” an ice boat tournament planned for New Year’s Eve. Yuri invited up to eight entrants and explained the head-to-head format, in which the first to finish three laps would win. [Ice boat tournament invitation](https://discord.com/channels/737538781024092170/774152638450237460/1321720130027130941)
 
@@ -672,6 +682,8 @@ On March 7, 2021, Hako_Otoko pointed out in game that there were several other c
 On March 12, 2021, mugishino shared a screenshot of a redstone circuit and asked whether the layout was right for a gacha machine. [Question about the gacha circuit](https://discord.com/channels/737538781024092170/737538781024092173/819866230416605226)
 
 On March 14, 2021, mugishino encoded and shared a work-in-progress line-art animation, noting that the second half was unfinished. [Line-art animation shared by mugishino](https://discord.com/channels/737538781024092170/737538781024092173/820651683746807828)
+
+On March 16, 2021, Chizu offered to make in-game banners for players to pick up and explained that some materials might require payment in emeralds. [Chizu’s banner-making announcement](https://discord.com/channels/737538781024092170/773171457487929344/821181791070060544)
 
 On March 4, 2021, Mr Bokkusu shared a photo of a new mob farm tower and explained its tripwire system, which let each floor run independently, and its facilities for curing and moving villagers. On March 9, KITUNEKO shared a photo of the finished tatami floor. On March 14, Mr Bokkusu reported finishing a second cave spider farm that collected string automatically. [Mob farm tower photo and technical details](https://discord.com/channels/737538781024092170/737538781024092173/817000725736980500) [Photo of the finished tatami floor](https://discord.com/channels/737538781024092170/737538781024092173/818745128347893790) [Completion report for the second cave spider farm](https://discord.com/channels/737538781024092170/737538781024092173/820314389323972679)
 
@@ -935,6 +947,8 @@ On September 1, 2023, Buraki reported with photos that he and Asutan had complet
 
 In April 2023, JagdFeind(jp) demonstrated a vending machine that gave the displayed item in exchange for a specified item. In September, Asutan published a draft inventory for the Asutan Kingdom shop and took requests for additions. In December, Taiyaki shared the outcome of a discussion on how to handle the former empire’s buildings and land. In January 2024, Asutan offered ochre froglights free to take at the kingdom’s shop. [Item vending machine](https://discord.com/channels/737538781024092170/779569416438415421/1094271866966900916) [Shop inventory and requests](https://discord.com/channels/737538781024092170/779569416438415421/1151662091632128100) [Discussion outcome on buildings and land](https://discord.com/channels/737538781024092170/779569416438415421/1181219301995331604) [Ochre froglight giveaway](https://discord.com/channels/737538781024092170/779569416438415421/1192496303792468061)
 
+On April 21, 2023, Moon proposed clearing the surrounding area for players looking to build homes. The post shows a large open lot lit with torches. [Plan and screenshot for the housing area](https://discord.com/channels/737538781024092170/773171457487929344/1098790759198629989)
+
 In a November 2023 photo contest entry, Yukke looked back on excavating 256 chunks for the wither skeleton facility and taking measures to prevent spawns. In a December entry, あすたん described using Yukke’s facility to defeat Withers with other players and make a rainbow with more than 200 beacons.
 
 On January 17, 2024, KITUNEKO0605 reported recreating an earlier version of Aceserver and told players they could visit through a gateway on the End’s main island. On March 23, &#12479;&#12465; suggested making map art away from busy areas and using a glass pane to lock and preserve the finished map. [Recreation and visitor directions](https://discord.com/channels/737538781024092170/779569416438415421/1197088107082821662) [Map art advice](https://discord.com/channels/737538781024092170/779569416438415421/1221082086954504202)
@@ -945,7 +959,13 @@ On May 4, 2024, sh reported creating an in-game monument dedicated to a player a
 
 In May 2024, PillowKebap applied for a large map art project. In August, Amagi\_467 submitted a plan for a golem farm for public facilities. In November, タケ applied to build facilities including a rail depot and warehouses.
 
+On June 14, 2024, Mamii shared screenshots of a circuit that turns bone meal into a bone block once all nine Crafter slots are filled. Mamii also explained that a chest or barrel placed in front of the Crafter could receive the output. [Mamii’s Crafter circuit and screenshots](https://discord.com/channels/737538781024092170/773171457487929344/1251076639966756987)
+
+On July 25, 2024, Yamada shared an image showing a levelled plot and its surroundings, and explained that the site was intended for a Japanese-style castle town. [Image of the levelled plot](https://discord.com/channels/737538781024092170/773171457487929344/1265930414636142693) [Japanese-style castle town plan](https://discord.com/channels/737538781024092170/773171457487929344/1265931854670860288)
+
 In their August 2024 diary, Take no Niwa reported displaying a flag from their ASSF2024 stall in the A Station building and adding an observation deck to A Station Tower above it. In September, they shared photos of a floodgate they built to turn a river section cut off by construction into a bay. [ASSF2024 stall flag display](https://discord.com/channels/737538781024092170/773171457487929344/1275500995924852736) [Observation deck announcement and photos](https://discord.com/channels/737538781024092170/773171457487929344/1277670725318348904) [Floodgate construction report and photos](https://discord.com/channels/737538781024092170/773171457487929344/1282725495556804740)
+
+On November 17, 2024, atarimesurume shared a screenshot of a cobblestone bunker build by the water and reported a first completed version later that day. [Work in progress by the water](https://discord.com/channels/737538781024092170/773171457487929344/1307609047452880968) [First completed version](https://discord.com/channels/737538781024092170/773171457487929344/1307650605916880987)
 
 On December 29, 2024, sh31415 invited players to help build a town from scratch on a remote End island. Another bulletin-board post that day called for players interested in founding a country in the End and welcoming residents. [Invitation to help build a town in the End](https://discord.com/channels/737538781024092170/779569416438415421/1322737207856988241) [Call for prospective founders](https://discord.com/channels/737538781024092170/779569416438415421/1322756768585089105)
 
@@ -987,6 +1007,8 @@ On January 17, 2026, 山田 invited people interested in moving into a large res
 
 On February 2, 2026, Merutak proposed preserving the build from the former lobby, whose construction Maro led in 2022, by moving it to the lobby in use at the time.
 
+On February 18, 2026, Timu reported that the castle was complete and shared two in-game screenshots showing its towers and surrounding buildings. The next day, Timu announced its completion on the public noticeboard under the name Timu Castle. [Castle completion report](https://discord.com/channels/737538781024092170/773171457487929344/1473689001805218024) [Two castle screenshots](https://discord.com/channels/737538781024092170/773171457487929344/1473689219812823201) [Timu Castle noticeboard announcement](https://discord.com/channels/737538781024092170/779569416438415421/1473854263519346781)
+
 On March 11, 2026, Merutak asked for ideas for the site, naming an ocean monument at six times its original scale as one option. Pluto suggested other builds, including a huge library. sekisei suggested using the original monument’s materials only for the exterior. [Call for ideas for the site](https://discord.com/channels/737538781024092170/1476561093244620913/1481297210389041334) [Ocean monument materials proposal](https://discord.com/channels/737538781024092170/1476561093244620913/1481298053309661275)
 
 On March 16, 2026, Merutak shared photos and reported that the position of the ocean monument’s foundations had been marked out. Merutak credited Harubie and Timū with helping with the work. [Foundation layout and acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1483047092296482897)
@@ -1000,6 +1022,8 @@ Merutak offered elytra to players helping with the ocean monument build and open
 Merutak’s March 2026 updates also recorded an underground beacon and work on an experience storage facility alongside excavation and gathering monument materials. [Underground beacon installation](https://discord.com/channels/737538781024092170/779569416438415421/1484235876551753756) [Experience storage progress](https://discord.com/channels/737538781024092170/779569416438415421/1484940313293357157)
 
 On March 30, Merutak reported that the ×6 Ocean Monument build itself was complete. The open-pit excavation was still in progress at that point. [Ocean Monument completion report](https://discord.com/channels/737538781024092170/779569416438415421/1488001468970827896)
+
+On June 26, 2026, End Cokka said they had visited Merutak’s giant ocean monument to take pictures. Merutak credited everyone’s help for the completion and shared a screenshot showing that the world map could display the whole server. [End Cokka’s photography visit](https://discord.com/channels/737538781024092170/773171457487929344/1519987067462090834) [Merutak on the help that made completion possible](https://discord.com/channels/737538781024092170/773171457487929344/1519993061453725817) [World map screenshot](https://discord.com/channels/737538781024092170/773171457487929344/1519993483056648272)
 
 In August 2025, &#12415;&#12389;&#12364;&#12397; presented a station on the Shiwasu Line inspired by traditional Japanese houses. Take no Niwa reported that the Ibaraki Coliseum Station rebuild was complete and that trains had resumed between A Station and Kashino. In November, &#12415;&#12389;&#12364;&#12397; reported the first two stations of the &#25110;&#24220;&#26412;&#32218; in Season Alpha had opened. On April 17, 2026, &#22825;&#22478;&#12396;&#65374;&#12435; announced the opening of Amagi Railway’s new main line. [Shiwasu Line station build](https://discord.com/channels/737538781024092170/779569416438415421/1405070130903388282) [Ibaraki Coliseum rebuild and resumed service](https://discord.com/channels/737538781024092170/779569416438415421/1402486470920638545) [First section of the Season Alpha line](https://discord.com/channels/737538781024092170/779569416438415421/1434852149053096012) [New Amagi Main Line opening](https://discord.com/channels/737538781024092170/779569416438415421/1494546435545497700)
 
