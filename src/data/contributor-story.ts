@@ -524,6 +524,46 @@ export const contributorProfiles = [
     playerName: '_BE_StrangeDownp',
     image: '/uploads/contributors/_be_strangedownp.png',
   },
+  {
+    id: 'cityHallPhotography',
+    name: 'yukyaa',
+    month: '2024-09',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1289225489461936129',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/yukyaa.png
+    playerName: 'yukyaa',
+    image: '/uploads/contributors/yukyaa.png',
+  },
+  {
+    id: 'facilityGuide',
+    name: 'Caruna',
+    month: '2022-02',
+    source:
+      'https://discord.com/channels/737538781024092170/773171457487929344/939781213621714945',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'Caruna',
+    image: '/uploads/contributors/caruna.png',
+  },
+  {
+    id: 'buildingMaterialSupport',
+    name: 'ne1ne1',
+    month: '2022-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/942321130331582504',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'ne1ne1',
+    image: '/uploads/contributors/ne1ne1.png',
+  },
+  {
+    id: 'largeHouseProposal',
+    name: 'あめちゃん',
+    month: '2022-03',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/951653280189141053',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'amechan0',
+    image: '/uploads/contributors/amechan0.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -619,6 +659,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      cityHallPhotography: 'A鯖写真部の市役所紹介で撮影を担当しました。',
+      facilityGuide:
+        'クモトラップとネザー採掘場への行き方をまとめた資料を共有しました。',
+      buildingMaterialSupport: 'ゲーム内で資材を提供し、共同作業を支えました。',
+      largeHouseProposal: 'ゲーム内で大きな家を一緒に建てる案を出しました。',
       pvFilmingPhoto:
         '旧ワールドPVの撮影会で共有された写真に、ゲーム内表示名が写っています。',
       lobbyBuildAndPhotography:
@@ -762,6 +807,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      cityHallPhotography:
+        'Photographed the city hall for the Aceserver photography club’s feature.',
+      facilityGuide:
+        'Shared a guide to reaching the spider farm and the Nether mining area.',
+      buildingMaterialSupport:
+        'Supplied materials in-game to help with shared work.',
+      largeHouseProposal:
+        'Suggested teaming up to build a large house in-game.',
       pvFilmingPhoto:
         'Their in-game name appears in a photo shared from the old-world promotional video shoot.',
       lobbyBuildAndPhotography:
@@ -917,6 +970,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      cityHallPhotography: '为 Aceserver 摄影部的市政厅介绍拍摄了照片。',
+      facilityGuide: '分享了前往蜘蛛刷怪塔和下界采掘场的路线资料。',
+      buildingMaterialSupport: '在游戏中提供建材，支持了共同作业。',
+      largeHouseProposal: '在游戏中提议一起建造一座大房子。',
       pvFilmingPhoto: '游戏内显示名出现在旧世界宣传片拍摄活动的照片中。',
       lobbyBuildAndPhotography: '参与建造大厅，并为摄影部的文章拍摄照片。',
       casinoConstruction:
@@ -1038,6 +1095,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      cityHallPhotography:
+        'Hizo las fotos del ayuntamiento para el artículo del club de fotografía de Aceserver.',
+      facilityGuide:
+        'Compartió una guía para llegar a la granja de arañas y a la zona de minería del Nether.',
+      buildingMaterialSupport:
+        'Aportó materiales en el juego para ayudar con el trabajo colectivo.',
+      largeHouseProposal:
+        'Propuso construir juntos una casa grande en el juego.',
       pvFilmingPhoto:
         'Su nombre de juego aparece en una foto compartida de la grabación del vídeo promocional del mundo antiguo.',
       lobbyBuildAndPhotography:
@@ -1198,6 +1263,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      cityHallPhotography:
+        'Fotografou a prefeitura para a matéria do clube de fotografia do Aceserver.',
+      facilityGuide:
+        'Compartilhou um guia para chegar à farm de aranhas e à área de mineração do Nether.',
+      buildingMaterialSupport:
+        'Forneceu materiais no jogo para ajudar no trabalho coletivo.',
+      largeHouseProposal:
+        'Sugeriu que os jogadores construíssem juntos uma casa grande.',
       pvFilmingPhoto:
         'Seu nome no jogo aparece em uma foto compartilhada da gravação do vídeo promocional do mundo antigo.',
       lobbyBuildAndPhotography:
@@ -1359,6 +1432,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      cityHallPhotography:
+        'A photographié la mairie pour l’article du club photo d’Aceserver.',
+      facilityGuide:
+        'A partagé un guide pour rejoindre la ferme à araignées et la zone de minage du Nether.',
+      buildingMaterialSupport:
+        'A fourni des matériaux dans le jeu pour aider aux travaux collectifs.',
+      largeHouseProposal:
+        'A proposé de construire ensemble une grande maison dans le jeu.',
       pvFilmingPhoto:
         'Son nom en jeu apparaît sur une photo partagée du tournage de la vidéo promotionnelle de l’ancien monde.',
       lobbyBuildAndPhotography:
@@ -1519,6 +1600,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      cityHallPhotography:
+        '에이스서버 사진부의 시청 소개 글에 들어갈 사진을 촬영했습니다.',
+      facilityGuide:
+        '거미 트랩과 네더 채굴장으로 가는 길을 정리한 자료를 공유했습니다.',
+      buildingMaterialSupport:
+        '게임 안에서 재료를 제공해 공동 작업을 도왔습니다.',
+      largeHouseProposal: '게임 안에서 함께 큰 집을 짓자고 제안했습니다.',
       pvFilmingPhoto:
         '옛 월드 홍보 영상 촬영 모임에서 공유된 사진에 게임 내 이름이 보입니다.',
       lobbyBuildAndPhotography:
@@ -1666,6 +1754,14 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      cityHallPhotography:
+        'Fotografierte das Rathaus für den Beitrag des Aceserver-Fotoclubs.',
+      facilityGuide:
+        'Teilte eine Wegbeschreibung zur Spinnenfarm und zum Abbaugebiet im Nether.',
+      buildingMaterialSupport:
+        'Stellte im Spiel Materialien für die gemeinsame Arbeit bereit.',
+      largeHouseProposal:
+        'Schlug vor, gemeinsam ein großes Haus im Spiel zu bauen.',
       pvFilmingPhoto:
         'Der Spielername ist auf einem geteilten Foto vom Dreh des Werbevideos der alten Welt zu sehen.',
       lobbyBuildAndPhotography:
@@ -1825,6 +1921,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      cityHallPhotography:
+        'Сфотографировал ратушу для материала фотоклуба Aceserver.',
+      facilityGuide:
+        'Поделился описанием пути к ферме пауков и месту добычи ресурсов в Нижнем мире.',
+      buildingMaterialSupport:
+        'Передал материалы в игре для совместной работы.',
+      largeHouseProposal: 'Предложил вместе построить в игре большой дом.',
       pvFilmingPhoto:
         'Игровое имя видно на снимке, опубликованном после съёмки рекламного ролика старого мира.',
       lobbyBuildAndPhotography:
