@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:aba6164cd19b3bae32a775ac6125b1e7aca190d5424f99ffbb77ec78a600a482
+sourceHash: sha256:2d5d3ad66238ba0f924d006e88d3391eb279117f7c8928459f2ed78f39a1c3d0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -345,9 +345,9 @@ On August 16, 2023, ゆり asked who was interested in a custom Apex Legends mat
 
 On August 16, 2023, Take reported the founding of the Ace Monorail Bamboo Company in issue six of AMN, ahead of the September introduction of the community. [AMN report on the company’s founding](https://discord.com/channels/737538781024092170/779569416438415421/1141356075296239636)
 
-In August 2023, Yuri announced that players could vote for physical combat or magic for the Ace Festival summer event at the buildings in front of City Hall. On the day, Yuri also shared a broadcast with an overview of the event from above. [Summer event announcement and voting instructions](https://discord.com/channels/737538781024092170/774152638450237460/1138970605362876557) [Broadcast with an overview of the event](https://discord.com/channels/737538781024092170/774152638450237460/1139874444215586856)
+In August 2023, Yuri announced that players could vote for physical combat or magic for the Ace Festival summer event at the buildings in front of City Hall. On the day, Yuri also shared a broadcast with an overview of the event from above. [Summer event announcement and voting instructions](https://discord.com/channels/737538781024092170/774152638450237460/1138970605362876557) [Broadcast with an overview of the event](https://discord.com/channels/737538781024092170/774152638450237460/1139874444215586856) The July announcement named Gui and Yuri as captains for the physical combat side and Hatt and Meru for the magic side. The official August 12 broadcast is available as a recording. [Team captains and event schedule](https://discord.com/channels/737538781024092170/774152638450237460/1129912104552517682) [Official summer festival recording](https://www.youtube.com/watch?v=oCuCHHE1wf8)
 
-On August 20, 2023, Aceserver’s official YouTube channel published a communication lesson on expressing opinions kindly, taught by Hatt. The description identifies Hatt as someone who helped resolve communication problems on the server at the time. [Communication lesson with Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Video shared on Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
+On August 20, 2023, Aceserver’s official YouTube channel published a communication lesson on expressing opinions kindly, taught by Hatt. The description identifies Hatt as someone who helped resolve communication problems on the server at the time. [Communication lesson with Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Video shared on Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) In the same series, Hatt covered how to handle disagreements in the first lesson on August 13 and how to keep a conversation going in the third lesson on September 3. [Announcement of lesson one](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Lesson on disagreements](https://www.youtube.com/watch?v=JQMP62SQrA0) [Announcement of lesson three](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Lesson on keeping a conversation going](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 On August 25, 2023, &#26570; offered to help with mining and other tasks when online and able to pitch in. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details about mining and other tasks](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 
@@ -388,6 +388,8 @@ On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a 
 On November 16, 2023, asutarisucu published version 1.0.0 of the Minecraft plugin Aceguessr on GitHub. The release notes say that using firework rockets no longer consumed them. [Aceguessr 1.0.0 release](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 On December 9, AcrobatSniper was announced in-game as a winter PvP tournament, with registration open until just before the start. [Tournament announcement](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Registration notice](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
+
+On December 9, 2023, Asutan shared streams for the winter event’s AcrobatSniper tournament and the second part, in which players looked for places from photo clues. Both recordings are available on the official Ace Server channel. [AcrobatSniper broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [Official AcrobatSniper recording](https://www.youtube.com/watch?v=YzC75SLrPwM) [Part two broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [Official part two recording](https://www.youtube.com/watch?v=eggz_aqDGmU)
 
 In winter 2023, edamameRex_java invited players to submit builds for a tag game map still in development. Aceserver on the Run was also announced as postponed around that time.
 
@@ -463,6 +465,8 @@ The festival staffing schedule named Ohagi for running tag and preparing command
 
 On December 7, 2024, Take shared the plans for the year-end Tsunagu ASF event and invited the community to help make it happen. [Tsunagu ASF event plans](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
+In November 2024, Take no Niwa invited communities to help plan a year-end event that would bring people and towns together. On December 24, Hatt announced a special episode of E-ha Radio. The stream title displayed in the announcement lists hatt, Tsukikami Yuri, and Kitsuneko. [Call for communities to help plan the year-end event](https://discord.com/channels/737538781024092170/779569416438415421/1307359641872764949) [Special radio episode announcement](https://discord.com/channels/737538781024092170/774152638450237460/1321045940185993258)
+
 On December 20, 2024, Yukke opened the player registration forum for the PvP Ace Cup. The same day, Take no Niwa revised the recreation building contest scoring, which used the time limit, time taken to build, and how complete the build was. [Opening of the player registration forum](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Recreation building contest scoring](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
 
 On December 26, 2024, Take no Niwa announced the recreation building contest results. KITUNEKO0605 placed first and My\_name\_is\_hatt placed second. The results also list Harubie, amya7238, golden_cokka and CPsinzin, who joined after the start. For the same Tsunagu ASF festival, Take announced light displays at several stations and Christmas music in the plazas at A and Eisu stations. [Recreation building contest results](https://discord.com/channels/737538781024092170/774152638450237460/1321764465976279084) [Light displays and music](https://discord.com/channels/737538781024092170/774152638450237460/1320556563991236748)
@@ -535,6 +539,8 @@ On October 18, 2025, cokk announced an autumn festival with a challenge for ever
 
 On October 26, 2025, End&#12539;コッカー thanked the people who helped with Halloween Town and the event. [Halloween Town and event acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1432012641571704905)
 
+On October 26, 2025, Pluto looked for a captain for the blue team in Halloween PvP. On November 25, sh31415 invited people to join the committee in organizing community activities for Ace Server. [Call for a blue team captain](https://discord.com/channels/737538781024092170/779569416438415421/1431890122621583440) [Call for committee volunteers](https://discord.com/channels/737538781024092170/774152638450237460/1442742484190105762)
+
 On October 28, 2025, sekisei proposed holding regular meetups and events once participants had come together, and using a shared game server as another place for people to connect.
 
 In October 2025, sh thanked the people who helped make events for the Aceserver Revitalization Committee and invited ideas for the next one. A November announcement named amagi_467 as the initiator of the first Aceserver Mahjong Tournament, which the committee planned to host. [Event thanks and call for ideas](https://discord.com/channels/737538781024092170/774152638450237460/1432028687376715897) [Mahjong tournament announcement](https://discord.com/channels/737538781024092170/774152638450237460/1442742157315149865)
@@ -557,7 +563,7 @@ In October 2025, sekisei announced a Discord broadcast about the server’s refo
 
 In December 2025, building on ゆり’s proposal, sekisei suggested recruiting an event organizing committee to handle planning, promotion, event-day coordination, and scheduling.
 
-For the event at the end of 2025, ハルビィ, セキセイ and タケ helped with the snowy mountain race. セキセイ developed the snowball fight PvP plugin. 山田 built the venue and ゆり supported live commentary and event operations. Participants also helped with the rehearsal. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859)
+For the event at the end of 2025, ハルビィ, セキセイ and タケ helped with the snowy mountain race. セキセイ developed the snowball fight PvP plugin. 山田 built the venue and ゆり supported live commentary and event operations. Participants also helped with the rehearsal. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) On December 28, Tsukikami Yuri shared the official broadcast for the event. [Broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Official year-end event recording](https://www.youtube.com/watch?v=HFN7eY1vd1s)
 
 A December 2025 announcement explained how players could join a planned photo shoot for a new header image at Tōgenkyō Shrine. [Photo shoot invitation](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 
@@ -828,6 +834,8 @@ taiyaki5190 also shared a screenshot from bringing back mooshrooms with &#12399;
 On April 20, 2022, Dari also shared an image of the shop in the Takeshobo building in general chat, pointing out that a sound played when players entered. On June 4, Moon\_666 shared the Overworld map there and reported damage near the northern ground mural. [Shop image and entrance sound](https://discord.com/channels/737538781024092170/773171457487929344/966244398117560340) [Overworld map and damage report](https://discord.com/channels/737538781024092170/773171457487929344/982547160568586280)
 
 In June 2022, yanyan_fafnir explained how to enter the floating-island contest that led to work on the former lobby and how entries would be presented at judging. The announcement named はっ and members with the supporter role or above as judges. [Contest entry rules](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Judging session announcement](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
+
+On June 1, 2022, Hatt announced plans to build a new lobby with players as part of rebuilding the server and asked for input on the building mode and theme. A public poll on the proposed lobby themes followed on June 4. [Call for help and ideas for the new lobby](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Public poll on lobby themes](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
 
 In June 2022, はっ shared a lobby concept in a thread about the build. edamameRex_java suggested a layout inspired by the earlier lobby. On June 3, taka8621 suggested making the move to the new lobby part of its premise or recreating lobbies from earlier periods. [Lobby concept](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Proposal inspired by the earlier lobby](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Proposals for the new lobby and earlier lobbies](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
 
@@ -1137,6 +1145,8 @@ On September 26, 2021, ringoponn marked out the area to level and showed partici
 
 On September 27, 2021, はっくん announced the start of filming a guide to Ace Server’s facilities and reported finishing the shoot that day. [Filming announcement](https://discord.com/channels/737538781024092170/737538781024092173/891902639858663485) [Report that filming was complete](https://discord.com/channels/737538781024092170/737538781024092173/891915535992881242)
 
+In October 2021, Tia asked players to help reduce server load by switching off unused machines and picking up dropped items. In January 2022, Gui announced a world map, shared inventory with Azkaban, and special mobs in Azkaban. [Call for help reducing server load](https://discord.com/channels/737538781024092170/774152638450237460/897990162443821136) [World map and Azkaban update](https://discord.com/channels/737538781024092170/774152638450237460/935901168528408637)
+
 On October 1, 2021, KOTA-SAN said they could still pass questions along to the server team after stepping away from their role on it. [Notice about passing questions to the server team](https://discord.com/channels/737538781024092170/773171457487929344/893335023158173729)
 
 On November 28, 2021, as more players joined, Tia directed newcomers to the server rules on the official site. [Rules reminder for new players](https://discord.com/channels/737538781024092170/774152638450237460/914496935082213448)
@@ -1410,6 +1420,8 @@ From late October to early November 2025, ゆり organized and posted separate s
 On November 1, 2025, sekisei announced that the day’s maintenance would launch the Survival, Season and Concept servers and introduce a new account-linking system. The announcement also invited proposals for the Concept server. [Announcement of the three server launches and call for proposals](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
 In October 2025, sekisei announced a trial of proximity voice chat on the main server. At the end of the month, Yuri announced a major overhaul, and End Cokka later reported that the work was nearly finished. On November 1, Yuri announced the completed changes, including a new lobby, the main server’s renaming to Survival, Season Server A and new Discord linking. [Trial of proximity voice chat](https://discord.com/channels/737538781024092170/774152638450237460/1423294806360326204) [Overhaul announcement](https://discord.com/channels/737538781024092170/774152638450237460/1433445810355437569) [Update as work neared completion](https://discord.com/channels/737538781024092170/774152638450237460/1434149343979507744) [Overhaul completion report](https://discord.com/channels/737538781024092170/774152638450237460/1434172767464460328)
+
+On November 2, sekisei reported chat linking and item exchange issues found after the overhaul and outlined the planned fixes. [Issues found after the overhaul and planned fixes](https://discord.com/channels/737538781024092170/774152638450237460/1434200093690433687)
 
 In November 2025, a Minecraft and Discord chat integration made by あすたん was introduced. [Chat integration announcement](https://discord.com/channels/737538781024092170/774152638450237460/1437973211961622670)
 

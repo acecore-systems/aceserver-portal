@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:aba6164cd19b3bae32a775ac6125b1e7aca190d5424f99ffbb77ec78a600a482
+sourceHash: sha256:2d5d3ad66238ba0f924d006e88d3391eb279117f7c8928459f2ed78f39a1c3d0
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -345,9 +345,9 @@ Em 16 de agosto de 2023, ゆり procurou jogadores interessados em uma partida p
 
 Em 16 de agosto de 2023, Take noticiou a criação da empresa do Monotrilho Ace na sexta edição do AMN, antes da apresentação da comunidade em setembro. [Notícia do AMN sobre a criação da empresa](https://discord.com/channels/737538781024092170/779569416438415421/1141356075296239636)
 
-Em agosto de 2023, Yuri explicou que os jogadores podiam votar em combate físico ou magia para o evento de verão do Ace Festival nos edifícios em frente à prefeitura. No dia do evento, também compartilhou uma transmissão com vista aérea do local. [Anúncio do evento de verão e instruções de votação](https://discord.com/channels/737538781024092170/774152638450237460/1138970605362876557) [Transmissão com visão geral do evento](https://discord.com/channels/737538781024092170/774152638450237460/1139874444215586856)
+Em agosto de 2023, Yuri explicou que os jogadores podiam votar em combate físico ou magia para o evento de verão do Ace Festival nos edifícios em frente à prefeitura. No dia do evento, também compartilhou uma transmissão com vista aérea do local. [Anúncio do evento de verão e instruções de votação](https://discord.com/channels/737538781024092170/774152638450237460/1138970605362876557) [Transmissão com visão geral do evento](https://discord.com/channels/737538781024092170/774152638450237460/1139874444215586856) O anúncio de julho apontava Gui e Yuri como capitães do lado físico e Hatt e Meru como capitães do lado mágico. A transmissão oficial de 12 de agosto está disponível como gravação. [Capitães e programação do evento](https://discord.com/channels/737538781024092170/774152638450237460/1129912104552517682) [Gravação oficial do evento de verão](https://www.youtube.com/watch?v=oCuCHHE1wf8)
 
-Em 20 de agosto de 2023, o canal oficial do Aceserver no YouTube publicou uma aula de Hatt sobre como expressar opiniões com gentileza. A descrição informa que, na época, Hatt ajudava a resolver problemas de comunicação no servidor. [Aula de comunicação com Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Vídeo compartilhado no Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923)
+Em 20 de agosto de 2023, o canal oficial do Aceserver no YouTube publicou uma aula de Hatt sobre como expressar opiniões com gentileza. A descrição informa que, na época, Hatt ajudava a resolver problemas de comunicação no servidor. [Aula de comunicação com Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Vídeo compartilhado no Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) Na mesma série, Hatt abordou como lidar com divergências na primeira aula, em 13 de agosto, e como manter uma conversa na terceira, em 3 de setembro. [Anúncio da primeira aula](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Aula sobre divergências](https://www.youtube.com/watch?v=JQMP62SQrA0) [Anúncio da terceira aula](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Aula sobre como manter uma conversa](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 Em 25 de agosto de 2023, &#26570; se ofereceu para ajudar com mineração e outras tarefas que pudesse fazer quando estivesse online. [Oferta de ajuda](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Detalhes sobre mineração e outras tarefas](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
 
@@ -388,6 +388,8 @@ A 7 de novembro de 2023, &#12405;&#12359;&#12427;&#12398; apresentou a proposta 
 Em 16 de novembro de 2023, asutarisucu publicou no GitHub a versão 1.0.0 do plugin Aceguessr para Minecraft. As notas da versão informam que os foguetes de fogos de artifício deixaram de ser consumidos ao serem usados. [Versão 1.0.0 do Aceguessr](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
 A 9 de dezembro, AcrobatSniper foi anunciado no jogo como torneio PvP do evento de inverno. As inscrições ficaram abertas até pouco antes do início. [Anúncio do torneio](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Aviso de inscrições](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
+
+Em 9 de dezembro de 2023, Asutan divulgou as transmissões de AcrobatSniper e da segunda parte do evento de inverno, em que os jogadores procuravam locais com pistas fotográficas. As duas gravações estão no canal oficial do Ace Server. [Anúncio da transmissão de AcrobatSniper](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [Gravação oficial de AcrobatSniper](https://www.youtube.com/watch?v=YzC75SLrPwM) [Anúncio da segunda transmissão](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [Gravação oficial da segunda parte](https://www.youtube.com/watch?v=eggz_aqDGmU)
 
 No fim de 2023, edamameRex_java pediu contribuições de construções para um mapa de pega-pega em desenvolvimento. Na mesma época, foi anunciado o adiamento de Aceserver em Fuga.
 
@@ -463,6 +465,8 @@ A escala do festival indicava Ohagi para coordenar o pega-pega e preparar comand
 
 Em 7 de dezembro de 2024, Take apresentou os planos do evento de fim de ano Tsunagu ASF e convidou a comunidade a colaborar. [Planos do Tsunagu ASF](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
+Em novembro de 2024, Take no Niwa convidou comunidades a planejar um evento de fim de ano que aproximasse pessoas e cidades. Em 24 de dezembro, Hatt anunciou um episódio especial da E-ha Radio. O título da transmissão exibido no anúncio lista hatt, Tsukikami Yuri e Kitsuneko. [Convite às comunidades para o evento de fim de ano](https://discord.com/channels/737538781024092170/779569416438415421/1307359641872764949) [Anúncio do especial de rádio](https://discord.com/channels/737538781024092170/774152638450237460/1321045940185993258)
+
 Em 20 de dezembro de 2024, Yukke abriu o fórum de inscrição de jogadores para a Copa Ace de PvP. No mesmo dia, Take no Niwa revisou a pontuação do concurso de recriação de construções, baseada no limite de tempo, no tempo gasto e no grau de conclusão. [Abertura do fórum de inscrição](https://discord.com/channels/737538781024092170/774152638450237460/1319540355326021643) [Pontuação do concurso de recriação](https://discord.com/channels/737538781024092170/774152638450237460/1319662603697389630)
 
 Em 26 de dezembro de 2024, Take no Niwa anunciou os resultados do concurso de reprodução de construções. KITUNEKO0605 ficou em primeiro lugar e My\_name\_is\_hatt, em segundo. A lista também inclui Harubie, amya7238, golden_cokka e CPsinzin, que entrou depois do início. No mesmo festival Tsunagu ASF, Take também anunciou iluminação decorativa nas estações e música natalina nas praças das estações A e Eisu. [Resultados do concurso de reprodução](https://discord.com/channels/737538781024092170/774152638450237460/1321764465976279084) [Iluminação e música natalina](https://discord.com/channels/737538781024092170/774152638450237460/1320556563991236748)
@@ -535,6 +539,8 @@ Em 18 de outubro de 2025, cokk anunciou um festival de outono com um desafio par
 
 Em 26 de outubro de 2025, End&#12539;コッカー agradeceu a quem colaborou com a Vila de Halloween e com o evento. [Agradecimentos da Vila de Halloween e do evento](https://discord.com/channels/737538781024092170/779569416438415421/1432012641571704905)
 
+Em 26 de outubro de 2025, Pluto procurou um capitão para a equipe azul do PvP de Halloween. Em 25 de novembro, sh31415 convidou pessoas a participar do comitê para organizar atividades comunitárias no Ace Server. [Recrutamento do capitão da equipe azul](https://discord.com/channels/737538781024092170/779569416438415421/1431890122621583440) [Convite para participar do comitê](https://discord.com/channels/737538781024092170/774152638450237460/1442742484190105762)
+
 Em 28 de outubro de 2025, sekisei propôs realizar encontros e eventos regulares depois que os participantes se reunissem e usar também um servidor de jogo compartilhado para ampliar a convivência.
 
 Em outubro de 2025, sh agradeceu a quem ajudou a preparar eventos do Comitê de Revitalização do Aceserver e pediu ideias para o próximo. Em novembro, um anúncio apresentou amagi_467 como idealizador do primeiro torneio de mahjong do Aceserver, que o comitê planejava organizar. [Agradecimentos e pedido de ideias](https://discord.com/channels/737538781024092170/774152638450237460/1432028687376715897) [Anúncio do torneio de mahjong](https://discord.com/channels/737538781024092170/774152638450237460/1442742157315149865)
@@ -557,7 +563,7 @@ Em outubro de 2025, sekisei anunciou uma transmissão no Discord sobre a reforma
 
 Em dezembro de 2025, levando em conta também a proposta de ゆり, sekisei sugeriu recrutar membros para um comitê organizador de eventos responsável pelo planejamento, pela divulgação, pela coordenação no dia e pelo calendário.
 
-No evento do fim de 2025, ハルビィ, セキセイ e タケ ajudaram na corrida na montanha nevada. セキセイ desenvolveu o plugin de batalha de bolas de neve PvP. 山田 construiu o espaço e ゆり ajudou na narração ao vivo e na condução do evento. Participantes também ajudaram no ensaio. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859)
+No evento do fim de 2025, ハルビィ, セキセイ e タケ ajudaram na corrida na montanha nevada. セキセイ desenvolveu o plugin de batalha de bolas de neve PvP. 山田 construiu o espaço e ゆり ajudou na narração ao vivo e na condução do evento. Participantes também ajudaram no ensaio. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) Em 28 de dezembro, Tsukikami Yuri divulgou a transmissão oficial do evento. [Anúncio da transmissão](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Gravação oficial do evento de fim de ano](https://www.youtube.com/watch?v=HFN7eY1vd1s)
 
 Um anúncio de dezembro de 2025 explicou como participar de uma sessão de fotos prevista no santuário Tōgenkyō para criar uma nova imagem de cabeçalho. [Convite para a sessão de fotos](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 
@@ -828,6 +834,8 @@ taiyaki5190 também compartilhou uma imagem de quando trouxe vacogumelos com &#1
 Em 20 de abril de 2022, Dari também compartilhou no chat geral uma imagem da loja no prédio Takeshobo e comentou que havia um efeito sonoro ao entrar. Em 4 de junho, Moon\_666 compartilhou ali o mapa do mundo principal e informou que houve danos perto do desenho no chão ao norte. [Imagem da loja e som de entrada](https://discord.com/channels/737538781024092170/773171457487929344/966244398117560340) [Mapa do mundo principal e relato dos danos](https://discord.com/channels/737538781024092170/773171457487929344/982547160568586280)
 
 Em junho de 2022, yanyan_fafnir explicou as regras para participar do concurso de ilhas flutuantes que deu origem à construção do antigo lobby e como os projetos seriam apresentados para avaliação. O anúncio indicou que はっ e membros com cargo de apoiador ou superior fariam parte do júri. [Regras de inscrição](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Anúncio da sessão de avaliação](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
+
+Em 1º de junho de 2022, Hatt anunciou que o novo lobby seria construído com os jogadores durante a reconstrução do servidor e pediu sugestões para o modo de construção e o tema. Em 4 de junho, foi aberta uma votação pública entre os temas propostos. [Convite para construir o novo lobby em conjunto](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Votação sobre o tema do lobby](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
 
 Em junho de 2022, はっ compartilhou uma ideia em uma discussão sobre a construção do lobby. edamameRex_java propôs um layout inspirado no lobby anterior. Em 3 de junho, taka8621 propôs incorporar a própria mudança para o novo lobby ao cenário ou recriar lobbies de épocas anteriores. [Conceito para a construção do lobby](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Proposta inspirada no lobby anterior](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Propostas para a mudança de lobby e os lobbies anteriores](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
 
@@ -1137,6 +1145,8 @@ Em 26 de setembro de 2021, ringoponn delimitou a área a ser nivelada e mostrou 
 
 Em 27 de setembro de 2021, はっくん anunciou a gravação de um guia das instalações do Ace Server e informou no mesmo dia que a filmagem havia acabado. [Anúncio da gravação](https://discord.com/channels/737538781024092170/737538781024092173/891902639858663485) [Relato da conclusão da gravação](https://discord.com/channels/737538781024092170/737538781024092173/891915535992881242)
 
+Em outubro de 2021, Tia pediu que os jogadores ajudassem a reduzir a carga do servidor desligando mecanismos sem uso e recolhendo itens caídos. Em janeiro de 2022, Gui anunciou o mapa do mundo, o inventário compartilhado com Azkaban e criaturas especiais em Azkaban. [Pedido de ajuda para reduzir a carga](https://discord.com/channels/737538781024092170/774152638450237460/897990162443821136) [Atualização do mapa e de Azkaban](https://discord.com/channels/737538781024092170/774152638450237460/935901168528408637)
+
 Em 1º de outubro de 2021, KOTA-SAN informou que ainda poderia encaminhar dúvidas à equipe do servidor após deixar sua função nela. [Aviso sobre o encaminhamento de dúvidas](https://discord.com/channels/737538781024092170/773171457487929344/893335023158173729)
 
 Em 28 de novembro de 2021, com a chegada de mais jogadores, Tia orientou os recém-chegados a consultar as regras no site oficial. [Orientação sobre as regras para novos jogadores](https://discord.com/channels/737538781024092170/774152638450237460/914496935082213448)
@@ -1410,6 +1420,8 @@ Entre o fim de outubro e o início de novembro de 2025, ゆり organizou e publi
 Em 1º de novembro de 2025, sekisei anunciou que a manutenção daquele dia iniciaria os servidores de Sobrevivência, Temporada e Conceito e introduziria um novo sistema de vinculação de contas. O anúncio também convidou a comunidade a enviar propostas para o servidor de Conceito. [Anúncio dos três servidores e chamada de propostas](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
 Em outubro de 2025, sekisei anunciou um teste de chat de voz por proximidade no servidor principal. No fim do mês, Yuri anunciou uma grande reforma e End Cokka informou depois que o trabalho estava perto do fim. Em 1º de novembro, Yuri confirmou as mudanças, entre elas o novo lobby, o nome Sobrevivência para o servidor principal, o Servidor de Temporada A e a nova vinculação ao Discord. [Teste do chat de voz por proximidade](https://discord.com/channels/737538781024092170/774152638450237460/1423294806360326204) [Anúncio da reforma](https://discord.com/channels/737538781024092170/774152638450237460/1433445810355437569) [Atualização da fase final](https://discord.com/channels/737538781024092170/774152638450237460/1434149343979507744) [Confirmação da conclusão](https://discord.com/channels/737538781024092170/774152638450237460/1434172767464460328)
+
+Em 2 de novembro, sekisei relatou problemas na vinculação do chat e na troca de itens após a reforma e explicou as correções previstas. [Problemas após a reforma e correções previstas](https://discord.com/channels/737538781024092170/774152638450237460/1434200093690433687)
 
 Em novembro de 2025, foi introduzido um sistema de integração de chat entre Minecraft e Discord feito por あすたん. [Anúncio da integração de chat](https://discord.com/channels/737538781024092170/774152638450237460/1437973211961622670)
 
