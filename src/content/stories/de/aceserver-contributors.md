@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
+sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -309,6 +309,8 @@ Im August 2022 bat ゆり um Bilder vom früheren Server für ein Werbevideo, da
 
 taiyaki5190 schlug die Sega-Burg und den Flugplatz des Sega-Imperiums vor, Edamame (edamameRex_java) den zweiten Stützpunkt der Ibaraki Overwatchers und nnn_percent die Burg n im chinesischen Stil. Inuneko regte eine kurze Gruppenfotoszene in der Lobby an. [Vorgeschlagene Drehorte](https://discord.com/channels/737538781024092170/1085549186449154168) [Zweiter Stützpunkt, vorgeschlagen von Edamame](https://discord.com/channels/737538781024092170/1085549186449154168/1085584885470732329) [Burg n, vorgeschlagen von nnn_percent](https://discord.com/channels/737538781024092170/1085549186449154168/1085793234363617350) [Inunekos Gruppenfoto-Vorschlag](https://discord.com/channels/737538781024092170/1085549186449154168/1085690871703412736)
 
+Drei der vorgeschlagenen Orte sind im offiziellen Video zur zweiten Saison zu sehen. Edamame schlug den zweiten Stützpunkt der Ibaraki Overwatchers vor, taiyaki5190 die Sega-Burg und nnn_percent die Burg n. [Zweiter Stützpunkt (1:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=60s) [Sega-Burg (2:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=120s) [Burg n (2:45)](https://www.youtube.com/watch?v=03XvopRIHCc&t=165s)
+
 Im März 2023 lud ゆり zur Aufnahme eines Servervorstellungsvideos ein und erläuterte die Reihenfolge der Aufnahmen von Städten und Welten. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
 
 Am 21. März kündigte Yuri (BM\_yurikun) im Spiel an, dass die Dreharbeiten am Werbevideo gleich beginnen würden. [Ankündigung der Dreharbeiten im Spiel](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
@@ -329,7 +331,7 @@ Im April 2023 teilten ゆり und Inuneko auf Discord jeweils das offizielle Werb
 
 Im Abspann steht ゆり für Kamera, Schnitt und Regie. Die Spielerinnen und Spieler von Aceserver sind als Mitwirkende aufgeführt, AceCore als Sponsor. Die Musik ist „Eclipse (feat. AERYN)“ von Last Heroes und TwoWorldsApart. [Abspann (4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [Offizielle Angaben zum Musikstück](https://ncs.io/eclipse)
 
-Yuri schnitt das kurze Vorstellungsvideo des Servers, das der offizielle Kanal am 5. Mai veröffentlichte. [Von Yuri geschnittenes Vorstellungsvideo](https://www.youtube.com/watch?v=rMmc6GhfNfE)
+Yuri schnitt das kurze Vorstellungsvideo des Servers, das der offizielle Kanal am 5. Mai veröffentlichte. In der Videobeschreibung wird Maou Damashii als Quelle der Soundeffekte genannt. [Von Yuri geschnittenes Vorstellungsvideo](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Quelle der Soundeffekte](https://maou.audio/)
 
 Im März 2023 erklärte Yukke, wie VIP-Zuschauerplätze reserviert werden konnten und was sie umfassten. Im April kommentierte entoYamKalRZO64 in einem archivierten Thread an der Pinnwand mehrere Streckenentwürfe und beschrieb, welcher am ehesten wie eine Rennstrecke aussah und welcher durch seine ungewöhnliche Form auffiel. entoYamKalRZO64 teilte zehn Entwürfe auf einer Geländekarte und eine Vorlage, auf der andere weitere Entwürfe einzeichnen konnten. [Hinweise zu den VIP-Plätzen](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Kommentar zu einem Streckenentwurf](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Vorlage für neue Entwürfe](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Kommentar zu einer ungewöhnlichen Streckenführung](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Ein auf der Geländekarte eingezeichneter Streckenentwurf](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Ein weiterer Streckenentwurf](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 

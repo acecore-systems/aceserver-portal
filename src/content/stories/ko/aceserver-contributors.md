@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
+sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -309,6 +309,8 @@ Yuri는 제3회 에이스 컵의 경기 순서와 규칙을 공유하고, 게임
 
 taiyaki5190은 세가성과 세가 제국의 비행장, 에다마메(edamameRex_java)는 이바라키 오버워처스의 두 번째 거점, nnn_percent는 중국풍 n성을 제안했습니다. Inuneko는 로비에서 짧은 단체 사진 장면을 촬영하자고 제안했습니다. [촬영 장소 후보 제안](https://discord.com/channels/737538781024092170/1085549186449154168) [에다마메가 제안한 두 번째 거점](https://discord.com/channels/737538781024092170/1085549186449154168/1085584885470732329) [nnn_percent가 제안한 n성](https://discord.com/channels/737538781024092170/1085549186449154168/1085793234363617350) [Inuneko의 단체 사진 제안](https://discord.com/channels/737538781024092170/1085549186449154168/1085690871703412736)
 
+시즌 2 공식 홍보 영상에는 제안된 장소 중 세 곳이 담겼습니다. 에다마메가 제안한 이바라키 오버워처스의 두 번째 거점, taiyaki5190이 제안한 세가성, nnn_percent가 제안한 n성입니다. [두 번째 거점(1:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=60s) [세가성(2:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=120s) [n성(2:45)](https://www.youtube.com/watch?v=03XvopRIHCc&t=165s)
+
 2023년 3월, ゆり는 서버 소개 영상 촬영 참가자를 모집하고 마을과 월드의 촬영 순서를 안내했습니다. [원문](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
 
 3월 21일에는 Yuri(BM\_yurikun)가 게임에서 홍보 영상 촬영을 시작한다고 알렸습니다. [게임 내 촬영 시작 안내](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
@@ -329,7 +331,7 @@ taiyaki5190은 세가성과 세가 제국의 비행장, 에다마메(edamameRex_
 
 엔딩 크레디트에는 촬영·편집·감독으로 ゆり, 출연진으로 에이스서버 플레이어, 후원사로 AceCore가 표기되어 있습니다. 배경 음악은 Last Heroes와 TwoWorldsApart의 ‘Eclipse (feat. AERYN)’입니다. [엔딩 크레디트(4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [음원 공식 크레디트](https://ncs.io/eclipse)
 
-5월 5일 공식 채널에 공개된 짧은 서버 소개 영상은 유리가 편집했습니다. [유리가 편집한 서버 소개 영상](https://www.youtube.com/watch?v=rMmc6GhfNfE)
+5월 5일 공식 채널에 공개된 짧은 서버 소개 영상은 유리가 편집했습니다. 영상 설명란에는 효과음 출처로 Maou Damashii가 표기되어 있습니다. [유리가 편집한 서버 소개 영상](https://www.youtube.com/watch?v=rMmc6GhfNfE) [효과음 출처](https://maou.audio/)
 
 2023년 3월, Yukke는 관람용 VIP석 신청 방법과 혜택을 안내했습니다. 4월, 게시판의 보관된 스레드에서 entoYamKalRZO64는 어떤 안이 서킷다운지, 어떤 안이 독특한 모양으로 눈에 띄는지 등 코스 설계안에 의견을 남겼습니다. entoYamKalRZO64는 지형도에 그린 코스 10안과 다른 코스도 그려 넣을 수 있는 밑그림을 공유했습니다. [VIP석 안내](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [코스 설계안에 남긴 의견](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [다른 코스를 그릴 밑그림](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [독특한 코스안에 대한 의견](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [지형도에 그린 코스안 중 하나](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [다른 형태의 코스안](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 

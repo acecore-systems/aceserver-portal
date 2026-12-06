@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
+sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -309,6 +309,8 @@ En août 2022, ゆり a demandé des images de l’ancien serveur pour une vidé
 
 taiyaki5190 a proposé le château de Sega et l’aérodrome de l’Empire Sega, Edamame (edamameRex_java) la deuxième base des Ibaraki Overwatchers et nnn_percent le château n, de style chinois. Inuneko a suggéré une courte scène de photo de groupe dans le hall. [Lieux de tournage proposés](https://discord.com/channels/737538781024092170/1085549186449154168) [Deuxième base proposée par Edamame](https://discord.com/channels/737538781024092170/1085549186449154168/1085584885470732329) [Château n proposé par nnn_percent](https://discord.com/channels/737538781024092170/1085549186449154168/1085793234363617350) [Proposition de photo de groupe par Inuneko](https://discord.com/channels/737538781024092170/1085549186449154168/1085690871703412736)
 
+Trois de ces lieux figurent dans la vidéo officielle de la saison 2. Edamame avait proposé la deuxième base des Ibaraki Overwatchers, taiyaki5190 le château de Sega et nnn_percent le château n. [Deuxième base (1:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=60s) [Château de Sega (2:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=120s) [Château n (2:45)](https://www.youtube.com/watch?v=03XvopRIHCc&t=165s)
+
 En mars 2023, ゆり a invité les joueurs à participer au tournage d’une vidéo de présentation et a indiqué l’ordre de tournage des villes et des mondes. [Message d’origine](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
 
 Le 21 mars, Yuri (BM\_yurikun) a annoncé en jeu que le tournage de la vidéo promotionnelle allait commencer. [Annonce du tournage en jeu](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
@@ -329,7 +331,7 @@ En avril 2023, ゆり et Inuneko ont chacun partagé sur Discord la vidéo promo
 
 Au générique de fin, ゆり est crédité pour la prise de vues, le montage et la réalisation. Les joueurs d’Aceserver figurent parmi les interprètes et AceCore est mentionné comme sponsor. La musique est « Eclipse (feat. AERYN) » de Last Heroes et TwoWorldsApart. [Générique de fin (4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [Crédits musicaux officiels](https://ncs.io/eclipse)
 
-Yuri a monté la courte présentation du serveur publiée le 5 mai sur la chaîne officielle. [Présentation du serveur montée par Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE)
+Yuri a monté la courte présentation du serveur publiée le 5 mai sur la chaîne officielle. La description de la vidéo indique que les effets sonores proviennent de Maou Damashii. [Présentation du serveur montée par Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Source des effets sonores](https://maou.audio/)
 
 En mars 2023, Yukke a expliqué comment réserver des places VIP pour les spectateurs et ce qu’elles comprenaient. En avril, dans un fil archivé du tableau d’affichage, entoYamKalRZO64 a commenté les tracés proposés et relevé celui qui ressemblait le plus à un circuit ainsi que celui qui se distinguait par sa forme inhabituelle. entoYamKalRZO64 a partagé dix tracés dessinés sur une carte du terrain ainsi qu’un fond de carte sur lequel ajouter d’autres tracés. [Informations sur les places VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Commentaire sur un tracé proposé](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Fond de carte pour de nouveaux tracés](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Commentaire sur un tracé inhabituel](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Un tracé dessiné sur la carte du terrain](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Un autre tracé du circuit](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 

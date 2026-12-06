@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
+sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -309,6 +309,8 @@ Taiyaki 在公开公告板上介绍了使用鞘翅的对战形式，并公告计
 
 建议包括 taiyaki5190 提出的濑贺城和濑贺帝国机场、Edamame（edamameRex_java）提出的茨城守望者第二基地，以及 nnn_percent 提出的中式风格 n 城。Inuneko 提议在大厅拍摄一小段集体合影镜头。 [拍摄地点的提议](https://discord.com/channels/737538781024092170/1085549186449154168) [Edamame 提议拍摄第二基地的帖子](https://discord.com/channels/737538781024092170/1085549186449154168/1085584885470732329) [nnn_percent 提议拍摄 n 城的帖子](https://discord.com/channels/737538781024092170/1085549186449154168/1085793234363617350) [Inuneko 提出的集体合影方案](https://discord.com/channels/737538781024092170/1085549186449154168/1085690871703412736)
 
+其中三处地点出现在第 2 季官方宣传片的成片里。Edamame 提议拍摄茨城守望者第二基地，taiyaki5190 提议拍摄濑贺城，nnn_percent 提议拍摄 n 城。 [第二基地（1:00）](https://www.youtube.com/watch?v=03XvopRIHCc&t=60s) [濑贺城（2:00）](https://www.youtube.com/watch?v=03XvopRIHCc&t=120s) [n 城（2:45）](https://www.youtube.com/watch?v=03XvopRIHCc&t=165s)
+
 2023年3月，ゆり邀请大家参与服务器介绍视频的拍摄，并说明了城镇与世界的拍摄顺序。 [原帖](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
 
 3月21日，Yuri（BM\_yurikun）在游戏内宣布宣传视频即将开始拍摄。 [游戏内拍摄公告](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
@@ -329,7 +331,7 @@ Taiyaki 在公开公告板上介绍了使用鞘翅的对战形式，并公告计
 
 片尾将拍摄、剪辑和导演署名为「ゆり（悠）」，列出演员为 Aceserver 玩家，赞助方为 AceCore。背景音乐是 Last Heroes 与 TwoWorldsApart 的《Eclipse (feat. AERYN)》。 [片尾制作名单（4:00）](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [乐曲官方署名](https://ncs.io/eclipse)
 
-5 月 5 日，官方频道发布了由 Yuri 剪辑的服务器介绍短片。 [Yuri 剪辑的服务器介绍](https://www.youtube.com/watch?v=rMmc6GhfNfE)
+5 月 5 日，官方频道发布了由 Yuri 剪辑的服务器介绍短片。 视频简介注明音效来自魔王魂。 [Yuri 剪辑的服务器介绍](https://www.youtube.com/watch?v=rMmc6GhfNfE) [音效来源](https://maou.audio/)
 
 2023年3月，Yukke说明了观赛VIP席的申请方式和所含权益。4月，entoYamKalRZO64在公告板的归档讨论串中点评了几种路线设计，指出哪一种最像赛道，以及哪一种轮廓独特。 entoYamKalRZO64 分享了画在地形图上的十种赛道方案，还提供了一张可供大家画上新方案的底图。 [VIP席指南](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [赛道设计点评](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [供绘制新路线的底图](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [对一条独特赛道的点评](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [画在地形图上的一份赛道方案](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [另一种布局的赛道方案](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 

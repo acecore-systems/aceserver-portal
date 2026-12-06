@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
+sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -309,6 +309,8 @@ In August 2022, ゆり requested images from the old server for a promotional vi
 
 Among the suggestions, taiyaki5190 proposed Sega Castle and the Sega Empire airfield, Edamame (edamameRex_java) proposed the Ibaraki Overwatchers’ second base, and nnn_percent proposed the Chinese-style n Castle. Inuneko suggested filming a short group-photo scene in the lobby. [Suggested filming locations](https://discord.com/channels/737538781024092170/1085549186449154168) [Edamame’s suggestion of the second base](https://discord.com/channels/737538781024092170/1085549186449154168/1085584885470732329) [nnn_percent’s suggestion of n Castle](https://discord.com/channels/737538781024092170/1085549186449154168/1085793234363617350) [Inuneko’s group-photo suggestion](https://discord.com/channels/737538781024092170/1085549186449154168/1085690871703412736)
 
+Three suggested locations appear in the official Season 2 video. Edamame suggested the Ibaraki Overwatchers’ second base, taiyaki5190 suggested Sega Castle, and nnn_percent suggested n Castle. [Second base (1:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=60s) [Sega Castle (2:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=120s) [n Castle (2:45)](https://www.youtube.com/watch?v=03XvopRIHCc&t=165s)
+
 In March 2023, ゆり invited people to join filming for a server introduction video and shared the order for filming towns and worlds. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
 
 On March 21, Yuri (BM\_yurikun) announced in-game that filming for the promotional video was about to start. [In-game filming announcement](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
@@ -329,7 +331,7 @@ In April 2023, ゆり and Inuneko each shared the season two Ace Server promotio
 
 The end credits name ゆり for filming, editing, and direction, the Aceserver players as the cast, and AceCore as the sponsor. The soundtrack credits “Eclipse (feat. AERYN)” by Last Heroes and TwoWorldsApart. [End credits (4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [Official music credit](https://ncs.io/eclipse)
 
-Yuri edited the short introduction to the server released on the official channel on May 5. [Server introduction edited by Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE)
+Yuri edited the short introduction to the server released on the official channel on May 5. The video description credits Maou Damashii for the sound effects. [Server introduction edited by Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Sound effects source](https://maou.audio/)
 
 In March 2023, Yukke posted instructions for reserving VIP spectator seats and explained what they included. In April, in an archived bulletin-board thread, entoYamKalRZO64 commented on proposed layouts, including which looked most like a circuit and which stood out for its unusual shape. entoYamKalRZO64 shared ten layouts drawn on a map of the terrain, along with a base map that others could draw on. [VIP seating instructions](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comments on a proposed layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Base map for new layouts](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comments on an unusual layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [One course design drawn on the terrain map](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Another course layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 

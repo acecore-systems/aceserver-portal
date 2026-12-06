@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
+sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -309,6 +309,8 @@ Em agosto de 2022, ゆり pediu fotos do servidor antigo para um vídeo promocio
 
 Entre as sugestões, taiyaki5190 indicou o Castelo de Sega e o campo de aviação do Império Sega, Edamame (edamameRex_java) indicou a segunda base dos Ibaraki Overwatchers, e nnn_percent indicou o Castelo n, em estilo chinês. Inuneko propôs gravar uma breve cena de foto em grupo no lobby. [Locais sugeridos para a gravação](https://discord.com/channels/737538781024092170/1085549186449154168) [Segunda base indicada por Edamame](https://discord.com/channels/737538781024092170/1085549186449154168/1085584885470732329) [Castelo n indicado por nnn_percent](https://discord.com/channels/737538781024092170/1085549186449154168/1085793234363617350) [Proposta de Inuneko para a foto em grupo](https://discord.com/channels/737538781024092170/1085549186449154168/1085690871703412736)
 
+Três dos locais sugeridos aparecem no vídeo oficial da segunda temporada. Edamame sugeriu a segunda base dos Ibaraki Overwatchers, taiyaki5190 o Castelo de Sega e nnn_percent o Castelo n. [Segunda base (1:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=60s) [Castelo de Sega (2:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=120s) [Castelo n (2:45)](https://www.youtube.com/watch?v=03XvopRIHCc&t=165s)
+
 Em março de 2023, ゆり convidou participantes para a gravação de um vídeo de apresentação e explicou a ordem de filmagem das cidades e dos mundos. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/1087641197947932704)
 
 A 21 de março, Yuri (BM\_yurikun) anunciou no jogo que as filmagens do vídeo promocional estavam prestes a começar. [Anúncio das filmagens no jogo](https://discord.com/channels/737538781024092170/737538781024092173/1087730637416444034)
@@ -329,7 +331,7 @@ Em abril de 2023, ゆり e Inuneko compartilharam no Discord o vídeo promociona
 
 Nos créditos finais, ゆり aparece como responsável pela filmagem, edição e direção. Os jogadores do Aceserver aparecem como elenco, e a AceCore, como patrocinadora. A música é “Eclipse (feat. AERYN)”, de Last Heroes e TwoWorldsApart. [Créditos finais (4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [Créditos oficiais da música](https://ncs.io/eclipse)
 
-Yuri editou a apresentação curta do servidor que o canal oficial publicou em 5 de maio. [Apresentação do servidor editada por Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE)
+Yuri editou a apresentação curta do servidor que o canal oficial publicou em 5 de maio. A descrição do vídeo credita os efeitos sonoros a Maou Damashii. [Apresentação do servidor editada por Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Fonte dos efeitos sonoros](https://maou.audio/)
 
 Em março de 2023, Yukke explicou como reservar lugares VIP para assistir e quais benefícios estavam incluídos. Em abril, num tópico arquivado do mural, entoYamKalRZO64 comentou os traçados propostos e indicou qual se parecia mais com um circuito e qual se destacava pelo formato incomum. entoYamKalRZO64 compartilhou dez traçados desenhados sobre um mapa do terreno, além de um mapa-base para desenhar outras propostas. [Orientações sobre os lugares VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comentário sobre um traçado proposto](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Mapa-base para novos traçados](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comentário sobre um traçado incomum](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Um traçado desenhado no mapa do terreno](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Outro traçado do circuito](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 
