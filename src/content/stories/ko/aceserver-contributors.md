@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
+sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -326,6 +326,8 @@ taiyaki5190은 세가성과 세가 제국의 비행장, 에다마메(edamameRex_
 2023년 4월 8일, `Rina''`는 당시 에이스 식당 채널에서 봄 오프라인 모임에 참여해 달라고 안내했습니다. [봄 오프라인 모임 참가 안내](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
 2023년 4월, ゆり와 이누네코는 공식 채널에 공개된 에이스 서버 2기 홍보 영상을 각각 Discord에 공유했습니다. [시즌 2 공식 홍보 영상(2023년 4월 19일 공개)](https://www.youtube.com/watch?v=03XvopRIHCc) [ゆり의 공유 게시물](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [이누네코의 공유 게시물](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+
+엔딩 크레디트에는 촬영·편집·감독으로 ゆり, 출연진으로 에이스서버 플레이어, 후원사로 AceCore가 표기되어 있습니다. 배경 음악은 Last Heroes와 TwoWorldsApart의 ‘Eclipse (feat. AERYN)’입니다. [엔딩 크레디트(4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [음원 공식 크레디트](https://ncs.io/eclipse)
 
 5월 5일 공식 채널에 공개된 짧은 서버 소개 영상은 유리가 편집했습니다. [유리가 편집한 서버 소개 영상](https://www.youtube.com/watch?v=rMmc6GhfNfE)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
+sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -326,6 +326,8 @@ Le 21 avril, はっ a annoncé qu’un moyen de participer en ligne était en pr
 Le 8 avril 2023, `Rina''` a invité les joueurs à participer à la rencontre en personne du printemps dans le salon Cantine Ace de l’époque. [Invitation à la rencontre du printemps](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
 En avril 2023, ゆり et Inuneko ont chacun partagé sur Discord la vidéo promotionnelle officielle de la deuxième saison d’Ace Server. [Vidéo officielle de la saison 2, publiée le 19 avril 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [Publication de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publication d’Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+
+Au générique de fin, ゆり est crédité pour la prise de vues, le montage et la réalisation. Les joueurs d’Aceserver figurent parmi les interprètes et AceCore est mentionné comme sponsor. La musique est « Eclipse (feat. AERYN) » de Last Heroes et TwoWorldsApart. [Générique de fin (4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [Crédits musicaux officiels](https://ncs.io/eclipse)
 
 Yuri a monté la courte présentation du serveur publiée le 5 mai sur la chaîne officielle. [Présentation du serveur montée par Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE)
 

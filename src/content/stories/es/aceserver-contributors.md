@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
+sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -326,6 +326,8 @@ El 21 de abril, はっ anunció que se preparaba una forma de participar en lín
 El 8 de abril de 2023, `Rina''` invitó a participar en el encuentro presencial de primavera en el canal Comedor Ace de aquella época. [Invitación al encuentro de primavera](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
 En abril de 2023, ゆり e Inuneko compartieron en Discord el vídeo promocional oficial de la segunda temporada de Ace Server. [Vídeo oficial de la segunda temporada, publicado el 19 de abril de 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [Publicación de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publicación de Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+
+En los créditos finales, ゆり figura a cargo de la filmación, la edición y la dirección. Los jugadores de Aceserver aparecen como reparto y AceCore como patrocinador. La música es «Eclipse (feat. AERYN)», de Last Heroes y TwoWorldsApart. [Créditos finales (4:00)](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [Créditos oficiales de la canción](https://ncs.io/eclipse)
 
 Yuri editó el breve vídeo de presentación del servidor que el canal oficial publicó el 5 de mayo. [Presentación del servidor editada por Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE)
 

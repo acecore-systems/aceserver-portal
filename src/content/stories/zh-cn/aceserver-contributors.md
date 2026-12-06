@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
+sourceHash: sha256:75d487f217ff802dc572bbca8d6e669d0061658c7576c862c91f9333b3ed653a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -326,6 +326,8 @@ Taiyaki 在公开公告板上介绍了使用鞘翅的对战形式，并公告计
 2023年4月8日，`Rina''`在当时的 Ace 食堂频道邀请大家参加春季线下聚会。 [春季线下聚会邀请](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
 2023 年 4 月，ゆり 和 Inuneko 分别在 Discord 介绍了官方频道发布的第二期 Ace Server 宣传片。 [第 2 季官方宣传片（2023 年 4 月 19 日发布）](https://www.youtube.com/watch?v=03XvopRIHCc) [ゆり 的分享](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Inuneko 的分享](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+
+片尾将拍摄、剪辑和导演署名为「ゆり（悠）」，列出演员为 Aceserver 玩家，赞助方为 AceCore。背景音乐是 Last Heroes 与 TwoWorldsApart 的《Eclipse (feat. AERYN)》。 [片尾制作名单（4:00）](https://www.youtube.com/watch?v=03XvopRIHCc&t=240s) [乐曲官方署名](https://ncs.io/eclipse)
 
 5 月 5 日，官方频道发布了由 Yuri 剪辑的服务器介绍短片。 [Yuri 剪辑的服务器介绍](https://www.youtube.com/watch?v=rMmc6GhfNfE)
 
