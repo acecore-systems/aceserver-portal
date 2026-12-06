@@ -1,7 +1,7 @@
 import { stripTypeScriptTypes } from 'node:module'
 import { execFileSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
-import { createHmac, timingSafeEqual } from 'node:crypto'
+import { createHash, createHmac, timingSafeEqual } from 'node:crypto'
 import { readSourceFileAtCommit } from './create-translation-task.mjs'
 import {
   hashSourceText,
@@ -200,6 +200,14 @@ export function batchRequests(plan, tasks, review) {
   return rows.length ? input : null
 }
 
+function isResponseModel(actual, model) {
+  if (typeof actual !== 'string') return false
+  if (actual === model) return true
+  return (
+    actual.startsWith(model + '-') &&
+    /^\d{4}-\d{2}-\d{2}$/u.test(actual.slice(model.length + 1))
+  )
+}
 export function parseOutput(raw, tasks, model, { partial = false } = {}) {
   const requested = new Set(
     tasks.filter(requiresInference).map((task) => task.id),
@@ -214,7 +222,7 @@ export function parseOutput(raw, tasks, model, { partial = false } = {}) {
       result.error ||
       result.response?.status_code !== 200 ||
       body?.status !== 'completed' ||
-      !(body.model === model || body.model?.startsWith(model + '-'))
+      !isResponseModel(body.model, model)
     )
       throw new Error('A Batch translation failed validation.')
     const content = (body.output ?? [])
@@ -271,6 +279,9 @@ export function translatedChanges(tasks, output, baseline) {
     }
   }
   return { fixed, stories }
+}
+export function hashPublishedFile(value) {
+  return createHash('sha256').update(value).digest('hex')
 }
 function signature(payload, secret) {
   if (typeof secret !== 'string' || Buffer.byteLength(secret) < 32)

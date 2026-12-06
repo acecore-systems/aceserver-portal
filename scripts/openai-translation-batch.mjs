@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
@@ -22,6 +22,7 @@ import {
   batchRequests,
   buildTasks,
   fixedHash,
+  hashPublishedFile,
   loadRoute,
   MODULE,
   parseOutput,
@@ -201,7 +202,12 @@ function journalStore(api) {
 
 function workKey(plan, contract) {
   return hashSourceText(
-    JSON.stringify([plan.repository, contract.sources, plan.fixedHash]),
+    JSON.stringify([
+      plan.repository,
+      contract.sources,
+      plan.fixedHash,
+      plan.sourceVersions,
+    ]),
   )
 }
 function assertPlan(receipt, key, env, repo) {
@@ -216,6 +222,9 @@ function assertPlan(receipt, key, env, repo) {
     plan.paths.length === 0 ||
     typeof plan.route?.model !== 'string' ||
     plan.route.effort !== 'medium' ||
+    !Array.isArray(plan.sourceVersions) ||
+    plan.sourceVersions.length !== plan.paths.length ||
+    !plan.sourceVersions.every((version) => shaPattern.test(version)) ||
     !receipt.phases ||
     Object.keys(receipt.phases).some((phase) => !PHASES.includes(phase)) ||
     signBatchReceipt({ plan }, env.PORTAL_TRANSLATION_CONTRACT_SECRET) !==
@@ -265,6 +274,35 @@ async function locateBatch(api, key, phase, fileId) {
   throw new Error('Provider Batch list is incomplete.')
 }
 
+async function locateInputFile(api, filename, expectedHash) {
+  let after
+  for (let page = 0; page < 20; page += 1) {
+    const params = new URLSearchParams({
+      purpose: 'batch',
+      limit: '100',
+      ...(after ? { after } : {}),
+    })
+    const {
+      data,
+      has_more: more,
+      last_id: last,
+    } = await (await api.openai('/files?' + params)).json()
+    const found = data.filter((file) => file.filename === filename)
+    if (found.length > 1)
+      throw new Error('Provider returned duplicate translation input files.')
+    if (found.length) {
+      if (
+        hashSourceText(await readBatchFile(api, found[0].id)) !== expectedHash
+      )
+        throw new Error('Recovered input file does not match its journal hash.')
+      return found[0]
+    }
+    if (!more) return null
+    if (!last || last === after) break
+    after = last
+  }
+  throw new Error('Provider Files list is incomplete.')
+}
 export async function dispatchPhase({
   api,
   store,
@@ -285,11 +323,10 @@ export async function dispatchPhase({
       },
       current.sha,
     )
-  if (operation) {
-    if (
-      operation.inputHash !== inputHash ||
-      !/^file[-_][A-Za-z0-9_-]+$/u.test(operation.fileId ?? '')
-    )
+  if (operation && operation.inputHash !== inputHash)
+    throw new Error('Saved Batch input hash is invalid.')
+  if (operation?.fileId) {
+    if (!/^file[-_][A-Za-z0-9_-]+$/u.test(operation.fileId))
       throw new Error('Saved Batch input identity is invalid.')
     const found = await locateBatch(api, key, phase, operation.fileId)
     if (!found) {
@@ -300,16 +337,30 @@ export async function dispatchPhase({
     }
     return save({ ...operation, id: found.id })
   }
-  const data = new FormData()
-  data.set('purpose', 'batch')
-  data.set(
-    'file',
-    new Blob([input], { type: 'application/jsonl' }),
-    'portal-translation.jsonl',
-  )
-  const upload = await (
-    await api.openai('/files', { method: 'POST', body: data })
-  ).json()
+  const filename =
+    'portal-' + key + '-' + phase + '-' + inputHash.slice(0, 12) + '.jsonl'
+  let upload
+  if (operation) {
+    if (operation.filename !== filename)
+      throw new Error('Saved upload intent is invalid.')
+    upload = await locateInputFile(api, filename, inputHash)
+    if (!upload) {
+      console.log(
+        'Batch file upload outcome is uncertain; awaiting reconciliation without resending.',
+      )
+      return null
+    }
+  } else {
+    const preparing = await save({ filename })
+    if (!preparing) return null
+    current = preparing
+    const data = new FormData()
+    data.set('purpose', 'batch')
+    data.set('file', new Blob([input], { type: 'application/jsonl' }), filename)
+    upload = await (
+      await api.openai('/files', { method: 'POST', body: data })
+    ).json()
+  }
   if (!/^file[-_][A-Za-z0-9_-]+$/u.test(upload.id ?? ''))
     throw new Error('Provider returned an invalid file ID.')
   const claimed = await save({ fileId: upload.id })
@@ -454,20 +505,36 @@ function isCurrent(plan, contract, checkout = mainSha()) {
   return !plan.fixedHash || fixedHash(checkout) === plan.fixedHash
 }
 
-async function legacyOwnsSource(api, contract) {
+async function legacyOwnsSource(api, contract, secret) {
   const result = await (
     await api.github('/pulls?state=open&base=main&per_page=100')
   ).json()
   if (result.length >= 100)
     throw new Error('Cannot establish legacy translation ownership.')
-  return result.some(
-    (pr) =>
-      pr.head?.ref?.startsWith('copilot/') &&
-      pr.title === '[翻訳] Aceserver Portalの日本語正本へ追従' &&
-      pr.body?.includes('translation-source-sha:' + contract.sourceCommit),
-  )
+  return result.some((pr) => {
+    if (
+      pr.user?.login !== 'copilot-swe-agent[bot]' ||
+      pr.head?.repo?.full_name?.toLowerCase() !== api.repo.toLowerCase() ||
+      !pr.head?.ref?.startsWith('copilot/') ||
+      pr.title !== '[翻訳] Aceserver Portalの日本語正本へ追従'
+    )
+      return false
+    let prior
+    try {
+      prior = parseTranslationSourceMarker(pr.body, { secret })
+    } catch {
+      return false
+    }
+    return (
+      prior?.repository.toLowerCase() === contract.repository.toLowerCase() &&
+      contract.sources.every(({ path, hash }) =>
+        prior.sources.some(
+          (source) => source.path === path && source.hash === hash,
+        ),
+      )
+    )
+  })
 }
-
 async function submit({ api, store, env }) {
   const task = resolveTranslationTask()
   if (!task) return
@@ -544,6 +611,9 @@ async function submit({ api, store, env }) {
   const plan = {
     repository,
     base,
+    sourceVersions: contract.sources.map(({ path }) =>
+      git('log', '-1', '--format=%H', headSha, '--', path),
+    ),
     fixedBase,
     head: headSha,
     paths: contract.sources.map(({ path }) => path),
@@ -557,7 +627,14 @@ async function submit({ api, store, env }) {
       secret: env.PORTAL_TRANSLATION_CONTRACT_SECRET,
     }),
   }
-  if (!isCurrent(plan, contract) || (await legacyOwnsSource(api, contract)))
+  if (
+    !isCurrent(plan, contract) ||
+    (await legacyOwnsSource(
+      api,
+      contract,
+      env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+    ))
+  )
     return
   const tasks = await buildTasks(plan)
   const input = batchRequests(plan, tasks)
@@ -590,7 +667,22 @@ async function submit({ api, store, env }) {
     })
 }
 
-async function publish({ api, env, key, plan, state, files }) {
+function publicationFiles(files, commit) {
+  return new Map(
+    [...files].filter(
+      ([path, content]) => readSourceFileAtCommit(commit, path) !== content,
+    ),
+  )
+}
+
+function fileHashes(files) {
+  return [...files].map(([path, value]) => [
+    path,
+    value === null ? null : hashPublishedFile(value),
+  ])
+}
+
+export async function publish({ api, env, key, plan, state, files }) {
   const branch = BATCH_BRANCH + key
   const found = await (
     await api.github(
@@ -599,13 +691,17 @@ async function publish({ api, env, key, plan, state, files }) {
     )
   ).json()
   if (found.length) return
-  const commit = mainSha()
-  const outstanding = new Map(
-    [...files].filter(
-      ([path, content]) => readSourceFileAtCommit(commit, path) !== content,
-    ),
-  )
-  if (!outstanding.size) return
+  const { parent: commit, hashes, proof } = state.publication
+  const outstanding = publicationFiles(files, commit)
+  const secret = env.PORTAL_TRANSLATION_CONTRACT_SECRET
+  if (
+    proof !== signBatchReceipt({ key, parent: commit, hashes }, secret) ||
+    JSON.stringify(hashes) !== JSON.stringify(fileHashes(outstanding))
+  ) {
+    throw new Error(
+      'The translation publication does not match its signed intent.',
+    )
+  }
   const envGit = { ...process.env, GIT_TERMINAL_PROMPT: '0' }
   const run = (args, input) =>
     execFileSync('git', args, {
@@ -631,7 +727,10 @@ async function publish({ api, env, key, plan, state, files }) {
     const remote = run(['ls-remote', 'origin', ref]).split('\t')[0]
     if (remote) {
       run(['fetch', '--no-tags', 'origin', ref])
-      if (run(['rev-parse', remote + '^{tree}']) !== tree)
+      if (
+        run(['rev-parse', remote + '^']) !== commit ||
+        run(['rev-parse', remote + '^{tree}']) !== tree
+      )
         throw new Error(
           'Existing translation branch has another tree; refusing to overwrite it.',
         )
@@ -664,10 +763,7 @@ async function publish({ api, env, key, plan, state, files }) {
       head,
       route: plan.route,
       phases: state.phases,
-      files: [...outstanding].map(([path, value]) => [
-        path,
-        value === null ? null : hashSourceText(value),
-      ]),
+      files: hashes,
     },
     env.PORTAL_TRANSLATION_CONTRACT_SECRET,
   )
@@ -692,6 +788,14 @@ async function collectOne({ api, store, env, key, retry }) {
   const { plan } = current.state
   const finish = (disposition) => store.finish(key, current, disposition)
   if (!isCurrent(plan, contract)) return finish('stale')
+  if (
+    await legacyOwnsSource(
+      api,
+      contract,
+      env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+    )
+  )
+    return finish('legacy-owned')
   if (Date.now() - Date.parse(current.state.acceptedAt) > 5 * 86400_000) {
     await finish('needs-attention')
     throw new Error('Translation exceeded the collection window.')
@@ -715,7 +819,10 @@ async function collectOne({ api, store, env, key, retry }) {
     current = result.current
     translated = result.output
   }
-  const previous = plan.fixedHash ? readFileSync(MODULE, 'utf8') : null
+  const parent = current.state.publication?.parent ?? mainSha()
+  const previous = plan.fixedHash
+    ? readSourceFileAtCommit(parent, MODULE)
+    : null
   const baseline = previous ? await loadFixedTranslations(previous) : null
   const { fixed, stories } = translatedChanges(tasks, translated, baseline)
   const files = new Map(stories)
@@ -746,6 +853,28 @@ async function collectOne({ api, store, env, key, retry }) {
   }
   const remote = await (await api.github('/git/ref/heads/main')).json()
   if (remote.object?.sha !== mainSha()) return
+  if (
+    await legacyOwnsSource(
+      api,
+      contract,
+      env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+    )
+  )
+    return finish('legacy-owned')
+  if (!current.state.publication) {
+    const hashes = fileHashes(publicationFiles(files, parent))
+    if (!hashes.length) return finish('complete')
+    const proof = signBatchReceipt(
+      { key, parent, hashes },
+      env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+    )
+    current = await store.write(
+      key,
+      { ...current.state, publication: { parent, hashes, proof } },
+      current.sha,
+    )
+    if (!current) return
+  }
   await publish({ api, env, key, plan, state: current.state, files })
   await finish('complete')
 }

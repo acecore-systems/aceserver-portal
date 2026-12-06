@@ -5,7 +5,6 @@ import { fileURLToPath } from 'node:url'
 import {
   areTranslationSourcesCurrent,
   getExpectedTranslationFiles,
-  hashSourceText,
   parseTranslationSourceMarker,
 } from './translation-source-contract.mjs'
 import {
@@ -16,6 +15,7 @@ import {
   BATCH_BRANCH,
   BATCH_TITLE,
   fixedHash,
+  hashPublishedFile,
   parseBatchReceipt,
 } from './portal-batch-plan.mjs'
 
@@ -270,7 +270,7 @@ async function getPullRequest(prNumber, repository, client) {
 }
 
 async function getPullRequestFiles(prNumber, repository, client) {
-  const filenames = []
+  const changedFiles = []
   for (let page = 1; page <= 30; page += 1) {
     const response = await client.request(
       repositoryPath(
@@ -286,15 +286,13 @@ async function getPullRequestFiles(prNumber, repository, client) {
         entry,
         `GitHub pull request files response[${index}]`,
       )
-      filenames.push(
-        requiredString(
-          file,
-          'filename',
-          `GitHub pull request files response[${index}]`,
-        ),
-      )
+      changedFiles.push({
+        filename: requiredString(file, 'filename', 'GitHub pull request file'),
+        status: optionalString(file, 'status'),
+        previousFilename: optionalString(file, 'previous_filename'),
+      })
     })
-    if (response.length < 100) return filenames
+    if (response.length < 100) return changedFiles
   }
   throw new Error('Translation pull request exceeds the 3000-file API limit.')
 }
@@ -322,7 +320,13 @@ async function getMainHead(repository, client) {
   return sha
 }
 
-async function getRepositoryFileContent(repository, relativePath, ref, client) {
+async function getRepositoryFileContent(
+  repository,
+  relativePath,
+  ref,
+  client,
+  raw = false,
+) {
   const encodedPath = relativePath
     .split('/')
     .map((segment) => encodeURIComponent(segment))
@@ -340,9 +344,8 @@ async function getRepositoryFileContent(repository, relativePath, ref, client) {
       `GitHub did not return base64 file content: ${relativePath}`,
     )
   }
-  return Buffer.from(file.content.replaceAll(/\s/gu, ''), 'base64').toString(
-    'utf8',
-  )
+  const bytes = Buffer.from(file.content.replaceAll(/\s/gu, ''), 'base64')
+  return raw ? bytes : bytes.toString('utf8')
 }
 
 async function hasSafeTranslationContentChanges(
@@ -428,11 +431,43 @@ function isBatchPullRequest(pr, repository, slug) {
   )
 }
 
+function createTreeModeReader(repository, client) {
+  const cache = new Map()
+  const request = (path) => {
+    if (!cache.has(path))
+      cache.set(path, client.request(repositoryPath(repository, path)))
+    return cache.get(path)
+  }
+  return async (commit, path) => {
+    const root = await request('/git/commits/' + commit)
+    if (!FULL_SHA_PATTERN.test(root?.tree?.sha ?? ''))
+      throw new Error('Invalid GitHub commit tree.')
+    let sha = root.tree.sha
+    const parts = path.split('/')
+    for (const [index, part] of parts.entries()) {
+      const data = await request('/git/trees/' + sha)
+      if (data?.truncated || !Array.isArray(data?.tree))
+        throw new Error('Invalid GitHub tree listing.')
+      const entry = data.tree.find((entry) => entry.path === part)
+      if (!entry) return null
+      if (index === parts.length - 1) return entry.mode
+      if (
+        entry.type !== 'tree' ||
+        entry.mode !== '040000' ||
+        !FULL_SHA_PATTERN.test(entry.sha ?? '')
+      )
+        return 'invalid'
+      sha = entry.sha
+    }
+    return null
+  }
+}
 async function verifyBatchChanges(
   receipt,
   contract,
   changedFiles,
   pr,
+  mainSha,
   repository,
   client,
 ) {
@@ -449,15 +484,34 @@ async function verifyBatchChanges(
     (receipt.fixedHash && receipt.fixedHash !== fixedHash(localMainSha()))
   )
     return false
+  const readMode = createTreeModeReader(repository, client)
   for (const [path, hash] of receipt.files) {
-    if (!expected.has(path) || !changedFiles.includes(path)) return false
+    const file = changedFiles.find(({ filename }) => filename === path)
+    if (
+      !expected.has(path) ||
+      !file ||
+      file.previousFilename ||
+      !['added', 'removed', 'modified'].includes(file.status) ||
+      (hash === null) !== (file.status === 'removed')
+    )
+      return false
+    const [baseMode, headMode] = await Promise.all([
+      readMode(mainSha, path),
+      readMode(pr.headSha, path),
+    ])
+    if (
+      baseMode !== (file.status === 'added' ? null : '100644') ||
+      headMode !== (file.status === 'removed' ? null : '100644')
+    )
+      return false
     const contents = await getRepositoryFileContent(
       repository,
       path,
       pr.headSha,
       client,
+      true,
     )
-    if ((contents === null ? null : hashSourceText(contents)) !== hash)
+    if ((contents === null ? null : hashPublishedFile(contents)) !== hash)
       return false
   }
   return true
@@ -750,13 +804,17 @@ export async function runMergeAutomation(
         contract,
         changedFiles,
         pullRequest,
+        remoteMainSha,
         currentRepository,
         currentReadClient,
       )
-    : hasExactlyExpectedTranslationFiles(changedFiles, contract)
+    : hasExactlyExpectedTranslationFiles(
+        changedFiles.map(({ filename }) => filename),
+        contract,
+      )
   if (!eligibleFiles) {
     throw new Error(
-      `Translation PR #${prNumber} changed files outside its exact source contract: ${changedFiles.join(', ') || '(none)'}`,
+      `Translation PR #${prNumber} changed files outside its exact source contract: ${changedFiles.map(({ filename }) => filename).join(', ') || '(none)'}`,
     )
   }
   if (pullRequest.mergeableState === 'behind') {

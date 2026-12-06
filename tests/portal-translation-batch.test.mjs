@@ -165,6 +165,19 @@ test('期限切れなどの部分結果は既知custom_idだけを復元し、�
   assert.deepEqual(parseOutput(raw, tasks, model, { partial: true })['0'], {
     values: ['Done'],
   })
+  assert.throws(
+    () =>
+      parseOutput(raw.replace(model, model + '-other'), tasks, model, {
+        partial: true,
+      }),
+    /failed validation/,
+  )
+  assert.equal(
+    parseOutput(raw.replace(model, model + '-2026-11-25'), tasks, model, {
+      partial: true,
+    })['0'].values[0],
+    'Done',
+  )
   assert.throws(() => parseOutput(raw, tasks, model), /missing/)
   assert.throws(
     () => parseOutput(raw + '\n' + raw, tasks, model, { partial: true }),
@@ -172,6 +185,45 @@ test('期限切れなどの部分結果は既知custom_idだけを復元し、�
   )
 })
 
+test('並行受付では同じ入力ファイルもBatchも一度だけ送る', async () => {
+  let current = { sha: 'initial', state: { phases: {} } }
+  let uploads = 0
+  let batches = 0
+  const api = {
+    async openai(path) {
+      if (path === '/files') {
+        uploads += 1
+        return Response.json({ id: 'file-one' })
+      }
+      if (path === '/batches') {
+        batches += 1
+        return Response.json({ id: 'batch_one' })
+      }
+      throw new Error('Unexpected call: ' + path)
+    },
+  }
+  const store = {
+    async write(_key, state, sha) {
+      if (sha !== current.sha) return null
+      current = { sha: sha + '-next', state }
+      return current
+    },
+  }
+  const original = current
+  const dispatch = () =>
+    dispatchPhase({
+      current: original,
+      api,
+      store,
+      key: 'a'.repeat(64),
+      phase: 'translation',
+      input: 'sample',
+    })
+  await Promise.all([dispatch(), dispatch()])
+  assert.equal(uploads, 1)
+  assert.equal(batches, 1)
+  assert.equal(current.state.phases.translation.id, 'batch_one')
+})
 test('作成応答の喪失から同じBatchを回収し、課金POSTを再発行しない', async () => {
   let current = { sha: 'initial', state: { phases: {} } }
   let calls = 0
