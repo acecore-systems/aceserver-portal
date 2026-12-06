@@ -432,12 +432,19 @@ export const festivalCredits = {
 
 interface RoadmapEntry {
   id: string
-  state: 'held' | 'postponed' | 'mentioned' | 'proposals'
+  state: 'held' | 'ended' | 'postponed' | 'mentioned' | 'proposals'
   date: string | null
   source: string
 }
 
 export const roadmapEntries = [
+  {
+    id: 'contentServerBeta',
+    state: 'ended',
+    date: null,
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/1555731149119164427',
+  },
   {
     id: 'trickOrRun',
     state: 'held',
@@ -578,10 +585,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: '延期',
       held: '開催済み',
+      ended: 'テスト終了',
       mentioned: '言及あり',
       proposals: '提案受付',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: 'コンテンツサーバーのオープンベータ',
+        description:
+          '10月3日〜11日の予定で、DuelとFishingを試せるオープンベータが案内されました。',
+        link: '開催期間と終了のお知らせ',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description:
@@ -596,7 +610,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: '冬のイベント企画',
         description:
-          '11月の開催結果の報告で、冬に大型企画を行う可能性に触れています。',
+          '11月の開催結果の報告で、冬の大型企画に向けて、参加しやすい日程を調査する方針が示されました。',
         link: '冬の企画に触れた報告',
       },
       conceptServer: {
@@ -703,10 +717,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: 'Postponed',
       held: 'Held',
+      ended: 'Test ended',
       mentioned: 'Mentioned',
       proposals: 'Open to proposals',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: 'Content server open beta',
+        description:
+          'The open beta was scheduled for October 3–11, with Duel and Fishing available to try.',
+        link: 'Beta schedule and closure notice',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description:
@@ -722,7 +743,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Winter event',
         description:
-          'The November results post mentioned the possibility of a major winter event.',
+          'The November results post mentioned a possible major winter event and plans to survey players about dates.',
         link: 'Report mentioning the winter event',
       },
       conceptServer: {
@@ -802,10 +823,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: '已延期',
       held: '已举办',
+      ended: '测试结束',
       mentioned: '已提及',
       proposals: '征集提案',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: '内容服务器公开测试',
+        description:
+          '公开测试原定于 10 月 3 日至 11 日举行，玩家可以体验 Duel 和 Fishing。',
+        link: '测试时间与结束公告',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description: '在这场秋季活动中，玩家收集并提交了指定物品。',
@@ -818,7 +846,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       },
       winterEvent: {
         title: '冬季活动',
-        description: '11 月发布的活动结果提到了举办冬季大型活动的可能性。',
+        description:
+          '11 月发布的活动结果提到可能举办大型冬季活动，并计划征询玩家方便参加的日期。',
         link: '提及冬季活动的公告',
       },
       conceptServer: {
@@ -929,10 +958,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: 'Aplazado',
       held: 'Celebrado',
+      ended: 'Prueba finalizada',
       mentioned: 'Mencionado',
       proposals: 'Se aceptan propuestas',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: 'Beta abierta del servidor de contenidos',
+        description:
+          'La beta abierta se anunció para el 3 al 11 de octubre, con Duel y Fishing disponibles para probar.',
+        link: 'Fechas de la beta y aviso de cierre',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description:
@@ -948,7 +984,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Evento de invierno',
         description:
-          'El informe de resultados de noviembre mencionó la posibilidad de celebrar un gran evento de invierno.',
+          'El informe de noviembre mencionó un posible gran evento de invierno y la intención de consultar a los jugadores sobre las fechas.',
         link: 'Informe que menciona el evento de invierno',
       },
       conceptServer: {
@@ -1061,10 +1097,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: 'Adiado',
       held: 'Realizado',
+      ended: 'Teste encerrado',
       mentioned: 'Mencionado',
       proposals: 'Aberto a propostas',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: 'Beta aberta do servidor de conteúdo',
+        description:
+          'A beta aberta foi anunciada para 3 a 11 de outubro, com Duel e Fishing disponíveis para testar.',
+        link: 'Datas da beta e aviso de encerramento',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description:
@@ -1080,7 +1123,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Evento de inverno',
         description:
-          'A publicação de resultados de novembro mencionou a possibilidade de realizar um grande evento de inverno.',
+          'A publicação de novembro mencionou um possível grande evento de inverno e a intenção de consultar os jogadores sobre as datas.',
         link: 'Publicação que menciona o evento de inverno',
       },
       conceptServer: {
@@ -1193,10 +1236,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: 'Reporté',
       held: 'Terminé',
+      ended: 'Test terminé',
       mentioned: 'Évoqué',
       proposals: 'Propositions ouvertes',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: 'Bêta ouverte du serveur de contenu',
+        description:
+          'La bêta ouverte était prévue du 3 au 11 octobre et permettait d’essayer Duel et Fishing.',
+        link: 'Dates de la bêta et avis de clôture',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description:
@@ -1212,7 +1262,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Événement d’hiver',
         description:
-          'La publication des résultats de novembre a évoqué la possibilité d’un grand événement d’hiver.',
+          'Le compte rendu de novembre a évoqué la possibilité d’un grand événement d’hiver et prévu de consulter les joueurs sur les dates.',
         link: 'Compte rendu évoquant l’événement d’hiver',
       },
       conceptServer: {
@@ -1313,10 +1363,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: '연기',
       held: '개최 완료',
+      ended: '테스트 종료',
       mentioned: '언급됨',
       proposals: '제안 접수',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: '콘텐츠 서버 오픈 베타',
+        description:
+          '10월 3일부터 11일까지 Duel과 Fishing을 체험할 수 있는 오픈 베타가 안내되었습니다.',
+        link: '베타 일정 및 종료 공지',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description: '지정된 아이템을 모아 제출하는 가을 이벤트를 열었습니다.',
@@ -1330,7 +1387,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: '겨울 이벤트',
         description:
-          '11월 결과 보고에서 대규모 겨울 이벤트를 열 가능성을 언급했습니다.',
+          '11월 결과 보고에서 대규모 겨울 이벤트의 가능성을 언급하고, 참가하기 좋은 날짜를 조사할 계획을 밝혔습니다.',
         link: '겨울 이벤트가 언급된 보고',
       },
       conceptServer: {
@@ -1441,10 +1498,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: 'Verschoben',
       held: 'Fand statt',
+      ended: 'Test beendet',
       mentioned: 'Erwähnt',
       proposals: 'Vorschläge willkommen',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: 'Offene Beta des Content-Servers',
+        description:
+          'Die offene Beta wurde für den 3. bis 11. Oktober angekündigt. Zum Ausprobieren standen Duel und Fishing bereit.',
+        link: 'Zeitraum der Beta und Hinweis zum Testende',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description:
@@ -1460,7 +1524,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Winterevent',
         description:
-          'Im Ergebnisbericht vom November wurde die Möglichkeit eines großen Winterevents erwähnt.',
+          'Der Ergebnisbericht vom November erwähnte ein mögliches großes Winterevent und kündigte an, die Spielenden nach passenden Terminen zu fragen.',
         link: 'Bericht mit dem Hinweis auf das Winterevent',
       },
       conceptServer: {
@@ -1569,10 +1633,17 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     status: {
       postponed: 'Перенесён',
       held: 'Состоялось',
+      ended: 'Тест завершён',
       mentioned: 'Упомянуто',
       proposals: 'Приём предложений',
     },
     roadmapDetails: {
+      contentServerBeta: {
+        title: 'Открытая бета сервера контента',
+        description:
+          'Открытый тест был запланирован на 3–11 октября. На нём можно было попробовать Duel и Fishing.',
+        link: 'Сроки беты и объявление о завершении',
+      },
       trickOrRun: {
         title: 'Trick-or-run',
         description:
@@ -1588,7 +1659,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       winterEvent: {
         title: 'Зимнее событие',
         description:
-          'В ноябрьской публикации об итогах упоминалась возможность провести крупное зимнее событие.',
+          'В ноябрьской публикации об итогах сообщили о возможном крупном зимнем событии и о планах опросить игроков об удобных датах.',
         link: 'Публикация с упоминанием зимнего события',
       },
       conceptServer: {
