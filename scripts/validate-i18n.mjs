@@ -1,3 +1,8 @@
+import {
+  fixedBaseline,
+  loadCurrent,
+  normalStoryBaseline,
+} from './pending-translations.mjs'
 import { translationBaseline } from './stage-seo-translation.mjs'
 import { createHash } from 'node:crypto'
 import { access, readdir, readFile } from 'node:fs/promises'
@@ -14,22 +19,13 @@ import {
 
 const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)))
 const errors = []
-const expectedStorySlugs = [
-  'aceserver-contributors',
-  'aceserver-hijacked',
-  'aceserver-portal-launch',
-  'aceserver-beginners-guide',
-  'alpha-diary-guide',
-  'wiki-alpha-guide',
-  'minecraft-skin-maker-guide',
-  'minecraft-java-bedrock-crossplay',
-  'minecraft-java-bedrock-shared-server',
-  'minecraft-server-cannot-join',
-  'minecraft-play-with-friends',
-  'minecraft-server-osusume',
-  'minecraft-server-setup',
-  'metaverse-is-close',
-]
+const japaneseStoryFiles = (
+  await readdir(path.join(root, 'src/content/stories'))
+)
+  .filter((file) => file.endsWith('.md'))
+  .sort()
+const expectedStorySlugs = japaneseStoryFiles.map((file) => file.slice(0, -3))
+const pending = loadCurrent(root)
 const fixedSourceFiles = [
   ...(await readdir(path.join(root, 'src/content/pages')))
     .filter((file) => file.endsWith('.json'))
@@ -49,10 +45,6 @@ function normalizeLf(value) {
 
 function hashSource(value) {
   return `sha256:${createHash('sha256').update(normalizeLf(value)).digest('hex')}`
-}
-
-async function readJson(relativePath) {
-  return JSON.parse(await readFile(path.join(root, relativePath), 'utf8'))
 }
 
 function sortedKeys(value) {
@@ -221,10 +213,14 @@ function headingLevels(source) {
 }
 
 async function validateFixedContent() {
+  const baseline = fixedBaseline(root)
+  const fixedSource = (pathName) =>
+    baseline ? baseline[pathName] : readFile(path.join(root, pathName), 'utf8')
+  const fixedJson = async (pathName) => JSON.parse(await fixedSource(pathName))
   const fixedSourceText = (
     await Promise.all(
       fixedSourceFiles.map(async (relativePath) => {
-        const source = await readFile(path.join(root, relativePath), 'utf8')
+        const source = await fixedSource(relativePath)
         return `${relativePath}\n${normalizeLf(source)}`
       }),
     )
@@ -233,11 +229,11 @@ async function validateFixedContent() {
   const pages = await Promise.all(
     fixedSourceFiles
       .filter((file) => file.startsWith('src/content/pages/'))
-      .map(readJson),
+      .map(fixedJson),
   )
-  const settings = await readJson('src/content/site/settings.json')
-  const navigation = await readJson('src/content/site/navigation.json')
-  const announcements = await readJson('src/content/site/announcements.json')
+  const settings = await fixedJson('src/content/site/settings.json')
+  const navigation = await fixedJson('src/content/site/navigation.json')
+  const announcements = await fixedJson('src/content/site/announcements.json')
   const pageBySlug = new Map(pages.map((page) => [page.slug, page]))
   const expectedPageSlugs = [...pageBySlug.keys()]
   const expectedWorldSlugs = settings.worlds.map((world) => world.slug)
@@ -461,30 +457,38 @@ async function validateStories() {
       .sort()
     const slugs = files.map((file) => file.replace(/\.md$/u, ''))
 
-    if (!sameMembers(slugs, [...expectedStorySlugs].sort())) {
+    const missing = expectedStorySlugs.filter((slug) => {
+      if (slugs.includes(slug)) return false
+      const pathName = 'src/content/stories/' + slug + '.md'
+      return normalStoryBaseline(root, pending, pathName, locale, null) !== null
+    })
+    const extra = slugs.filter((slug) => !japaneseStories.has(slug))
+    if (missing.length || extra.length) {
       fail(
-        `src/content/stories/${locale}`,
-        `story parity mismatch (expected ${expectedStorySlugs.join(', ')}; received ${slugs.join(', ')})`,
+        'src/content/stories/' + locale,
+        'story parity mismatch (missing: ' +
+          missing.join(', ') +
+          '; extra: ' +
+          extra.join(', ') +
+          ')',
       )
     }
-
-    for (const slug of expectedStorySlugs) {
-      const relativePath = `src/content/stories/${locale}/${slug}.md`
-      let source
-      try {
-        source = normalizeLf(
-          await readFile(path.join(root, relativePath), 'utf8'),
-        )
-      } catch {
-        continue
-      }
+    for (const slug of slugs.filter((slug) => japaneseStories.has(slug))) {
+      const relativePath = 'src/content/stories/' + locale + '/' + slug + '.md'
+      const originalPath = 'src/content/stories/' + slug + '.md'
+      const source = normalizeLf(
+        await readFile(path.join(root, relativePath), 'utf8'),
+      )
+      const normalBaseline = normalStoryBaseline(
+        root,
+        pending,
+        originalPath,
+        locale,
+        source,
+      )
       const japanese = describeJapanese(
-        translationBaseline(
-          root,
-          `src/content/stories/${slug}.md`,
-          locale,
-          source,
-        ),
+        normalBaseline ??
+          translationBaseline(root, originalPath, locale, source),
       )
       const translationOf = frontmatterString(source, 'translationOf')
       const sourceHash = frontmatterString(source, 'sourceHash')

@@ -12,14 +12,17 @@ import Icon from './Icon.astro'
 
 interface Props {
   locale?: Locale
+  availableLocales?: readonly Locale[]
 }
 
-const { locale = 'ja' } = Astro.props
+const { locale = 'ja', availableLocales } = Astro.props
 const navigation = getLocalizedNavigation(locale)
 const settings = getLocalizedSettings(locale)
 const ui = getUi(locale)
 const currentPath = Astro.url.pathname
-const alternatePaths = getAlternatePaths(currentPath)
+const alternatePaths = getAlternatePaths(currentPath).filter(
+  ({ locale }) => !availableLocales || availableLocales.includes(locale),
+)
 const isCurrentNavigationItem = (href: string) =>
   href.startsWith('/') &&
   (currentPath === href || (href !== '/' && currentPath.startsWith(href)))

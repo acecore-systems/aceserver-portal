@@ -30,7 +30,7 @@ export function projectFixedSource(path, text) {
       },
     }
   if (path.endsWith('/navigation.json'))
-    return { navigation: by(value.items, 'href', (row) => row.label) }
+    return { navigation: by(value.items, 'href', (row) => row.text) }
   if (path.endsWith('/announcements.json'))
     return {
       announcements: by(value.items, 'id', (row) =>

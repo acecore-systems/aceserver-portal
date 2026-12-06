@@ -13,7 +13,10 @@ import { ADSENSE } from '../data/ads'
 import { PORTAL_DISCORD_INVITE } from '../data/discord'
 import { ACECORE_ORGANIZATION } from '../data/organization'
 import { serializeJsonForHtmlScript } from '../data/safe-json'
-import { getLocalizedSettings } from '../i18n/content'
+import {
+  getLocalizedSettings,
+  hasPendingFixedTranslation,
+} from '../i18n/content'
 import {
   getAlternatePaths,
   HTML_LANG_BY_LOCALE,
@@ -22,6 +25,7 @@ import {
   type Locale,
 } from '../i18n/config'
 import { getUi } from '../i18n/translations'
+import TranslationPending from '../components/TranslationPending.astro'
 import { buildSeoDescription, buildSeoTitle } from '../utils/seo-meta'
 
 interface Props {
@@ -38,6 +42,8 @@ interface Props {
   canonical?: string | null
   showAds?: boolean
   ogType?: 'website' | 'article'
+  availableLocales?: readonly Locale[]
+  pendingTranslation?: boolean
 }
 
 const {
@@ -54,6 +60,8 @@ const {
   canonical: canonicalInput = Astro.url.pathname,
   showAds = false,
   ogType = 'website',
+  availableLocales,
+  pendingTranslation = false,
 } = Astro.props
 const settings = getLocalizedSettings(locale)
 const ui = getUi(locale)
@@ -138,7 +146,9 @@ const webpageJsonLd = serializeJsonForHtmlScript({
   isPartOf: { '@id': websiteId },
   about: { '@id': organizationId },
 })
-const alternatePaths = getAlternatePaths(pageUrl.pathname)
+const alternatePaths = getAlternatePaths(pageUrl.pathname).filter(
+  ({ locale }) => !availableLocales || availableLocales.includes(locale),
+)
 const alternateUrls = alternatePaths.map((alternate) => ({
   ...alternate,
   url: new URL(alternate.href, siteBase),
@@ -227,7 +237,15 @@ const rssUrl = new URL(localizePath(locale, '/rss.xml'), siteBase)
     <a class="skip-link" href="#main">
       {ui.skipToContent}
     </a>
-    <Header locale={locale} />
+    <Header locale={locale} availableLocales={availableLocales} />
+    {locale !== 'ja' &&
+      (pendingTranslation ||
+        (ogType !== 'article' && hasPendingFixedTranslation(locale))) && (
+        <TranslationPending
+          locale={locale}
+          href={defaultAlternateUrl.pathname}
+        />
+      )}
     <AnnouncementBanner locale={locale} />
     <main id="main" tabindex="-1">
       <slot />

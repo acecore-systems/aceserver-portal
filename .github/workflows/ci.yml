@@ -25,6 +25,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v7
@@ -37,6 +39,12 @@ jobs:
 
       - name: Check formatting
         run: npm run format:check
+
+      - name: Verify Japanese translation handoff against the PR base
+        if: github.event_name == 'pull_request'
+        env:
+          PORTAL_PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/pending-translations.mjs verify "$PORTAL_PR_BASE"
 
       - name: Validate CMS content
         run: npm run validate:content

@@ -15,7 +15,27 @@ import type {
 import type { Locale } from './config'
 import { localizePath } from './config'
 import { getTranslation } from './translations'
+import pending from './pending-translations.json'
 
+const fixed = pending.fixed as {
+  previousSourceHash: string
+  previousSources: Record<string, string>
+} | null
+
+export function hasPendingFixedTranslation(locale: Locale): boolean {
+  return (
+    locale !== 'ja' &&
+    fixed !== null &&
+    getTranslation(locale).sourceHash === fixed.previousSourceHash
+  )
+}
+
+function previousFixed<T>(locale: Locale, file: string, value: T): T {
+  if (!fixed || !hasPendingFixedTranslation(locale)) return value
+  const snapshot = fixed.previousSources[file]
+  if (!snapshot) throw new Error('Missing fixed translation baseline: ' + file)
+  return JSON.parse(snapshot) as T
+}
 function clone<T>(value: T): T {
   return structuredClone(value)
 }
@@ -46,7 +66,9 @@ export function getLocalizedSettings(locale: Locale): SiteSettings {
   if (locale === 'ja') return settings
 
   const translation = getTranslation(locale)
-  const localized = clone(settings)
+  const localized = clone(
+    previousFixed(locale, 'src/content/site/settings.json', settings),
+  )
 
   localized.title = translation.settings.title
   localized.shortTitle = translation.settings.shortTitle
@@ -76,7 +98,10 @@ export function getLocalizedNavigation(locale: Locale): NavItem[] {
   if (locale === 'ja') return navigation
 
   const translation = getTranslation(locale)
-  return navigation.map((item) => {
+  const prior = previousFixed(locale, 'src/content/site/navigation.json', {
+    items: navigation,
+  })
+  return prior.items.map((item) => {
     const text = translation.navigation[item.href]
 
     if (!text) {
@@ -95,23 +120,29 @@ export function getLocalizedAnnouncements(locale: Locale): AnnouncementItem[] {
   if (locale === 'ja') return announcements
 
   const translation = getTranslation(locale)
-  return announcements.map((announcement) => {
-    const translatedAnnouncement = translation.announcements[announcement.id]
-
-    if (!translatedAnnouncement) {
-      throw new Error(
-        `Missing ${locale} announcement translation: ${announcement.id}`,
-      )
-    }
-
-    return {
-      ...announcement,
-      ...translatedAnnouncement,
-      href: announcement.href
-        ? localizeInternalHref(locale, announcement.href)
-        : undefined,
-    }
+  const prior = previousFixed(locale, 'src/content/site/announcements.json', {
+    items: announcements,
   })
+  return prior.items
+    .filter((item) => item.enabled !== false)
+    .sort((left, right) => (left.order ?? 100) - (right.order ?? 100))
+    .map((announcement) => {
+      const translatedAnnouncement = translation.announcements[announcement.id]
+
+      if (!translatedAnnouncement) {
+        throw new Error(
+          `Missing ${locale} announcement translation: ${announcement.id}`,
+        )
+      }
+
+      return {
+        ...announcement,
+        ...translatedAnnouncement,
+        href: announcement.href
+          ? localizeInternalHref(locale, announcement.href)
+          : undefined,
+      }
+    })
 }
 
 function overlaySection(
@@ -147,6 +178,7 @@ export function getLocalizedPage(page: PortalPage, locale: Locale): PortalPage {
   if (locale === 'ja') return page
 
   const translation = getTranslation(locale)
+  page = previousFixed(locale, 'src/content/pages/' + page.slug + '.json', page)
   const translatedPage = translation.pages[page.slug]
 
   if (!translatedPage) {
