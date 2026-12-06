@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
+sourceHash: sha256:03c6a57fd1b14cca358465e50a87b41dc204c6872861de1ac3b5ed142b9eff0e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -214,6 +214,10 @@ Em 19 de abril de 2022, Gui anunciou que o Ace Server havia entrado para o progr
 Em maio de 2022, キツネコ anunciou uma corrida alternativa de barcos em uma pista construída por Hako_Otoko. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 Em 22 de maio de 2022, Edamame anunciou o fim de um evento e pediu que contassem as estrelas do Nether recolhidas. Depois, convidou os participantes para uma foto comemorativa. [Aviso da contagem de estrelas do Nether](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Convite para a foto](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
+Em 2 de junho de 2022, Kabushiki Gaisha Teiō publicou no canal público de vídeos uma série de clipes curtos com partidas e construções do mundo antigo do Aceserver. As gravações mostram cenas daquela época, como um carrinho de mina suspenso no ar e um jogador entrando em outro carrinho em queda. [Apresentação dos vídeos do mundo antigo](https://discord.com/channels/737538781024092170/882222021617012756/981701533018259537) [Imagens do mundo antigo](https://discord.com/channels/737538781024092170/882222021617012756/981702068463104041) [Clipe do cavalo-esqueleto](https://discord.com/channels/737538781024092170/882222021617012756/981706927174197298) [Clipe do carrinho de mina](https://discord.com/channels/737538781024092170/882222021617012756/981710489690210364) [Imagens dos arredores de uma construção](https://discord.com/channels/737538781024092170/882222021617012756/981715153194192997)
+
+Naquele dia, Moon propôs criar uma conversa no Discord para reunir fotos do mundo antigo do Aceserver e usá-las na reconstrução. Moon apontou que o site da época mostrava a prefeitura inteira e que o vídeo de apresentação do servidor também guardava vistas do mundo antigo. [Proposta para reunir fotos para a reconstrução](https://discord.com/channels/737538781024092170/779569416438415421/981928730240884816) [Foto da prefeitura no site](https://discord.com/channels/737538781024092170/779569416438415421/981931192905498694) [Paisagens preservadas no vídeo de apresentação](https://discord.com/channels/737538781024092170/779569416438415421/981933480780922900)
 
 Em 4 de abril de 2022, Dari compartilhou no chat geral uma captura do Festival Iroha. A imagem mostra participantes reunidos sobre um piso vermelho e branco. [Captura do Festival Iroha de Dari](https://discord.com/channels/737538781024092170/773171457487929344/960371240885948446)
 
@@ -498,6 +502,8 @@ A 22 de julho de 2025, NocolorMercury80 pediu ideias de construção para dois t
 Em 8 de setembro de 2025, Timu Sulanu compartilhou um vídeo curto que passa de um desenho em linhas para a imagem de um jogador no Minecraft. [Vídeo curto compartilhado por Timu Sulanu](https://discord.com/channels/737538781024092170/737538781024092173/1414595576603086908)
 
 Em 9 de setembro de 2025, 山田 apresentou a paisagem e os detalhes da ferrovia com uma imagem de mapa mostrando uma curva dos trilhos e uma ponte sobre o mar, e uma vista da parte de pedra dentro do jogo. [Mapa mostrando os trilhos e a ponte](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [Vista da parte de pedra dentro do jogo](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
+
+Em 16 de setembro de 2025, Timu Sulanu compartilhou um vídeo sobre um quiz sobre Yuri (Yū), integrante da equipe do servidor. O vídeo traz uma pergunta sobre a Eha Radio e o logotipo da timu team. [Vídeo do quiz compartilhado por Timu Sulanu](https://discord.com/channels/737538781024092170/882222021617012756/1417487074180730980)
 
 Em outubro de 2025, durante a preparação do boletim do Aceserver, sekisei informou que uma montagem preliminar do vídeo de apresentação do servidor de temporada estava pronta.
 

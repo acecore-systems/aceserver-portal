@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
+sourceHash: sha256:03c6a57fd1b14cca358465e50a87b41dc204c6872861de1ac3b5ed142b9eff0e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -214,6 +214,10 @@ Am 19. April 2022 gab Gui bekannt, dass Ace Server in das offizielle Discord-Par
 Im Mai 2022 kündigte キツネコ ein alternatives Bootsrennen auf einer von Hako_Otoko gebauten Strecke an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 Am 22. Mai 2022 gab Edamame das Ende eines Events bekannt und bat die Teilnehmenden, die gesammelten Nethersterne zu zählen. Anschließend lud Edamame zu einem Erinnerungsfoto ein. [Aufruf zum Zählen der Nethersterne](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Einladung zum Erinnerungsfoto](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
+Am 2. Juni 2022 veröffentlichte Kabushiki Gaisha Teiō im öffentlichen Videokanal mehrere kurze Clips über das Spielgeschehen und Bauten in der früheren Aceserver-Welt. Sie zeigen unter anderem eine in der Luft hängende Lore und den Einstieg in eine fallende Lore. [Ankündigung der Videos aus der alten Welt](https://discord.com/channels/737538781024092170/882222021617012756/981701533018259537) [Aufnahmen aus der alten Welt](https://discord.com/channels/737538781024092170/882222021617012756/981702068463104041) [Clip mit dem Skelettpferd](https://discord.com/channels/737538781024092170/882222021617012756/981706927174197298) [Clip mit der Lore](https://discord.com/channels/737538781024092170/882222021617012756/981710489690210364) [Aufnahmen rund um ein Bauwerk](https://discord.com/channels/737538781024092170/882222021617012756/981715153194192997)
+
+Am selben Tag schlug Moon einen Discord-Thread vor, um Fotos der früheren Aceserver-Welt für den Wiederaufbau zu sammeln. Moon verwies auf eine Gesamtansicht des Rathauses auf der damaligen Website und auf Aufnahmen der alten Welt im Vorstellungsvideo des Servers. [Vorschlag für eine Fotosammlung zum Wiederaufbau](https://discord.com/channels/737538781024092170/779569416438415421/981928730240884816) [Rathausfoto auf der damaligen Website](https://discord.com/channels/737538781024092170/779569416438415421/981931192905498694) [Bilder aus dem Vorstellungsvideo](https://discord.com/channels/737538781024092170/779569416438415421/981933480780922900)
 
 Am 4. April 2022 teilte Dari einen Screenshot vom Iroha-Fest im allgemeinen Chat. Darauf haben sich Teilnehmende auf einem rot-weißen Boden versammelt. [Daris Screenshot vom Iroha-Fest](https://discord.com/channels/737538781024092170/773171457487929344/960371240885948446)
 
@@ -498,6 +502,8 @@ Am 22. Juli 2025 sammelte NocolorMercury80 Bauideen für zwei freie Flächen auf
 Am 8. September 2025 teilte Timu Sulanu ein kurzes Video, das von einer Strichzeichnung zu einer Spielaufnahme eines Minecraft-Spielers wechselt. [Kurzes Video von Timu Sulanu](https://discord.com/channels/737538781024092170/737538781024092173/1414595576603086908)
 
 Am 9. September 2025 stellte 山田 die Landschaft und Details der Bahnstrecke mit einem Kartenbild vor, das eine Gleiskurve und eine Brücke über das Meer zeigte. Dazu kam eine Ansicht des Mauerwerks aus dem Spiel. [Karte mit Gleisen und Brücke](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [Ansicht des Mauerwerks aus dem Spiel](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
+
+Am 16. September 2025 teilte Timu Sulanu ein Video mit einem Quiz über Yuri (Yū) aus dem Serverteam. Darin sind eine Frage zu Eha Radio und das Logo von timu team zu sehen. [Von Timu Sulanu geteiltes Quizvideo](https://discord.com/channels/737538781024092170/882222021617012756/1417487074180730980)
 
 Im Oktober 2025 berichtete sekisei bei der Vorbereitung der Aceserver-Nachrichten, dass ein Rohschnitt des Videos über den Saisonserver vorlag.
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
+sourceHash: sha256:03c6a57fd1b14cca358465e50a87b41dc204c6872861de1ac3b5ed142b9eff0e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -214,6 +214,10 @@ On April 19, 2022, Gui announced that Ace Server had been accepted into the offi
 In May 2022, キツネコ announced an alternative boat race using a course built by Hako_Otoko. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 On May 22, 2022, Edamame announced that an event had ended and asked players to count the Nether Stars they had collected. Edamame then invited them to a commemorative photo. [Call to count Nether Stars](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Invitation to the photo](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
+On June 2, 2022, Kabushiki Gaisha Teiō posted a series of short clips in the public video channel showing play and buildings in the old Aceserver world. The recordings preserve scenes from that world, including a minecart suspended in the air and a player boarding a falling minecart. [Announcement sharing the old world clips](https://discord.com/channels/737538781024092170/882222021617012756/981701533018259537) [Old world footage](https://discord.com/channels/737538781024092170/882222021617012756/981702068463104041) [Skeleton horse clip](https://discord.com/channels/737538781024092170/882222021617012756/981706927174197298) [Minecart clip](https://discord.com/channels/737538781024092170/882222021617012756/981710489690210364) [Footage around a build](https://discord.com/channels/737538781024092170/882222021617012756/981715153194192997)
+
+That day, Moon proposed a Discord thread to collect photographs of the old Aceserver world for the rebuilding effort. Moon pointed out that the website at the time showed the whole city hall and that the server’s introductory video also preserved views of the old world. [Proposal to collect photos for rebuilding](https://discord.com/channels/737538781024092170/779569416438415421/981928730240884816) [City hall photo on the website](https://discord.com/channels/737538781024092170/779569416438415421/981931192905498694) [Views preserved in the server introduction](https://discord.com/channels/737538781024092170/779569416438415421/981933480780922900)
 
 On April 4, 2022, Dari shared an Iroha Festival screenshot in general chat. It shows participants gathered on a red-and-white floor. [Dari’s Iroha Festival screenshot](https://discord.com/channels/737538781024092170/773171457487929344/960371240885948446)
 
@@ -498,6 +502,8 @@ On July 22, 2025, NocolorMercury80 asked for building ideas for two vacant plots
 On September 8, 2025, Timu Sulanu shared a short video that transitions from a line drawing to footage of a player in Minecraft. [Short video shared by Timu Sulanu](https://discord.com/channels/737538781024092170/737538781024092173/1414595576603086908)
 
 On September 9, 2025, 山田 featured railway scenery and details with a map image showing a curve in the tracks and a bridge crossing the sea, and an in-game view of the stonework. [Map showing the tracks and bridge](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [In-game view of the stonework](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
+
+On September 16, 2025, Timu Sulanu shared a video of taking a quiz about server staff member Yuri (Yū). It features a question about Eha Radio and the timu team logo. [Quiz video shared by Timu Sulanu](https://discord.com/channels/737538781024092170/882222021617012756/1417487074180730980)
 
 In October 2025, while preparing for Aceserver News Desk, sekisei reported that a rough cut of a video introducing the Season Server was ready.
 

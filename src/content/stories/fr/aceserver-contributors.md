@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
+sourceHash: sha256:03c6a57fd1b14cca358465e50a87b41dc204c6872861de1ac3b5ed142b9eff0e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -214,6 +214,10 @@ Le 19 avril 2022, Gui a annoncé qu’Ace Server avait rejoint le programme offi
 En mai 2022, キツネコ a annoncé une course de bateaux alternative sur un circuit construit par Hako_Otoko. [Message d’origine](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 Le 22 mai 2022, Edamame a annoncé la fin d’un événement et demandé aux joueurs de compter les étoiles du Nether collectées. Edamame les a ensuite invités à prendre une photo souvenir. [Appel à compter les étoiles du Nether](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Invitation à la photo](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
+Le 2 juin 2022, Kabushiki Gaisha Teiō a publié dans le salon vidéo public plusieurs courts extraits montrant des parties et des constructions de l’ancien monde d’Aceserver. On y voit notamment un wagonnet suspendu dans les airs et un joueur qui monte dans un wagonnet en pleine chute. [Présentation des vidéos de l’ancien monde](https://discord.com/channels/737538781024092170/882222021617012756/981701533018259537) [Images de l’ancien monde](https://discord.com/channels/737538781024092170/882222021617012756/981702068463104041) [Extrait avec un cheval-squelette](https://discord.com/channels/737538781024092170/882222021617012756/981706927174197298) [Extrait avec le wagonnet](https://discord.com/channels/737538781024092170/882222021617012756/981710489690210364) [Images des abords d’une construction](https://discord.com/channels/737538781024092170/882222021617012756/981715153194192997)
+
+Le même jour, Moon a proposé d’ouvrir un fil Discord pour réunir des photos de l’ancien monde d’Aceserver en vue de sa reconstruction. Moon a indiqué que le site de l’époque montrait la mairie dans son ensemble et que la vidéo de présentation du serveur conservait aussi des vues de l’ancien monde. [Proposition de collecte de photos pour la reconstruction](https://discord.com/channels/737538781024092170/779569416438415421/981928730240884816) [Photo de la mairie sur le site](https://discord.com/channels/737538781024092170/779569416438415421/981931192905498694) [Vues conservées dans la vidéo de présentation](https://discord.com/channels/737538781024092170/779569416438415421/981933480780922900)
 
 Le 4 avril 2022, Dari a partagé une capture du festival Iroha dans le salon général. On y voit des participants réunis sur un sol rouge et blanc. [Capture du festival Iroha partagée par Dari](https://discord.com/channels/737538781024092170/773171457487929344/960371240885948446)
 
@@ -498,6 +502,8 @@ Le 22 juillet 2025, NocolorMercury80 a demandé des idées de construction pour 
 Le 8 septembre 2025, Timu Sulanu a partagé une courte vidéo qui passe d’un dessin au trait à une séquence montrant un joueur dans Minecraft. [Courte vidéo partagée par Timu Sulanu](https://discord.com/channels/737538781024092170/737538781024092173/1414595576603086908)
 
 Le 9 septembre 2025, 山田 a présenté le paysage ferroviaire et ses détails à l’aide d’une carte montrant une courbe des voies et un pont au-dessus de la mer, et d’une vue en jeu de la partie en pierre. [Carte montrant les voies et le pont](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [Vue en jeu de la partie en pierre](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
+
+Le 16 septembre 2025, Timu Sulanu a partagé une vidéo consacrée à un quiz sur Yuri (Yū), membre de l’équipe du serveur. La vidéo comporte une question sur Eha Radio et le logo de timu team. [Vidéo du quiz partagée par Timu Sulanu](https://discord.com/channels/737538781024092170/882222021617012756/1417487074180730980)
 
 En octobre 2025, pendant la préparation du bulletin d’information d’Aceserver, sekisei a signalé qu’un premier montage de la vidéo présentant le serveur saisonnier était prêt.
 
