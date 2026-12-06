@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:5bbc0209b8d09c1179110ad6219dd07dba6d180693b8096afaaf2650fc93721f
+sourceHash: sha256:f12400b38daf4b2e37d961e219145bbc880d241a92132e9a5a50220912e6d87e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -311,6 +311,8 @@ That day, ゆり called players together for the promotional video. After filmin
 
 For Ace Fest Offline in spring 2023, Gui posted the official announcements and はっ shared where people who could not attend in person could join online. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Participation announcement](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 
+On April 21, はっ said a way to join online was being prepared for people who could not attend in person. [Announcement of plans for online participation](https://discord.com/channels/737538781024092170/774152638450237460/1098941073377722579)
+
 On April 8, 2023, `Rina''` invited people to join the spring meetup in the Ace Cafeteria channel. [Invitation to the spring meetup](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
 In April 2023, ゆり and Inuneko each shared the season two Ace Server promotional video from the official channel on Discord. [Official Season 2 video, published April 19, 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [ゆり’s post](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Inuneko’s post](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
@@ -505,6 +507,8 @@ On December 26, 2024, Take no Niwa announced the recreation building contest res
 
 タケ made the poster for Ace Summer Festival in 2024. For the year-end “つなぐASF” event, taibon helped with the New Year countdown device. タケ reported the end of the full program in January 2025. [Poster announcement](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Countdown announcement](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Closing report](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
 
+On December 27, 2024, Take no Niwa announced a ten-question Ace Monorail quiz with submissions open until January 3. Participants could revise their answers during that period, and prizes were planned according to the number of correct answers. [Quiz launch and submission instructions](https://discord.com/channels/737538781024092170/774152638450237460/1322113428692799559)
+
 On January 4, 2025, Take posted hints for the Ace Monorail quiz at Tsunagu ASF and invited newcomers and returning players to take part. On January 6, Take explained that the draw would use the dice feature of Hirai Shin and announced that ncgpoteti was drawn. [Monorail quiz hints](https://discord.com/channels/737538781024092170/773171457487929344/1325099469292699803) [How the quiz draw worked](https://discord.com/channels/737538781024092170/773171457487929344/1325796316273709077) [Draw result](https://discord.com/channels/737538781024092170/773171457487929344/1325797159064440923)
 
 On December 26, 2024, Yuri announced “Aceserver’s Initial D,” an ice boat tournament planned for New Year’s Eve. Yuri invited up to eight entrants and explained the head-to-head format, in which the first to finish three laps would win. [Ice boat tournament invitation](https://discord.com/channels/737538781024092170/774152638450237460/1321720130027130941)
@@ -593,6 +597,8 @@ Ahead of the end of 2025, Pluto announced Herobrine, a parkour event with nine s
 
 On January 1, 2025, sekisei relayed sh’s announcement about forming guilds for the new server and an event to build its lobby. [Call for guilds and lobby builders](https://discord.com/channels/737538781024092170/774152638450237460/1323677415083606047)
 
+On January 12, 2025, Merutak announced a new Discord chat channel with daily topics to make it easier for newcomers to join the conversation. [Announcement of the new chat channel](https://discord.com/channels/737538781024092170/774152638450237460/1327864473859657832)
+
 On December 1, 2025, sekisei announced 15-minute slots for player-led activities at the winter event. Players could take part by proposing an activity, sharing organizational duties, or running an activity themselves. [Call for player-led winter activities](https://discord.com/channels/737538781024092170/774152638450237460/1445002550951809085)
 
 In October 2025, sekisei announced a Discord broadcast about the server’s reform project. The announcement named Yuri as the planned host and Hatt as a scheduled participant. In December, sekisei invited ideas, help writing rules, and on-air hosts for E-saba Radio. The winter event committee was intended to focus on publicity and scheduling. [Reform broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1423884473723912242) [Call for radio collaborators and committee members](https://discord.com/channels/737538781024092170/774152638450237460/1446693072019787819)
@@ -640,6 +646,8 @@ After the photo contest opened, End Cocker explained that entrants without an X 
 On March 5, 2026, End Cocker announced the photo contest winners. Timu Sulanu received the Ace Snap Award, KITUNEKO the E-Snap Award, and Moon Hatt’s Award. [Photo contest results](https://discord.com/channels/737538781024092170/774152638450237460/1479042963198967849)
 
 On New Year’s Eve 2025, Take no Niwa shared a screenshot of the in-game board displaying the previous year’s ema wish plaques. [Photo of the previous year’s ema](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
+On February 1, 2026, cokk called for participants for a large event and outlined plans to gather materials on the survival server and vote to select members from building and PvP applicants. On April 24, cokk announced another round of team assignments, kept siege recruitment open, and set a May 15 deadline. [Call for participants for the event](https://discord.com/channels/737538781024092170/774152638450237460/1467512085842755677) [Team assignments and continued siege recruitment](https://discord.com/channels/737538781024092170/774152638450237460/1497212812655722657)
 
 On March 25, 2026, End Cocker announced a fortress-building and siege event called “Build! Compete! Fight!” Four diagrams covered subjects such as building a fortress and the flow of a match. Players were asked to sign up using the provided template. Taking part in combat was optional, and the first deadline was April 18. [Official event announcement and diagrams](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 

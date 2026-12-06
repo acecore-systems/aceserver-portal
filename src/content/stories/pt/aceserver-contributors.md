@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:5bbc0209b8d09c1179110ad6219dd07dba6d180693b8096afaaf2650fc93721f
+sourceHash: sha256:f12400b38daf4b2e37d961e219145bbc880d241a92132e9a5a50220912e6d87e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -311,6 +311,8 @@ No mesmo dia, ゆり chamou os jogadores para se reunirem para a gravação do v
 
 Para o Ace Fest Offline na primavera de 2023, Gui publicou os anúncios oficiais e はっ explicou onde quem não pudesse ir ao local poderia participar online. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Anúncio sobre a participação](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 
+Em 21 de abril, はっ anunciou que preparava uma forma de participação on-line para quem não pudesse comparecer. [Anúncio sobre a participação on-line](https://discord.com/channels/737538781024092170/774152638450237460/1098941073377722579)
+
 Em 8 de abril de 2023, `Rina''` convidou as pessoas a participar do encontro presencial de primavera no canal Refeitório Ace da época. [Convite para o encontro de primavera](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
 Em abril de 2023, ゆり e Inuneko compartilharam no Discord o vídeo promocional oficial da segunda temporada do Ace Server. [Vídeo oficial da segunda temporada, publicado em 19 de abril de 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [Publicação de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publicação de Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
@@ -505,6 +507,8 @@ Em 26 de dezembro de 2024, Take no Niwa anunciou os resultados do concurso de re
 
 タケ criou o cartaz do Ace Summer Festival de 2024. No evento de fim de ano 「つなぐASF」, taibon ajudou com o dispositivo de contagem regressiva. タケ informou o encerramento de toda a programação em janeiro de 2025. [Anúncio do cartaz](https://discord.com/channels/737538781024092170/774152638450237460/1274157736015429744) [Anúncio da contagem regressiva](https://discord.com/channels/737538781024092170/774152638450237460/1319967701808189493) [Relato de encerramento](https://discord.com/channels/737538781024092170/774152638450237460/1325487116419076129)
 
+Em 27 de dezembro de 2024, Take no Niwa anunciou um quiz de dez perguntas sobre o Monotrilho Ace, com respostas até 3 de janeiro. Os participantes podiam alterar as respostas durante o período, e a premiação seria definida pelo número de acertos. [Lançamento do quiz e instruções de participação](https://discord.com/channels/737538781024092170/774152638450237460/1322113428692799559)
+
 Em 4 de janeiro de 2025, Take publicou dicas para o quiz do Monotrilho Ace no Tsunagu ASF e convidou quem estava chegando ou voltando ao servidor a participar. No dia 6, explicou que usaria a função de dados do Hirai Shin para o sorteio e anunciou que ncgpoteti havia sido sorteado. [Dicas do quiz do monotrilho](https://discord.com/channels/737538781024092170/773171457487929344/1325099469292699803) [Como funcionou o sorteio](https://discord.com/channels/737538781024092170/773171457487929344/1325796316273709077) [Resultado do sorteio](https://discord.com/channels/737538781024092170/773171457487929344/1325797159064440923)
 
 Em 26 de dezembro de 2024, Yuri anunciou o «Initial D do Aceserver», um torneio de barcos no gelo previsto para a véspera de Ano-Novo. Yuri convidou até oito participantes e explicou as disputas individuais, em que venceria quem completasse três voltas primeiro. [Convite para o torneio de barcos no gelo](https://discord.com/channels/737538781024092170/774152638450237460/1321720130027130941)
@@ -593,6 +597,8 @@ Para o fim de 2025, Pluto anunciou Herobrine, um evento de parkour de nove etapa
 
 Em 1º de janeiro de 2025, sekisei repassou o aviso de sh sobre a formação de guildas para o novo servidor e um evento para construir o lobby. [Convocação para formar guildas e construir o lobby](https://discord.com/channels/737538781024092170/774152638450237460/1323677415083606047)
 
+Em 12 de janeiro de 2025, Merutak anunciou um novo canal de bate-papo no Discord, com assuntos diários para facilitar a participação de quem acabara de chegar. [Anúncio do novo canal de bate-papo](https://discord.com/channels/737538781024092170/774152638450237460/1327864473859657832)
+
 Em 1.º de dezembro de 2025, sekisei anunciou espaços de 15 minutos para atividades propostas pelos jogadores no evento de inverno. Era possível participar sugerindo uma atividade, dividindo tarefas de organização ou conduzindo a atividade. [Chamada de atividades de inverno dos jogadores](https://discord.com/channels/737538781024092170/774152638450237460/1445002550951809085)
 
 Em outubro de 2025, sekisei anunciou uma transmissão no Discord sobre a reforma do servidor, com Yuri na apresentação prevista e Hatt como participante previsto. Em dezembro, pediu ideias e ajuda para definir regras e apresentar a E-saba Radio. A comissão do evento de inverno teria como foco a divulgação e a organização das datas. [Anúncio da transmissão sobre a reforma](https://discord.com/channels/737538781024092170/774152638450237460/1423884473723912242) [Chamada para a rádio e a comissão de inverno](https://discord.com/channels/737538781024092170/774152638450237460/1446693072019787819)
@@ -640,6 +646,8 @@ Após a abertura do concurso de fotos, End Cocker explicou que jogadores sem con
 Em 5 de março de 2026, End Cocker anunciou os vencedores do concurso de fotos. Timu Sulanu recebeu o prêmio Ace Snap, KITUNEKO o prêmio E-Snap e Moon o prêmio de Hatt. [Resultados do concurso de fotos](https://discord.com/channels/737538781024092170/774152638450237460/1479042963198967849)
 
 Na véspera de Ano-Novo de 2025, Take no Niwa compartilhou uma captura do mural do jogo com as placas ema de desejos do ano anterior. [Imagem das placas ema do ano anterior](https://discord.com/channels/737538781024092170/737538781024092173/1455935013915983873)
+
+Em 1.º de fevereiro de 2026, cokk abriu as inscrições para um evento de grande porte e explicou os planos de reunir materiais no servidor de sobrevivência e escolher por votação integrantes entre os inscritos para construção e PvP. Em 24 de abril, ao anunciar outra divisão de equipes, manteve as inscrições para o cerco abertas até 15 de maio. [Convocação para o evento](https://discord.com/channels/737538781024092170/774152638450237460/1467512085842755677) [Divisão de equipes e inscrições para o cerco](https://discord.com/channels/737538781024092170/774152638450237460/1497212812655722657)
 
 Em 25 de março de 2026, End Cocker anunciou “Construa! Dispute! Lute!”, um evento de construção de fortalezas e cerco. Quatro diagramas explicavam como construir uma fortaleza e como funcionaria a partida, entre outros detalhes. Os interessados deveriam se inscrever usando o modelo indicado. O combate era opcional, e o primeiro prazo terminava em 18 de abril. [Anúncio oficial do evento e diagramas](https://discord.com/channels/737538781024092170/774152638450237460/1486356340304642279)
 
