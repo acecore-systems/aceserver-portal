@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:f12400b38daf4b2e37d961e219145bbc880d241a92132e9a5a50220912e6d87e
+sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -349,7 +349,11 @@ Take no Niwas Ankündigungen dokumentieren die Eröffnung vom Server-Zentralbahn
 
 Im September 2023 stellte Take no Niwa den auf Wunsch des Dorfs errichteten Bahnhof Kōka mit Kirschholzgestaltung und den Zugang zu Merutaks Farmen vom Bahnhof &#35914;&#38642;&#37326; vor. Die Linie 2 wurde im selben Monat bis zum Asutan-Königreich verlängert. Im Oktober wurde von TT-mae aus ein durchgehender Betrieb mit Amagis Bahn möglich. Im Dezember meldete Take no Niwa das vierte Gebäude von Bahnhof A und einen zum LuMiSIA-Dom passenden neuen Bahnhof der Linie 2. [Auftrag und Gestaltung von Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1149334320725627002) [Zugang zum Farmgebiet](https://discord.com/channels/737538781024092170/779569416438415421/1149335613124923393) [Verlängerung bis zum Asutan-Königreich](https://discord.com/channels/737538781024092170/779569416438415421/1156248220045955164) [Durchgehender Betrieb bei TT-mae](https://discord.com/channels/737538781024092170/779569416438415421/1166327773032362084) [Viertes Gebäude von Bahnhof A](https://discord.com/channels/737538781024092170/779569416438415421/1185599703405047808) [Eröffnung und Gestaltung des Bahnhofs LuMiSIA](https://discord.com/channels/737538781024092170/779569416438415421/1188270829075705927)
 
+Am 7. September 2023 kündigte Take no Niwa an, dass die Station Kōka an Linie 1 und die Station Toyokumono an Linie 2 noch am selben Tag um 20 Uhr eröffnet werden sollten. [Angekündigte Eröffnung der Stationen Kōka und Toyokumono](https://discord.com/channels/737538781024092170/779569416438415421/1149264017311944715)
+
 Im August 2023 kündigte Take no Niwa eine umfassende Erneuerung von Bahnhöfen und Gleisen an. Im September meldete PetiteShelf7874 den Bau eines Thermalbad-Gasthauses in Kōka. Im Oktober gab Take no Niwa Sperrungen und Bauetappen für Bahnhof A bekannt. Im Dezember kündigte er die Gleisverlegung Richtung Shiro-mae an und bat darum, den mit weißen Fahnen markierten Baubereich zu meiden. [Erneuerung von Bahnhöfen und Gleisen](https://discord.com/channels/737538781024092170/779569416438415421/1139518834588528731) [Thermalbad-Gasthaus in Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1147901685721726986) [Teilstreckensperrungen](https://discord.com/channels/737538781024092170/779569416438415421/1165155285317451776) [Bauetappen von Bahnhof A](https://discord.com/channels/737538781024092170/779569416438415421/1168392008428163122) [Gleisverlegung](https://discord.com/channels/737538781024092170/779569416438415421/1182298226871767040) [Baubereich mit weißen Fahnen](https://discord.com/channels/737538781024092170/779569416438415421/1185252214353186897)
+
+Am 9. September meldete PetiteShelf7874, dass auf der zweiten Ebene des Souvenirladens von Kōka ein Gastronomiebereich mit dem Suppenstand von HY, Patyy Donald's und Kōka Shokudo Nr. 2 eröffnet worden war. [Eröffnung des Gastronomiebereichs in Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1150078662490726521)
 
 Im Bericht vom 7. August 2023 über das Fest zum ersten Jahrestag der Eröffnung von Ace Monorail dankte タケ den Gästen BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239 und mallosan_52 sowie sekisei0077 für die Unterstützung als Sponsor. Der Bericht nannte einen Mob-Turm in der Höhe, eine Lohenfarm und eine Überfallfarm für ihre Materialbeiträge. [Bericht zum ersten Jubiläumsfest](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 

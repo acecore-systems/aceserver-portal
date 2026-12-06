@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:f12400b38daf4b2e37d961e219145bbc880d241a92132e9a5a50220912e6d87e
+sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -349,7 +349,11 @@ Os avisos de Take no Niwa registraram a abertura em 6 de agosto de 2022 do trech
 
 Em setembro de 2023, Take no Niwa apresentou a estação Kōka, construída com tema de cerejeiras a pedido do vilarejo, e o acesso a partir de &#35914;&#38642;&#37326; à área de farms de Merutak. A linha 2 chegou à estação do Reino de Asutan no mesmo mês. Em outubro, o serviço direto entre TT-mae e a ferrovia de Amagi tornou-se possível. Em dezembro, Take no Niwa apresentou a quarta versão da estação A e a nova estação da linha 2, projetada para combinar com o estádio LuMiSIA. [Pedido e projeto da estação Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1149334320725627002) [Acesso à área de farms](https://discord.com/channels/737538781024092170/779569416438415421/1149335613124923393) [Extensão ao Reino de Asutan](https://discord.com/channels/737538781024092170/779569416438415421/1156248220045955164) [Serviço direto em TT-mae](https://discord.com/channels/737538781024092170/779569416438415421/1166327773032362084) [Quarta estação A](https://discord.com/channels/737538781024092170/779569416438415421/1185599703405047808) [Abertura e projeto da estação LuMiSIA](https://discord.com/channels/737538781024092170/779569416438415421/1188270829075705927)
 
+Em 7 de setembro de 2023, Take no Niwa anunciou que a abertura da estação Kōka, na linha 1, e da estação Toyokumono, na linha 2, estava prevista para as 20h daquele dia. [Previsão de abertura das estações Kōka e Toyokumono](https://discord.com/channels/737538781024092170/779569416438415421/1149264017311944715)
+
 Em agosto de 2023, Take no Niwa anunciou uma reforma geral das estações e dos trilhos. Em setembro, PetiteShelf7874 relatou a construção de uma pousada termal em Kōka. Em outubro, Take no Niwa detalhou os fechamentos e o cronograma da reforma da estação A. Em dezembro, anunciou a mudança dos trilhos para Shiro-mae e pediu que respeitassem a área demarcada com bandeiras brancas. [Reforma de estações e trilhos](https://discord.com/channels/737538781024092170/779569416438415421/1139518834588528731) [Pousada termal de Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1147901685721726986) [Fechamentos parciais](https://discord.com/channels/737538781024092170/779569416438415421/1165155285317451776) [Cronograma da reforma da estação A](https://discord.com/channels/737538781024092170/779569416438415421/1168392008428163122) [Mudança dos trilhos](https://discord.com/channels/737538781024092170/779569416438415421/1182298226871767040) [Área demarcada com bandeiras](https://discord.com/channels/737538781024092170/779569416438415421/1185252214353186897)
+
+Em 9 de setembro, PetiteShelf7874 anunciou que o segundo piso da loja de lembranças turísticas de Kōka abriu como praça de alimentação, com a loja de sopas de HY, Patyy Donald's e Kōka Shokudo n.º 2. [Inauguração da praça de alimentação de Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1150078662490726521)
 
 No relato de 7 de agosto de 2023 sobre a festa de um ano da inauguração da Ace Monorail, タケ agradeceu aos visitantes BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239 e mallosan_52, e a sekisei0077 pelo patrocínio. O relato citou uma torre aérea de criaturas, uma fazenda de blazes e uma fazenda de invasões como fontes de materiais. [Relato da festa de um ano](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:f12400b38daf4b2e37d961e219145bbc880d241a92132e9a5a50220912e6d87e
+sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -349,7 +349,11 @@ Take no Niwa’s announcements record the August 6, 2022 opening from Server Cen
 
 In September 2023, Take no Niwa presented Kōka Station, built with a cherry-wood theme at Kōka Village’s request, and showed how &#35914;&#38642;&#37326; Station connects riders to Merutak’s farm district. Line 2 reached Asutan Kingdom Station that month. In October, direct service between TT-mae and Amagi’s railway became possible. In December, Take no Niwa reported the fourth version of A Station and a new Line 2 station designed to match LuMiSIA Dome. [Kōka Station request and design](https://discord.com/channels/737538781024092170/779569416438415421/1149334320725627002) [Access to the farm district](https://discord.com/channels/737538781024092170/779569416438415421/1149335613124923393) [Extension to Asutan Kingdom Station](https://discord.com/channels/737538781024092170/779569416438415421/1156248220045955164) [Through service at TT-mae](https://discord.com/channels/737538781024092170/779569416438415421/1166327773032362084) [Fourth A Station](https://discord.com/channels/737538781024092170/779569416438415421/1185599703405047808) [LuMiSIA Station opening and design](https://discord.com/channels/737538781024092170/779569416438415421/1188270829075705927)
 
+On September 7, 2023, Take no Niwa announced that Kōka Station on Line 1 and Toyokumono Station on Line 2 were scheduled to open at 8 p.m. that day. [Planned opening of Kōka and Toyokumono stations](https://discord.com/channels/737538781024092170/779569416438415421/1149264017311944715)
+
 In August 2023, Take no Niwa announced a broad overhaul of stations and tracks. In September, PetiteShelf7874 reported building a hot-spring inn in Kōka Village. In October, Take no Niwa outlined the Line 1 and 2 closures and schedule for rebuilding A Station. In December, he announced track relocation from A to Shiro-mae and asked people to keep out of the area marked with white flags. [Station and track overhaul](https://discord.com/channels/737538781024092170/779569416438415421/1139518834588528731) [Kōka Village hot-spring inn](https://discord.com/channels/737538781024092170/779569416438415421/1147901685721726986) [Service closure notice](https://discord.com/channels/737538781024092170/779569416438415421/1165155285317451776) [A Station rebuild schedule](https://discord.com/channels/737538781024092170/779569416438415421/1168392008428163122) [Track relocation notice](https://discord.com/channels/737538781024092170/779569416438415421/1182298226871767040) [Work area marked by flags](https://discord.com/channels/737538781024092170/779569416438415421/1185252214353186897)
+
+On September 9, PetiteShelf7874 announced that the second floor of the Kōka Tourist Souvenir Shop had opened as a food court with HY’s Soup Shop, Patyy Donald's, and Kōka Shokudo No. 2. [Kōka Village food court opening](https://discord.com/channels/737538781024092170/779569416438415421/1150078662490726521)
 
 In the August 7, 2023 report on the first anniversary festival for Ace Monorail’s opening, タケ thanked visitors BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239, and mallosan_52, as well as event sponsor sekisei0077. The report credited a sky mob tower, a blaze farm, and a raid farm for providing materials. [First anniversary festival report](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 

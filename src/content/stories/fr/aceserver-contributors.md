@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:f12400b38daf4b2e37d961e219145bbc880d241a92132e9a5a50220912e6d87e
+sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -349,7 +349,11 @@ Les annonces de Take no Niwa indiquent que le premier tronçon, de la gare centr
 
 En septembre 2023, Take no Niwa a présenté la gare Kōka, construite à la demande du village avec du bois de cerisier, et l’accès aux fermes de Merutak depuis &#35914;&#38642;&#37326;. Ce mois-là, la ligne 2 a atteint la gare du royaume d’Asutan. En octobre, les trains ont pu circuler directement entre TT-mae et le réseau d’Amagi. En décembre, Take no Niwa a annoncé la quatrième gare A et l’ouverture sur la ligne 2 d’une gare conçue pour s’accorder avec le dôme LuMiSIA. [Demande et conception de la gare Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1149334320725627002) [Accès à la zone des fermes](https://discord.com/channels/737538781024092170/779569416438415421/1149335613124923393) [Prolongement jusqu’au royaume d’Asutan](https://discord.com/channels/737538781024092170/779569416438415421/1156248220045955164) [Liaison directe à TT-mae](https://discord.com/channels/737538781024092170/779569416438415421/1166327773032362084) [Quatrième gare A](https://discord.com/channels/737538781024092170/779569416438415421/1185599703405047808) [Ouverture et conception de la gare LuMiSIA](https://discord.com/channels/737538781024092170/779569416438415421/1188270829075705927)
 
+Le 7 septembre 2023, Take no Niwa a annoncé que les gares de Kōka, sur la ligne 1, et de Toyokumono, sur la ligne 2, devaient ouvrir le jour même à 20 h. [Ouverture prévue des gares de Kōka et de Toyokumono](https://discord.com/channels/737538781024092170/779569416438415421/1149264017311944715)
+
 En août 2023, Take no Niwa a annoncé une réfection générale des gares et des voies. En septembre, PetiteShelf7874 a présenté le chantier de l’auberge thermale de Kōka. En octobre, Take no Niwa a détaillé les interruptions et les étapes des travaux de la gare A. En décembre, il a annoncé le déplacement des voies vers Shiro-mae et demandé d’éviter le chantier balisé de drapeaux blancs. [Réfection des gares et des voies](https://discord.com/channels/737538781024092170/779569416438415421/1139518834588528731) [Auberge thermale de Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1147901685721726986) [Interruptions partielles](https://discord.com/channels/737538781024092170/779569416438415421/1165155285317451776) [Calendrier des travaux](https://discord.com/channels/737538781024092170/779569416438415421/1168392008428163122) [Déplacement des voies](https://discord.com/channels/737538781024092170/779569416438415421/1182298226871767040) [Chantier délimité par des drapeaux](https://discord.com/channels/737538781024092170/779569416438415421/1185252214353186897)
+
+Le 9 septembre, PetiteShelf7874 a annoncé l’ouverture d’un espace de restauration au deuxième niveau de la boutique de souvenirs de Kōka. Il réunissait le stand de soupes de HY, Patyy Donald's et Kōka Shokudo n° 2. [Ouverture de l’espace de restauration de Kōka](https://discord.com/channels/737538781024092170/779569416438415421/1150078662490726521)
 
 Dans le compte rendu du 7 août 2023 sur la fête du premier anniversaire de l’ouverture d’Ace Monorail, タケ a remercié les visiteurs BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239 et mallosan_52, ainsi que sekisei0077 pour son parrainage. Le compte rendu cite une tour à créatures en altitude, une ferme à blazes et une ferme à raids pour l’apport de matériaux. [Compte rendu du premier anniversaire](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 
