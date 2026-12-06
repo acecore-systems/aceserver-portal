@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
+sourceHash: sha256:e6b6307871668508136cbafc4e118cebbe3ad0664558c8a97f55afbc6027f63c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1136,6 +1136,8 @@ On January 16, 2021, akarin3050 offered in the in-game chat to make a skin. [Off
 On February 2, 2021, &#12464;&#12452;gui\_\_\_ showed &#12400;&#12418;&#12375; in the in-game chat how to write a command to get a player head by username. [In-game command help](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 On June 1, 2021, KOTA-SAN announced that the server would wait for compatible plugins before updating to Minecraft 1.17 and published guidance for Java and Bedrock players. On September 5, during the migration from Mojang to Microsoft accounts, KOTA-SAN explained the parental settings for multiplayer for younger players. [Minecraft 1.17 update policy](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [Guidance for Bedrock players](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [Account migration guidance](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+On July 20, 2021, Gui announced the return of Azkaban and a change to the nickname plugin, linking to NickNamer’s public listing. [Azkaban and nickname plugin announcement](https://discord.com/channels/737538781024092170/774152638450237460/866931723983650826) [NickNamer’s public listing](https://www.spigotmc.org/resources/nicknamer-integrated-api.5341/)
 
 On September 3, 2021, Hatt asked players to take an optional survey to help shape the server rules. [Survey invitation on server rules](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 

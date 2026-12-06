@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
+sourceHash: sha256:e6b6307871668508136cbafc4e118cebbe3ad0664558c8a97f55afbc6027f63c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1136,6 +1136,8 @@ El 16 de enero de 2021, akarin3050 se ofreció en el chat del juego a crear una 
 El 2 de febrero de 2021, &#12464;&#12452;gui\_\_\_ explicó a &#12400;&#12418;&#12375; en el chat del juego cómo escribir un comando para obtener la cabeza de un jugador indicando su nombre de usuario. [Ayuda con el comando en el juego](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 El 1 de junio de 2021, KOTA-SAN anunció que el servidor esperaría a disponer de plugins compatibles antes de actualizarse a Minecraft 1.17 y publicó indicaciones para los jugadores de Java y Bedrock. El 5 de septiembre, durante la migración de las cuentas de Mojang a Microsoft, explicó los ajustes parentales para que los menores pudieran jugar en multijugador. [Política de actualización a Minecraft 1.17](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [Indicaciones para jugadores de Bedrock](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [Indicaciones sobre la migración de cuentas](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+El 20 de julio de 2021, Gui anunció el regreso de Azkaban y un cambio en el plugin de apodos, y compartió la página pública de NickNamer. [Anuncio sobre Azkaban y el plugin de apodos](https://discord.com/channels/737538781024092170/774152638450237460/866931723983650826) [Página pública de NickNamer](https://www.spigotmc.org/resources/nicknamer-integrated-api.5341/)
 
 El 3 de septiembre de 2021, Hatt invitó a los jugadores a responder una encuesta voluntaria para definir las reglas del servidor. [Encuesta sobre las reglas del servidor](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 

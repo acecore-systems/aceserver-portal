@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
+sourceHash: sha256:e6b6307871668508136cbafc4e118cebbe3ad0664558c8a97f55afbc6027f63c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1136,6 +1136,8 @@ Le 16 janvier 2021, akarin3050 a proposé dans le chat du jeu de créer un skin.
 Le 2 février 2021, &#12464;&#12452;gui\_\_\_ a expliqué à &#12400;&#12418;&#12375; dans le chat du jeu comment écrire une commande pour obtenir une tête de joueur à partir de son nom d’utilisateur. [Aide sur la commande dans le jeu](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 Le 1er juin 2021, KOTA-SAN a annoncé que le serveur attendrait des plugins compatibles avant de passer à Minecraft 1.17 et a publié des consignes pour les joueurs sur Java et Bedrock. Le 5 septembre, lors de la migration des comptes Mojang vers Microsoft, KOTA-SAN a expliqué les réglages parentaux permettant aux mineurs de jouer en multijoueur. [Décision concernant la mise à jour vers Minecraft 1.17](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [Consignes pour les joueurs sur Bedrock](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [Consignes sur la migration des comptes](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+Le 20 juillet 2021, Gui a annoncé le retour d’Azkaban et un changement de plugin pour les pseudonymes. L’annonce renvoyait à la page publique de NickNamer. [Annonce sur Azkaban et le plugin de pseudonymes](https://discord.com/channels/737538781024092170/774152638450237460/866931723983650826) [Page publique de NickNamer](https://www.spigotmc.org/resources/nicknamer-integrated-api.5341/)
 
 Le 3 septembre 2021, Hatt a invité les joueurs à répondre à un sondage facultatif pour aider à définir les règles du serveur. [Sondage sur les règles du serveur](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 

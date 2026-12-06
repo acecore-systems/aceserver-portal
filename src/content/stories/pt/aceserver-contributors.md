@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
+sourceHash: sha256:e6b6307871668508136cbafc4e118cebbe3ad0664558c8a97f55afbc6027f63c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1136,6 +1136,8 @@ Em 16 de janeiro de 2021, akarin3050 se ofereceu no bate-papo do jogo para fazer
 Em 2 de fevereiro de 2021, &#12464;&#12452;gui\_\_\_ explicou a &#12400;&#12418;&#12375; no bate-papo do jogo como escrever um comando para obter a cabeça de um jogador pelo nome de usuário. [Ajuda com o comando no jogo](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 Em 1º de junho de 2021, KOTA-SAN anunciou que o servidor aguardaria plugins compatíveis antes de atualizar para o Minecraft 1.17 e divulgou instruções para jogadores das edições Java e Bedrock. Em 5 de setembro, durante a migração das contas da Mojang para a Microsoft, explicou as configurações parentais exigidas para jogadores menores de idade no modo multijogador. [Política de atualização para o Minecraft 1.17](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [Orientações para jogadores da edição Bedrock](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [Orientações sobre a migração de contas](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+Em 20 de julho de 2021, Gui anunciou a volta de Azkaban e a troca do plugin de apelidos, e compartilhou a página pública do NickNamer. [Anúncio sobre Azkaban e o plugin de apelidos](https://discord.com/channels/737538781024092170/774152638450237460/866931723983650826) [Página pública do NickNamer](https://www.spigotmc.org/resources/nicknamer-integrated-api.5341/)
 
 Em 3 de setembro de 2021, Hatt convidou os jogadores a responder a uma pesquisa voluntária para ajudar a definir as regras do servidor. [Pesquisa sobre as regras do servidor](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 

@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
+sourceHash: sha256:e6b6307871668508136cbafc4e118cebbe3ad0664558c8a97f55afbc6027f63c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1136,6 +1136,8 @@ Merutak 在 2026 年 3 月的进度报告中还提到，在地下安装了信标
 2021 年 2 月 2 日，&#12464;&#12452;gui\_\_\_ 在游戏聊天中向&#12400;&#12418;&#12375;说明了如何编写命令，通过用户名获取玩家头颅。 [游戏内的命令帮助](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 2021 年 6 月 1 日，KOTA-SAN 宣布服务器将等到有兼容插件后再更新至 Minecraft 1.17，并向 Java 版与基岩版玩家分别提供指引。9 月 5 日，KOTA-SAN 在 Mojang 账号迁移至 Microsoft 账号期间，说明了未成年玩家使用多人游戏所需的家长设置。 [Minecraft 1.17 更新方针](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [基岩版玩家指引](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [账号迁移指引](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+2021 年 7 月 20 日，Gui 宣布重新开放阿兹卡班，并更换昵称插件，同时分享了 NickNamer 的公开页面。 [阿兹卡班重新开放与昵称插件变更公告](https://discord.com/channels/737538781024092170/774152638450237460/866931723983650826) [NickNamer 公开页面](https://www.spigotmc.org/resources/nicknamer-integrated-api.5341/)
 
 2021 年 9 月 3 日，Hatt 邀请玩家自愿填写问卷，为制定服务器规则提供意见。 [服务器规则问卷邀请](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 

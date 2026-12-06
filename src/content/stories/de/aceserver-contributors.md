@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
+sourceHash: sha256:e6b6307871668508136cbafc4e118cebbe3ad0664558c8a97f55afbc6027f63c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1136,6 +1136,8 @@ Am 16. Januar 2021 bot akarin3050 im Spielchat an, einen Skin zu erstellen. [Ang
 Am 2. Februar 2021 erklärte &#12464;&#12452;gui\_\_\_ im Spielchat &#12400;&#12418;&#12375;, wie sich der Kopf eines Spielers per Befehl anhand des Benutzernamens abrufen lässt. [Hilfe zum Befehl im Spiel](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
 
 Am 1. Juni 2021 kündigte KOTA-SAN an, vor dem Update auf Minecraft 1.17 auf kompatible Plugins zu warten, und veröffentlichte Hinweise für Spieler der Java- und Bedrock-Edition. Am 5. September erklärte KOTA-SAN im Zuge des Wechsels von Mojang- zu Microsoft-Konten, welche Elterneinstellungen für Minderjährige im Mehrspielermodus nötig waren. [Hinweise zum Update auf Minecraft 1.17](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [Hinweise zur Bedrock-Edition](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [Hinweise zum Kontowechsel](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+Am 20. Juli 2021 kündigte Gui die Rückkehr von Azkaban und einen Wechsel des Nickname-Plugins an. In der Ankündigung verlinkte Gui auf die öffentliche Seite von NickNamer. [Ankündigung zu Azkaban und dem Nickname-Plugin](https://discord.com/channels/737538781024092170/774152638450237460/866931723983650826) [Öffentliche Seite von NickNamer](https://www.spigotmc.org/resources/nicknamer-integrated-api.5341/)
 
 Am 3. September 2021 bat Hatt die Spieler um Teilnahme an einer freiwilligen Umfrage zur Gestaltung der Serverregeln. [Umfrage zu den Serverregeln](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 
