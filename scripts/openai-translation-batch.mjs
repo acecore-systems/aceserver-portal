@@ -1,0 +1,786 @@
+import { execFileSync } from 'node:child_process'
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { pathToFileURL } from 'node:url'
+import {
+  readSourceFileAtCommit,
+  resolveTranslationTask,
+} from './create-translation-task.mjs'
+import {
+  areTranslationSourcesCurrent,
+  createTranslationSourceContract,
+  formatTranslationSourceMarker,
+  hashSourceText,
+  parseTranslationSourceMarker,
+  TRANSLATED_LOCALES,
+} from './translation-source-contract.mjs'
+import { writeFixedTranslations } from './portal-batch-fixed.mjs'
+import {
+  BATCH_BRANCH,
+  BATCH_TITLE,
+  batchRequests,
+  buildTasks,
+  fixedHash,
+  loadRoute,
+  MODULE,
+  parseOutput,
+  signBatchReceipt,
+  translatedChanges,
+  loadFixedTranslations,
+  requiresInference,
+  fixedSources,
+} from './portal-batch-plan.mjs'
+
+const JOURNAL = 'automation/portal-translation-journal'
+const DIR = '.portal-translation-batch'
+const PHASES = ['translation', 'review', 'translation-retry', 'review-retry']
+const TERMINAL = new Set(['failed', 'expired', 'cancelled'])
+const shaPattern = /^[a-f0-9]{40}$/u
+const hashPattern = /^[a-f0-9]{64}$/u
+const endpoint = '/v1/responses'
+const git = (...args) =>
+  execFileSync('git', args, {
+    encoding: 'utf8',
+    stdio: ['ignore', 'pipe', 'pipe'],
+  }).trim()
+const mainSha = () => git('rev-parse', 'HEAD')
+const toContent = (value) =>
+  Buffer.from(JSON.stringify(value) + '\n').toString('base64')
+const fromContent = (value) =>
+  JSON.parse(Buffer.from(value, 'base64').toString('utf8'))
+
+export function createTranslationClients(env, fetchImpl = fetch) {
+  const repo = env.GITHUB_REPOSITORY
+  if (
+    !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/u.test(repo ?? '') ||
+    !env.GITHUB_TOKEN ||
+    !env.OPENAI_TRANSLATION_API_KEY
+  ) {
+    throw new Error(
+      'Portal Batch requires repository automation credentials and a scoped OpenAI key.',
+    )
+  }
+  const request = async (
+    base,
+    token,
+    path,
+    { method = 'GET', body, statuses = [] } = {},
+  ) => {
+    const isJson = body !== undefined && !(body instanceof FormData)
+    const response = await fetchImpl(base + path, {
+      method,
+      body: isJson ? JSON.stringify(body) : body,
+      headers: {
+        Authorization: 'Bearer ' + token,
+        ...(isJson ? { 'Content-Type': 'application/json' } : {}),
+        ...(base.startsWith('https://api.github.com')
+          ? {
+              Accept: 'application/vnd.github+json',
+              'X-GitHub-Api-Version': '2022-11-28',
+            }
+          : {}),
+      },
+      redirect: 'error',
+      signal: AbortSignal.timeout(30_000),
+    })
+    if (!response.ok && !statuses.includes(response.status))
+      throw new Error(
+        'Translation API request failed (' +
+          method +
+          ' ' +
+          response.status +
+          ').',
+      )
+    return response
+  }
+  return {
+    repo,
+    github: (path, options) =>
+      request(
+        'https://api.github.com/repos/' + repo,
+        env.GITHUB_TOKEN,
+        path,
+        options,
+      ),
+    openai: (path, options) =>
+      request(
+        'https://api.openai.com/v1',
+        env.OPENAI_TRANSLATION_API_KEY,
+        path,
+        options,
+      ),
+  }
+}
+
+function journalStore(api) {
+  const path = (key) => '/contents/' + DIR + '/active/' + key + '.json'
+  const archivePath = (key) =>
+    '/contents/' + DIR + '/archive/' + key.slice(0, 2) + '/' + key + '.json'
+  const read = async (location) => {
+    const response = await api.github(
+      location + '?ref=' + encodeURIComponent(JOURNAL),
+      { statuses: [404] },
+    )
+    if (!response.ok) return null
+    const file = await response.json()
+    return { sha: file.sha, state: fromContent(file.content) }
+  }
+  const write = async (location, state, sha) => {
+    const response = await api.github(location, {
+      method: 'PUT',
+      statuses: [409, 422],
+      body: {
+        branch: JOURNAL,
+        message: '翻訳Batchの進行状態を記録',
+        content: toContent(state),
+        ...(sha ? { sha } : {}),
+      },
+    })
+    return response.ok
+      ? { sha: (await response.json()).content.sha, state }
+      : null
+  }
+  return {
+    async ensure() {
+      const ref = await api.github('/git/ref/heads/' + JOURNAL, {
+        statuses: [404],
+      })
+      if (ref.ok) return
+      await api.github('/git/refs', {
+        method: 'POST',
+        statuses: [422],
+        body: { ref: 'refs/heads/' + JOURNAL, sha: mainSha() },
+      })
+    },
+    async read(key) {
+      return (await read(archivePath(key))) ?? read(path(key))
+    },
+    async write(key, state, sha) {
+      if (await read(archivePath(key))) return null
+      return write(path(key), state, sha)
+    },
+    async finish(key, current, disposition) {
+      const state = { ...current.state, disposition }
+      const archived =
+        (await read(archivePath(key))) ?? (await write(archivePath(key), state))
+      if (!archived?.state.disposition)
+        throw new Error('Could not archive the terminal translation receipt.')
+      const source = await read(path(key))
+      if (source && source.sha === current.sha) {
+        await api.github(path(key), {
+          method: 'DELETE',
+          statuses: [404, 409, 422],
+          body: {
+            branch: JOURNAL,
+            sha: current.sha,
+            message: '完了した翻訳Batchを活性一覧から除外',
+          },
+        })
+      }
+    },
+    async removeArchived(key) {
+      const source = await read(path(key))
+      if (source) await this.finish(key, source, 'complete')
+    },
+    async keys() {
+      const response = await api.github(
+        '/contents/' + DIR + '/active?ref=' + encodeURIComponent(JOURNAL),
+        { statuses: [404] },
+      )
+      if (!response.ok) return []
+      const files = await response.json()
+      if (files.length >= 1000)
+        throw new Error('Portal Batch journal exceeds the directory limit.')
+      return files
+        .map(({ name }) => name.slice(0, -5))
+        .filter((key) => hashPattern.test(key))
+    },
+  }
+}
+
+function workKey(plan, contract) {
+  return hashSourceText(
+    JSON.stringify([plan.repository, contract.sources, plan.fixedHash]),
+  )
+}
+function assertPlan(receipt, key, env, repo) {
+  const { plan, approval } = receipt
+  if (
+    !plan ||
+    plan.repository !== repo ||
+    !shaPattern.test(plan.base) ||
+    !shaPattern.test(plan.head) ||
+    (plan.fixedBase !== null && !shaPattern.test(plan.fixedBase)) ||
+    !Array.isArray(plan.paths) ||
+    plan.paths.length === 0 ||
+    typeof plan.route?.model !== 'string' ||
+    plan.route.effort !== 'medium' ||
+    !receipt.phases ||
+    Object.keys(receipt.phases).some((phase) => !PHASES.includes(phase)) ||
+    signBatchReceipt({ plan }, env.PORTAL_TRANSLATION_CONTRACT_SECRET) !==
+      approval
+  ) {
+    throw new Error('Portal Batch journal has an invalid signed plan.')
+  }
+  const contract = parseTranslationSourceMarker(plan.marker, {
+    secret: env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+  })
+  if (
+    workKey(plan, contract) !== key ||
+    contract.repository !== repo ||
+    contract.sourceCommit !== plan.head ||
+    JSON.stringify(contract.sources.map(({ path }) => path)) !==
+      JSON.stringify(plan.paths)
+  )
+    throw new Error('Portal Batch contract does not match its plan.')
+  return contract
+}
+
+async function locateBatch(api, key, phase, fileId) {
+  let after
+  for (let page = 0; page < 20; page += 1) {
+    const params = new URLSearchParams({
+      limit: '100',
+      ...(after ? { after } : {}),
+    })
+    const {
+      data,
+      has_more: more,
+      last_id: last,
+    } = await (await api.openai('/batches?' + params)).json()
+    const result = data.filter(
+      (batch) =>
+        batch.metadata?.portal_plan === key &&
+        batch.metadata?.portal_phase === phase &&
+        batch.input_file_id === fileId,
+    )
+    if (result.length > 1)
+      throw new Error('Provider returned duplicate Batch IDs.')
+    if (result.length) return result[0]
+    if (!more) return null
+    if (!last || last === after) break
+    after = last
+  }
+  throw new Error('Provider Batch list is incomplete.')
+}
+
+export async function dispatchPhase({
+  api,
+  store,
+  key,
+  current,
+  phase,
+  input,
+}) {
+  const operation = current.state.phases[phase]
+  if (operation?.id) return current
+  const inputHash = hashSourceText(input)
+  const save = (next) =>
+    store.write(
+      key,
+      {
+        ...current.state,
+        phases: { ...current.state.phases, [phase]: { ...next, inputHash } },
+      },
+      current.sha,
+    )
+  if (operation) {
+    if (
+      operation.inputHash !== inputHash ||
+      !/^file[-_][A-Za-z0-9_-]+$/u.test(operation.fileId ?? '')
+    )
+      throw new Error('Saved Batch input identity is invalid.')
+    const found = await locateBatch(api, key, phase, operation.fileId)
+    if (!found) {
+      console.log(
+        'Batch creation outcome is uncertain; awaiting reconciliation without resending.',
+      )
+      return null
+    }
+    return save({ ...operation, id: found.id })
+  }
+  const data = new FormData()
+  data.set('purpose', 'batch')
+  data.set(
+    'file',
+    new Blob([input], { type: 'application/jsonl' }),
+    'portal-translation.jsonl',
+  )
+  const upload = await (
+    await api.openai('/files', { method: 'POST', body: data })
+  ).json()
+  if (!/^file[-_][A-Za-z0-9_-]+$/u.test(upload.id ?? ''))
+    throw new Error('Provider returned an invalid file ID.')
+  const claimed = await save({ fileId: upload.id })
+  if (!claimed) return null
+  current = claimed
+  const result = await (
+    await api.openai('/batches', {
+      method: 'POST',
+      body: {
+        input_file_id: upload.id,
+        endpoint,
+        completion_window: '24h',
+        metadata: { portal_plan: key, portal_phase: phase },
+      },
+    })
+  ).json()
+  if (!/^batch_[A-Za-z0-9_-]+$/u.test(result.id ?? ''))
+    throw new Error('Provider returned an invalid Batch ID.')
+  return save({ fileId: upload.id, id: result.id })
+}
+
+async function readBatchFile(api, id) {
+  if (!/^file[-_][A-Za-z0-9_-]+$/u.test(id ?? ''))
+    throw new Error('Batch output file ID is invalid.')
+  return (await api.openai('/files/' + id + '/content')).text()
+}
+
+async function phaseOutput(api, key, phase, operation, tasks, route) {
+  if (!/^batch_[A-Za-z0-9_-]+$/u.test(operation.id))
+    throw new Error('Invalid saved Batch ID.')
+  const result = await (await api.openai('/batches/' + operation.id)).json()
+  if (
+    result.id !== operation.id ||
+    result.input_file_id !== operation.fileId ||
+    result.endpoint !== endpoint ||
+    result.metadata?.portal_plan !== key ||
+    result.metadata?.portal_phase !== phase
+  )
+    throw new Error('Batch receipt does not match the submitted work.')
+  if (result.status !== 'expired' && TERMINAL.has(result.status))
+    throw new Error('Batch terminated; no automatic resubmission was made.')
+  if (!['completed', 'expired'].includes(result.status)) return null
+  const partial = result.status === 'expired'
+  const raw = result.output_file_id
+    ? await readBatchFile(api, result.output_file_id)
+    : ''
+  const output = parseOutput(raw, tasks, route.model, { partial })
+  if (!partial) return { output, expired: false }
+  const candidates = tasks.filter(
+    (task) => requiresInference(task) && !Object.hasOwn(output, task.id),
+  )
+  if (!candidates.length) return { output, expired: false }
+  const errors = await readBatchFile(api, result.error_file_id)
+  const expiredRows = new Set()
+  for (const line of errors.trim().split('\n').filter(Boolean)) {
+    const row = JSON.parse(line)
+    if (
+      row.error?.code !== 'batch_expired' ||
+      !candidates.some((task) => task.id === row.custom_id) ||
+      expiredRows.has(row.custom_id)
+    )
+      throw new Error('A Batch failure cannot safely be retried.')
+    expiredRows.add(row.custom_id)
+  }
+  if (expiredRows.size !== candidates.length)
+    throw new Error('Batch expiry does not account for every missing result.')
+  return { output, expired: true, candidates }
+}
+
+export async function completePhase({
+  api,
+  store,
+  key,
+  current,
+  phase,
+  input,
+  tasks,
+  route,
+  retry,
+}) {
+  current = await dispatchPhase({ api, store, key, current, phase, input })
+  if (!current?.state.phases[phase]?.id) return null
+  const result = await phaseOutput(
+    api,
+    key,
+    phase,
+    current.state.phases[phase],
+    tasks,
+    route,
+  )
+  if (!result) return null
+  if (!result.expired) return { current, output: result.output }
+  const retryPhase = phase + '-retry'
+  const candidates = result.candidates
+  if (!current.state.phases[retryPhase] && retry !== key) {
+    console.log(
+      'Batch expired with ' +
+        candidates.length +
+        ' explicitly unexecuted rows; manual retry key: ' +
+        key,
+    )
+    return null
+  }
+  if (candidates.length > 20)
+    throw new Error('Retry exceeds the limit of 20 unexecuted requests.')
+  const selected = new Set(candidates.map(({ id }) => id))
+  const inputSubset =
+    input
+      .trim()
+      .split('\n')
+      .filter((row) => selected.has(JSON.parse(row).custom_id))
+      .join('\n') + '\n'
+  current = await dispatchPhase({
+    api,
+    store,
+    key,
+    current,
+    phase: retryPhase,
+    input: inputSubset,
+  })
+  if (!current?.state.phases[retryPhase]?.id) return null
+  const retried = await phaseOutput(
+    api,
+    key,
+    retryPhase,
+    current.state.phases[retryPhase],
+    candidates,
+    route,
+  )
+  if (!retried) return null
+  if (retried.expired)
+    throw new Error('The one allowed Batch retry has expired.')
+  return { current, output: { ...result.output, ...retried.output } }
+}
+function isCurrent(plan, contract, checkout = mainSha()) {
+  if (
+    !areTranslationSourcesCurrent(contract, {
+      readSourceFile: (path) => readSourceFileAtCommit(checkout, path),
+    })
+  )
+    return false
+  return !plan.fixedHash || fixedHash(checkout) === plan.fixedHash
+}
+
+async function legacyOwnsSource(api, contract) {
+  const result = await (
+    await api.github('/pulls?state=open&base=main&per_page=100')
+  ).json()
+  if (result.length >= 100)
+    throw new Error('Cannot establish legacy translation ownership.')
+  return result.some(
+    (pr) =>
+      pr.head?.ref?.startsWith('copilot/') &&
+      pr.title === '[翻訳] Aceserver Portalの日本語正本へ追従' &&
+      pr.body?.includes('translation-source-sha:' + contract.sourceCommit),
+  )
+}
+
+async function submit({ api, store, env }) {
+  const task = resolveTranslationTask()
+  if (!task) return
+  const route = loadRoute()
+  const { repository, headSha } = task
+  const checkout = mainSha()
+  const translations = task.changedFiles.some(
+    (path) => !path.startsWith('src/content/stories/'),
+  )
+    ? await loadFixedTranslations(readSourceFileAtCommit(checkout, MODULE))
+    : null
+  const currentFixedHash = translations ? fixedHash(checkout) : null
+  const pendingStories = task.changedFiles.filter((path) => {
+    if (!path.startsWith('src/content/stories/')) return false
+    const source = readSourceFileAtCommit(checkout, path)
+    const name = path.split('/').at(-1)
+    return TRANSLATED_LOCALES.some((locale) => {
+      const translated = readSourceFileAtCommit(
+        checkout,
+        'src/content/stories/' + locale + '/' + name,
+      )
+      return source === null
+        ? translated !== null
+        : !translated?.includes('sourceHash: sha256:' + hashSourceText(source))
+    })
+  })
+  const translatedFixedHashes = new Set(
+    Object.values(translations ?? {}).map(({ sourceHash }) => sourceHash),
+  )
+  let fixedBase = null
+  let pendingFixed = []
+  if (translations && !translatedFixedHashes.has(currentFixedHash)) {
+    if (translatedFixedHashes.size !== 1)
+      throw new Error(
+        'Fixed-content translations disagree about their last source version.',
+      )
+    const [expected] = translatedFixedHashes
+    const history = git(
+      'log',
+      '-n',
+      '80',
+      '--format=%H',
+      headSha,
+      '--',
+      'src/content/pages',
+      'src/content/site',
+    ).split('\n')
+    fixedBase = history.find((candidate) => fixedHash(candidate) === expected)
+    if (!fixedBase)
+      throw new Error(
+        'Cannot establish the reviewed fixed-content translation baseline.',
+      )
+    const candidates = new Set([
+      ...fixedSources(fixedBase),
+      ...fixedSources(headSha),
+    ])
+    pendingFixed = [...candidates].filter(
+      (path) =>
+        readSourceFileAtCommit(fixedBase, path) !==
+        readSourceFileAtCommit(headSha, path),
+    )
+  }
+  const changedFiles = [...pendingStories, ...pendingFixed]
+  if (!changedFiles.length) return
+  const base = task.baseSha ?? git('rev-parse', headSha + '^')
+  git('merge-base', '--is-ancestor', base, headSha)
+  const contract = createTranslationSourceContract({
+    repository,
+    sourceCommit: headSha,
+    changedFiles,
+    readSourceFile: (path) => readSourceFileAtCommit(headSha, path),
+    nonce: Buffer.from(headSha.slice(0, 32), 'hex').toString('base64url'),
+  })
+  const plan = {
+    repository,
+    base,
+    fixedBase,
+    head: headSha,
+    paths: contract.sources.map(({ path }) => path),
+    fixedHash: changedFiles.some(
+      (path) => !path.startsWith('src/content/stories/'),
+    )
+      ? fixedHash(headSha)
+      : null,
+    route,
+    marker: formatTranslationSourceMarker(contract, {
+      secret: env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+    }),
+  }
+  if (!isCurrent(plan, contract) || (await legacyOwnsSource(api, contract)))
+    return
+  const tasks = await buildTasks(plan)
+  const input = batchRequests(plan, tasks)
+  const key = workKey(plan, contract)
+  const approval = signBatchReceipt(
+    { plan },
+    env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+  )
+  let current = await store.read(key)
+  if (!current)
+    current = await store.write(key, {
+      plan,
+      approval,
+      phases: {},
+      acceptedAt: new Date().toISOString(),
+    })
+  if (
+    current &&
+    input &&
+    current.state.approval === approval &&
+    !current.state.disposition
+  )
+    await dispatchPhase({
+      api,
+      store,
+      current,
+      key,
+      phase: 'translation',
+      input,
+    })
+}
+
+async function publish({ api, env, key, plan, state, files }) {
+  const branch = BATCH_BRANCH + key
+  const found = await (
+    await api.github(
+      '/pulls?state=all&base=main&head=' +
+        encodeURIComponent(api.repo.split('/')[0] + ':' + branch),
+    )
+  ).json()
+  if (found.length) return
+  const commit = mainSha()
+  const outstanding = new Map(
+    [...files].filter(
+      ([path, content]) => readSourceFileAtCommit(commit, path) !== content,
+    ),
+  )
+  if (!outstanding.size) return
+  const envGit = { ...process.env, GIT_TERMINAL_PROMPT: '0' }
+  const run = (args, input) =>
+    execFileSync('git', args, {
+      env: envGit,
+      input,
+      encoding: 'utf8',
+      stdio: ['pipe', 'pipe', 'pipe'],
+    }).trim()
+  const temp = mkdtempSync(join(tmpdir(), 'portal-translation-'))
+  let head
+  try {
+    envGit.GIT_INDEX_FILE = join(temp, 'index')
+    run(['read-tree', commit])
+    for (const [path, value] of outstanding) {
+      if (value === null) run(['update-index', '--force-remove', '--', path])
+      else {
+        const object = run(['hash-object', '-w', '--stdin'], value)
+        run(['update-index', '--add', '--cacheinfo', '100644', object, path])
+      }
+    }
+    const tree = run(['write-tree'])
+    const ref = 'refs/heads/' + branch
+    const remote = run(['ls-remote', 'origin', ref]).split('\t')[0]
+    if (remote) {
+      run(['fetch', '--no-tags', 'origin', ref])
+      if (run(['rev-parse', remote + '^{tree}']) !== tree)
+        throw new Error(
+          'Existing translation branch has another tree; refusing to overwrite it.',
+        )
+      head = remote
+    } else {
+      head = run([
+        '-c',
+        'user.name=Portal Translation Bot',
+        '-c',
+        'user.email=translation@acecore.net',
+        'commit-tree',
+        tree,
+        '-p',
+        commit,
+        '-m',
+        'Portalの日本語更新を8言語へ反映',
+      ])
+      run(['push', 'origin', head + ':' + ref])
+    }
+  } finally {
+    rmSync(temp, { recursive: true })
+  }
+  const signed = signBatchReceipt(
+    {
+      repository: api.repo,
+      source: plan.head,
+      base: plan.base,
+      fixedHash: plan.fixedHash,
+      key,
+      head,
+      route: plan.route,
+      phases: state.phases,
+      files: [...outstanding].map(([path, value]) => [
+        path,
+        value === null ? null : hashSourceText(value),
+      ]),
+    },
+    env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+  )
+  const body = [
+    'OpenAI Batchで翻訳と校閲を行いました。',
+    '',
+    'translation-source-sha:' + plan.head,
+    plan.marker,
+    signed,
+  ].join('\n')
+  await api.github('/pulls', {
+    method: 'POST',
+    body: { title: BATCH_TITLE, body, head: branch, base: 'main', draft: true },
+  })
+}
+
+async function collectOne({ api, store, env, key, retry }) {
+  let current = await store.read(key)
+  if (!current) return
+  if (current.state.disposition) return store.removeArchived(key)
+  const contract = assertPlan(current.state, key, env, api.repo)
+  const { plan } = current.state
+  const finish = (disposition) => store.finish(key, current, disposition)
+  if (!isCurrent(plan, contract)) return finish('stale')
+  if (Date.now() - Date.parse(current.state.acceptedAt) > 5 * 86400_000) {
+    await finish('needs-attention')
+    throw new Error('Translation exceeded the collection window.')
+  }
+  const tasks = await buildTasks(plan)
+  const translationInput = batchRequests(plan, tasks)
+  let translated = {}
+  if (translationInput) {
+    const result = await completePhase({
+      api,
+      store,
+      key,
+      current,
+      phase: 'translation',
+      input: translationInput,
+      tasks,
+      route: plan.route,
+      retry,
+    })
+    if (!result) return
+    current = result.current
+    translated = result.output
+  }
+  const previous = plan.fixedHash ? readFileSync(MODULE, 'utf8') : null
+  const baseline = previous ? await loadFixedTranslations(previous) : null
+  const { fixed, stories } = translatedChanges(tasks, translated, baseline)
+  const files = new Map(stories)
+  if (plan.fixedHash) {
+    files.set(
+      MODULE,
+      await writeFixedTranslations(previous, fixed, plan.fixedHash),
+    )
+  }
+  if (translationInput) {
+    const input = batchRequests(plan, tasks, translated)
+    const result = await completePhase({
+      api,
+      store,
+      key,
+      current,
+      phase: 'review',
+      input,
+      tasks,
+      route: plan.route,
+      retry,
+    })
+    if (!result) return
+    current = result.current
+    const reviews = result.output
+    if (Object.values(reviews).some(({ verdict }) => verdict !== 'pass'))
+      return finish('rejected')
+  }
+  const remote = await (await api.github('/git/ref/heads/main')).json()
+  if (remote.object?.sha !== mainSha()) return
+  await publish({ api, env, key, plan, state: current.state, files })
+  await finish('complete')
+}
+
+export async function run(command, env = process.env) {
+  const api = createTranslationClients(env)
+  const store = journalStore(api)
+  await store.ensure()
+  if (command === 'submit') return submit({ api, store, env })
+  if (command === 'collect') {
+    const retry = env.PORTAL_TRANSLATION_RETRY_KEY || null
+    if (retry && !hashPattern.test(retry))
+      throw new Error('Invalid manual retry key.')
+    let failed = 0
+    for (const key of retry ? [retry] : await store.keys()) {
+      try {
+        await collectOne({ api, store, env, key, retry })
+      } catch (error) {
+        failed += 1
+        console.error(key.slice(0, 12) + ': ' + error.message)
+      }
+    }
+    if (failed) throw new Error('Some translation jobs need review.')
+    return
+  }
+  throw new Error('Unknown Portal Batch command.')
+}
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(process.argv[1]).href
+) {
+  try {
+    await run(process.argv[2])
+  } catch (error) {
+    console.error(error.message)
+    process.exitCode = 1
+  }
+}

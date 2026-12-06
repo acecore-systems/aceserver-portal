@@ -5,12 +5,19 @@ import { fileURLToPath } from 'node:url'
 import {
   areTranslationSourcesCurrent,
   getExpectedTranslationFiles,
+  hashSourceText,
   parseTranslationSourceMarker,
 } from './translation-source-contract.mjs'
 import {
   hasOnlyTranslationStringChanges,
   isSafeTranslatedStoryContent,
 } from './translation-change-policy.mjs'
+import {
+  BATCH_BRANCH,
+  BATCH_TITLE,
+  fixedHash,
+  parseBatchReceipt,
+} from './portal-batch-plan.mjs'
 
 const GITHUB_API_URL = 'https://api.github.com'
 const FULL_SHA_PATTERN = /^[0-9a-f]{40}$/iu
@@ -407,6 +414,54 @@ export function isEligibleTranslationPullRequest(pullRequest, repository) {
   )
 }
 
+function isBatchPullRequest(pr, repository, slug) {
+  return (
+    typeof slug === 'string' &&
+    /^[a-z0-9-]+$/u.test(slug) &&
+    pr.state === 'open' &&
+    pr.baseRef === 'main' &&
+    pr.authorLogin === slug + '[bot]' &&
+    pr.headRepositoryFullName?.toLowerCase() ===
+      repository.repository.toLowerCase() &&
+    pr.headRef?.startsWith(BATCH_BRANCH) &&
+    pr.title === BATCH_TITLE
+  )
+}
+
+async function verifyBatchChanges(
+  receipt,
+  contract,
+  changedFiles,
+  pr,
+  repository,
+  client,
+) {
+  const expected = new Set(getExpectedTranslationFiles(contract))
+  if (
+    receipt.repository !== contract.repository ||
+    receipt.source !== contract.sourceCommit ||
+    !/^[a-f0-9]{64}$/u.test(receipt.key) ||
+    pr.headRef !== BATCH_BRANCH + receipt.key ||
+    !Array.isArray(receipt.files) ||
+    receipt.files.length === 0 ||
+    receipt.files.length !== changedFiles.length ||
+    new Set(receipt.files.map(([path]) => path)).size !== changedFiles.length ||
+    (receipt.fixedHash && receipt.fixedHash !== fixedHash(localMainSha()))
+  )
+    return false
+  for (const [path, hash] of receipt.files) {
+    if (!expected.has(path) || !changedFiles.includes(path)) return false
+    const contents = await getRepositoryFileContent(
+      repository,
+      path,
+      pr.headSha,
+      client,
+    )
+    if ((contents === null ? null : hashSourceText(contents)) !== hash)
+      return false
+  }
+  return true
+}
 export function hasMatchingSourceShaMarker(body, sourceCommit) {
   if (typeof body !== 'string') return false
   const matches = [...body.matchAll(/translation-source-sha:([a-f0-9]{40})/gu)]
@@ -618,7 +673,15 @@ export async function runMergeAutomation(
     logger.log(`Pull request #${prNumber} was not found. Skipping.`)
     return
   }
-  if (!isEligibleTranslationPullRequest(pullRequest, currentRepository)) {
+  const batch = isBatchPullRequest(
+    pullRequest,
+    currentRepository,
+    environment.TRANSLATION_BOT_APP_SLUG,
+  )
+  if (
+    !batch &&
+    !isEligibleTranslationPullRequest(pullRequest, currentRepository)
+  ) {
     logger.log(`Pull request #${prNumber} is not an eligible translation PR.`)
     return
   }
@@ -675,7 +738,23 @@ export async function runMergeAutomation(
     currentRepository,
     currentReadClient,
   )
-  if (!hasExactlyExpectedTranslationFiles(changedFiles, contract)) {
+  const approvedBatch = batch
+    ? parseBatchReceipt(
+        pullRequest.body,
+        environment.PORTAL_TRANSLATION_CONTRACT_SECRET,
+      )
+    : null
+  const eligibleFiles = batch
+    ? await verifyBatchChanges(
+        approvedBatch,
+        contract,
+        changedFiles,
+        pullRequest,
+        currentRepository,
+        currentReadClient,
+      )
+    : hasExactlyExpectedTranslationFiles(changedFiles, contract)
+  if (!eligibleFiles) {
     throw new Error(
       `Translation PR #${prNumber} changed files outside its exact source contract: ${changedFiles.join(', ') || '(none)'}`,
     )
@@ -693,6 +772,7 @@ export async function runMergeAutomation(
     return
   }
   if (
+    !batch &&
     !(await hasSafeTranslationContentChanges(
       contract,
       pullRequest,

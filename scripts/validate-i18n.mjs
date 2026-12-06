@@ -7,7 +7,10 @@ import { fileURLToPath } from 'node:url'
 import { LOCALES, TRANSLATED_LOCALES } from '../src/i18n/config.ts'
 import { JA_UI, TRANSLATIONS } from '../src/i18n/translations.ts'
 import { COMMUNITY_UI } from '../src/data/community-ui.ts'
-import { extractStoryMarkdownTargets } from './markdown-targets.mjs'
+import {
+  extractStoryMarkdownTargets,
+  localizeStoryTarget,
+} from './markdown-targets.mjs'
 
 const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)))
 const errors = []
@@ -215,27 +218,6 @@ function headingLevels(source) {
   return [...source.matchAll(/^(#{1,6})\s+\S.*$/gmu)].map(
     (match) => match[1].length,
   )
-}
-
-function localizeStoryTarget(locale, target) {
-  if (target.startsWith('/')) {
-    return `/${locale}${target}`
-  }
-
-  try {
-    const url = new URL(target)
-    if (
-      url.hostname === 'systems.acecore.net' &&
-      !url.pathname.startsWith(`/${locale}/`)
-    ) {
-      url.pathname = `/${locale}${url.pathname}`
-      return url.toString()
-    }
-  } catch {
-    // Markdown fragments and other non-URL targets are compared as-is.
-  }
-
-  return target
 }
 
 async function validateFixedContent() {
