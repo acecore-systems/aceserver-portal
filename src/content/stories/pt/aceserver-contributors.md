@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1b3b03f2b48b667d42c1c8ba28e4592ed6cd7c29400493a367e314173731bd4c
+sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -157,7 +157,7 @@ Em maio de 2021, KOTA-SAN informou que o Ace Fest que havia lançado tinha concl
 
 Em maio de 2021, &#24535;&#19978;&#12495;&#12472;&#12513; anunciou uma transmissão de sobrevivência no Aceserver com participação dos espectadores. Game\_Tokumei anunciou que planejava transmitir a construção de um fosso de formiga-leão. Em julho, &#31070;&#30000;&#12495;&#12525;&#12453; anunciou uma transmissão para construir a Torre da Rapunzel.
 
-A 17 de junho de 2021, KOTA-SAN propôs um concurso de capturas de ecrã para assinalar a abertura de uma conta no Instagram.
+Em 17 de junho de 2021, KOTA-SAN anunciou no Discord oficial que o Aceserver havia aberto uma conta no Instagram em caráter experimental e propôs um concurso de capturas de tela para marcar a ocasião. [Abertura experimental da conta no Instagram](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)
 
 Nos registros do antigo canal do Discord da E-ha Radio, KOTA-SAN apoiou o programa em 2021 pedindo mensagens dos ouvintes e explicando o conteúdo e a programação. はっ também anunciou a próxima transmissão e o tema das mensagens.
 
@@ -419,6 +419,8 @@ Para o evento de fim de 2022, Take no Niwa disse que participaria pelo Discord e
 
 Em 4 de março de 2024, Take no Niwa compartilhou o vídeo de 30 minutos de música de fundo “Seijaku no Fanfare”. A descrição credita a Take no Niwa a gravação da paisagem do Ace Server usada como fundo. [Publicação do vídeo musical e crédito pela gravação](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
+Em 5 de março de 2024, mugishino anunciou o evento criativo Hatt Collab, previsto para 16 de maio, e indicou onde encontrar o regulamento e os materiais. [Anúncio do Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753)
+
 Em 12 de março de 2024, um mapa PvE criado por Harubie foi anunciado no Discord para download. A versão 2.0 foi publicada no mesmo dia. O ficheiro da versão 2.0 continha os dados do mundo no formato da Java Edition. [Anúncio do mapa PvE](https://discord.com/channels/737538781024092170/1216934048719442030) [Publicação de distribuição da versão 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
 Na publicação da versão 3.0, Pluto informou que o mundo incluía um pacote de recursos e recomendou grupos de cerca de três a cinco jogadores. A versão 3.1 complementou as instruções e corrigiu erros. As notas das versões 3.2 e 3.3 relataram ajustes de dificuldade e melhorias no mapa. O download da versão 3.3 incluía os dados do mundo “&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;” e seu pacote de recursos. Os ficheiros das versões 3.0 a 3.2 também incluíam os dados do mundo e um pacote de recursos em ZIP. [Anúncio da versão 3.0](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Alterações da versão 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Alterações da versão 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Alterações da versão 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
@@ -440,6 +442,8 @@ No mesmo dia, sh31415 compartilhou um vídeo do jogo mostrando o caminho para o 
 Em 10 de junho de 2024, KOTA-SAN informou que o Ace Fest estava previsto e pediu sugestões de atividades. [Discussão sobre o planejamento do Ace Fest](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
 No mesmo dia, mugishino sugeriu 17 de agosto para um encontro em Tóquio e pediu que os interessados respondessem com uma reação. [Data proposta e consulta de interesse para o encontro em Tóquio](https://discord.com/channels/737538781024092170/773171457487929344/1249613033026621460)
+
+Em 22 de julho de 2024, Hatt anunciou uma mudança de local para o encontro presencial marcado para 17 de agosto e se prontificou a responder a dúvidas. [Mudança de local do encontro](https://discord.com/channels/737538781024092170/774152638450237460/1264801202135367750)
 
 A 24 de junho de 2024, &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; sugeriu pedir aos jogadores capturas do jogo e publicar as imagens nas redes sociais por turnos. Também propôs que a equipa e os apoiantes tirassem as capturas.
 
@@ -565,6 +569,8 @@ Em outubro de 2025, sekisei anunciou uma transmissão no Discord sobre a reforma
 
 Em dezembro de 2025, levando em conta também a proposta de ゆり, sekisei sugeriu recrutar membros para um comitê organizador de eventos responsável pelo planejamento, pela divulgação, pela coordenação no dia e pelo calendário.
 
+Em 12 de novembro de 2025, cokk anunciou que os jogadores construiriam juntos um percurso em uma montanha nevada para depois participar de uma corrida e de uma batalha de bolas de neve por equipes. [Anúncio da pista e das provas de inverno](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
+
 No evento do fim de 2025, ハルビィ, セキセイ e タケ ajudaram na corrida na montanha nevada. セキセイ desenvolveu o plugin de batalha de bolas de neve PvP. 山田 construiu o espaço e ゆり ajudou na narração ao vivo e na condução do evento. Participantes também ajudaram no ensaio. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) Em 28 de dezembro, Tsukikami Yuri divulgou a transmissão oficial do evento. [Anúncio da transmissão](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Gravação oficial do evento de fim de ano](https://www.youtube.com/watch?v=HFN7eY1vd1s)
 
 Um anúncio de dezembro de 2025 explicou como participar de uma sessão de fotos prevista no santuário Tōgenkyō para criar uma nova imagem de cabeçalho. [Convite para a sessão de fotos](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
@@ -647,6 +653,8 @@ Em 30 de abril de 2026, sekisei anunciou uma venda experimental por tempo limita
 
 Em agosto de 2026, sekisei e ふーや anunciaram um CTF conjunto de caça ao tesouro on-line, com enigmas como cifras para encontrar bandeiras. Aceserver CTF2026 começou em 28 de agosto. [Anúncio da organização conjunta](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Relato de abertura](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 
+Em 31 de agosto de 2026, yanyan compartilhou no Discord oficial a chamada para participar do «SUMMER NIGHT FESTA 2026 – Mugensai», evento de Minecraft Java Edition que acertou uma divulgação mútua com o Aceserver. [Chamada compartilhada por yanyan](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Site oficial do Mugensai](https://snf2026.nyaisaba.com/)
+
 Em 6, 20 e 30 de setembro de 2026, End&#12539;コッカー enviou imagens e textos sobre construções, carpintaria e imóveis no End e ferrovias para possível uso nas redes sociais.
 
 Em 1º de novembro de 2026, End&#12539;コッカー anunciou Trick-or-run, um evento de outono em que os jogadores competiriam entregando itens temáticos de Halloween. Em 8 de novembro, pediu que os participantes se reunissem no lobby antes do início e, no dia 9, divulgou os resultados. Nos resultados publicados, nanashi ficou em primeiro lugar com 8.550 pontos. A 18 de novembro, foi anunciado que os prémios estavam junto à fonte. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Resultados do evento](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160) [Aviso para levantar os prémios](https://discord.com/channels/737538781024092170/774152638450237460/1572510274672664666)
@@ -658,6 +666,8 @@ Em 18 de novembro de 2026, Take no Niwa compartilhou no canal público de arte d
 Em 30 de novembro de 2026, Golden Cocker Sub informou que instalou o núcleo de uma construção de grande porte e fez uma incursão no End. Compartilhou sete imagens no mesmo mural, e Yukke sugeriu em resposta como alternar a exibição do esquema. [Relatório da instalação do núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicação com sete imagens](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Resposta sobre a exibição do esquema](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 ## Construção e projetos em equipe
+
+Em 7 de fevereiro de 2021, Gui anunciou que um labirinto havia sido instalado nas coordenadas X=5000 e Z=5000 e convidou os jogadores a experimentá-lo. [Anúncio do labirinto](https://discord.com/channels/737538781024092170/774152638450237460/807874195412484136)
 
 Em dezembro de 2020, bamoshi4869 convidou jogadores para ajudar na preparação de terrenos e em outras tarefas coletivas. &#12365;&#12383;&#12422;&#12358; se ofereceu para ajudar, e Gui sugeriu criar um canal para coordenar o trabalho. bamoshi4869 também pediu ajuda para drenar um monumento oceânico.
 
@@ -1124,6 +1134,10 @@ Em 28 de dezembro de 2020, azu000 perguntou se era permitido fazer uma fazenda a
 Em 16 de janeiro de 2021, akarin3050 se ofereceu no bate-papo do jogo para fazer uma skin. [Oferta para criar uma skin](https://discord.com/channels/737538781024092170/737538781024092173/799834303982600193)
 
 Em 2 de fevereiro de 2021, &#12464;&#12452;gui\_\_\_ explicou a &#12400;&#12418;&#12375; no bate-papo do jogo como escrever um comando para obter a cabeça de um jogador pelo nome de usuário. [Ajuda com o comando no jogo](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
+
+Em 1º de junho de 2021, KOTA-SAN anunciou que o servidor aguardaria plugins compatíveis antes de atualizar para o Minecraft 1.17 e divulgou instruções para jogadores das edições Java e Bedrock. Em 5 de setembro, durante a migração das contas da Mojang para a Microsoft, explicou as configurações parentais exigidas para jogadores menores de idade no modo multijogador. [Política de atualização para o Minecraft 1.17](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [Orientações para jogadores da edição Bedrock](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [Orientações sobre a migração de contas](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+Em 3 de setembro de 2021, Hatt convidou os jogadores a responder a uma pesquisa voluntária para ajudar a definir as regras do servidor. [Pesquisa sobre as regras do servidor](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 
 Em 2 de agosto de 2021, um jogador perguntou por que uma skin não aparecia, e haru3776 compartilhou uma imagem de skin no bate-papo do jogo. [Pergunta sobre a skin que não aparecia](https://discord.com/channels/737538781024092170/737538781024092173/871647553387634709) [Imagem de skin compartilhada por haru3776](https://discord.com/channels/737538781024092170/737538781024092173/871648212279242772)
 

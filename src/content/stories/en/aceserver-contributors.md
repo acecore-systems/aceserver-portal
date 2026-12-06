@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1b3b03f2b48b667d42c1c8ba28e4592ed6cd7c29400493a367e314173731bd4c
+sourceHash: sha256:41c508d293fa2039275f9174f2b772200b5b9769fe4c6c0e4616cbacc3dcf967
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -157,7 +157,7 @@ In May 2021, KOTA-SAN reported that the Ace Fest they started had completed its 
 
 In May 2021, &#24535;&#19978;&#12495;&#12472;&#12513; announced an Aceserver survival stream that viewers could join, and Game\_Tokumei announced plans to stream an antlion pit build. In July, &#31070;&#30000;&#12495;&#12525;&#12453; announced a stream for building Rapunzel’s Tower.
 
-On June 17, 2021, KOTA-SAN proposed a screenshot contest to mark the launch of an Instagram account.
+On June 17, 2021, KOTA-SAN announced a trial launch of Aceserver’s Instagram account on the official Discord and proposed a screenshot contest to mark the occasion. [Instagram trial launch](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)
 
 In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 by inviting listener messages and explaining the program and schedule. はっ also announced the next broadcast and its topic for listener messages.
 
@@ -419,6 +419,8 @@ For the 2022 year-end event, Take no Niwa said he would join through Discord and
 
 On March 4, 2024, Take no Niwa shared the 30-minute background music video “Seijaku no Fanfare.” The description credits Take no Niwa for filming the Ace Server scenery used as the background. [Music video post and background footage credit](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
+On March 5, 2024, mugishino announced the Hatt Collab creative event planned for May 16 and told participants where to find the rules and materials. [Hatt Collab announcement](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753)
+
 On March 12, 2024, a downloadable PvE map made by Harubie was announced on Discord, and version 2.0 was released the same day. The version 2.0 download contained world data in the Java Edition format. [PvE map announcement](https://discord.com/channels/737538781024092170/1216934048719442030) [Version 2.0 download post](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
 In the version 3.0 post, Pluto said that a resource pack was included for the world and recommended groups of about three to five players. Version 3.1 added to the instructions and fixed bugs. The notes for versions 3.2 and 3.3 reported difficulty adjustments and map improvements. The version 3.3 download contained the world data for “&#12473;&#12479;&#12531;&#12500;&#12540;&#12489;” (Stampede) and its resource pack. The downloads for versions 3.0 through 3.2 also contained the world data and a zipped resource pack. [Version 3.0 announcement](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Changes in version 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Changes in version 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Changes in version 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
@@ -440,6 +442,8 @@ On the same day, sh31415 shared in-game footage of heading underground from a bu
 On June 10, 2024, KOTA-SAN announced plans for Ace Fest and asked for input on what activities to include. [Ace Fest planning discussion](https://discord.com/channels/737538781024092170/773171457487929344/1249691382365421640)
 
 That day, mugishino suggested August 17 for a Tokyo meetup and asked interested members to respond with a reaction. [Proposed Tokyo meetup date and headcount](https://discord.com/channels/737538781024092170/773171457487929344/1249613033026621460)
+
+On July 22, 2024, Hatt announced a venue change for the meetup scheduled for August 17 and offered to handle questions. [Meetup venue change](https://discord.com/channels/737538781024092170/774152638450237460/1264801202135367750)
 
 On June 24, 2024, &#12388;&#12365;&#12363;&#12415;&#12422;&#12358;&#12426; suggested inviting players to submit in-game screenshots and having someone on rotation post them to social media. The proposal also suggested having staff and supporters take screenshots.
 
@@ -565,6 +569,8 @@ In October 2025, sekisei announced a Discord broadcast about the server’s refo
 
 In December 2025, building on ゆり’s proposal, sekisei suggested recruiting an event organizing committee to handle planning, promotion, event-day coordination, and scheduling.
 
+On November 12, 2025, cokk announced plans for players to build a snowy mountain course together, followed by a race and a team snowball fight. [Winter course and games announcement](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
+
 For the event at the end of 2025, ハルビィ, セキセイ and タケ helped with the snowy mountain race. セキセイ developed the snowball fight PvP plugin. 山田 built the venue and ゆり supported live commentary and event operations. Participants also helped with the rehearsal. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) On December 28, Tsukikami Yuri shared the official broadcast for the event. [Broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Official year-end event recording](https://www.youtube.com/watch?v=HFN7eY1vd1s)
 
 A December 2025 announcement explained how players could join a planned photo shoot for a new header image at Tōgenkyō Shrine. [Photo shoot invitation](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
@@ -647,6 +653,8 @@ On April 30, 2026, sekisei announced a limited trial sale in May of merchandise 
 
 In August 2026, sekisei and ふーや announced a jointly hosted online CTF treasure hunt where players solve puzzles such as ciphers to find flags. Aceserver CTF2026 began on August 28. [Co-host announcement](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Opening report](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 
+On August 31, 2026, yanyan shared a call for players for “SUMMER NIGHT FESTA 2026 – Mugensai,” a Minecraft Java Edition event whose organizers had agreed to cross-promote with Aceserver. [Recruitment announcement shared by yanyan](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Official Mugensai website](https://snf2026.nyaisaba.com/)
+
 On September 6, 20, and 30, 2026, End&#12539;コッカー submitted images and copy about builds, carpentry and real estate in the End, and railways for consideration for social media posts.
 
 On November 1, 2026, End&#12539;コッカー announced Trick-or-run, a fall event in which players would compete by delivering Halloween-themed items. On November 8, they asked participants to gather in the lobby before the start and reported the results on November 9. In the published results, nanashi led with 8,550 points. On November 18, an announcement said the prizes had been placed near the fountain. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1566426431301357681) [Event results](https://discord.com/channels/737538781024092170/774152638450237460/1569004504991531160) [Prize pickup announcement](https://discord.com/channels/737538781024092170/774152638450237460/1572510274672664666)
@@ -658,6 +666,8 @@ On November 18, 2026, Take no Niwa shared a video showing the drawing process fo
 On November 30, 2026, Golden Cocker Sub reported installing the core of a large build and carrying out an expedition in the End. They shared seven images on the same board, and Yukke replied with a suggestion for toggling the schematic overlay. [Core installation report](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Post with seven images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Reply about the schematic overlay](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 ## Building and joint projects
+
+On February 7, 2021, Gui announced that a maze had been installed at X=5000, Z=5000 and invited players to try it. [Maze announcement](https://discord.com/channels/737538781024092170/774152638450237460/807874195412484136)
 
 In December 2020, bamoshi4869 invited players to help with land clearing and other shared work. &#12365;&#12383;&#12422;&#12358; offered to help, and Gui suggested setting up a channel to coordinate the work. bamoshi4869 also invited people to help drain an ocean monument.
 
@@ -1124,6 +1134,10 @@ On December 28, 2020, azu000 asked whether players could build a farm if they fo
 On January 16, 2021, akarin3050 offered in the in-game chat to make a skin. [Offer to make a skin](https://discord.com/channels/737538781024092170/737538781024092173/799834303982600193)
 
 On February 2, 2021, &#12464;&#12452;gui\_\_\_ showed &#12400;&#12418;&#12375; in the in-game chat how to write a command to get a player head by username. [In-game command help](https://discord.com/channels/737538781024092170/737538781024092173/805818914985607209)
+
+On June 1, 2021, KOTA-SAN announced that the server would wait for compatible plugins before updating to Minecraft 1.17 and published guidance for Java and Bedrock players. On September 5, during the migration from Mojang to Microsoft accounts, KOTA-SAN explained the parental settings for multiplayer for younger players. [Minecraft 1.17 update policy](https://discord.com/channels/737538781024092170/774152638450237460/848944428600262746) [Guidance for Bedrock players](https://discord.com/channels/737538781024092170/774152638450237460/848946561190461451) [Account migration guidance](https://discord.com/channels/737538781024092170/774152638450237460/883911063043731517)
+
+On September 3, 2021, Hatt asked players to take an optional survey to help shape the server rules. [Survey invitation on server rules](https://discord.com/channels/737538781024092170/774152638450237460/883321318915837952)
 
 On August 2, 2021, a player asked why a skin was not appearing, and haru3776 shared a skin image in the in-game chat. [Question about the missing skin](https://discord.com/channels/737538781024092170/737538781024092173/871647553387634709) [Skin image shared by haru3776](https://discord.com/channels/737538781024092170/737538781024092173/871648212279242772)
 
