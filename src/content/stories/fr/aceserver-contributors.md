@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:6f5f63d07413bb86bf0e392cc55da8e3d432df181861dcc4b7907e42e93b101f
+sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -331,6 +331,8 @@ En juillet 2023, Inuneko a annoncé un événement PvP puis indiqué que dont_st
 
 En 2023, End&#12539;コッカー a présenté la préparation d’un événement RPG et annoncé son report. En 2024, End&#12539;コッカー a annoncé la bêta RPG « Souvenirs troublés ». Pluto a donné son avis après avoir participé aux tests préliminaires.
 
+Le 28 mars 2024, Tsukikami Yuuri a invité les joueurs, sur le tableau d’affichage, à participer à un test du serveur RPG sous la conduite de Cocker. [Appel à participer au test du serveur RPG](https://discord.com/channels/737538781024092170/779569416438415421/1222850706449367121)
+
 Le 2 juillet 2023, inuneko7777 a invité les joueurs à s’inscrire en jeu à un tournoi PvP prévu le 15 et a annoncé des prix. [Appel aux participants du tournoi PvP](https://discord.com/channels/737538781024092170/737538781024092173/1124916858911477760)
 
 En juillet 2023, タケ a annoncé l’adoption d’un logo pour Ace Monorail et demandé des idées de noms pour les stations de la ligne 1. [Annonce du logo et appel à proposer des noms](https://discord.com/channels/737538781024092170/779569416438415421/1124669241182920714)
@@ -413,6 +415,8 @@ En juin 2022, Hatt a lancé un appel à partager des vidéos et captures réalis
 
 En novembre 2023, あすたん a annoncé l’ouverture du concours photo d’Aceserver, dans lequel Hatto était présenté comme membre du jury. Biwahoshi figurait parmi les personnes qui ont proposé des œuvres. [Annonce du concours photo](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
+Les résultats ont été annoncés pendant l’émission officielle du 10 décembre. Dans la **catégorie retouche libre**, Yukke a remporté la première place avec « Jardin de fleurs », devant Maro et Yuri. Dans la **catégorie sans retouche**, Taibon est arrivé premier, devant Aisu et Take. Le prix spécial du jury a récompensé « Fuir la raison », une œuvre de la personne présentée à l’antenne sous le nom de Kitsune. [Annonce de la présentation des résultats](https://discord.com/channels/737538781024092170/774152638450237460/1183385355974627330) [Enregistrement de la remise des prix (à partir de 2:31)](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+
 Le 7 novembre 2023, &#12405;&#12359;&#12427;&#12398; a esquissé AcrobatSniper, une compétition à l’arc avec des doubles sauts. La proposition prévoyait Master\_Yinfe aux commentaires et à la caméra. Le 15 novembre, &#12422;&#12426; a préparé le déroulé d’une chasse aux lieux à partir de photos, avec une ouverture anticipée du monde et un signalement par les joueurs lorsqu’ils trouvaient un lieu. L’ancien fil conserve aussi un visuel de titre d’ACEGUESSR et un tableau du nombre de bonnes réponses.
 
 Le 16 novembre 2023, asutarisucu a publié sur GitHub la version 1.0.0 du plugin Aceguessr pour Minecraft. Selon les notes de version, les fusées de feu d’artifice n’étaient plus consommées à l’utilisation. [Version 1.0.0 d’Aceguessr](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
@@ -426,6 +430,8 @@ Lors de la seconde diffusion, les joueurs ont parlé des fusées de feu d’arti
 À l’hiver 2023, edamameRex_java a demandé des constructions pour une carte de jeu du chat en cours de création. Vers la même période, le report d’Aceserver en fuite a été annoncé.
 
 Pour le réveillon 2023–2024, l’annonce présentait l’équipe d’Ace Monorail Take (Take no Niwa, sekisei et Shino) comme organisatrice, avec l’aide de Taibon (\_BE_taibon0727), あすたん et l’équipe d’Aceserver. タケ a partagé le site de l’événement et signalé la correction d’un tampon du rallye. Le report d’Aguesser vol2 a également été annoncé à cette période.
+
+Le 24 décembre, Take no Niwa a annoncé l’ouverture des inscriptions au concours photo du Nouvel An. [Inscriptions au concours photo du Nouvel An](https://discord.com/channels/737538781024092170/779569416438415421/1188494708914270349)
 
 Le 30 décembre 2023, Take no Niwa a partagé un plan du monorail Ace et invité les passagers à prendre la ligne 2 au quai du deuxième étage. Le train devait passer par la gare de Tokai sans s’y arrêter. [Plan et indications d’embarquement](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
 

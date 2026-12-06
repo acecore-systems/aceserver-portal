@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:6f5f63d07413bb86bf0e392cc55da8e3d432df181861dcc4b7907e42e93b101f
+sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -331,6 +331,8 @@ Im Juli 2023 kündigte Inuneko ein PvP-Event an und meldete danach den Sieg von 
 
 2023 informierte End&#12539;コッカー über die Vorbereitungen für ein RPG-Event und kündigte dessen Verschiebung an. 2024 kündigte End&#12539;コッカー die RPG-Beta „Gestörte Erinnerungen“ an. Pluto gab nach der Teilnahme an den Vorabtests Rückmeldung.
 
+Am 28. März 2024 lud Tsukikami Yuuri über das Schwarze Brett zu einem Test des RPG-Servers unter Cockers Anleitung ein. [Einladung zum RPG-Servertest](https://discord.com/channels/737538781024092170/779569416438415421/1222850706449367121)
+
 Am 2. Juli 2023 suchte inuneko7777 im Spiel Teilnehmende für ein für den 15. geplantes PvP-Turnier und kündigte Preise an. [Aufruf zur Teilnahme am PvP-Turnier](https://discord.com/channels/737538781024092170/737538781024092173/1124916858911477760)
 
 Im Juli 2023 gab タケ bekannt, dass Ace Monorail ein Logo festgelegt hatte, und sammelte Vorschläge für die Stationsnamen der Linie 1. [Logo-Ankündigung und Aufruf für Stationsnamen](https://discord.com/channels/737538781024092170/779569416438415421/1124669241182920714)
@@ -413,6 +415,8 @@ Im Juni 2022 bat Hatt um Videos und Screenshots, die auf Aceserver aufgenommen w
 
 Im November 2023 rief あすたん zu Einsendungen für den Aceserver-Fotowettbewerb auf und Hatto wurde als Jurymitglied genannt. Biwahoshi gehörte zu den Teilnehmern, die ein Werk einreichten. [Ankündigung des Fotowettbewerbs](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
+Die Ergebnisse wurden in der offiziellen Sendung vom 10. Dezember bekanntgegeben. In der **Kategorie mit freier Bearbeitung** gewann Yukke mit „Blumengarten“, gefolgt von Maro und Yuri. In der **Kategorie ohne Bearbeitung** belegte Taibon den ersten Platz, gefolgt von Aisu und Take. Der Sonderpreis der Jury ging an „Flucht vor der Vernunft“, eingereicht von der Person, die in der Sendung als Kitsune vorgestellt wurde. [Ankündigung der Ergebnisverkündung](https://discord.com/channels/737538781024092170/774152638450237460/1183385355974627330) [Aufzeichnung der Preisverleihung (ab 2:31)](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+
 Am 7. November 2023 skizzierte &#12405;&#12359;&#12427;&#12398; AcrobatSniper, einen Wettbewerb mit Bögen und Doppelsprüngen. Im Entwurf war Master\_Yinfe für Kommentar und Kamera vorgesehen. Am 15. November entwarf &#12422;&#12426; ein Suchspiel, bei dem die Welt vorab zugänglich sein und die Spieler anhand eines Fotos einen Ort finden und melden sollten. Im alten Thread sind auch eine Titelgrafik zu ACEGUESSR und eine Übersicht der richtigen Antworten erhalten.
 
 Am 16. November 2023 veröffentlichte asutarisucu auf GitHub die Version 1.0.0 des Minecraft-Plugins Aceguessr. Laut Versionshinweisen wurden Feuerwerksraketen beim Einsatz nicht mehr verbraucht. [Aceguessr 1.0.0](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
@@ -426,6 +430,8 @@ Im zweiten Livestream sprachen die Spielenden darüber, dass die Feuerwerksraket
 Im Winter 2023 suchte edamameRex_java nach Bauwerken für eine noch in Arbeit befindliche Karte für ein Fangspiel. In dieser Zeit wurde auch die Verschiebung von Aceserver auf der Flucht bekannt gegeben.
 
 Zum Jahreswechsel 2023–2024 wurde das Team der Ace Monorail Take Company (Take no Niwa, sekisei und Shino) als Veranstalter genannt, mit Unterstützung von Taibon (\_BE_taibon0727), あすたん und dem Aceserver-Team. タケ stellte die Veranstaltungswebsite vor und meldete die Korrektur eines Stempels in der Stempelrallye. Zu dieser Zeit wurde auch die Verschiebung von Aguesser vol2 bekannt gegeben.
+
+Am 24. Dezember gab Take no Niwa bekannt, dass Einsendungen für den Neujahrs-Fotowettbewerb angenommen wurden. [Einsendungen für den Neujahrs-Fotowettbewerb](https://discord.com/channels/737538781024092170/779569416438415421/1188494708914270349)
 
 Am 30. Dezember 2023 teilte Take no Niwa einen Streckenplan der Ace-Einschienenbahn und verwies Fahrgäste auf Linie 2 am Bahnsteig im zweiten Stock. Die Bahn sollte den Bahnhof Tokai ohne Halt passieren. [Streckenplan und Einstiegshinweise](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
 

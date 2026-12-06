@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:6f5f63d07413bb86bf0e392cc55da8e3d432df181861dcc4b7907e42e93b101f
+sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -331,6 +331,8 @@ In July 2023, Inuneko announced a PvP event and reported afterward that dont_sto
 
 In 2023, End&#12539;コッカー shared preparations for an RPG event and announced a postponement. In 2024, End&#12539;コッカー announced the RPG beta Disturbed Memories, and Pluto gave feedback after taking part in preliminary testing.
 
+On March 28, 2024, Tsukikami Yuuri invited players on the noticeboard to join an RPG server test under Cocker’s guidance. [RPG test invitation](https://discord.com/channels/737538781024092170/779569416438415421/1222850706449367121)
+
 On July 2, 2023, inuneko7777 invited players in-game to enter a PvP tournament planned for the 15th and announced that prizes would be available. [Call for PvP competitors](https://discord.com/channels/737538781024092170/737538781024092173/1124916858911477760)
 
 In July 2023, タケ announced that Ace Monorail had adopted a logo and invited station name suggestions for Line 1. [Logo announcement and call for station names](https://discord.com/channels/737538781024092170/779569416438415421/1124669241182920714)
@@ -413,6 +415,8 @@ In June 2022, Hatt put out a call for videos and screenshots taken on Aceserver.
 
 In November 2023, あすたん invited entries to the Aceserver Photo Contest and Hatto was named as a judge. Biwahoshi was among the people who entered work. [Photo contest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
+The results were announced on the official December 10 broadcast. In the **open editing category**, Yukke placed first with “Flower Garden,” Maro took second, and Yuri placed third. In the **unedited category**, Taibon took first, Aisu second, and Take third. The judges’ special award went to “Escape from Reason” by the entrant introduced on the broadcast as Kitsune. [Results broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1183385355974627330) [Recorded awards (from 2:31)](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+
 On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a competition using bows and double jumps. The proposal listed Master\_Yinfe for commentary and camera work. On November 15, &#12422;&#12426; drafted a photo-based location hunt in which players would get early access to the world and report when they found a location shown in a clue. The old thread also contains an ACEGUESSR title image and a score sheet tallying correct answers.
 
 On November 16, 2023, asutarisucu published version 1.0.0 of the Minecraft plugin Aceguessr on GitHub. The release notes say that using firework rockets no longer consumed them. [Aceguessr 1.0.0 release](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
@@ -426,6 +430,8 @@ In the second broadcast, players discussed the firework rockets that were not co
 In winter 2023, edamameRex_java invited players to submit builds for a tag game map still in development. Aceserver on the Run was also announced as postponed around that time.
 
 For the 2023–2024 New Year event, the Ace Monorail Take Company team (Take no Niwa, sekisei, and Shino) was named as organizer, with support from Taibon (\_BE_taibon0727), あすたん, and the Aceserver team. タケ shared the event website and reported fixing a stamp in the stamp rally. A postponement was also announced for Aguesser vol2 around that time.
+
+On December 24, Take no Niwa announced that entries were open for the New Year photo contest. [New Year photo contest entries](https://discord.com/channels/737538781024092170/779569416438415421/1188494708914270349)
 
 On December 30, 2023, Take no Niwa shared an Ace Monorail route map and directed passengers to Line 2 on the second-floor platform. The service was to skip Tokai Station. [Route map and boarding instructions](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
 

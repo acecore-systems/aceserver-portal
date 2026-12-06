@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:6f5f63d07413bb86bf0e392cc55da8e3d432df181861dcc4b7907e42e93b101f
+sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -331,6 +331,8 @@ Taiyaki 在公开公告板上介绍了使用鞘翅的对战形式，并公告计
 
 2023 年，End&#12539;コッカー介绍了 RPG 活动的筹备并发布延期通知。2024 年，End&#12539;コッカー公告了 RPG 测试版《记忆错乱》，Pluto 参加预先测试并提交了反馈。
 
+2024 年 3 月 28 日，Tsukikami Yuuri 在公告板邀请玩家参加 RPG 服务器测试，并请参加者听从 Cocker 的指引。 [RPG 测试参与公告](https://discord.com/channels/737538781024092170/779569416438415421/1222850706449367121)
+
 2023年7月2日，inuneko7777 在游戏内为计划于15日举行的 PvP 比赛招募选手，并说明赛事设有奖品。 [PvP 比赛招募](https://discord.com/channels/737538781024092170/737538781024092173/1124916858911477760)
 
 2023 年 7 月，タケ 宣布 Ace 单轨的标志已经确定，并征集 1 号线的站名建议。 [标志确定与站名征集](https://discord.com/channels/737538781024092170/779569416438415421/1124669241182920714)
@@ -413,6 +415,8 @@ Ace 单轨二周年庆典前，sekisei 在官方公告中转发了 Take 的通�
 
 2023 年 11 月，あすたん 发布了 Aceserver 摄影比赛的征集公告，Hatto 被列为评委。Biwahoshi 等玩家提交了作品。 [摄影比赛公告](https://discord.com/channels/737538781024092170/774152638450237460/1174938045674438749)
 
+12 月 10 日的官方直播公布了比赛结果。**不限后期组**的第一名是 Yukke 的《花园》，第二名是 Maro，第三名是 Yuri。**无后期组**的第一名是 Taibon，第二名是 Aisu，第三名是 Take。评委特别奖授予了《逃离理性》，直播中称这位参赛者为 Kitsune。 [成绩公布通知](https://discord.com/channels/737538781024092170/774152638450237460/1183385355974627330) [颁奖录像（从 2:31 开始）](https://www.youtube.com/watch?v=6qTAqXaM9l8)
+
 2023年11月7日，&#12405;&#12359;&#12427;&#12398; 拟订了使用二段跳和弓的对战活动 AcrobatSniper，计划由 Master\_Yinfe 负责解说和摄像。11月15日，&#12422;&#12426; 为根据照片寻找游戏内地点的活动拟订流程，计划提前开放世界，并让玩家在找到题目所指地点后报备。 旧讨论串还保留了 ACEGUESSR 的标题图片和统计正确答案数的表格。
 
 2023年11月16日，asutarisucu 在 GitHub 上发布了 Minecraft 插件 Aceguessr 的 1.0.0 版本。发布说明提到，使用烟花火箭时不再消耗它们。 [Aceguessr 1.0.0 发布页](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
@@ -426,6 +430,8 @@ Ace 单轨二周年庆典前，sekisei 在官方公告中转发了 Take 的通�
 2023 年冬天，edamameRex_java 为正在制作的捉人游戏地图征集建筑作品。同一时期，也有公告宣布 Aceserver 追逃企划延期。
 
 2023 至 2024 年跨年企划的公告介绍，Ace 单轨竹式会社运营团队（Take no Niwa、sekisei、Shino）主办，Taibon（\_BE_taibon0727）、あすたん和 Aceserver 运营团队提供协助。タケ介绍了活动网站，并报告修正了集章活动中的印章。同一时期，Aguesser vol2 也发布了延期通知。
+
+12 月 24 日，Take no Niwa 宣布跨年摄影比赛开始征集作品。 [跨年摄影比赛征集](https://discord.com/channels/737538781024092170/779569416438415421/1188494708914270349)
 
 2023年12月30日，Take no Niwa分享了Ace单轨铁路的线路图，并告知乘客从二楼站台搭乘2号线。当时列车会通过东海站。 [线路图和乘车说明](https://discord.com/channels/737538781024092170/737538781024092173/1190606229052076052)
 
