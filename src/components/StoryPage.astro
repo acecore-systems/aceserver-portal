@@ -5,12 +5,14 @@ import { getLocalizedPages } from '../i18n/content'
 import {
   DATE_LOCALE_BY_LOCALE,
   HTML_LANG_BY_LOCALE,
+  LOCALES,
   localizePath,
   type Locale,
 } from '../i18n/config'
 import { getUi } from '../i18n/translations'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { contributorStoryCopy } from '../data/contributor-story'
+import pending from '../i18n/pending-translations.json'
 import Icon from './Icon.astro'
 import StoryContributorPanels from './StoryContributorPanels.astro'
 import '../styles/article-diagrams.css'
@@ -47,6 +49,19 @@ const storySlug = story.id.split('/').at(-1) ?? story.id
 const contributorCopy =
   storySlug === 'aceserver-contributors' ? contributorStoryCopy[locale] : null
 const allStories = await getCollection('stories')
+const availableLocales = LOCALES.filter((candidate) =>
+  allStories.some(
+    ({ id }) =>
+      id === (candidate === 'ja' ? storySlug : candidate + '/' + storySlug),
+  ),
+)
+const pendingEntry = (
+  pending.stories as Record<string, { previousSourceHash: string | null }>
+)['src/content/stories/' + storySlug + '.md']
+const pendingTranslation = Boolean(
+  pendingEntry?.previousSourceHash &&
+  story.data.sourceHash === 'sha256:' + pendingEntry.previousSourceHash,
+)
 const relationSource =
   allStories.find((candidate) => candidate.id === storySlug) ?? story
 const sameLocaleStories = allStories.filter((candidate) =>
@@ -168,6 +183,8 @@ const breadcrumbJsonLd = serializeJsonForHtmlScript({
   imageAlt={story.data.imageAlt}
   canonical={storyPath}
   ogType="article"
+  availableLocales={availableLocales}
+  pendingTranslation={pendingTranslation}
 >
   <script type="application/ld+json" set:html={articleJsonLd} />
   <script type="application/ld+json" set:html={breadcrumbJsonLd} />

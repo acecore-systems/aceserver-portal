@@ -68,6 +68,8 @@ Storiesの新規執筆と改訂は、[読みものの執筆・参考リンク・
 
 ### 翻訳PRの自動検証とマージ
 
+通常の編集では日本語原本を編集し、npm run prepare:translation で引継ぎ記録を作ります。既存訳を保持したままPRを統合すると自動で翻訳を依頼します。
+
 CMSが日本語正本を`main`へ直接保存すると、`Create Translation Task`がCopilotへ
 8言語の追従PRを依頼します。`Merge Translation PR`は、Copilotの署名済みactor、
 同一repositoryの`copilot/` branch、固定タイトル、タスク生成時に記録した日本語正本の
@@ -106,6 +108,8 @@ Cloudflare Pages のproduction / previewでは、build前に `public/admin/runti
 チャットで使う検索index、しきい値、根拠選択は共有Worker側の設定です。Portal repositoryは公開corpusの生成と同期を所有しますが、ブラウザ入口では検索や回答生成を行いません。Aceserver WIKIは引き続きルール、コマンド、参加条件、ワールド詳細、運用情報の正です。
 
 Portal固有の `/api/search` はチャットとは別機能で、`PORTAL_SEARCH_INDEX` と共有Workerの `VoyageEmbedding` service bindingを使って公開ページを検索します。Productionのqueryは `voyage-4-lite` / 1024次元で、Previewは検索を無効化します。失敗時に別の埋め込みモデルへ切り替えません。
+
+Voyageの検索クエリ・文書同期・同期プローブでは、`config/ai-models.generated.json` の `search.embedding` を参照します。既存索引はVoyage 4 Lite・1,024次元です。配布設定が互換条件を満たさない場合は埋め込み送信前に停止します。モデル変更時は新しいモデルで文書を再埋め込みした索引を準備し、共有Workerと呼び出し元の参照先を合わせて切り替えます。既存のコーパスIDとBGE-M3索引の同期には従来の契約を使います。
 
 `npm run build` は `dist/vector-corpus.json` まで生成します。同期先はBGEとVoyageの許可済み索引に限定し、`--confirm-production`、管理ID、corpusと削除計画を検証します。20%超の削除は対象indexとcorpusを含む承認済みplan SHA-256が一致した場合だけ許可します。複数索引を同期する際は `approved_plan_target` で承認対象を指定します。
 

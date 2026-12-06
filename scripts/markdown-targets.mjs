@@ -122,3 +122,59 @@ export function extractStoryMarkdownTargets(source) {
     missingReferences: targets.missingReferences.map(withOriginalLine),
   }
 }
+
+export function localizeStoryTarget(locale, target) {
+  if (target.startsWith('/')) {
+    return `/${locale}${target}`
+  }
+
+  try {
+    const url = new URL(target)
+    if (
+      url.hostname === 'systems.acecore.net' &&
+      !url.pathname.startsWith(`/${locale}/`)
+    ) {
+      url.pathname = `/${locale}${url.pathname}`
+      return url.toString()
+    }
+  } catch {
+    // Markdown fragments and other non-URL targets are compared as-is.
+  }
+
+  return target
+}
+
+export function localizeMarkdownLinks(source, locale) {
+  const changes = []
+  const definitions = new Set()
+  const tree = fromMarkdown(source)
+  visitMarkdownTree(tree, (node) => {
+    if (node.type === 'linkReference') definitions.add(node.identifier)
+  })
+  visitMarkdownTree(tree, (node) => {
+    if (
+      node.type !== 'link' &&
+      !(node.type === 'definition' && definitions.has(node.identifier))
+    )
+      return
+    const target = localizeStoryTarget(locale, node.url)
+    if (target === node.url) return
+    const start = node.position.start.offset
+    const segment = source.slice(start, node.position.end.offset)
+    const offset = segment.lastIndexOf(node.url)
+    if (offset < 0)
+      throw new Error('Could not identify the exact Markdown link target.')
+    changes.push({
+      start: start + offset,
+      end: start + offset + node.url.length,
+      target,
+    })
+  })
+  for (const change of changes.sort(
+    (left, right) => right.start - left.start,
+  )) {
+    source =
+      source.slice(0, change.start) + change.target + source.slice(change.end)
+  }
+  return source
+}

@@ -23,22 +23,24 @@ const pageSlugs = await Promise.all(
     return value.slug
   }),
 )
-const storySlugs = [
-  'aceserver-contributors',
-  'aceserver-hijacked',
-  'aceserver-portal-launch',
-  'aceserver-beginners-guide',
-  'alpha-diary-guide',
-  'wiki-alpha-guide',
-  'minecraft-skin-maker-guide',
-  'minecraft-java-bedrock-crossplay',
-  'minecraft-java-bedrock-shared-server',
-  'minecraft-server-cannot-join',
-  'minecraft-play-with-friends',
-  'minecraft-server-osusume',
-  'minecraft-server-setup',
-  'metaverse-is-close',
-]
+const storySlugsByLocale = new Map(
+  await Promise.all(
+    LOCALES.map(async (locale) => {
+      const dir = path.join(
+        root,
+        'src/content/stories',
+        locale === 'ja' ? '' : locale,
+      )
+      const files = await readdir(dir)
+      return [
+        locale,
+        files
+          .filter((file) => file.endsWith('.md'))
+          .map((file) => file.slice(0, -3)),
+      ]
+    }),
+  ),
+)
 const fixedPagePaths = [
   '/stories/',
   '/search/',
@@ -194,8 +196,14 @@ function inspectLanguageMetadata(html, locale, pathname, scope) {
   }
 
   const alternates = pageLinks.filter((link) => link.hreflang)
+  const story = pathname.match(/\/stories\/([^/]+)\/$/u)?.[1]
+  const available = story
+    ? LOCALES.filter((candidate) =>
+        storySlugsByLocale.get(candidate).includes(story),
+      )
+    : LOCALES
   const expectedAlternates = [
-    ...LOCALES.map((alternateLocale) => ({
+    ...available.map((alternateLocale) => ({
       hreflang: HTML_LANG_BY_LOCALE[alternateLocale],
       href: new URL(
         localePath(
@@ -226,11 +234,20 @@ function inspectLanguageMetadata(html, locale, pathname, scope) {
   }
 
   if (
+    alternates.some(
+      ({ hreflang }) =>
+        !expectedAlternates.some((item) => item.hreflang === hreflang),
+    )
+  ) {
+    fail(scope, 'hreflang advertises a translation without a route')
+  }
+
+  if (
     metaContent(html, 'property', 'og:locale') !== OGP_LOCALE_BY_LOCALE[locale]
   ) {
     fail(scope, 'og:locale is missing or invalid')
   }
-  for (const alternateLocale of LOCALES.filter(
+  for (const alternateLocale of available.filter(
     (candidate) => candidate !== locale,
   )) {
     const expected = OGP_LOCALE_BY_LOCALE[alternateLocale]
@@ -301,6 +318,14 @@ function inspectInternalLinks(html, locale, scope, knownRoutes) {
       continue
     }
     if (url.origin !== site.origin) continue
+    if (
+      /\bdata-translation-source\b/u.test(tag) &&
+      knownRoutes.has(url.pathname) &&
+      !LOCALES.filter((candidate) => candidate !== 'ja').some((candidate) =>
+        url.pathname.startsWith('/' + candidate + '/'),
+      )
+    )
+      continue
 
     const pathname = url.pathname
     if (
@@ -383,12 +408,13 @@ for (const locale of LOCALES) {
     knownRoutes.add(localePath(locale, pathname))
   }
   knownRoutes.add(localePath(locale, '/404/'))
-  for (const slug of storySlugs) {
+  for (const slug of storySlugsByLocale.get(locale)) {
     knownRoutes.add(localePath(locale, `/stories/${slug}/`))
   }
 }
 
 for (const locale of LOCALES) {
+  const storySlugs = storySlugsByLocale.get(locale)
   const publicPaths = [
     ...pageSlugs.map((slug) =>
       localePath(locale, slug === 'top' ? '/' : `/${slug}/`),
@@ -425,7 +451,7 @@ for (const locale of LOCALES) {
         `expected ${storySlugs.length} items, found ${itemCount}`,
       )
     }
-    for (const slug of storySlugs) {
+    for (const slug of storySlugsByLocale.get(locale)) {
       const expected = new URL(
         localePath(locale, `/stories/${slug}/`),
         site,

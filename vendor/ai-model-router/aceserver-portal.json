@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "policy_revision": "2026-12-06.3",
+  "features": {
+    "search.embedding": {
+      "profile": "embedding.default",
+      "provider": "mongodb",
+      "api_model_id": "voyage-4-lite",
+      "execution_mode": "realtime"
+    },
+    "skin.design": {
+      "profile": "text.default",
+      "provider": "meta",
+      "api_model_id": "muse-ember-1.0",
+      "execution_mode": "realtime"
+    },
+    "portal.translation.batch": {
+      "profile": "text.batch",
+      "provider": "openai",
+      "api_model_id": "gpt-6.2-sol",
+      "execution_mode": "provider_batch",
+      "reasoning_effort": "medium"
+    }
+  }
+}
