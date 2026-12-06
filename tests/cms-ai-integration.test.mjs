@@ -18,17 +18,11 @@ test('CMS AIは共通会話UIとService Bindingだけをサイトへ組み込む
   assert.match(admin, /\/admin\/ai-panel\.js/)
   assert.match(client, /\/admin\/api\/ai/)
   assert.match(client, /sessionEndpoint/)
-  assert.match(client, /reasoningEffort/)
-  for (const effort of ['minimal', 'low', 'medium', 'high', 'xhigh', 'max'])
-    assert.match(client, new RegExp(`<option value="${effort}"`))
-  assert.match(
-    client,
-    /if \(conversation\?\.id !== next\.id\)\s+effort\.value = next\.reasoningEffort \|\| 'medium'/,
-  )
-  assert.match(
-    client,
-    /effort\.value = session\?\.capabilities\?\.edit \? 'medium' : 'low'/,
-  )
+  assert.doesNotMatch(client, /reasoningEffort|reasoning_effort|考える深さ|高いほど|利用量が増える/)
+  assert.match(client, /type="submit">送信/)
+  assert.match(client, /data\.set\(['"]instruction['"]/)
+  assert.match(client, /data\.append\(['"]images['"]/)
+  assert.match(client, /apiRoot \+ ['"]\/jobs['"]/)
   assert.match(client, /cms-ai-image-input/)
   assert.match(client, /revokeObjectURL/)
   assert.match(client, /\/messages/)
