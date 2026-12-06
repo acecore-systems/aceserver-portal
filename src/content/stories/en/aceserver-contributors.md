@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:0c41146ac2ccb7094a32c769ef37b938074c1aa26f76caf2e0d8fdb5e87a689e
+sourceHash: sha256:197511ecb20b4072f230b6b575f7af51c02eb289287ad7d1087e4a205b88dda9
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -116,6 +116,8 @@ On May 13, 2022, Braki showed a player who was looking for a base around the Eir
 The next day, Braki asked for help collecting 20 stacks of andesite for construction. [Request to gather andesite](https://discord.com/channels/737538781024092170/737538781024092173/974919246595391498)
 
 taka8621 pointed out that gravel could be obtained by bartering with piglins. KOTA-SAN said most of the requested items would be considered, and はっ replied that the missing arrows would be added to the trades. [How to obtain gravel](https://discord.com/channels/737538781024092170/973722800294596608/973784342348328971) [KOTA-SAN’s reply](https://discord.com/channels/737538781024092170/973722800294596608/973803543788134410) [はっ’s reply](https://discord.com/channels/737538781024092170/973722800294596608/973929434266628097)
+
+In the same thread, taka8621 reported proposing cobwebs, gilded blackstone, and calcite. [Additional suggestions from taka8621](https://discord.com/channels/737538781024092170/973722800294596608/973784944004456468)
 
 In January 2023, ゆり outlined the groundwork, plugin testing, and building steps for developing an RPG server. In February, ゆり shared the results of connection tests.
 
@@ -301,7 +303,7 @@ On April 8, 2023, `Rina''` invited people to join the spring meetup in the Ace C
 
 In April 2023, ゆり and Inuneko each shared the season two Ace Server promotional video from the official channel on Discord. [Official Season 2 video, published April 19, 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [ゆり’s post](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Inuneko’s post](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
 
-In March 2023, Yukke posted instructions for reserving VIP spectator seats and explained what they included. In April, in an archived bulletin-board thread, entoYamKalRZO64 commented on proposed layouts, including which looked most like a circuit and which stood out for its unusual shape. entoYamKalRZO64 shared ten layouts drawn on a map of the terrain, along with a base map that others could draw on. [VIP seating instructions](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comments on a proposed layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Base map for new layouts](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comments on an unusual layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091)
+In March 2023, Yukke posted instructions for reserving VIP spectator seats and explained what they included. In April, in an archived bulletin-board thread, entoYamKalRZO64 commented on proposed layouts, including which looked most like a circuit and which stood out for its unusual shape. entoYamKalRZO64 shared ten layouts drawn on a map of the terrain, along with a base map that others could draw on. [VIP seating instructions](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comments on a proposed layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Base map for new layouts](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comments on an unusual layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [One course design drawn on the terrain map](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Another course layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 
 In May 2023, ゆり shared the publicity team’s plans to start running the YouTube and Twitter accounts on a regular basis. [Publicity plans](https://discord.com/channels/737538781024092170/774152638450237460/1110469768420532235)
 
@@ -655,6 +657,8 @@ On August 4, 2026, the opening day of “VALORANT&#12360;&#12540;&#39894;CUP”,
 
 Merutak posted the bracket, intermediate scores, and final results. The final bracket lists horomaru as the winner and sya_ri as runner-up. On August 5, Merutak announced the team assignments and then said the plan had changed to three-on-three. [Opening-day bracket](https://discord.com/channels/737538781024092170/1533997135127777450/1533997901838024714) [Final results on day one](https://discord.com/channels/737538781024092170/1533997135127777450/1534178493150265415) [Day-two teams](https://discord.com/channels/737538781024092170/1534400353414414377/1534456642316271616) [Three-on-three announcement](https://discord.com/channels/737538781024092170/1534400353414414377/1534490983121817690)
 
+Merutak told players they could also spectate in the game’s tournament mode. After the event, Merutak announced that participants and winners would receive an exclusive cosmetic in the economy system. [In-game spectating notice](https://discord.com/channels/737538781024092170/1533997135127777450/1534155431281426564) [Reward notice for participants and winners](https://discord.com/channels/737538781024092170/1533997135127777450/1534179267796009051)
+
 On April 30, 2026, sekisei announced a limited trial sale in May of merchandise from several team members. [Team merchandise trial sale announcement](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
 
 In August 2026, sekisei and ふーや announced a jointly hosted online CTF treasure hunt where players solve puzzles such as ciphers to find flags. Aceserver CTF2026 began on August 28. [Co-host announcement](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Opening report](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
@@ -972,6 +976,8 @@ That December, ジェスター (then posting as Dōke Shinshi@Jester Sub) report
 On December 12, 2022, ゆり said they wanted to build a town hall on the new server and asked for ideas, including suggestions for the building’s theme. [Call for town hall ideas](https://discord.com/channels/737538781024092170/773171457487929344/1051846941211885639)
 
 &#12383;&#12356;&#12420;&#12365; invited ideas in the thread, favored Western-style architecture, and reported building a city hall prototype. Another participant shared a sketch of a muffin-shaped building and suggested reception on the ground floor and a hall at the top. &#12422;&#12426; shared an in-game screenshot showing several rounded buildings. [&#12383;&#12356;&#12420;&#12365;’s call for ideas](https://discord.com/channels/737538781024092170/1051846941211885639/1051847985081876600) [Comment on Western-style architecture](https://discord.com/channels/737538781024092170/1051846941211885639/1052916577160413194) [&#12383;&#12356;&#12420;&#12365;’s prototype update](https://discord.com/channels/737538781024092170/1051846941211885639/1053247700428128256) [Muffin-shaped sketch](https://discord.com/channels/737538781024092170/1051846941211885639/1051851138036670527) [In-game screenshot shared by &#12422;&#12426;](https://discord.com/channels/737538781024092170/1051846941211885639/1052587034751021086)
+
+Asutan suggested a circular building with a large central elevator. Amatsu proposed a Western-style building inspired by the Tower of Babel, and Yuri reported trying a cake-shaped design. [Asutan’s circular design](https://discord.com/channels/737538781024092170/1051846941211885639/1052921008627122187) [Amatsu’s tower proposal](https://discord.com/channels/737538781024092170/1051846941211885639/1052923500349890560) [Yuri’s cake-shaped prototype](https://discord.com/channels/737538781024092170/1051846941211885639/1052585859452514304)
 
 In the old Discord records for the hot-spring inn project, project leader edamameRex_java recruited members and ゆり announced opportunities to help with construction or materials.
 
@@ -1445,7 +1451,7 @@ On October 2, 2025, Take\_no\_niwa showed that player health was now displayed a
 
 On October 6 and 27, 2025, あすたん reported setting up a way to review the minigame settings together on screen.
 
-From late October to early November 2025, ゆり organized and posted separate sets of rules in the official Discord rules forum. The posts covered general rules, the survival server, content, seasons, setting up concept servers, the community, and Discord. [General rules post](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Community rules post](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Discord rules post](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654)
+From late October to early November 2025, ゆり organized and posted separate sets of rules in the official Discord rules forum. The posts covered general rules, the survival server, content, seasons, setting up concept servers, the community, and Discord. [General rules post](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Community rules post](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Discord rules post](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Survival server rules](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Content server rules](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Rules for setting up a concept server](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929)
 
 On November 1, 2025, sekisei announced that the day’s maintenance would launch the Survival, Season and Concept servers and introduce a new account-linking system. The announcement also invited proposals for the Concept server. [Announcement of the three server launches and call for proposals](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
