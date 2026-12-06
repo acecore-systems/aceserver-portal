@@ -1,3 +1,4 @@
+import { hashSourceText } from '../scripts/translation-source-contract.mjs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import {
@@ -122,11 +123,19 @@ test('通常引継ぎは既訳改変・偽baseline・古い原稿を認めない
 test('明示的に訳を更新したPRは通常の手動翻訳として扱い、自動受付しない', (t) => {
   const f = fixture(t)
   f.write(source, '日本語の新原稿\n')
-  for (const locale of TRANSLATED_LOCALES)
+  const hash = hashSourceText('日本語の新原稿\n')
+  for (const locale of TRANSLATED_LOCALES) {
     f.write(
       translationPath(source, locale),
-      'explicit new translation ' + locale,
+      'explicit new translation ' +
+        locale +
+        '\nsourceHash: sha256:' +
+        hash +
+        '\n',
     )
+  }
+  f.stage()
+  assert.deepEqual(loadCurrent(f.root).stories, {})
   verifyHandoff(f.root, f.base)
   const head = f.commit()
   assert.equal(f.handoff(head, [source]), false)

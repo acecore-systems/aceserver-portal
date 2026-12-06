@@ -215,17 +215,32 @@ export function stagedState(root, base) {
       )
     )
       throw new Error('This Story already has an active SEO handoff.')
+    const localized = TRANSLATED_LOCALES.map((locale) => {
+      const target = translationPath(path, locale)
+      return {
+        locale,
+        old: gitFile(root, base, target),
+        current: file(root, target),
+      }
+    })
+    if (
+      localized.every(
+        ({ old, current }) =>
+          current !== old &&
+          current?.match(/^sourceHash:\s*sha256:([a-f0-9]{64})\s*$/mu)?.[1] ===
+            sourceHash,
+      )
+    )
+      continue
+    for (const { current, old } of localized) {
+      assert.equal(
+        current,
+        old,
+        'Japanese-only handoff must preserve each translated Story byte for byte',
+      )
+    }
     const translations = Object.fromEntries(
-      TRANSLATED_LOCALES.map((locale) => {
-        const outputPath = translationPath(path, locale)
-        const old = gitFile(root, base, outputPath)
-        assert.equal(
-          file(root, outputPath),
-          old,
-          'Japanese-only handoff must preserve each translated Story byte for byte',
-        )
-        return [locale, optionalHash(old)]
-      }),
+      localized.map(({ locale, old }) => [locale, optionalHash(old)]),
     )
     const existing = stories[path]
     const original =
@@ -256,8 +271,22 @@ export function stagedState(root, base) {
       'Adding or removing a fixed route requires an explicit route migration',
     )
     const old = gitFile(root, base, fixedModule)
+    const current = file(root, fixedModule)
+    if (
+      current !== old &&
+      current &&
+      current.split(sourceHash).length - 1 === TRANSLATED_LOCALES.length
+    ) {
+      return parsePending(
+        JSON.stringify({
+          version: 1,
+          stories: Object.fromEntries(Object.entries(stories).sort()),
+          fixed,
+        }),
+      )
+    }
     assert.equal(
-      file(root, fixedModule),
+      current,
       old,
       'Japanese-only handoff must preserve the fixed translation module byte for byte',
     )
