@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:87ec2c14264299d74d9b815ab1b2804c80086eae129a481d5f70ec1ea5234a8d
+sourceHash: sha256:69baf78ed8c97f0999ac30cd17391c74c7641cda689a4579f622947f7de1e3d3
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -233,7 +233,7 @@ Am 16. April 2022 teilte taka8621 drei Seiten aus einem Buch im Spiel mit Bestel
 
 Am 19. April 2022 gab Gui bekannt, dass Ace Server in das offizielle Discord-Partnerprogramm aufgenommen worden war. [Bekanntgabe der Discord-Partnerschaft](https://discord.com/channels/737538781024092170/774152638450237460/965797412927062097)
 
-Im Mai 2022 kündigte キツネコ ein alternatives Bootsrennen auf einer von Hako_Otoko gebauten Strecke an. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
+Am 1. Mai 2022, dem zweiten Tag des zweiten Ace Fests, veranstaltete キツネコ ein Ersatz-Bootsrennen auf einer von Hako_Otoko gebauten Strecke. キツネコ schlug im Spiel drei Runden vor. Spätere Chatnachrichten zeigen, dass das Rennen lief. sou schlug eine Variante vor, bei der sich die Teilnehmenden gegenseitig behindern durften, und lud die Spieler zur Strecke ein. Am nächsten Tag meldete Teiō, einen kurzen Clip des Rennens veröffentlicht zu haben. [Ankündigung des Rennens](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390) [Hinweis im offiziellen Stream](https://www.youtube.com/watch?v=bTA-8EgoPiA&t=2531s) [Vorschlag für drei Runden](https://discord.com/channels/737538781024092170/737538781024092173/970297511560503426) [Chat während des Rennens](https://discord.com/channels/737538781024092170/737538781024092173/970302532222087208) [Vorschlag von sou](https://discord.com/channels/737538781024092170/737538781024092173/970298136373370980) [Einladung zur Strecke](https://discord.com/channels/737538781024092170/737538781024092173/970301829420302367) [Meldung zur Veröffentlichung des Clips](https://discord.com/channels/737538781024092170/773171457487929344/970525792947814441)
 
 Am 22. Mai 2022 gab Edamame das Ende eines Events bekannt und bat die Teilnehmenden, die gesammelten Nethersterne zu zählen. Anschließend lud Edamame zu einem Erinnerungsfoto ein. [Aufruf zum Zählen der Nethersterne](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Einladung zum Erinnerungsfoto](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
 

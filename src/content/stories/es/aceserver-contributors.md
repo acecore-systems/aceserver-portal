@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:87ec2c14264299d74d9b815ab1b2804c80086eae129a481d5f70ec1ea5234a8d
+sourceHash: sha256:69baf78ed8c97f0999ac30cd17391c74c7641cda689a4579f622947f7de1e3d3
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -233,7 +233,7 @@ El 16 de abril de 2022, taka8621 compartió tres páginas de un libro del juego 
 
 El 19 de abril de 2022, Gui anunció la incorporación de Ace Server al programa oficial de socios de Discord. [Anuncio de la colaboración con Discord](https://discord.com/channels/737538781024092170/774152638450237460/965797412927062097)
 
-En mayo de 2022, キツネコ anunció una carrera de barcos alternativa en un circuito construido por Hako_Otoko. [Publicación original](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
+El 1 de mayo de 2022, durante el segundo día de la segunda edición de Ace Fest, キツネコ organizó una carrera de barcos alternativa en un circuito construido por Hako_Otoko. キツネコ propuso dar tres vueltas en el juego y los mensajes posteriores muestran que la carrera estaba en marcha. sou propuso una modalidad en la que los participantes podían estorbarse entre sí y los invitó al circuito. Al día siguiente, Teiō informó de que había publicado un vídeo corto de la carrera. [Anuncio de la carrera](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390) [Aviso en la emisión oficial](https://www.youtube.com/watch?v=bTA-8EgoPiA&t=2531s) [Propuesta de tres vueltas](https://discord.com/channels/737538781024092170/737538781024092173/970297511560503426) [Chat durante la carrera](https://discord.com/channels/737538781024092170/737538781024092173/970302532222087208) [Propuesta de sou](https://discord.com/channels/737538781024092170/737538781024092173/970298136373370980) [Invitación al circuito](https://discord.com/channels/737538781024092170/737538781024092173/970301829420302367) [Aviso de la publicación del vídeo](https://discord.com/channels/737538781024092170/773171457487929344/970525792947814441)
 
 El 22 de mayo de 2022, Edamame anunció el final de un evento y pidió contar las estrellas del Nether que se habían recogido. Después, invitó a los participantes a hacerse una foto conmemorativa. [Aviso del recuento de estrellas del Nether](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Invitación a la foto](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
 

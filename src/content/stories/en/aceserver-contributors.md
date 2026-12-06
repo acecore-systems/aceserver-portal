@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:87ec2c14264299d74d9b815ab1b2804c80086eae129a481d5f70ec1ea5234a8d
+sourceHash: sha256:69baf78ed8c97f0999ac30cd17391c74c7641cda689a4579f622947f7de1e3d3
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -233,7 +233,7 @@ On April 16, 2022, taka8621 shared three pages from an in-game book explaining h
 
 On April 19, 2022, Gui announced that Ace Server had been accepted into the official Discord Partner Program. [Discord Partner announcement](https://discord.com/channels/737538781024092170/774152638450237460/965797412927062097)
 
-In May 2022, キツネコ announced an alternative boat race using a course built by Hako_Otoko. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
+On May 1, 2022, the second day of the second Ace Fest, キツネコ held a replacement boat race on a course built by Hako_Otoko. キツネコ proposed three laps in the game, and later chat messages show the race underway. sou proposed a version where racers could interfere with each other and invited players to the course. The next day, Teiō reported posting a short clip of the race. [Race announcement](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390) [Announcement on the official stream](https://www.youtube.com/watch?v=bTA-8EgoPiA&t=2531s) [Three-lap proposal](https://discord.com/channels/737538781024092170/737538781024092173/970297511560503426) [Chat during the race](https://discord.com/channels/737538781024092170/737538781024092173/970302532222087208) [sou’s proposal](https://discord.com/channels/737538781024092170/737538781024092173/970298136373370980) [Invitation to the course](https://discord.com/channels/737538781024092170/737538781024092173/970301829420302367) [Report of the clip](https://discord.com/channels/737538781024092170/773171457487929344/970525792947814441)
 
 On May 22, 2022, Edamame announced that an event had ended and asked players to count the Nether Stars they had collected. Edamame then invited them to a commemorative photo. [Call to count Nether Stars](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Invitation to the photo](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
 
