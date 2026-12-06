@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
+sourceHash: sha256:94f755abd59f7a736fe14891fcb12e88b16487938761672eecfd931d6dcd4fc1
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -164,6 +164,8 @@ La chaîne officielle conserve trois enregistrements de la fête des 29 et 30 ma
 En mai 2021, &#24535;&#19978;&#12495;&#12472;&#12513; a annoncé une diffusion en mode survie sur Aceserver à laquelle le public pouvait participer. Game\_Tokumei a annoncé prévoir une diffusion sur la construction d’un piège de fourmilion. En juillet, &#31070;&#30000;&#12495;&#12525;&#12453; a annoncé une diffusion consacrée à la construction de la tour de Raiponce.
 
 Le 17 juin 2021, KOTA-SAN a annoncé sur le Discord officiel le lancement à titre d’essai du compte Instagram d’Aceserver et a proposé un concours de captures d’écran pour marquer l’occasion. [Lancement à titre d’essai du compte Instagram](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)
+
+Le 5 juillet, Tia a invité les joueurs à proposer des photos prises dans le jeu pour Instagram. Les participants pouvaient décrire le bâtiment ou suggérer une légende. Les captures amusantes prises sur le vif étaient également bienvenues. [Appel à photos pour Instagram](https://discord.com/channels/737538781024092170/773171457487929344/861427995687911424) Le 31 août, KOTA-SAN a annoncé que le canal de suivi des projets serait renommé et accueillerait aussi les présentations de créations et les appels à envoyer des captures d’écran. [Annonce du canal pour les créations et les captures](https://discord.com/channels/737538781024092170/779569416438415421/882242166943014995)
 
 Dans les archives de l’ancien salon Discord d’E-ha Radio, KOTA-SAN a soutenu l’émission en 2021 en sollicitant des messages d’auditeurs et en présentant le contenu et les horaires. はっ a également annoncé la prochaine émission et le thème des messages.
 
@@ -683,7 +685,7 @@ Pour ce même événement de siège, &#35199;&#26408;&#37326;&#28716;&#36032;&#2
 
 Le 6 mai 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; a préparé une proposition pour le festival d’été « &#12360;&#65374;&#22799;&#31085;&#12426; », pensé comme un lieu de rencontre entre nouveaux membres et habitués. Le projet prévoyait des stands tenus par les participants et un feu d’artifice. Le 19 mai, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; a indiqué avoir obtenu l’aide de &#12475;&#12531;&#12481;&#12517;&#12522;&#12474; pour le feu d’artifice.
 
-Le 7 juillet 2026, End&#12539;コッカー a partagé un projet d’annonce pour un jeu de construction en relais. Le projet prévoyait deux équipes dans le hall. La première personne recevrait un thème, puis passerait la construction à la personne suivante. À l’heure de début le 11 juillet, End&#12539;コッカー a indiqué qu’il était aussi possible de rejoindre l’événement en cours depuis le hall. [Annonce sur la participation en cours d’événement](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
+Le 7 juillet 2026, End&#12539;コッカー a partagé un projet d’annonce pour un jeu de construction en relais. Deux équipes devaient se retrouver dans le hall. La première personne construirait à partir d’un thème, puis la suivante essaierait de deviner ce thème à partir de la construction avant de réaliser la sienne. L’annonce officielle du 8 juillet invitait les joueurs à participer. Le message du 11 juillet précisait qu’ils pouvaient aussi rejoindre le jeu en cours depuis le hall. [Annonce officielle du jeu de construction](https://discord.com/channels/737538781024092170/774152638450237460/1524296870464196678) [Annonce sur la participation en cours d’événement](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
 
 Le 13 juillet 2026, sekisei a invité les membres à poser des questions, a expliqué comment les questions qui revenaient au même seraient comptées et a indiqué que Yuri-kun répondrait directement aux messages. Le 14 juillet, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; a annoncé un total de 120 questions pour la journée.
 

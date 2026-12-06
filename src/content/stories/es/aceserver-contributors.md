@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
+sourceHash: sha256:94f755abd59f7a736fe14891fcb12e88b16487938761672eecfd931d6dcd4fc1
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -164,6 +164,8 @@ El canal oficial conserva tres grabaciones del festival de los días 29 y 30 de 
 En mayo de 2021, &#24535;&#19978;&#12495;&#12472;&#12513; anunció una transmisión de supervivencia en Aceserver en la que podían participar los espectadores. Game\_Tokumei anunció que planeaba retransmitir la construcción de un foso de hormiga león. En julio, &#31070;&#30000;&#12495;&#12525;&#12453; anunció una transmisión para construir la Torre de Rapunzel.
 
 El 17 de junio de 2021, KOTA-SAN anunció en el Discord oficial la apertura a prueba de la cuenta de Instagram de Aceserver y propuso un concurso de capturas para celebrarla. [Apertura a prueba de la cuenta de Instagram](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)
+
+El 5 de julio, Tia invitó a los jugadores a enviar fotos del juego para Instagram. Les pidió que describieran las construcciones o sugirieran un texto para acompañar las imágenes, y también animó a enviar capturas graciosas tomadas por casualidad. [Convocatoria de fotos para Instagram](https://discord.com/channels/737538781024092170/773171457487929344/861427995687911424) El 31 de agosto, KOTA-SAN anunció que el canal de avances cambiaría de nombre y pasaría a reunir también las muestras de creaciones y las convocatorias de capturas de pantalla. [Aviso sobre el canal de creaciones y capturas](https://discord.com/channels/737538781024092170/779569416438415421/882242166943014995)
 
 En los registros del antiguo canal de Discord de E-ha Radio, KOTA-SAN colaboró con el programa en 2021 pidiendo mensajes a los oyentes y explicando los contenidos y el calendario. はっ también anunció la siguiente emisión y el tema de los mensajes.
 
@@ -683,7 +685,7 @@ Para el mismo evento de asedio, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663;
 
 El 6 de mayo de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; preparó una propuesta para el festival de verano «&#12360;&#65374;&#22799;&#31085;&#12426;», pensado como un lugar de encuentro para participantes nuevos y veteranos. La propuesta incluía puestos a cargo de los participantes y un espectáculo de fuegos artificiales. El 19 de mayo, informó de que había conseguido la colaboración de &#12475;&#12531;&#12481;&#12517;&#12522;&#12474; para los fuegos artificiales.
 
-El 7 de julio de 2026, End&#12539;コッカー compartió un borrador de anuncio para un juego de construcción por relevos. La idea era formar dos equipos en el vestíbulo, dar un tema a la primera persona y pasar la construcción a la siguiente. A la hora de inicio del 11 de julio, End&#12539;コッカー avisó de que los jugadores también podían incorporarse desde el vestíbulo una vez comenzado el evento. [Aviso para incorporarse durante el evento](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
+El 7 de julio de 2026, End&#12539;コッカー compartió un borrador de anuncio para un juego de construcción por relevos. Dos equipos se reunirían en el vestíbulo. La primera persona construiría a partir de un tema, y la siguiente intentaría deducirlo al ver la construcción antes de hacer la suya. El anuncio oficial del 8 de julio invitó a participar, y el aviso del 11 de julio indicó que también se podía acceder desde el vestíbulo una vez empezado el evento. [Anuncio oficial del juego de construcción](https://discord.com/channels/737538781024092170/774152638450237460/1524296870464196678) [Aviso para incorporarse durante el evento](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
 
 El 13 de julio de 2026, sekisei invitó a enviar preguntas y explicó cómo se contarían las que planteaban básicamente lo mismo y que Yuri-kun contestaría mediante respuestas a los mensajes. El 14 de julio, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; informó de que ese día se habían recibido 120 preguntas en total.
 

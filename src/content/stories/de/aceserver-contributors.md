@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
+sourceHash: sha256:94f755abd59f7a736fe14891fcb12e88b16487938761672eecfd931d6dcd4fc1
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -164,6 +164,8 @@ Drei offizielle Aufzeichnungen zeigen das Festival am 29. und 30. Mai. [29. Mai,
 Im Mai 2021 kündigte &#24535;&#19978;&#12495;&#12472;&#12513; einen Survival-Stream auf Aceserver an, bei dem Zuschauer mitspielen konnten. Game\_Tokumei kündigte einen Stream über den Bau einer Ameisenlöwenfalle an. Im Juli kündigte &#31070;&#30000;&#12495;&#12525;&#12453; einen Stream zum Bau von Rapunzels Turm an.
 
 Am 17. Juni 2021 kündigte KOTA-SAN im offiziellen Discord den Teststart des Instagram-Kontos von Aceserver an und schlug dazu einen Screenshot-Wettbewerb vor. [Teststart des Instagram-Kontos](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)
+
+Am 5. Juli bat Tia um Aufnahmen aus dem Spiel für Instagram. Wer ein Bild einsandte, konnte das Bauwerk beschreiben oder eine Bildunterschrift vorschlagen. Auch zufällig entstandene, lustige Aufnahmen waren willkommen. [Aufruf zu Fotos für Instagram](https://discord.com/channels/737538781024092170/773171457487929344/861427995687911424) Am 31. August kündigte KOTA-SAN an, den Kanal für Projektupdates umzubenennen. Dort sollten künftig auch Werke vorgestellt und Screenshots gesammelt werden. [Hinweis zum Kanal für Bauwerke und Screenshots](https://discord.com/channels/737538781024092170/779569416438415421/882242166943014995)
 
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal von E-ha Radio unterstützte KOTA-SAN die Sendung 2021, indem er um Nachrichten der Zuhörer bat und Themen und Termine vorstellte. はっ kündigte ebenfalls die nächste Sendung und das Thema für die Zuschriften an.
 
@@ -683,7 +685,7 @@ Für dasselbe Belagerungsevent bot &#35199;&#26408;&#37326;&#28716;&#36032;&#276
 
 Am 6. Mai 2026 entwarf LuMiSIA\_&#26376;&#31070;&#24736;&#33673; einen Vorschlag für das Sommerfest „&#12360;&#65374;&#22799;&#31085;&#12426;“, bei dem neue und langjährige Teilnehmer zusammenkommen könnten. Der Vorschlag umfasste Stände der Teilnehmer und ein Feuerwerk. Am 19. Mai berichtete LuMiSIA\_&#26376;&#31070;&#24736;&#33673;, Unterstützung von &#12475;&#12531;&#12481;&#12517;&#12522;&#12474; für das Feuerwerk gewonnen zu haben.
 
-Am 7. Juli 2026 teilte End&#12539;コッカー den Entwurf einer Ankündigung für ein Bauspiel nach dem Staffellaufprinzip. Geplant waren zwei Teams in der Lobby. Die erste Person sollte ein Thema bekommen und das Bauwerk an die nächste weitergeben. Zur Startzeit am 11. Juli wies End&#12539;コッカー darauf hin, dass man auch nach dem Start noch über die Lobby einsteigen könne. [Hinweis zum späteren Einstieg](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
+Am 7. Juli 2026 teilte End&#12539;コッカー den Entwurf einer Ankündigung für eine Baustaffel. Zwei Teams sollten sich in der Lobby treffen. Die erste Person würde nach einer Vorgabe bauen. Die nächste sollte die Vorgabe anhand des Bauwerks erraten und selbst bauen. Die offizielle Ankündigung vom 8. Juli lud zur Teilnahme ein. Am 11. Juli folgte der Hinweis, dass man auch später noch über die Lobby einsteigen könne. [Offizielle Ankündigung der Baustaffel](https://discord.com/channels/737538781024092170/774152638450237460/1524296870464196678) [Hinweis zum späteren Einstieg](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
 
 Am 13. Juli 2026 bat sekisei um Fragen und erläuterte, wie ähnliche Fragen gezählt würden und dass Yuri-kun direkt auf die Nachrichten antworten würde. Am 14. Juli meldete LuMiSIA\_&#26376;&#31070;&#24736;&#33673; für diesen Tag insgesamt 120 Fragen.
 

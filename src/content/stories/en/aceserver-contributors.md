@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:10319e8799424b7dc50ea5bbbcad9ae2f097e9038474c36a47d4f5daa3dc8699
+sourceHash: sha256:94f755abd59f7a736fe14891fcb12e88b16487938761672eecfd931d6dcd4fc1
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -164,6 +164,8 @@ Three official recordings capture the festival on May 29 and 30. [May 29, first 
 In May 2021, &#24535;&#19978;&#12495;&#12472;&#12513; announced an Aceserver survival stream that viewers could join, and Game\_Tokumei announced plans to stream an antlion pit build. In July, &#31070;&#30000;&#12495;&#12525;&#12453; announced a stream for building Rapunzel’s Tower.
 
 On June 17, 2021, KOTA-SAN announced a trial launch of Aceserver’s Instagram account on the official Discord and proposed a screenshot contest to mark the occasion. [Instagram trial launch](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)
+
+On July 5, Tia invited players to submit in-game photos for Instagram. Tia asked contributors to describe the builds or suggest captions, and welcomed funny shots captured by chance. [Call for photos for Instagram](https://discord.com/channels/737538781024092170/773171457487929344/861427995687911424) On August 31, KOTA-SAN announced that the channel for sharing work updates would be renamed and would also serve as the place to showcase creations and collect screenshots. [Notice about the new home for showcases and screenshots](https://discord.com/channels/737538781024092170/779569416438415421/882242166943014995)
 
 In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 by inviting listener messages and explaining the program and schedule. はっ also announced the next broadcast and its topic for listener messages.
 
@@ -683,7 +685,7 @@ For the same siege event, &#35199;&#26408;&#37326;&#28716;&#36032;&#27663; offer
 
 On May 6, 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; drew up a proposal for a summer festival called “&#12360;&#65374;&#22799;&#31085;&#12426;” where new and longtime members could meet. The plan suggested participant-run stalls and a fireworks show. On May 19, they reported securing help from &#12475;&#12531;&#12481;&#12517;&#12522;&#12474; with the fireworks.
 
-On July 7, 2026, End&#12539;コッカー shared a draft announcement for a building relay. The plan called for two teams in the lobby, with the first player receiving a prompt and handing the build to the next player. At the start time on July 11, End&#12539;コッカー said players could also join the event in progress from the lobby. [Notice about joining in progress](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
+On July 7, 2026, End&#12539;コッカー shared a draft announcement for a building relay. Two teams would gather in the lobby. The first player would build to a prompt, and the next would infer the prompt from that build and make their own. The official July 8 announcement invited players to join, and the July 11 post said they could also join in progress from the lobby. [Official building relay announcement](https://discord.com/channels/737538781024092170/774152638450237460/1524296870464196678) [Notice about joining in progress](https://discord.com/channels/737538781024092170/773171457487929344/1525479803644542998)
 
 On July 13, 2026, sekisei invited questions and explained how questions asking essentially the same thing would be counted and that Yuri-kun would answer in replies. On July 14, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; reported a total of 120 questions that day.
 
