@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:70a69d51a946b618455dee8b9451e342da362d7e9b47d408b9089fe17f9ef417
+sourceHash: sha256:87f263bea3d4c818ce70bd06feb2f6b68505c1ef8f057655db89fe68486b6625
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -167,7 +167,7 @@ Asutan 왕국은 2022년 12월 18일에 설립됐습니다. 공식 위키의 연
 
 이전 Discord의 E-ha Radio 기록에 따르면, 2021년 KOTA-SAN은 지원 역할을 맡아 청취자의 사연을 모집하고 방송 내용과 일정을 안내했습니다. はっ도 다음 방송 일정과 사연 주제를 안내했습니다.
 
-6월 28일의 제0회는 방송 리허설이었습니다. 7월 5일 제1회에서는 핫이 메인 진행자, KOTA-SAN이 보조 진행자로 자신을 소개했습니다. 8월 21일의 제2회와 이듬해 8월 여름 특집도 공식 채널에서 볼 수 있습니다. [제0회의 역할 소개](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [제1회의 진행자 소개](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [제2회 녹화](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [2022년 여름 특집](https://www.youtube.com/watch?v=a4vgJnywy6o)
+6월 28일의 제0회는 방송 리허설이었습니다. 7월 5일 제1회에서는 핫이 메인 진행자, KOTA-SAN이 보조 진행자로 자신을 소개했습니다. 8월 21일의 제2회와 이듬해 8월 여름 특집도 공식 채널에서 볼 수 있습니다. [제0회의 역할 소개](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [제1회의 진행자 소개](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [제2회 녹화](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [2022년 여름 특집](https://www.youtube.com/watch?v=a4vgJnywy6o) 유리는 이듬해 여름 특집을 디스코드 게시판에도 공유했습니다. [유리가 공유한 여름 특집](https://discord.com/channels/737538781024092170/779569416438415421/1011636330310152358)
 
 2021년 가을, てぃあ는 시청 옆에 크리스마스 장식을 놓을 공간과 트리를 만들고 꾸미기에 함께할 사람을 모집했습니다. YM은 크리스마스 하우스를 만들었다고 알렸습니다.
 
@@ -1527,7 +1527,7 @@ YM은 떠 있는 섬과 지상, 지하, 수중을 한데 묶은 절충안을 그
 
 2026년 7월 23일, sekisei는 기술 강좌에서 다룰 주제로 Minecraft 플러그인 제작을 위한 Java 입문, Linux에서 Minecraft 서버를 운영하기 위한 인터넷과 서버, 자유 탐구에 활용할 수 있는 전자 공작을 소개했습니다. 7월 31일에는 서버와 인터넷을 주제로 한 첫 기술 강좌를 알리고 참가자에게 사전 준비 절차를 보여 주는 영상을 안내했습니다. End&#12539;コッカー는 그 안내를 다시 공유했습니다. [기술 강좌의 예정 주제](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [기술 강좌 공지](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
-7월 25일 공개한 도입 영상에서 sekisei는 3일 강좌의 구성과 사전 준비를 설명했습니다. 같은 날 sekisei가 제작한 쇼츠에서는 영상 제작에 Yukkuri Movie Maker와 VOICEPEAK을 함께 쓰는 방법을 소개했습니다. [sekisei의 기술 강좌 도입 영상](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekisei의 영상 제작 쇼츠](https://www.youtube.com/watch?v=YCqrWXvfca8)
+7월 25일 공개한 도입 영상에서 sekisei는 3일 강좌의 구성과 사전 준비를 설명했습니다. 같은 날 sekisei가 제작한 쇼츠에서는 영상 제작에 Yukkuri Movie Maker와 VOICEPEAK을 함께 쓰는 방법을 소개했습니다. [sekisei의 기술 강좌 도입 영상](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekisei의 영상 제작 쇼츠](https://www.youtube.com/watch?v=YCqrWXvfca8) 같은 날 sekisei는 참석 예정자에게 영상의 절차대로 준비해 달라고 게시판에 안내했습니다. [게시판의 사전 준비 안내](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 
 2026년 7월, 운영팀 거래소에 게임 내 화폐를 도입하는 방안을 논의하면서 sekisei는 이전 교환 비율을 공유하고 아이템끼리 교환하는 기능을 구현했으며 테스트할 예정이라고 보고했습니다. Merutak은 한정된 기간 동안 에메랄드를 게임 내 화폐로 바꿀 수 있게 하자고 제안했습니다. あすたん은 대량 생산이 가능한 아이템을 교환 대상에서 빼자고 했고, End&#12539;コッカー는 아이템을 판매할 때 적용하는 교환 비율을 정리하자고 제안했습니다. End&#12539;コッカー는 거래 품목별로 필요한 수량과 판매가를 정리한 표도 공유했습니다.
 

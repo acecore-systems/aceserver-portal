@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:70a69d51a946b618455dee8b9451e342da362d7e9b47d408b9089fe17f9ef417
+sourceHash: sha256:87f263bea3d4c818ce70bd06feb2f6b68505c1ef8f057655db89fe68486b6625
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -167,7 +167,7 @@ Am 17. Juni 2021 kündigte KOTA-SAN im offiziellen Discord den Teststart des Ins
 
 Laut den Aufzeichnungen aus dem früheren Discord-Kanal von E-ha Radio unterstützte KOTA-SAN die Sendung 2021, indem er um Nachrichten der Zuhörer bat und Themen und Termine vorstellte. はっ kündigte ebenfalls die nächste Sendung und das Thema für die Zuschriften an.
 
-Die Testfolge vom 28. Juni war eine Generalprobe für die Sendung. Am 5. Juli stellte sich Hatt in der ersten Folge als Hauptmoderator und KOTA-SAN als Co-Moderator vor. Der offizielle Kanal enthält auch die zweite Folge vom 21. August und die Sommer-Sondersendung im darauffolgenden August. [Rollenvorstellung in der Testfolge](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [Vorstellung der Moderatoren in der ersten Folge](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [Aufzeichnung der zweiten Folge](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [Sommer-Sondersendung 2022](https://www.youtube.com/watch?v=a4vgJnywy6o)
+Die Testfolge vom 28. Juni war eine Generalprobe für die Sendung. Am 5. Juli stellte sich Hatt in der ersten Folge als Hauptmoderator und KOTA-SAN als Co-Moderator vor. Der offizielle Kanal enthält auch die zweite Folge vom 21. August und die Sommer-Sondersendung im darauffolgenden August. [Rollenvorstellung in der Testfolge](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [Vorstellung der Moderatoren in der ersten Folge](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [Aufzeichnung der zweiten Folge](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [Sommer-Sondersendung 2022](https://www.youtube.com/watch?v=a4vgJnywy6o) Yuri teilte die Sommer-Sondersendung des folgenden Jahres auch auf dem Discord-Schwarzen Brett. [Yuri teilt die Sommer-Sondersendung](https://discord.com/channels/737538781024092170/779569416438415421/1011636330310152358)
 
 Im Herbst 2021 richtete てぃあ neben dem Rathaus einen Platz für Weihnachtsschmuck ein, baute den Baum und lud zum Schmücken ein. YM berichtete, ein Weihnachtshaus gebaut zu haben.
 
@@ -1527,7 +1527,7 @@ Im Mai 2026 schlug End&#12539;コッカー vor, die Texte des Portals und die Da
 
 Am 23. Juli 2026 nannte sekisei die geplanten Themen für die Technikvorträge. Dazu zählten eine Einführung in Java zum Entwickeln von Minecraft-Plugins, eine Einführung in Internet und Server zum Betreiben eines Minecraft-Servers unter Linux sowie Elektronikprojekte für selbstständiges Lernen. Am 31. Juli kündigte sekisei den ersten Vortrag über Server und das Internet an und verwies die Teilnehmenden auf ein Video mit den Vorbereitungsschritten. End&#12539;コッカー teilte den Hinweis erneut. [Geplante Vortragsthemen](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Ankündigung des technischen Vortrags](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
-In einem Einführungsvideo vom 25. Juli erklärte sekisei den Ablauf des dreitägigen Kurses und die Vorbereitung. In einem am selben Tag produzierten Kurzvideo zeigte sekisei, wie Yukkuri Movie Maker und VOICEPEAK bei der Videoproduktion zusammenarbeiten. [Einführung in sekiseis Technikkurs](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekiseis Kurzvideo zur Videoproduktion](https://www.youtube.com/watch?v=YCqrWXvfca8)
+In einem Einführungsvideo vom 25. Juli erklärte sekisei den Ablauf des dreitägigen Kurses und die Vorbereitung. In einem am selben Tag produzierten Kurzvideo zeigte sekisei, wie Yukkuri Movie Maker und VOICEPEAK bei der Videoproduktion zusammenarbeiten. [Einführung in sekiseis Technikkurs](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekiseis Kurzvideo zur Videoproduktion](https://www.youtube.com/watch?v=YCqrWXvfca8) Am selben Tag bat sekisei die Teilnehmenden auf dem Schwarzen Brett, die Vorbereitungsschritte aus dem Video zu befolgen. [Vorbereitungshinweise auf dem Schwarzen Brett](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 
 Im Juli 2026 wurde überlegt, die Spielwährung in den vom Serverteam betriebenen Handelsposten aufzunehmen. sekisei teilte die bisherigen Wechselkurse und berichtete, den direkten Tausch zwischen Gegenständen umgesetzt zu haben und einen Test zu planen. Merutak schlug vor, Smaragde für begrenzte Zeit gegen Spielwährung eintauschen zu können. あすたん regte an, in großen Mengen herstellbare Gegenstände vom Tausch auszunehmen. End&#12539;コッカー schlug vor, die Wechselkurse für den Verkauf von Gegenständen zu ordnen. End&#12539;コッカー teilte auch eine Tabelle mit den erforderlichen Mengen und Verkaufspreisen der einzelnen Handelsgegenstände.
 

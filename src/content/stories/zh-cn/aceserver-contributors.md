@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:70a69d51a946b618455dee8b9451e342da362d7e9b47d408b9089fe17f9ef417
+sourceHash: sha256:87f263bea3d4c818ce70bd06feb2f6b68505c1ef8f057655db89fe68486b6625
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -167,7 +167,7 @@ Asutan 王国成立于 2022 年 12 月 18 日。官方 Wiki 的年表记载，�
 
 旧 Discord 的 E-ha Radio 记录显示，2021 年，KOTA-SAN 以协助者身份征集听众来信，并介绍节目内容和日程。はっ也预告了下一次播出及来信主题。
 
-6 月 28 日的第 0 期是直播彩排。7 月 5 日的第 1 期中，Hatt 自我介绍为主主持，KOTA-SAN 则担任协助主持。官方频道还保留了 8 月 21 日的第 2 期和次年 8 月的夏季特别节目。 [第 0 期的角色介绍](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [第 1 期的主持介绍](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [第 2 期录像](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [2022 年夏季特别节目](https://www.youtube.com/watch?v=a4vgJnywy6o)
+6 月 28 日的第 0 期是直播彩排。7 月 5 日的第 1 期中，Hatt 自我介绍为主主持，KOTA-SAN 则担任协助主持。官方频道还保留了 8 月 21 日的第 2 期和次年 8 月的夏季特别节目。 [第 0 期的角色介绍](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [第 1 期的主持介绍](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [第 2 期录像](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [2022 年夏季特别节目](https://www.youtube.com/watch?v=a4vgJnywy6o) Yuri 还在公告板上分享了次年的夏季特别节目。 [Yuri 分享夏季特别节目](https://discord.com/channels/737538781024092170/779569416438415421/1011636330310152358)
 
 2021 年秋，てぃあ 在市政厅旁准备了摆放圣诞装饰的场地、搭建了圣诞树，并邀请大家参与布置。YM 报告称建造了一座圣诞小屋。
 
@@ -1527,7 +1527,7 @@ YM画了一张把浮岛、地面、地下与水下区域结合起来的折衷方
 
 2026 年 7 月 23 日，sekisei 公布了技术讲座计划涵盖的三个主题，包括面向 Minecraft 插件开发的 Java 入门、以在 Linux 上运行 Minecraft 服务器为目标的互联网与服务器讲解，以及可用于自主研究的电子制作。7 月 31 日，sekisei 发布了首场服务器与互联网讲座的通知，并向参与者介绍了一段展示准备步骤的视频。End&#12539;コッカー 转发了这条提醒。 [讲座拟定主题](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [技术讲座公告](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
-7 月 25 日发布的导入视频中，sekisei 说明了三天课程的安排和事前准备步骤。同日，sekisei 制作了一条短视频，展示制作视频时如何搭配使用 Yukkuri Movie Maker 和 VOICEPEAK。 [sekisei 的技术课程导入视频](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekisei 的视频制作短片](https://www.youtube.com/watch?v=YCqrWXvfca8)
+7 月 25 日发布的导入视频中，sekisei 说明了三天课程的安排和事前准备步骤。同日，sekisei 制作了一条短视频，展示制作视频时如何搭配使用 Yukkuri Movie Maker 和 VOICEPEAK。 [sekisei 的技术课程导入视频](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekisei 的视频制作短片](https://www.youtube.com/watch?v=YCqrWXvfca8) 同日，sekisei 在公告板上请学员按视频中的步骤做好准备。 [公告板上的事前准备说明](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 
 2026年7月，在讨论将游戏内货币引入运营团队管理的交易所时，sekisei分享了旧兑换比例，报告已实现以物易物的功能并计划进行测试。Merutak提议在限定时间内允许用绿宝石兑换游戏内货币。あすたん建议将能够大量生产的物品排除在兑换范围之外，End&#12539;コッカー则建议整理出售物品时的兑换比例。End&#12539;コッカー 还分享了一张列出各交易物品所需数量和售价的表格。
 

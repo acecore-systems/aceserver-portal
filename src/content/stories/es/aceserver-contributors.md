@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:70a69d51a946b618455dee8b9451e342da362d7e9b47d408b9089fe17f9ef417
+sourceHash: sha256:87f263bea3d4c818ce70bd06feb2f6b68505c1ef8f057655db89fe68486b6625
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -167,7 +167,7 @@ El 17 de junio de 2021, KOTA-SAN anunció en el Discord oficial la apertura a pr
 
 En los registros del antiguo canal de Discord de E-ha Radio, KOTA-SAN colaboró con el programa en 2021 pidiendo mensajes a los oyentes y explicando los contenidos y el calendario. はっ también anunció la siguiente emisión y el tema de los mensajes.
 
-El episodio piloto del 28 de junio fue un ensayo de emisión. El 5 de julio, Hatt se presentó como conductor principal del primer episodio y KOTA-SAN como colaborador en la conducción. El canal oficial también conserva el segundo episodio, del 21 de agosto, y el especial de verano del año siguiente. [Presentaciones del episodio piloto](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [Presentación de los conductores del primer episodio](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [Grabación del segundo episodio](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [Especial de verano de 2022](https://www.youtube.com/watch?v=a4vgJnywy6o)
+El episodio piloto del 28 de junio fue un ensayo de emisión. El 5 de julio, Hatt se presentó como conductor principal del primer episodio y KOTA-SAN como colaborador en la conducción. El canal oficial también conserva el segundo episodio, del 21 de agosto, y el especial de verano del año siguiente. [Presentaciones del episodio piloto](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [Presentación de los conductores del primer episodio](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [Grabación del segundo episodio](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [Especial de verano de 2022](https://www.youtube.com/watch?v=a4vgJnywy6o) Yuri también compartió el especial de verano del año siguiente en el tablón de Discord. [Yuri comparte el especial de verano](https://discord.com/channels/737538781024092170/779569416438415421/1011636330310152358)
 
 En otoño de 2021, てぃあ preparó un espacio para las decoraciones navideñas al lado del ayuntamiento, construyó el árbol e invitó a colaborar con la decoración. YM informó de que había construido una casa navideña.
 
@@ -1527,7 +1527,7 @@ En mayo de 2026, End&#12539;コッカー propuso mejorar los textos del portal y
 
 El 23 de julio de 2026, sekisei presentó tres temas previstos para las charlas técnicas. Incluían una introducción a Java orientada a crear complementos de Minecraft, una charla sobre Internet y servidores para ejecutar un servidor de Minecraft en Linux y proyectos de electrónica para el estudio independiente. El 31 de julio, sekisei anunció la primera charla sobre servidores e Internet y remitió a los participantes a un vídeo con los pasos de preparación. End&#12539;コッカー compartió el recordatorio. [Temas previstos para las charlas](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Anuncio de la charla técnica](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
-En un vídeo introductorio publicado el 25 de julio, sekisei explicó la estructura del curso de tres días y los preparativos. Ese mismo día, un vídeo corto producido por sekisei mostró cómo usar juntos Yukkuri Movie Maker y VOICEPEAK para producir vídeos. [Introducción al curso técnico de sekisei](https://www.youtube.com/watch?v=jW3rnFezgX4) [Vídeo corto de sekisei sobre producción de vídeo](https://www.youtube.com/watch?v=YCqrWXvfca8)
+En un vídeo introductorio publicado el 25 de julio, sekisei explicó la estructura del curso de tres días y los preparativos. Ese mismo día, un vídeo corto producido por sekisei mostró cómo usar juntos Yukkuri Movie Maker y VOICEPEAK para producir vídeos. [Introducción al curso técnico de sekisei](https://www.youtube.com/watch?v=jW3rnFezgX4) [Vídeo corto de sekisei sobre producción de vídeo](https://www.youtube.com/watch?v=YCqrWXvfca8) Ese día, sekisei también pidió en el tablón que los participantes siguieran los pasos de preparación del vídeo. [Instrucciones de preparación en el tablón](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 
 En julio de 2026, durante el estudio de cómo incorporar la moneda del juego al puesto de intercambio administrado por el equipo del servidor, sekisei compartió los tipos de cambio anteriores e informó de que había implementado el intercambio de objetos por otros objetos y que pensaba probarlo. Merutak propuso permitir por tiempo limitado cambiar esmeraldas por moneda del juego. あすたん sugirió excluir del intercambio los objetos que podían producirse en grandes cantidades y End&#12539;コッカー propuso poner en orden los tipos de cambio para la venta de objetos. End&#12539;コッカー compartió además una tabla con la cantidad necesaria y el precio de venta de cada objeto de intercambio.
 

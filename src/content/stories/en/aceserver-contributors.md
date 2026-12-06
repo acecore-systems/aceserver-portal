@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:70a69d51a946b618455dee8b9451e342da362d7e9b47d408b9089fe17f9ef417
+sourceHash: sha256:87f263bea3d4c818ce70bd06feb2f6b68505c1ef8f057655db89fe68486b6625
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -167,7 +167,7 @@ On June 17, 2021, KOTA-SAN announced a trial launch of Aceserver’s Instagram a
 
 In the old Discord records for E-ha Radio, KOTA-SAN supported the show in 2021 by inviting listener messages and explaining the program and schedule. はっ also announced the next broadcast and its topic for listener messages.
 
-The June 28 pilot was a broadcast rehearsal. On July 5, Hatt introduced himself as the main host of the first episode, and KOTA-SAN introduced himself as the supporting host. The official channel also has the August 21 second episode and the following August’s summer special. [Introductions in the pilot](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [Host introductions in episode one](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [Episode two recording](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [2022 summer special](https://www.youtube.com/watch?v=a4vgJnywy6o)
+The June 28 pilot was a broadcast rehearsal. On July 5, Hatt introduced himself as the main host of the first episode, and KOTA-SAN introduced himself as the supporting host. The official channel also has the August 21 second episode and the following August’s summer special. [Introductions in the pilot](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [Host introductions in episode one](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [Episode two recording](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [2022 summer special](https://www.youtube.com/watch?v=a4vgJnywy6o) Yuri also shared the following year’s summer special on the Discord board. [Yuri shares the summer special](https://discord.com/channels/737538781024092170/779569416438415421/1011636330310152358)
 
 In autumn 2021, てぃあ prepared a spot for a Christmas display beside the town hall, built the tree, and invited people to help decorate. YM reported building a Christmas house.
 
@@ -1527,7 +1527,7 @@ In May 2026, End&#12539;コッカー suggested improving the portal’s wording 
 
 On July 23, 2026, sekisei outlined three planned topics for the technical talks. They included an introduction to Java for making Minecraft plugins, internet and server instruction aimed at running a Minecraft server on Linux, and hands-on electronics projects for independent study. On July 31, sekisei announced the first talk on servers and the internet and pointed participants to a video showing the preparation steps. End&#12539;コッカー shared the reminder. [Planned talk topics](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Technical talk announcement](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
-In an introductory video released on July 25, sekisei explained the plan for the three-day course and what to prepare. A short made by sekisei the same day showed how to use Yukkuri Movie Maker and VOICEPEAK together for video production. [Introduction to sekisei’s technical course](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekisei’s video production short](https://www.youtube.com/watch?v=YCqrWXvfca8)
+In an introductory video released on July 25, sekisei explained the plan for the three-day course and what to prepare. A short made by sekisei the same day showed how to use Yukkuri Movie Maker and VOICEPEAK together for video production. [Introduction to sekisei’s technical course](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekisei’s video production short](https://www.youtube.com/watch?v=YCqrWXvfca8) That day, sekisei also posted on the board asking attendees to follow the video’s preparation steps. [Preparation instructions on the board](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 
 In July 2026, while the team considered introducing in-game currency to the staff-run trading post, sekisei shared the previous exchange rates, reported implementing item-for-item trades, and said testing was planned. Merutak proposed letting players exchange emeralds for in-game currency for a limited time. あすたん suggested excluding items that could be produced in large quantities, and End&#12539;コッカー proposed organizing the exchange rates for selling items. End&#12539;コッカー also shared a table listing the required quantity and sale price for each trade item.
 
