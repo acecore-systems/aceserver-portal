@@ -434,6 +434,16 @@ export const contributorProfiles = [
     playerName: 'AristOf_bird',
     image: '/uploads/contributors/aristof_bird.png',
   },
+  {
+    id: 'circuitBuildingIdeas',
+    name: 'NocolorMercury80',
+    month: '2025-07',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1397100852594085898',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/NocolorMercury80.png
+    playerName: 'NocolorMercury80',
+    image: '/uploads/contributors/nocolormercury80.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -529,6 +539,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      circuitBuildingIdeas:
+        'サーキットの空き地2か所に建てるものの案を、ゲーム内チャットで募りました。',
       kotaNightGuide:
         'ゲーム内チャットで、就寝すると夜がスキップされる当時の仕組みを案内しました。',
       yokaiAlleyStories: '建築中の「妖怪横丁」で読める怪談を募りました。',
@@ -654,6 +666,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      circuitBuildingIdeas:
+        'Invited players in the in-game chat to suggest builds for two empty plots at the circuit.',
       kotaNightGuide:
         'Explained in game chat how sleeping skipped the night at the time.',
       yokaiAlleyStories:
@@ -791,6 +805,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      circuitBuildingIdeas: '在游戏聊天中征集赛车场两处空地的建筑方案。',
       kotaNightGuide: '在游戏聊天中介绍了当时通过睡觉跳过夜晚的机制。',
       yokaiAlleyStories: '为正在建造的妖怪小巷征集供玩家阅读的怪谈。',
       guiEarlyCommandHelp: '在游戏聊天中说明了获取玩家头颅的命令写法。',
@@ -897,6 +912,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      circuitBuildingIdeas:
+        'Pidió en el chat del juego propuestas para construir en dos parcelas libres del circuito.',
       kotaNightGuide:
         'Explicó en el chat del juego cómo funcionaba entonces el salto de la noche al dormir.',
       yokaiAlleyStories:
@@ -1039,6 +1056,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      circuitBuildingIdeas:
+        'Pediu no chat do jogo sugestões de construções para dois terrenos livres no circuito.',
       kotaNightGuide:
         'Explicou no bate-papo do jogo como dormir fazia a noite passar naquela época.',
       yokaiAlleyStories:
@@ -1182,6 +1201,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      circuitBuildingIdeas:
+        'A sollicité dans le chat du jeu des idées de construction pour deux parcelles libres du circuit.',
       kotaNightGuide:
         'A expliqué dans le chat du jeu comment le fait de dormir permettait à l’époque de passer la nuit.',
       yokaiAlleyStories:
@@ -1324,6 +1345,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      circuitBuildingIdeas:
+        '게임 채팅에서 서킷의 빈 부지 두 곳에 지을 건축물의 아이디어를 모집했습니다.',
       kotaNightGuide:
         '당시 게임 채팅에서 잠을 자면 밤을 건너뛸 수 있는 방식을 안내했습니다.',
       yokaiAlleyStories: '건축 중이던 요괴 골목에서 읽을 괴담을 모집했습니다.',
@@ -1453,6 +1476,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      circuitBuildingIdeas:
+        'Sammelte im Spielchat Bauideen für zwei freie Grundstücke an der Rennstrecke.',
       kotaNightGuide:
         'Erklärte im Spielchat, wie man damals durch Schlafen die Nacht übersprang.',
       yokaiAlleyStories:
@@ -1594,6 +1619,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      circuitBuildingIdeas:
+        'Предложил игрокам в игровом чате поделиться идеями для застройки двух свободных участков на автодроме.',
       kotaNightGuide:
         'Объяснил в игровом чате, как в то время можно было пропустить ночь с помощью сна.',
       yokaiAlleyStories:
