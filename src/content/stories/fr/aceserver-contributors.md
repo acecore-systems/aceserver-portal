@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
+sourceHash: sha256:47332f45b04f8b94301909f4674beaef6e194f760422e3fad9cea419c13419ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -307,7 +307,7 @@ Le plan préparé par ゆり le 12 mars 2023 prévoyait un itinéraire de tourna
 
 Le 21 mars 2023, あすたん a ouvert un espace pour discuter du tournage et a proposé un ordre de tournage incluant aussi la deuxième base des Ibaraki Overwatchers et le château de Sega. nnn_percent a signalé les échafaudages, les arbres et d’autres éléments près du château n sur une image de la carte et a expliqué quoi faire s’ils gênaient le tournage. [Discussion sur le tournage de la vidéo](https://discord.com/channels/737538781024092170/1087649463008497737) [Ordre de tournage partagé par Asutan](https://discord.com/channels/737538781024092170/1087649463008497737/1087649958418718720) [Carte partagée par nnn_percent](https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224)
 
-Le même jour, ゆり a invité les joueurs à se retrouver pour le tournage de la vidéo promotionnelle. Après le tournage, ゆり a remercié les personnes qui y avaient contribué et a annoncé la prochaine étape, le montage. Le 22 mars, Dari a partagé quatre images du tournage de la veille. [Rendez-vous pour le tournage](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Remerciements aux participants au tournage](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Images du tournage partagées par Dari](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
+Le même jour, ゆり a invité les joueurs à se retrouver pour le tournage de la vidéo promotionnelle. Après le tournage, ゆり a remercié les personnes qui y avaient contribué et a annoncé la prochaine étape, le montage. Le 22 mars, Dari a partagé quatre images du tournage de la veille. Les photos de Dari montrent les noms affichés en jeu de \_BE\_momiji9823, inuneko7777, yukke\_11, Jagdsolid, Nightmare\_SOUND et KITUNEKO0605. [Rendez-vous pour le tournage](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Remerciements aux participants au tournage](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Images du tournage partagées par Dari](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
 
 Pour l’Ace Fest Offline du printemps 2023, Gui a publié les annonces officielles et はっ a indiqué où participer en ligne pour les personnes qui ne pouvaient pas venir sur place. [Annonce de l’événement](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Annonce sur la participation](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
+sourceHash: sha256:47332f45b04f8b94301909f4674beaef6e194f760422e3fad9cea419c13419ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -307,7 +307,7 @@ The plan ゆり put together on March 12, 2023 included a proposed filming route
 
 On March 21, 2023, あすたん set up a place to discuss filming and shared a shooting order that also included the Ibaraki Overwatchers’ second base and Sega Castle. nnn_percent marked scaffolding, trees, and other features near n Castle on a map image and explained what to do if they got in the way of filming. [Discussion about filming the promo](https://discord.com/channels/737538781024092170/1087649463008497737) [Filming order shared by Asutan](https://discord.com/channels/737538781024092170/1087649463008497737/1087649958418718720) [Map shared by nnn_percent](https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224)
 
-That day, ゆり called players together for the promotional video. After filming, ゆり thanked those who helped and said editing was next. On March 22, Dari shared four images from the previous day’s shoot. [Call to gather for filming](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Thanks to the filming participants](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Dari’s images from the shoot](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
+That day, ゆり called players together for the promotional video. After filming, ゆり thanked those who helped and said editing was next. On March 22, Dari shared four images from the previous day’s shoot. The game name tags visible in Dari’s photos include \_BE\_momiji9823, inuneko7777, yukke\_11, Jagdsolid, Nightmare\_SOUND, and KITUNEKO0605. [Call to gather for filming](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Thanks to the filming participants](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Dari’s images from the shoot](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
 
 For Ace Fest Offline in spring 2023, Gui posted the official announcements and はっ shared where people who could not attend in person could join online. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Participation announcement](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 

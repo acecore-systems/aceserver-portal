@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
+sourceHash: sha256:47332f45b04f8b94301909f4674beaef6e194f760422e3fad9cea419c13419ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -307,7 +307,7 @@ El plan que ゆり preparó el 12 de marzo de 2023 incluía una propuesta de rec
 
 El 21 de marzo de 2023, あすたん habilitó un espacio para hablar de la filmación y presentó un orden de grabación que también incluía la segunda base de Ibaraki Overwatchers y el castillo de Sega. nnn_percent marcó en una imagen del mapa los andamios, los árboles y otros elementos cerca del castillo n y explicó cómo actuar si estorbaban durante la filmación. [Conversación sobre la filmación del video](https://discord.com/channels/737538781024092170/1087649463008497737) [Orden de rodaje de Asutan](https://discord.com/channels/737538781024092170/1087649463008497737/1087649958418718720) [Mapa compartido por nnn_percent](https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224)
 
-Ese mismo día, ゆり convocó a los jugadores para grabar el vídeo promocional. Tras la grabación, agradeció la ayuda de los participantes y anunció que seguiría con la edición. El 22 de marzo, Dari compartió cuatro imágenes del rodaje del día anterior. [Convocatoria para la grabación](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Agradecimiento a quienes ayudaron con la grabación](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Imágenes del rodaje compartidas por Dari](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
+Ese mismo día, ゆり convocó a los jugadores para grabar el vídeo promocional. Tras la grabación, agradeció la ayuda de los participantes y anunció que seguiría con la edición. El 22 de marzo, Dari compartió cuatro imágenes del rodaje del día anterior. En las fotos de Dari se ven los nombres de juego \_BE\_momiji9823, inuneko7777, yukke\_11, Jagdsolid, Nightmare\_SOUND y KITUNEKO0605. [Convocatoria para la grabación](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Agradecimiento a quienes ayudaron con la grabación](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Imágenes del rodaje compartidas por Dari](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
 
 Para el Ace Fest Offline de primavera de 2023, Gui publicó los anuncios oficiales y はっ indicó dónde podían participar en línea quienes no pudieran acudir en persona. [Anuncio del evento](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Anuncio de participación](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 

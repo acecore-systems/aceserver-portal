@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:c377eeb4819a4c3a8a1e857a332ae9cbc362442e52dba6e73082717ec906afd4
+sourceHash: sha256:47332f45b04f8b94301909f4674beaef6e194f760422e3fad9cea419c13419ad
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -307,7 +307,7 @@ Der Plan, den ゆり am 12. März 2023 erstellte, enthielt eine vorgeschlagene R
 
 Am 21. März 2023 richtete あすたん einen Ort für Absprachen zum Dreh ein und stellte eine Reihenfolge vor, in der auch der zweite Stützpunkt der Ibaraki Overwatchers und die Sega-Burg vorkamen. nnn_percent markierte Gerüste, Bäume und weitere Objekte in der Nähe der Burg n auf einem Kartenbild und erläuterte, was zu tun sei, wenn sie beim Filmen störten. [Absprachen zu den Aufnahmen](https://discord.com/channels/737538781024092170/1087649463008497737) [Drehreihenfolge von Asutan](https://discord.com/channels/737538781024092170/1087649463008497737/1087649958418718720) [Von nnn_percent geteilte Karte](https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224)
 
-Am selben Tag rief ゆり die Spieler dazu auf, sich für die Aufnahmen zum Werbevideo zu versammeln. Danach bedankte sich ゆり bei allen, die geholfen hatten, und kündigte den Schnitt an. Am 22. März teilte Dari vier Bilder von den Aufnahmen des Vortags. [Aufruf zum Treffen für die Aufnahmen](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Dank an die Beteiligten](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Von Dari geteilte Bilder von den Aufnahmen](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
+Am selben Tag rief ゆり die Spieler dazu auf, sich für die Aufnahmen zum Werbevideo zu versammeln. Danach bedankte sich ゆり bei allen, die geholfen hatten, und kündigte den Schnitt an. Am 22. März teilte Dari vier Bilder von den Aufnahmen des Vortags. Auf Daris Fotos sind die Spielernamen \_BE\_momiji9823, inuneko7777, yukke\_11, Jagdsolid, Nightmare\_SOUND und KITUNEKO0605 zu sehen. [Aufruf zum Treffen für die Aufnahmen](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Dank an die Beteiligten](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Von Dari geteilte Bilder von den Aufnahmen](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
 
 Für das Ace Fest Offline im Frühjahr 2023 veröffentlichte Gui die offiziellen Ankündigungen. はっ erklärte, wo Menschen online teilnehmen konnten, die nicht vor Ort sein konnten. [Ankündigung des Fests](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Ankündigung zur Teilnahme](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 
