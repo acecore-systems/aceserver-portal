@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4d7755e100003fefe95eefd415fab5b7f7e3d25e7e19b081302004e4b88655e
+sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -887,6 +887,8 @@ Am 17. September 2022 stellte taka8621 Möglichkeiten dazu vor, wer Shulker-Farm
 
 Am 19. September 2022 sagte Asutan im Spiel, dass bald ein größeres Abbauprojekt im Nether geplant sei und Hilfe dafür infrage komme. [Nachricht zum geplanten Abbauprojekt im Nether](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
+Am 23. September 2022 kündigte taka8621 zur Öffnung des Ends eine Quest an, bei der es darum ging, den Enderdrachen zu besiegen. Am 25. September meldete Edamame, den Drachen allein besiegt zu haben. Take teilte eine Videoaufnahme vom Kampf im End. [Ankündigung der Quest](https://discord.com/channels/737538781024092170/774152638450237460/1022835082127478884) [Bericht über den Sieg im Alleingang](https://discord.com/channels/737538781024092170/779569416438415421/1023254836331954319) [Von Take geteilte Aufnahme aus dem End](https://discord.com/channels/737538781024092170/773171457487929344/1023426519307145358)
+
 Von Oktober 2022 bis Januar 2023 arbeiteten Spieler daran, ein Ozeanmonument trockenzulegen und eine Anlage für Wächter zu errichten. Parallel liefen Ausgrabungen für eine Anlage für Witherskelette. Den Aufzeichnungen aus dem früheren Discord-Kanal zufolge eröffnete taka8621 einen Arbeitskanal. Moon_666 organisierte die Entwässerung und die Ausgrabungen, füllte Materialvorräte auf und arbeitete in einem zugeteilten Bereich. Yukke bat um Hilfe bei den Ausgrabungen und richtete einen Weg zur Festung ein. [Aufruf zur Mithilfe bei den Ausgrabungen im Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 
 taibon0727 stellte Materialien wie Glas, einen Platz für Transportboote und eine Vorrichtung für die Arbeit mit Sand bereit. SPdari lieferte Sand. UtaTheIrasutā half beim Verfüllen von Lavabereichen und richtete eine Braustation für Tränke ein. nnn_percent arbeitete mit Sand für die Verfüllung, und あすたん half beim Ausheben. SPdari dankte außerdem Buraki dafür, dass er den Beteiligten die Arbeit erklärt hatte.
@@ -1145,6 +1147,8 @@ Am 17. April 2022 berichtete Braki von Screenshots für eine Meldung zu einer Si
 
 Am 21. April 2022 zeigte \_BE\_taibon0727 einer Person auf der Suche nach einem Wohnort mögliche Unterkünfte und das Gemeinschaftslager und bot Hilfe beim Sammeln von Baumaterial an. [Wohnmöglichkeiten](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Angebot zur Materialhilfe](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Hinweis zum Gemeinschaftslager](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
+Am 29. April 2022 schlug Edamame ein Plugin vor, mit dem sich Spieler auf Treppen setzen können. taka8621 verwies auf die Kriterien für die Aufnahme von Mods und Plugins. [Vorschlag für das Sitzen auf Treppen](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Hinweis auf die Auswahlkriterien](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
 Am 2. Mai 2022 zeigte KOTA-SAN Mutsuki\_WTR auf der Suche nach Baumaterial das Wolllager und erklärte, dass die Wolle frei verwendet werden konnte. [Hinweis am Wolllager](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
 Am 4. Mai 2022 berichtete KOTA-SAN, die Weltkarte korrigiert und den Chat über die Karte deaktiviert zu haben. [Bericht zur Kartenkorrektur](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Bericht zum Karten-Chat](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
@@ -1281,6 +1285,8 @@ Am 4. Oktober 2023 berichtete あすたん, dass die Berechtigungen für Befehle
 
 Am 26. Oktober 2023 prüfte Syake das Wiki und berichtete, keine Angaben zu den vom Server unterstützten Minecraft-Versionen gefunden zu haben.
 
+Am 21. November 2023 teilte Asutan eine Empfehlung für clientseitige Mods unter Fabric 1.20.1. Nachdem Asutan angekündigt hatte, künftig Links zu teilen, schlug mugishino vor, auf die CurseForge-Seite des jeweiligen Mods zu verlinken. [Empfohlene Mod-Zusammenstellung](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Antwort zur Umstellung auf Links](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Vorschlag, auf die Quellseiten zu verlinken](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+
 Im Dezember 2023 bat taiyaki5190 nach einem PvP-Sieg um Ideen für neue Gegenstände in Azkaban. Barrel2next schlug eine Rüstung und ein Schwert vor, die in Kombination einen Effekt auslösen sollten. nnn\_percent schlug einen verbrauchbaren Gegenstand vor, mit dem Spieler vorübergehend durch Blöcke gehen könnten. [Aufruf zu Gegenstandsideen](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Vorschlag für Rüstung und Schwert](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Vorschlag für einen Gegenstand zum Durchqueren von Blöcken](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
 Im Januar 2024 eröffnete あすたん den Discord-Server Ace Server Leaderboard Archive (ASLA), um Rekorde von Aceserver zu sammeln. あすたん erklärte die Teilnahmeregeln und wie man Rekorde einreichen konnte. あすたん veröffentlichte auch Listen zum Abbau, zu Statistiken und zu Barren. キツネコ, Feruno und Taiyaki reichten Statistiken im Beitragskanal ein. Tabekirareta Potechi schlug Kandidaten für Rekorde wie die erste Burg vor. [Ankündigung der Eröffnung von ASLA](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
@@ -1368,6 +1374,8 @@ Am 4. Dezember 2025 erklärte sekisei den damaligen Zugang zu Season Creative un
 Am 14. Dezember 2025 schlug sekisei vor, den zuvor angedachten Server für die Saisonkarte auch als Lobby zu nutzen. [Vorschlag für Saisonkartenserver und Lobby](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 
 Am 14. Januar 2026 erklärte LuMiSIA\_&#26376;&#31070;&#24736;&#33673; neuen Spielern, wie sich der Beitritt mit Minecraft Java Edition und Bedrock Edition unterschied. In einem weiteren Beitrag im selben Kanal teilte LuMiSIA ein Bild, das die Schaltfläche zum Hinzufügen eines Servers und die Felder für Servername und -adresse in beiden Editionen nebeneinander zeigte. [Verbindungsanleitung für Java und Bedrock](https://discord.com/channels/737538781024092170/1460983001809948744/1460983826439471380) [Java- und Bedrock-Bildschirme im Vergleich](https://discord.com/channels/737538781024092170/1460983001809948744/1460983916172148859)
+
+Am 26. Januar 2026 stellte Asutan die Aufgabe, eine Schaltung zu bauen, bei der ein Notenblock eine Lampe auf der gegenüberliegenden Seite einschaltet. Die Schaltung durfte höchstens einen Block hoch und drei Blöcke breit sein. Am nächsten Tag kommentierten sekisei und Take im öffentlichen Chat die Schaltungen und Lösungen. [Redstone-Aufgabe](https://discord.com/channels/737538781024092170/773171457487929344/1465266059845177524) [Kommentar von sekisei](https://discord.com/channels/737538781024092170/773171457487929344/1465698857181642785) [Takes Kommentar zur Lösung](https://discord.com/channels/737538781024092170/773171457487929344/1465707043100033119)
 
 Im Februar zeigte sekisei, wie man von der Regelbestätigung zur Anleitung für die Verknüpfung gelangte. [Von der Regelbestätigung zur Verknüpfungsanleitung](https://discord.com/channels/737538781024092170/1386851151428980856/1467714894060060918)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4d7755e100003fefe95eefd415fab5b7f7e3d25e7e19b081302004e4b88655e
+sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -887,6 +887,8 @@ Le 17 septembre 2022, taka8621 a présenté plusieurs options sur les personnes 
 
 Le 19 septembre 2022, Asutan a expliqué en jeu avoir prévu de grands travaux de terrassement dans le Nether et envisagé de demander de l’aide. [Message en jeu sur le projet de terrassement dans le Nether](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
+Le 23 septembre 2022, à l’occasion de l’ouverture de l’End, taka8621 a annoncé une quête pour vaincre l’Ender Dragon. Le 25, Edamame a indiqué avoir vaincu le dragon en solo et Take a partagé une vidéo montrant le combat dans l’End. [Annonce de la quête](https://discord.com/channels/737538781024092170/774152638450237460/1022835082127478884) [Compte rendu de la victoire en solo](https://discord.com/channels/737538781024092170/779569416438415421/1023254836331954319) [Vidéo de l’End partagée par Take](https://discord.com/channels/737538781024092170/773171457487929344/1023426519307145358)
+
 D’octobre 2022 à janvier 2023, des joueurs ont travaillé à vider un monument océanique et à aménager une installation pour les gardiens tout en creusant pour une autre destinée aux squelettes Wither. Selon les archives de l’ancien salon Discord, taka8621 a ouvert un salon de travail. Moon_666 a organisé le drainage et le creusement, réapprovisionné les matériaux et travaillé dans une zone attribuée. Yukke a sollicité de l’aide pour le creusement et aménagé un passage vers la forteresse. [Appel à participer au creusement dans le Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 
 taibon0727 a préparé des matériaux, dont du verre, un espace pour les bateaux de transport et un dispositif pour travailler avec le sable. SPdari a fourni du sable. UtaTheIrasutā a travaillé au remblayage des zones de lave et installé un poste de préparation de potions. nnn_percent a aidé à manipuler le sable pour le remblai, et あすたん a participé au creusement. SPdari a également remercié Buraki d’avoir orienté les participants.
@@ -1145,6 +1147,8 @@ Le 17 avril 2022, Braki a indiqué avoir pris des captures pour signaler une sit
 
 Le 21 avril 2022, \_BE\_taibon0727 a montré des logements possibles et l’entrepôt commun à une personne qui cherchait où vivre, puis a proposé de l’aider à réunir des matériaux. [Possibilités de logement](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Offre d’aide pour les matériaux](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Indications sur l’entrepôt commun](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
+Le 29 avril 2022, Edamame a proposé un plugin permettant de s’asseoir sur les escaliers. taka8621 a indiqué où consulter les critères de sélection des mods et plugins. [Proposition pour s’asseoir sur les escaliers](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Guide des critères de sélection](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
 Le 2 mai 2022, KOTA-SAN a montré à Mutsuki\_WTR, qui cherchait des matériaux, où était stockée la laine et lui a indiqué qu’elle était en libre-service. [Indications sur le lieu de stockage de la laine](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
 Le 4 mai 2022, KOTA-SAN a indiqué avoir corrigé la carte du monde et désactivé le chat depuis la carte. [Compte rendu de la correction de la carte](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Annonce du changement lié au chat](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
@@ -1281,6 +1285,8 @@ Le 4 octobre 2023, あすたん a annoncé que la configuration des permissions 
 
 Le 26 octobre 2023, Syake a consulté le wiki et a indiqué ne pas avoir trouvé les versions de Minecraft prises en charge par le serveur.
 
+Le 21 novembre 2023, Asutan a partagé une configuration recommandée de mods côté client pour Fabric 1.20.1. Après l’annonce d’Asutan de passer au partage de liens, mugishino a proposé de renvoyer à la page CurseForge de chaque mod. [Configuration recommandée de mods](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Réponse sur le passage aux liens](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Proposition de renvoyer aux pages sources](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+
 En décembre 2023, après avoir remporté une compétition PvP, taiyaki5190 a demandé des idées de nouveaux objets pour Azkaban. Barrel2next a proposé une armure et une épée dont l’utilisation conjointe produirait un effet. nnn\_percent a proposé un consommable qui permettrait de traverser les blocs temporairement. [Appel à proposer des objets](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Proposition d’une armure et d’une épée](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposition d’un objet pour traverser les blocs](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
 En janvier 2024, あすたん a ouvert le serveur Discord Ace Server Leaderboard Archive (ASLA) pour rassembler les records d’Aceserver. あすたん a présenté les règles de participation et la procédure de dépôt des records. あすたん a aussi publié des listes sur le minage, les statistiques et les lingots. キツネコ, Feruno et Taiyaki ont transmis des statistiques sur le salon des contributions, et Tabekirareta Potechi a proposé des entrées possibles pour des catégories comme celle du premier château. [Annonce de l’ouverture d’ASLA](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
@@ -1368,6 +1374,8 @@ Le 4 décembre 2025, sekisei a expliqué comment accéder à l’époque à Seas
 Le 14 décembre 2025, sekisei a proposé que le serveur envisagé pour la carte de saison serve aussi de hall. [Proposition de serveur pour la carte de saison et le hall](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 
 Le 14 janvier 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; a expliqué aux nouveaux joueurs les différences de connexion entre Minecraft Java Edition et Bedrock Edition. Dans un autre message du même salon, LuMiSIA a partagé un visuel montrant côte à côte, pour les deux éditions, le bouton d’ajout de serveur et les champs du nom et de l’adresse. [Guide de connexion pour Java et Bedrock](https://discord.com/channels/737538781024092170/1460983001809948744/1460983826439471380) [Écrans de Java et Bedrock côte à côte](https://discord.com/channels/737538781024092170/1460983001809948744/1460983916172148859)
+
+Le 26 janvier 2026, Asutan a proposé de construire un circuit qui allume une lampe du côté opposé quand on joue un bloc musical. Le circuit devait tenir sur un bloc de haut et trois de large. Le lendemain, sekisei et Take ont commenté les circuits et les solutions dans le salon public. [Défi de redstone](https://discord.com/channels/737538781024092170/773171457487929344/1465266059845177524) [Réaction de sekisei](https://discord.com/channels/737538781024092170/773171457487929344/1465698857181642785) [Commentaire de Take sur la solution](https://discord.com/channels/737538781024092170/773171457487929344/1465707043100033119)
 
 En février, sekisei a indiqué comment accéder au guide de liaison depuis l’étape de validation des règles. [De la validation des règles au guide de liaison](https://discord.com/channels/737538781024092170/1386851151428980856/1467714894060060918)
 

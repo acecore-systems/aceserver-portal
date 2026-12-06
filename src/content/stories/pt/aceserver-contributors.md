@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4d7755e100003fefe95eefd415fab5b7f7e3d25e7e19b081302004e4b88655e
+sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -887,6 +887,8 @@ A 17 de setembro de 2022, taka8621 apresentou opções sobre quem poderia constr
 
 Em 19 de setembro de 2022, Asutan comentou no jogo que pretendia fazer uma escavação de grande porte no Nether em breve e estava pensando em pedir ajuda. [Mensagem no jogo sobre o plano de escavação no Nether](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
+Em 23 de setembro de 2022, taka8621 anunciou uma missão para derrotar o dragão do End por ocasião da abertura do End. No dia 25, Edamame relatou que derrotou o dragão sozinho, e Take compartilhou um vídeo que registrava o combate no End. [Anúncio da missão](https://discord.com/channels/737538781024092170/774152638450237460/1022835082127478884) [Relato da vitória solo](https://discord.com/channels/737538781024092170/779569416438415421/1023254836331954319) [Vídeo do End divulgado por Take](https://discord.com/channels/737538781024092170/773171457487929344/1023426519307145358)
+
 De outubro de 2022 a janeiro de 2023, jogadores trabalharam na drenagem de um monumento oceânico e em uma instalação para guardiões, enquanto também escavavam para uma instalação de esqueletos Wither. Segundo os registros do antigo canal do Discord, taka8621 abriu um canal de trabalho. Moon_666 organizou a drenagem e a escavação, repôs materiais e trabalhou em uma área definida. Yukke pediu ajuda na escavação e preparou uma passagem até a fortaleza. [Chamada para ajudar na escavação do Nether](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 
 taibon0727 preparou materiais como vidro, um local para guardar barcos de transporte e um dispositivo para trabalhar com areia. SPdari forneceu areia. UtaTheIrasutā trabalhou no aterramento de áreas com lava e montou um posto de preparo de poções. nnn_percent ajudou no trabalho com areia para o aterramento e あすたん ajudou na escavação. SPdari também agradeceu a Buraki por orientar os participantes.
@@ -1145,6 +1147,8 @@ Em 17 de abril de 2022, Braki disse que tirou capturas de tela para relatar uma 
 
 Em 21 de abril de 2022, \_BE\_taibon0727 mostrou opções de moradia e o armazém compartilhado a um jogador que procurava onde morar e se ofereceu para ajudá-lo a reunir materiais. [Opções de moradia](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Oferta de ajuda com materiais](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Orientação sobre o armazém compartilhado](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
+Em 29 de abril de 2022, Edamame sugeriu um plugin que permitisse aos jogadores sentar nas escadas. taka8621 indicou onde consultar os critérios de adoção de mods e plugins. [Proposta de plugin para sentar nas escadas](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Guia dos critérios de adoção](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
 Em 2 de maio de 2022, KOTA-SAN mostrou a Mutsuki\_WTR, que procurava materiais de construção, onde a lã estava guardada e informou que era de uso livre. [Orientação no depósito de lã](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
 Em 4 de maio de 2022, KOTA-SAN informou que havia corrigido o mapa do mundo e desativado o chat pelo mapa. [Relato da correção do mapa](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Relato da mudança no chat do mapa](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
@@ -1281,6 +1285,8 @@ Em 4 de outubro de 2023, あすたん informou que a configuração das permiss�
 
 Em 26 de outubro de 2023, Syake consultou a wiki e informou que não tinha encontrado a indicação de quais versões do Minecraft o servidor aceitava.
 
+Em 21 de novembro de 2023, Asutan compartilhou uma configuração recomendada de mods de cliente para Fabric 1.20.1. Depois que Asutan disse que passaria a compartilhar links, mugishino sugeriu apontar para a página de cada mod no CurseForge. [Configuração recomendada de mods](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Resposta sobre a mudança para links](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Sugestão de usar links das páginas de origem](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+
 Em dezembro de 2023, depois de vencer uma competição PvP, taiyaki5190 pediu ideias para novos itens de Azkaban. Barrel2next sugeriu uma armadura e uma espada que produziriam um efeito quando usadas juntas. nnn\_percent propôs um item consumível que permitiria atravessar blocos temporariamente. [Pedido de ideias para itens](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Proposta de armadura e espada](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposta de item para atravessar blocos](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
 Em janeiro de 2024, あすたん abriu o Ace Server Leaderboard Archive (ASLA), um servidor no Discord para reunir registros do Aceserver. Explicou as regras de participação e como enviar os registros. Também publicou listas de mineração, estatísticas e lingotes. キツネコ, Feruno e Taiyaki enviaram estatísticas ao canal de contribuições, e Tabekirareta Potechi sugeriu candidatos para registros como o primeiro castelo. [Anúncio da abertura da ASLA](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
@@ -1368,6 +1374,8 @@ Em 4 de dezembro de 2025, sekisei mostrou como se entrava no Season Creative na 
 Em 14 de dezembro de 2025, sekisei propôs que o servidor anteriormente sugerido para o mapa da temporada também funcionasse como lobby. [Proposta para o servidor do mapa da temporada e o lobby](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 
 Em 14 de janeiro de 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; explicou aos novos jogadores as diferenças para se conectar pelo Minecraft Java Edition e Bedrock Edition. Em outra mensagem no mesmo canal, compartilhou uma única imagem que mostrava, lado a lado nas duas edições, o botão para adicionar um servidor e os campos de nome e endereço. [Guia de conexão para Java e Bedrock](https://discord.com/channels/737538781024092170/1460983001809948744/1460983826439471380) [Telas de Java e Bedrock lado a lado](https://discord.com/channels/737538781024092170/1460983001809948744/1460983916172148859)
+
+Em 26 de janeiro de 2026, Asutan lançou o desafio de montar um circuito que acendesse uma lâmpada do lado oposto ao tocar um bloco musical. O circuito tinha de caber em um espaço de um bloco de altura e três de largura. No dia seguinte, sekisei e Take comentaram os circuitos e as soluções no chat público. [Desafio de redstone](https://discord.com/channels/737538781024092170/773171457487929344/1465266059845177524) [Comentário de sekisei](https://discord.com/channels/737538781024092170/773171457487929344/1465698857181642785) [Comentário de Take sobre a solução](https://discord.com/channels/737538781024092170/773171457487929344/1465707043100033119)
 
 Em fevereiro, sekisei mostrou como chegar ao guia de vinculação a partir da etapa de confirmação das regras. [Da confirmação das regras ao guia de vinculação](https://discord.com/channels/737538781024092170/1386851151428980856/1467714894060060918)
 

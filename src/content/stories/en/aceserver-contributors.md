@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e4d7755e100003fefe95eefd415fab5b7f7e3d25e7e19b081302004e4b88655e
+sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -887,6 +887,8 @@ On September 17, 2022, taka8621 outlined options for who could build shulker far
 
 On September 19, 2022, Asutan said in game that they were planning a large Nether excavation soon and had been thinking of asking for help. [In-game post about the planned Nether excavation](https://discord.com/channels/737538781024092170/737538781024092173/1021246683125915718)
 
+On 23 September 2022, taka8621 announced an Ender Dragon quest as the End opened. On 25 September, Edamame reported defeating the dragon solo, and Take shared a video documenting combat in the End. [Quest announcement](https://discord.com/channels/737538781024092170/774152638450237460/1022835082127478884) [Solo defeat report](https://discord.com/channels/737538781024092170/779569416438415421/1023254836331954319) [Footage of the End shared by Take](https://discord.com/channels/737538781024092170/773171457487929344/1023426519307145358)
+
 From October 2022 to January 2023, players worked on draining an ocean monument and building a guardian facility while also excavating for a wither skeleton facility. According to the old Discord work records, taka8621 opened a project channel. Moon_666 organized the drainage and excavation, replenished materials, and worked in an assigned area. Yukke called for help with the excavation and prepared a route to the fortress. [Call for Nether excavation volunteers](https://discord.com/channels/737538781024092170/779569416438415421/1053305090922004560)
 
 taibon0727 provided materials including glass, a place for travel boats, and equipment for working with sand. SPdari supplied sand. UtaTheIrasutā worked on filling in lava and set up a potion brewing station. nnn_percent helped with sand for filling, and あすたん helped excavate. SPdari also thanked Buraki for showing people how to help.
@@ -1145,6 +1147,8 @@ On April 17, 2022, Braki said they had taken screenshots of an in-game situation
 
 On April 21, 2022, \_BE\_taibon0727 showed a player looking for a place to live some housing options and the shared storage area, and offered to help gather building materials. [Housing options](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Offer to gather materials](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Shared storage guidance](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
+On 29 April 2022, Edamame proposed a plugin that would let players sit on stairs. taka8621 pointed readers to the criteria used to assess proposed mods and plugins. [Proposal for sitting on stairs](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Guide to the adoption criteria](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
 On May 2, 2022, KOTA-SAN showed Mutsuki\_WTR, who was looking for building materials, where wool was stored and said it was free to use. [Guidance at the wool storage area](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
 On May 4, 2022, KOTA-SAN reported fixing the world map and disabling chat through the map. [Map fix report](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Map chat change report](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
@@ -1281,6 +1285,8 @@ On October 4, 2023, あすたん reported that the permissions for commands used
 
 On October 26, 2023, Syake checked the wiki and reported being unable to find which Minecraft versions the server supported.
 
+On 21 November 2023, Asutan shared a recommended setup of client-side mods for Fabric 1.20.1. After Asutan said they would switch to sharing links, mugishino suggested linking to each mod’s CurseForge page. [Recommended mod setup](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Reply on switching to links](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Suggestion to link to the source pages](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+
 In December 2023, after winning a PvP competition, taiyaki5190 asked for ideas for new Azkaban items. Barrel2next proposed armor and a sword that would produce an effect when used together. nnn\_percent proposed a consumable item that would let players pass through blocks temporarily. [Call for item ideas](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Armor and sword proposal](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposal for an item that lets players pass through blocks](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
 In January 2024, あすたん opened a Discord server, the Ace Server Leaderboard Archive (ASLA), to collect records from Aceserver. They explained the participation rules and how to submit records. あすたん also posted lists covering mining, statistics, and ingots. キツネコ, Feruno, and Taiyaki sent statistics to the submissions channel, and Tabekirareta Potechi proposed candidates for records such as the first castle. [ASLA launch announcement](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
@@ -1368,6 +1374,8 @@ On December 4, 2025, sekisei explained how to enter Season Creative at the time,
 On December 14, 2025, sekisei suggested giving the previously proposed season-map server a lobby function as well. [Season-map server and lobby proposal](https://discord.com/channels/737538781024092170/773171457487929344/1449615766927314956)
 
 On January 14, 2026, LuMiSIA\_&#26376;&#31070;&#24736;&#33673; explained to new players how joining differed between Minecraft Java Edition and Bedrock Edition. In a separate post in the same channel, they shared a single image showing the “Add Server” button and the server name and address fields side by side for the two editions. [Java and Bedrock connection guide](https://discord.com/channels/737538781024092170/1460983001809948744/1460983826439471380) [Java and Bedrock screens side by side](https://discord.com/channels/737538781024092170/1460983001809948744/1460983916172148859)
+
+On 26 January 2026, Asutan challenged players to build a circuit that lit a lamp on the opposite side when a note block was played. The circuit had to fit within one block in height and three in width. The next day, sekisei and Take commented on the circuits and solutions in public chat. [Redstone challenge](https://discord.com/channels/737538781024092170/773171457487929344/1465266059845177524) [sekisei’s remarks](https://discord.com/channels/737538781024092170/773171457487929344/1465698857181642785) [Take’s comment on the solution](https://discord.com/channels/737538781024092170/773171457487929344/1465707043100033119)
 
 In February, sekisei showed how to get from the rules confirmation step to the linking guide. [From rules confirmation to the linking guide](https://discord.com/channels/737538781024092170/1386851151428980856/1467714894060060918)
 
