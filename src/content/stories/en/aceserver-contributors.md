@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:69baf78ed8c97f0999ac30cd17391c74c7641cda689a4579f622947f7de1e3d3
+sourceHash: sha256:1b355b4cb94ff0144f896477faf97f04c060f11f200155304cb62a8cc1805e41
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -437,6 +437,8 @@ On December 9, 2023, Asutan shared streams for the winter event’s AcrobatSnipe
 
 In the second broadcast, players discussed the firework rockets that were not consumed, and the event plugin was introduced. [Plugin introduction in the second broadcast](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) At the start of the AcrobatSniper broadcast, Master\_Yinfe introduced himself as the camera operator and host, directed players to the venue, and explained the bow-only rules. [Master_Yinfe hosts and explains the tournament](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
+On December 9, 2023, Feruno announced that entries would stay open until just before the tournament started. The AcrobatSniper final went to three games, with taiyaki5190 winning 2–1 over runner-up meinsinzin. asutarisucu and mallooo052 tied for third. [Tournament entry notice](https://discord.com/channels/737538781024092170/773171457487929344/1182937948400926740) [Final result](https://www.youtube.com/watch?v=YzC75SLrPwM&t=4802s) [Award ceremony](https://www.youtube.com/watch?v=YzC75SLrPwM&t=6696s)
+
 In winter 2023, edamameRex_java invited players to submit builds for a tag game map still in development. Aceserver on the Run was also announced as postponed around that time.
 
 For the 2023–2024 New Year event, the Ace Monorail Take Company team (Take no Niwa, sekisei, and Shino) was named as organizer, with support from Taibon (\_BE_taibon0727), あすたん, and the Aceserver team. タケ shared the event website and reported fixing a stamp in the stamp rally. A postponement was also announced for Aguesser vol2 around that time.
@@ -519,7 +521,7 @@ The festival staffing schedule named Ohagi for running tag and preparing command
 
 On December 7, 2024, Take shared the plans for the year-end Tsunagu ASF event and invited the community to help make it happen. [Tsunagu ASF event plans](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
-The PvP tournament from the same event was broadcast on the official channel on December 24. [Tsunagu ASF PvP tournament](https://www.youtube.com/watch?v=V_EH0cc5wvM)
+The PvP tournament from the same event was broadcast on the official channel on December 24. [Tsunagu ASF PvP tournament](https://www.youtube.com/watch?v=V_EH0cc5wvM) Yuri Tsukikami told competitors when to gather and commentated the final on the official stream. PillowKebap won and dont_stop finished second. [Call for competitors to gather](https://discord.com/channels/737538781024092170/774152638450237460/1321070707366690857) [Final commentary](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3025s) [Awards for the top two](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3331s)
 
 In November 2024, Take no Niwa invited communities to help plan a year-end event that would bring people and towns together. On December 24, Hatt announced a special episode of E-ha Radio. The stream title displayed in the announcement lists hatt, Tsukikami Yuri, and Kitsuneko. [Call for communities to help plan the year-end event](https://discord.com/channels/737538781024092170/779569416438415421/1307359641872764949) [Special radio episode announcement](https://discord.com/channels/737538781024092170/774152638450237460/1321045940185993258)
 

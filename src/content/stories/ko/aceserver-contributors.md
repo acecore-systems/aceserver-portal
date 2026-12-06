@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:69baf78ed8c97f0999ac30cd17391c74c7641cda689a4579f622947f7de1e3d3
+sourceHash: sha256:1b355b4cb94ff0144f896477faf97f04c060f11f200155304cb62a8cc1805e41
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -437,6 +437,8 @@ Take no Niwa는 2022년 8월 6일 서버 중앙역에서 콜로세움 앞역까�
 
 2부 방송에서는 소모되지 않는 폭죽 로켓을 언급하고 행사에 사용한 플러그인을 소개했습니다. [2부의 플러그인 소개](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) AcrobatSniper 방송 초반에 Master\_Yinfe는 카메라와 진행을 맡았다고 소개하고, 참가자들에게 경기장으로 가는 방법과 활을 사용하는 대전 규칙을 안내했습니다. [Master_Yinfe의 대회 진행과 규칙 설명](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
+2023년 12월 9일, Feruno는 대회 시작 직전까지 참가 신청을 받는다고 안내했습니다. AcrobatSniper 결승은 3경기까지 이어졌고, taiyaki5190이 meinsinzin을 2 대 1로 꺾고 우승했습니다. asutarisucu와 mallooo052는 공동 3위를 기록했습니다. [참가 신청 안내](https://discord.com/channels/737538781024092170/773171457487929344/1182937948400926740) [결승 결과](https://www.youtube.com/watch?v=YzC75SLrPwM&t=4802s) [시상식](https://www.youtube.com/watch?v=YzC75SLrPwM&t=6696s)
+
 2023년 겨울, edamameRex_java는 제작 중인 술래잡기 맵에 넣을 건축 작품을 모집했습니다. 같은 시기에 에이스서버 도주 중 기획의 연기도 공지됐습니다.
 
 2023년에서 2024년으로 넘어가는 행사에서는 에이스 모노레일 Take 회사 운영진(Take no Niwa, sekisei, Shino)이 주최하고 Taibon(\_BE_taibon0727), あすたん, 에이스서버 운영팀이 협력한다고 안내됐습니다. タケ는 행사 사이트를 소개하고 스탬프 랠리의 스탬프를 수정했다고 알렸습니다. 같은 시기에 Aguesser vol2의 연기도 안내됐습니다.
@@ -519,7 +521,7 @@ sh31415는 8월 15일 여름 축제 개최를 공지했습니다. 당일 miin200
 
 2024년 12월 7일, 타케는 연말 행사 ‘Tsunagu ASF’의 기획을 소개하고 협력을 요청했습니다. [Tsunagu ASF 기획 안내](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
-같은 행사의 PvP 대회도 12월 24일 공식 채널에서 방송되었습니다. [Tsunagu ASF PvP 대회](https://www.youtube.com/watch?v=V_EH0cc5wvM)
+같은 행사의 PvP 대회도 12월 24일 공식 채널에서 방송되었습니다. [Tsunagu ASF PvP 대회](https://www.youtube.com/watch?v=V_EH0cc5wvM) 츠키카미 유리는 당일 선수 집합 시간을 안내하고 공식 방송에서 결승을 중계했습니다. PillowKebap이 우승했고 dont_stop이 준우승했습니다. [선수 집합 안내](https://discord.com/channels/737538781024092170/774152638450237460/1321070707366690857) [결승 중계](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3025s) [우승·준우승 시상](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3331s)
 
 2024년 11월, Take no Niwa는 사람과 마을을 잇는 연말 행사를 함께 기획할 커뮤니티를 모집했습니다. 12월 24일에는 Hatt가 E-ha Radio 특별 방송을 알렸습니다. 공지에 표시된 방송 제목에는 hatt, Tsukikami Yuri, Kitsuneko가 나옵니다. [연말 행사에 참여할 커뮤니티 모집](https://discord.com/channels/737538781024092170/779569416438415421/1307359641872764949) [라디오 특별 방송 안내](https://discord.com/channels/737538781024092170/774152638450237460/1321045940185993258)
 

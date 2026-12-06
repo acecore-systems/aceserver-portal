@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:69baf78ed8c97f0999ac30cd17391c74c7641cda689a4579f622947f7de1e3d3
+sourceHash: sha256:1b355b4cb94ff0144f896477faf97f04c060f11f200155304cb62a8cc1805e41
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -437,6 +437,8 @@ Ace 单轨二周年庆典前，sekisei 在官方公告中转发了 Take 的通�
 
 第二部分的直播提到不会消耗的烟花火箭，也介绍了活动使用的插件。 [第二部分的插件介绍](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) AcrobatSniper 直播开头，Master\_Yinfe 介绍自己负责镜头和流程，并引导玩家前往会场，说明只使用弓的对战规则。 [Master_Yinfe 主持并讲解比赛](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
+2023 年 12 月 9 日，Feruno 通知玩家，报名将持续到比赛开始前。AcrobatSniper 决赛打满三局，taiyaki5190 以 2 比 1 战胜 meinsinzin，夺得冠军。asutarisucu 和 mallooo052 并列第三。 [报名通知](https://discord.com/channels/737538781024092170/773171457487929344/1182937948400926740) [决赛结果](https://www.youtube.com/watch?v=YzC75SLrPwM&t=4802s) [颁奖仪式](https://www.youtube.com/watch?v=YzC75SLrPwM&t=6696s)
+
 2023 年冬天，edamameRex_java 为正在制作的捉人游戏地图征集建筑作品。同一时期，也有公告宣布 Aceserver 追逃企划延期。
 
 2023 至 2024 年跨年企划的公告介绍，Ace 单轨竹式会社运营团队（Take no Niwa、sekisei、Shino）主办，Taibon（\_BE_taibon0727）、あすたん和 Aceserver 运营团队提供协助。タケ介绍了活动网站，并报告修正了集章活动中的印章。同一时期，Aguesser vol2 也发布了延期通知。
@@ -519,7 +521,7 @@ sh31415 发布了 8 月 15 日夏祭的举办公告。当天，miin2000 向 Yuri
 
 2024 年 12 月 7 日，塔克介绍了年末活动 Tsunagu ASF 的策划信息，并号召大家协助举办。 [Tsunagu ASF 活动安排](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
-12 月 24 日，官方频道还直播了同一活动的 PvP 比赛。 [Tsunagu ASF PvP 比赛](https://www.youtube.com/watch?v=V_EH0cc5wvM)
+12 月 24 日，官方频道还直播了同一活动的 PvP 比赛。 [Tsunagu ASF PvP 比赛](https://www.youtube.com/watch?v=V_EH0cc5wvM) 月神悠莉通知选手当天的集合时间，并在官方直播中解说了决赛。PillowKebap 获得冠军，dont_stop 获得亚军。 [选手集合通知](https://discord.com/channels/737538781024092170/774152638450237460/1321070707366690857) [决赛解说](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3025s) [冠亚军颁奖](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3331s)
 
 2024年11月，Take no Niwa 招募社区共同策划连接玩家与城镇的年末活动。12月24日，Hatt 公告 E-ha Radio 的特别节目，公告中显示的直播标题列出 hatt、Tsukikami Yuri 和 Kitsuneko。 [年末活动的社区协作招募](https://discord.com/channels/737538781024092170/779569416438415421/1307359641872764949) [特别广播节目公告](https://discord.com/channels/737538781024092170/774152638450237460/1321045940185993258)
 

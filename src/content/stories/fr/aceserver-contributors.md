@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:69baf78ed8c97f0999ac30cd17391c74c7641cda689a4579f622947f7de1e3d3
+sourceHash: sha256:1b355b4cb94ff0144f896477faf97f04c060f11f200155304cb62a8cc1805e41
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -437,6 +437,8 @@ Le 9 décembre 2023, Asutan a partagé les diffusions d’AcrobatSniper et de la
 
 Lors de la seconde diffusion, les joueurs ont parlé des fusées de feu d’artifice qui ne se consommaient pas, et le plug-in de l’événement a été présenté. [Présentation du plug-in dans la seconde diffusion](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) Au début de la diffusion d’AcrobatSniper, Master\_Yinfe a annoncé qu’il tiendrait la caméra et animerait le tournoi. Il a indiqué le chemin vers le lieu de l’épreuve et expliqué les règles du combat à l’arc. [Master_Yinfe présente le tournoi et ses règles](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
+Le 9 décembre 2023, Feruno a annoncé que les inscriptions resteraient ouvertes jusqu’à peu avant le début du tournoi. La finale d’AcrobatSniper s’est jouée en trois manches. taiyaki5190 l’a emporté 2 à 1 face à meinsinzin. asutarisucu et mallooo052 ont terminé troisièmes ex æquo. [Annonce des inscriptions](https://discord.com/channels/737538781024092170/773171457487929344/1182937948400926740) [Résultat de la finale](https://www.youtube.com/watch?v=YzC75SLrPwM&t=4802s) [Remise des prix](https://www.youtube.com/watch?v=YzC75SLrPwM&t=6696s)
+
 À l’hiver 2023, edamameRex_java a demandé des constructions pour une carte de jeu du chat en cours de création. Vers la même période, le report d’Aceserver en fuite a été annoncé.
 
 Pour le réveillon 2023–2024, l’annonce présentait l’équipe d’Ace Monorail Take (Take no Niwa, sekisei et Shino) comme organisatrice, avec l’aide de Taibon (\_BE_taibon0727), あすたん et l’équipe d’Aceserver. タケ a partagé le site de l’événement et signalé la correction d’un tampon du rallye. Le report d’Aguesser vol2 a également été annoncé à cette période.
@@ -519,7 +521,7 @@ Le tableau de répartition des tâches du festival prévoyait qu’Ohagi organis
 
 Le 7 décembre 2024, Take a présenté le programme de l’événement de fin d’année Tsunagu ASF et a invité la communauté à y contribuer. [Programme de Tsunagu ASF](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
 
-Le tournoi PvP du même événement a été diffusé le 24 décembre sur la chaîne officielle. [Tournoi PvP du Tsunagu ASF](https://www.youtube.com/watch?v=V_EH0cc5wvM)
+Le tournoi PvP du même événement a été diffusé le 24 décembre sur la chaîne officielle. [Tournoi PvP du Tsunagu ASF](https://www.youtube.com/watch?v=V_EH0cc5wvM) Yuri Tsukikami a précisé l’heure de rassemblement des joueurs et a commenté la finale lors de la diffusion officielle. PillowKebap a remporté le tournoi et dont_stop a terminé deuxième. [Consigne de rassemblement](https://discord.com/channels/737538781024092170/774152638450237460/1321070707366690857) [Commentaire de la finale](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3025s) [Remise des prix aux deux finalistes](https://www.youtube.com/watch?v=V_EH0cc5wvM&t=3331s)
 
 En novembre 2024, Take no Niwa a invité les communautés à préparer un événement de fin d’année reliant les joueurs et les villes. Le 24 décembre, Hatt a annoncé une émission spéciale d’E-ha Radio. Le titre de la diffusion affiché dans l’annonce mentionne hatt, Tsukikami Yuri et Kitsuneko. [Appel aux communautés pour l’événement de fin d’année](https://discord.com/channels/737538781024092170/779569416438415421/1307359641872764949) [Annonce de l’émission spéciale](https://discord.com/channels/737538781024092170/774152638450237460/1321045940185993258)
 
