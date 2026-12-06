@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:425be2d6c76a524ce0f4758e8553521d7ad5f1eeea6190130e1d22e8c967992d
+sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -912,6 +912,10 @@ Le 20 avril 2022, Dari a aussi partagé dans le salon général une image du mag
 En juin 2022, yanyan_fafnir a expliqué comment participer au concours d’îles flottantes qui a mené à la construction de l’ancien hall et comment les projets seraient présentés au jury. L’annonce nommait はっ et les membres ayant le rôle de soutien ou un rôle supérieur parmi les juges. [Règles du concours](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Annonce de la séance du jury](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
 
 Le 1er juin 2022, Hatt a annoncé que le nouveau hall serait construit avec les joueurs dans le cadre de la reconstruction du serveur et a demandé leur avis sur le mode de construction et le thème. Le 4 juin, un sondage public a été ouvert pour départager les thèmes proposés. [Appel à la construction collective du hall](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Sondage sur le thème du hall](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
+
+Le 5 juin, yanyan_fafnir a annoncé l’ouverture du serveur du hall d’accueil. Le 11 juin, Biwahoshi a partagé une image à l’appui de son essai de construction en forme de boîte dans le hall. [Annonce de l’ouverture du serveur du hall](https://discord.com/channels/737538781024092170/774152638450237460/982992327402483732) [Publication de Biwahoshi sur sa construction](https://discord.com/channels/737538781024092170/779569416438415421/985182137437270047)
+
+Le 17 juin, KOTA-SAN a indiqué avoir noté les constructions du hall. Le même jour, Kitsuneko a annoncé les résultats du concours du Hall céleste. Le prix d’excellence est revenu à mallosan_52 et le prix Hatt à StrangeDownp. [Compte rendu de l’évaluation de KOTA-SAN](https://discord.com/channels/737538781024092170/773171457487929344/987154486961258546) [Résultats du concours du Hall céleste](https://discord.com/channels/737538781024092170/774152638450237460/987341951055564810)
 
 En juin 2022, はっ a présenté son idée dans un fil consacré à la conception du hall. edamameRex_java a proposé un agencement inspiré du hall précédent. Le 3 juin, taka8621 a proposé d’intégrer le passage au nouveau hall dans son scénario, ou de recréer les halls d’époques précédentes. [Concept pour la construction du hall](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Proposition inspirée du hall précédent](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Propositions sur le passage au nouveau hall et les anciens halls](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
 

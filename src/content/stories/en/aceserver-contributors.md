@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:425be2d6c76a524ce0f4758e8553521d7ad5f1eeea6190130e1d22e8c967992d
+sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -912,6 +912,10 @@ On April 20, 2022, Dari also shared an image of the shop in the Takeshobo buildi
 In June 2022, yanyan_fafnir explained how to enter the floating-island contest that led to work on the former lobby and how entries would be presented at judging. The announcement named はっ and members with the supporter role or above as judges. [Contest entry rules](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Judging session announcement](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
 
 On June 1, 2022, Hatt announced plans to build a new lobby with players as part of rebuilding the server and asked for input on the building mode and theme. A public poll on the proposed lobby themes followed on June 4. [Call for help and ideas for the new lobby](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Public poll on lobby themes](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
+
+On June 5, yanyan_fafnir announced that the lobby server was open. On June 11, Biwahoshi shared an image and reported trying a box-shaped build in the lobby. [Lobby server opening announcement](https://discord.com/channels/737538781024092170/774152638450237460/982992327402483732) [Biwahoshi’s build post](https://discord.com/channels/737538781024092170/779569416438415421/985182137437270047)
+
+On June 17, KOTA-SAN reported scoring the lobby builds. Kitsuneko announced the Sky Lobby Contest results that day. The Excellence Award went to mallosan_52 and the Hatt Award went to StrangeDownp. [KOTA-SAN’s judging report](https://discord.com/channels/737538781024092170/773171457487929344/987154486961258546) [Sky Lobby Contest results](https://discord.com/channels/737538781024092170/774152638450237460/987341951055564810)
 
 In June 2022, はっ shared a lobby concept in a thread about the build. edamameRex_java suggested a layout inspired by the earlier lobby. On June 3, taka8621 suggested making the move to the new lobby part of its premise or recreating lobbies from earlier periods. [Lobby concept](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Proposal inspired by the earlier lobby](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Proposals for the new lobby and earlier lobbies](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
 

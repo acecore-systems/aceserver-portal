@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:425be2d6c76a524ce0f4758e8553521d7ad5f1eeea6190130e1d22e8c967992d
+sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -912,6 +912,10 @@ Am 20. April 2022 teilte Dari auch im allgemeinen Chat ein Bild des Ladens im Ta
 Im Juni 2022 erklärte yanyan_fafnir die Teilnahmebedingungen für den Wettbewerb um schwebende Inseln, aus dem die frühere Lobby hervorging. Die Ankündigung beschrieb auch, wie die Beiträge bei der Bewertung vorgestellt werden sollten. はっ und Mitglieder mit der Rolle „Supporter“ oder höher sollten die Jury bilden. [Teilnahmebedingungen](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Ankündigung des Jurytermins](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
 
 Am 1. Juni 2022 kündigte Hatt an, dass die neue Lobby beim Wiederaufbau des Servers gemeinsam mit den Spielenden entstehen sollte, und bat um Vorschläge zum Baumodus und Thema. Am 4. Juni folgte eine öffentliche Umfrage zu den vorgeschlagenen Themen. [Aufruf zum gemeinsamen Bau der neuen Lobby](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Abstimmung über das Lobbythema](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
+
+Am 5. Juni kündigte yanyan_fafnir die Öffnung des Lobbyservers an. Am 11. Juni teilte Biwahoshi ein Bild und berichtete von einem Versuch, in der Lobby ein kastenförmiges Gebäude zu bauen. [Ankündigung zur Öffnung des Lobbyservers](https://discord.com/channels/737538781024092170/774152638450237460/982992327402483732) [Biwahoshis Beitrag zum Bauwerk](https://discord.com/channels/737538781024092170/779569416438415421/985182137437270047)
+
+Am 17. Juni berichtete KOTA-SAN, die Lobbybauten bewertet zu haben. Am selben Tag gab Kitsuneko die Ergebnisse des Wettbewerbs um die Himmelslobby bekannt. Der Exzellenzpreis ging an mallosan_52, der Hatt-Preis an StrangeDownp. [Bericht von KOTA-SAN zur Bewertung](https://discord.com/channels/737538781024092170/773171457487929344/987154486961258546) [Ergebnisse des Wettbewerbs um die Himmelslobby](https://discord.com/channels/737538781024092170/774152638450237460/987341951055564810)
 
 Im Juni 2022 stellte はっ in einem Thread ein Konzept für den Lobbybau vor. edamameRex_java schlug eine Anordnung nach dem Vorbild der früheren Lobby vor. Am 3. Juni schlug taka8621 vor, den Wechsel zur neuen Lobby selbst in das Szenario einzubauen. Als Alternative nannte taka8621 den Nachbau früherer Lobbys. [Konzept für den Lobbybau](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Vorschlag nach dem Vorbild der früheren Lobby](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Vorschläge zum Lobbywechsel und zu früheren Lobbys](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
 

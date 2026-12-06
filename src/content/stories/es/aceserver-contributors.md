@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:425be2d6c76a524ce0f4758e8553521d7ad5f1eeea6190130e1d22e8c967992d
+sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -912,6 +912,10 @@ El 20 de abril de 2022, Dari también compartió en el chat general una imagen d
 En junio de 2022, yanyan_fafnir explicó cómo participar en el concurso de islas flotantes que dio paso a la construcción del antiguo vestíbulo y cómo se presentarían los proyectos ante el jurado. El anuncio indicó que はっ y los miembros con el rol de apoyo o superior serían los jueces. [Reglas del concurso](https://discord.com/channels/737538781024092170/774152638450237460/982990352422162482) [Anuncio de la presentación ante el jurado](https://discord.com/channels/737538781024092170/774152638450237460/986294242848669756)
 
 El 1 de junio de 2022, Hatt anunció que el nuevo vestíbulo se construiría con los jugadores como parte de la reconstrucción del servidor y pidió opiniones sobre el modo de construcción y el tema. El 4 de junio se abrió una encuesta pública para elegir entre las propuestas. [Convocatoria para colaborar en el nuevo vestíbulo](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Encuesta sobre el tema del vestíbulo](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
+
+El 5 de junio, yanyan_fafnir anunció la apertura del servidor del vestíbulo. El 11 de junio, Biwahoshi publicó una imagen de su intento de construir un edificio en forma de caja en el vestíbulo. [Anuncio de apertura del servidor del vestíbulo](https://discord.com/channels/737538781024092170/774152638450237460/982992327402483732) [Publicación de la construcción de Biwahoshi](https://discord.com/channels/737538781024092170/779569416438415421/985182137437270047)
+
+El 17 de junio, KOTA-SAN informó de que había puntuado las construcciones del vestíbulo. Ese mismo día, Kitsuneko anunció los resultados del concurso del Vestíbulo Celeste. mallosan_52 recibió el premio a la excelencia y StrangeDownp recibió el premio Hatt. [Informe de evaluación de KOTA-SAN](https://discord.com/channels/737538781024092170/773171457487929344/987154486961258546) [Resultados del concurso del Vestíbulo Celeste](https://discord.com/channels/737538781024092170/774152638450237460/987341951055564810)
 
 En junio de 2022, はっ compartió su idea en un hilo dedicado al diseño del vestíbulo. edamameRex_java propuso un diseño inspirado en el vestíbulo anterior. El 3 de junio, taka8621 sugirió integrar el traslado al nuevo vestíbulo en la ambientación o recrear vestíbulos de etapas anteriores. [Propuesta de diseño del vestíbulo](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Propuesta inspirada en el vestíbulo anterior](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Propuestas sobre el traslado y los vestíbulos anteriores](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
 
