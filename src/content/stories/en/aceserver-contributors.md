@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:88b2842846b7ab10017f85989974de7e579543f39ab13fa4fe256a9b9c31d33d
+sourceHash: sha256:e4b8719d2111f9875c6507e830f83bf3cc4a5a00653e43e95794b8f86a904bf5
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -503,6 +503,8 @@ In January 2025, Aceserver announced that Wenti (Hosttech255), Pluto, and あす
 
 On January 6, 2025, Merutak announced that sekisei had joined the administration team and that Take no Niwa had stepped down as an event supporter. Merutak thanked Take no Niwa for planning and running events. [Staff announcement and thanks for event work](https://discord.com/channels/737538781024092170/774152638450237460/1325658252771328031)
 
+On January 16, 2025, Take no Niwa shared a work-in-progress illustration bearing the Take no Niwa name in the public art channel. The post showed the reference composition alongside it and pointed to GYARI’s music video “Shinchoku Dame Dame Desu,” which Take no Niwa had shared in another public post. [Work-in-progress illustration](https://discord.com/channels/737538781024092170/882218927055331369/1329306042420695040) [Take no Niwa’s post sharing the reference](https://discord.com/channels/737538781024092170/882218642459205672/1329305777416179733) [GYARI’s official music video](https://www.youtube.com/watch?v=YzuWMyd7Pjk)
+
 On January 12, 2025, sekisei invited suggestions for a daily discussion topic. Pluto suggested favorite foods and sports, タケ suggested towns and cities, gasawara suggested game and music genres, and Merutak suggested Minecraft biomes. On January 20, Merutak opened a thread to keep track of past topics, and Pluto added entries.
 
 In January 2025, sh proposed using YouTube Shorts to promote the server. LuMiSIA\_&#26376;&#31070;&#24736;&#33673; laid out the steps from scripting through filming, editing, posting, and promotion, and offered to help with filming. On January 2, sekisei shared a six-page document with a script for a server introduction video and reference images for the scenes.
@@ -536,6 +538,8 @@ On September 8, 2025, Timu Sulanu shared a short video that transitions from a l
 On September 9, 2025, 山田 featured railway scenery and details with a map image showing a curve in the tracks and a bridge crossing the sea, and an in-game view of the stonework. [Map showing the tracks and bridge](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [In-game view of the stonework](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
 
 On September 16, 2025, Timu Sulanu shared a video of taking a quiz about server staff member Yuri (Yū). It features a question about Eha Radio and the timu team logo. [Quiz video shared by Timu Sulanu](https://discord.com/channels/737538781024092170/882222021617012756/1417487074180730980)
+
+On September 30, 2025, Take no Niwa posted an illustration titled “Cokka’s Assignment Is Too Long.” It shows Cokka holding a long sheet of paper, inspired by Cokka’s comment about a lengthy assignment in the previous day’s in-game chat. [Take no Niwa’s illustration post](https://discord.com/channels/737538781024092170/882218927055331369/1422248482403647519) [In-game chat that inspired the drawing](https://discord.com/channels/737538781024092170/737538781024092173/1422226914311143694)
 
 In October 2025, while preparing for Aceserver News Desk, sekisei reported that a rough cut of a video introducing the Season Server was ready.
 

@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:88b2842846b7ab10017f85989974de7e579543f39ab13fa4fe256a9b9c31d33d
+sourceHash: sha256:e4b8719d2111f9875c6507e830f83bf3cc4a5a00653e43e95794b8f86a904bf5
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -503,6 +503,8 @@ sh31415 发布了 8 月 15 日夏祭的举办公告。当天，miin2000 向 Yuri
 
 2025 年 1 月 6 日，Merutak 公告 sekisei 加入运营团队、Take no Niwa 卸任活动支持者，并向 Take no Niwa 策划和执行活动的付出表示感谢。 [运营人员变动及对活动工作的感谢](https://discord.com/channels/737538781024092170/774152638450237460/1325658252771328031)
 
+2025 年 1 月 16 日，Take no Niwa 在公开艺术频道分享了一张带有自己署名的未完稿。帖子并排展示了参考构图，并指出原型来自自己在另一则公开帖子里分享的 GYARI 音乐视频《Shinchoku Dame Dame Desu》。 [未完稿插画](https://discord.com/channels/737538781024092170/882218927055331369/1329306042420695040) [Take no Niwa 分享的参考视频](https://discord.com/channels/737538781024092170/882218642459205672/1329305777416179733) [GYARI 的官方音乐视频](https://www.youtube.com/watch?v=YzuWMyd7Pjk)
+
 2025年1月12日，sekisei征集每日聊天话题。Pluto提议聊喜欢的食物和运动，タケ提议聊城镇和城市，gasawara提议聊游戏和音乐的类型，Merutak则提议聊 Minecraft 的生物群系等。20日，Merutak创建了一个记录往期话题的讨论串，Pluto也补充了条目。
 
 2025年1月，sh提出利用 YouTube Shorts 做宣传。LuMiSIA\_&#26376;&#31070;&#24736;&#33673;梳理了从编写脚本到拍摄、剪辑、发布和宣传的流程，并主动提出协助拍摄。1 月 2 日，sekisei 分享了一份六页的资料，其中包括服务器介绍视频的脚本和各个场景的参考图片。
@@ -536,6 +538,8 @@ sh31415 发布了 8 月 15 日夏祭的举办公告。当天，miin2000 向 Yuri
 2025年9月9日，山田分享了一张显示铁轨弯道和跨海桥梁的地图图片，以及一张从游戏内看到石造部分的图片，介绍了铁路景观和细节。 [显示铁轨和桥梁的地图](https://discord.com/channels/737538781024092170/1337748039317848137/1414913878097133629) [石造部分的游戏内图片](https://discord.com/channels/737538781024092170/1337748039317848137/1414914292750487623)
 
 2025年9月16日，Timu Sulanu分享了参加《Yuri（悠）了解程度测试》的视频。这份问答以运营成员 Yuri（悠）为题，视频中出现了与 Eha Radio 有关的题目和 timu team 的标志。 [Timu Sulanu分享的问答视频](https://discord.com/channels/737538781024092170/882222021617012756/1417487074180730980)
+
+2025 年 9 月 30 日，Take no Niwa 分享了插画《Cokka 的作业太长了》。灵感来自 Cokka 前一天在游戏聊天中说作业太长，画中 Cokka 手里拿着一张长长的作业纸。 [Take no Niwa 分享插画的帖子](https://discord.com/channels/737538781024092170/882218927055331369/1422248482403647519) [作为灵感来源的游戏聊天](https://discord.com/channels/737538781024092170/737538781024092173/1422226914311143694)
 
 2025年10月，在筹备 Aceserver 资讯站时，sekisei报告赛季服务器介绍视频的粗剪已经做好。
 
