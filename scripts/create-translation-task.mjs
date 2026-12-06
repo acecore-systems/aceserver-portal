@@ -122,7 +122,7 @@ function runGit(args) {
   }).trim()
 }
 
-function readSourceFileAtCommit(sourceCommit, relativePath) {
+export function readSourceFileAtCommit(sourceCommit, relativePath) {
   try {
     execFileSync('git', ['cat-file', '-e', `${sourceCommit}:${relativePath}`], {
       stdio: 'ignore',
@@ -154,7 +154,13 @@ function assertSourceCommitIsCurrentHistory(sourceCommit) {
 
 function listChangedFiles(baseSha, headSha) {
   const range = baseSha ? `${baseSha}..${headSha}` : `${headSha}^..${headSha}`
-  const output = runGit(['diff', '--name-only', '--diff-filter=ACMRD', range])
+  const output = runGit([
+    'diff',
+    '--no-renames',
+    '--name-only',
+    '--diff-filter=ACMRD',
+    range,
+  ])
   if (!output) return []
 
   return [
@@ -291,7 +297,7 @@ async function hasOpenTranslationPullRequest(owner, repo, sourceShaMarker) {
   }
 }
 
-async function main() {
+export function resolveTranslationTask() {
   const { owner, repo, repository } = repositoryInfo()
   const baseSha =
     normalizeSha(process.env.INPUT_BASE_SHA) ??
@@ -337,6 +343,13 @@ async function main() {
     }
   }
 
+  return { owner, repo, repository, baseSha, headSha, changedFiles }
+}
+
+async function main() {
+  const task = resolveTranslationTask()
+  if (!task) return
+  const { owner, repo, repository, headSha, changedFiles } = task
   const title = '[翻訳] Aceserver Portalの日本語正本へ追従'
   const sourceContract = createTranslationSourceContract({
     repository,
