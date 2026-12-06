@@ -574,6 +574,36 @@ export const contributorProfiles = [
     playerName: 'tanto',
     image: '/uploads/contributors/tanto.png',
   },
+  {
+    id: 'railPassageSpace',
+    name: 'Yuki_0909',
+    month: '2020-11',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/782633424501997579',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'Yuki_0909',
+    image: '/uploads/contributors/yuki_0909.png',
+  },
+  {
+    id: 'gunpowderGathering',
+    name: 'amu_83833',
+    month: '2020-12',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/787545733707595837',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'amu_83833',
+    image: '/uploads/contributors/amu_83833.png',
+  },
+  {
+    id: 'mapArtShowcase',
+    name: 'yoshi_game',
+    month: '2024-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1204766261234372699',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'yoshi_game',
+    image: '/uploads/contributors/yoshi_game.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -669,6 +699,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      railPassageSpace:
+        '鉄道拠点の計画で、連絡通路を作る場所を確保すると引き受けました。',
+      gunpowderGathering:
+        'ゲーム内で、火薬集めを手伝ってほしいと呼びかけました。',
+      mapArtShowcase:
+        'Minecraftの地図を使って作った大きな地図絵をゲーム内で紹介しました。',
       springFestivalPvpFinalist:
         '第2回エースフェスのPvP杯で準優勝し、試合後に決勝を振り返りました。',
       cityHallPhotography: 'A鯖写真部の市役所紹介で撮影を担当しました。',
@@ -819,6 +855,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      railPassageSpace:
+        'Offered to set aside space for a connecting passage in the railway hub plan.',
+      gunpowderGathering: 'Asked for help gathering gunpowder in the game.',
+      mapArtShowcase:
+        'Showed a large piece of map art made with Minecraft maps.',
       springFestivalPvpFinalist:
         'Finished as runner-up in the second Ace Festival PvP Cup and reflected on the final after the match.',
       cityHallPhotography:
@@ -984,6 +1025,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      railPassageSpace: '在铁路据点的规划中，主动提出为连接通道预留空间。',
+      gunpowderGathering: '在游戏中邀请其他玩家协助收集火药。',
+      mapArtShowcase: '在游戏中展示了用 Minecraft 地图制作的大型地图画。',
       springFestivalPvpFinalist:
         '在第二届 Ace Festival 的 PvP 杯中获得亚军，并在赛后回顾了决赛。',
       cityHallPhotography: '为 Aceserver 摄影部的市政厅介绍拍摄了照片。',
@@ -1111,6 +1155,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      railPassageSpace:
+        'Se ofreció a reservar espacio para un pasadizo en el proyecto del centro ferroviario.',
+      gunpowderGathering: 'Pidió ayuda para reunir pólvora en el juego.',
+      mapArtShowcase:
+        'Mostró en el juego una obra de gran tamaño realizada con mapas de Minecraft.',
       springFestivalPvpFinalist:
         'Quedó subcampeón en la Copa PvP del segundo Ace Festival y comentó la final tras el combate.',
       cityHallPhotography:
@@ -1281,6 +1330,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      railPassageSpace:
+        'Ofereceu-se para reservar espaço para uma passagem no projeto da base ferroviária.',
+      gunpowderGathering: 'Pediu ajuda para juntar pólvora no jogo.',
+      mapArtShowcase:
+        'Apresentou no jogo uma grande obra de arte feita com mapas do Minecraft.',
       springFestivalPvpFinalist:
         'Ficou em segundo lugar na Copa PvP do segundo Ace Festival e comentou a final após a partida.',
       cityHallPhotography:
@@ -1452,6 +1506,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      railPassageSpace:
+        'A proposé de réserver de la place pour un passage de liaison dans le projet de pôle ferroviaire.',
+      gunpowderGathering:
+        'A demandé de l’aide pour récolter de la poudre à canon dans le jeu.',
+      mapArtShowcase:
+        'A présenté dans le jeu une grande œuvre réalisée avec des cartes de Minecraft.',
       springFestivalPvpFinalist:
         'A terminé deuxième de la Coupe PvP du deuxième Ace Festival et est revenu sur la finale après le match.',
       cityHallPhotography:
@@ -1622,6 +1682,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      railPassageSpace:
+        '철도 거점 계획에서 연결 통로를 만들 공간을 확보하겠다고 했습니다.',
+      gunpowderGathering:
+        '게임 안에서 화약을 모으는 일을 도와 달라고 요청했습니다.',
+      mapArtShowcase:
+        'Minecraft 지도를 활용해 만든 큰 지도 그림을 게임에서 소개했습니다.',
       springFestivalPvpFinalist:
         '제2회 에이스 페스 PvP 컵에서 준우승하고 경기 후 결승전을 돌아봤습니다.',
       cityHallPhotography:
@@ -1778,6 +1844,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      railPassageSpace:
+        'Bot an, im geplanten Eisenbahnknoten Platz für einen Verbindungsgang zu reservieren.',
+      gunpowderGathering:
+        'Bat im Spiel um Hilfe beim Sammeln von Schwarzpulver.',
+      mapArtShowcase:
+        'Zeigte im Spiel ein großes Kunstwerk, das mit Minecraft-Karten gestaltet war.',
       springFestivalPvpFinalist:
         'Belegte beim PvP-Cup des zweiten Ace Festivals den zweiten Platz und sprach anschließend über das Finale.',
       cityHallPhotography:
@@ -1947,6 +2019,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      railPassageSpace:
+        'Взялся выделить место под соединительный проход в проекте железнодорожного узла.',
+      gunpowderGathering: 'Попросил помочь собрать порох в игре.',
+      mapArtShowcase:
+        'Показал в игре большую картину, сделанную с помощью карт Minecraft.',
       springFestivalPvpFinalist:
         'Занял второе место в Кубке PvP второго Ace Festival и после боя рассказал о финале.',
       cityHallPhotography:
