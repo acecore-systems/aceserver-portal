@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a838246cad5bce4175b0aeb78ff49789385cd1125287c4d8f5580fc3cdf136ab
+sourceHash: sha256:5bbc0209b8d09c1179110ad6219dd07dba6d180693b8096afaaf2650fc93721f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -307,6 +307,8 @@ O plano que ゆり preparou em 12 de março de 2023 incluía uma proposta de rot
 
 Em 21 de março de 2023, あすたん preparou um espaço para conversar sobre a gravação e apresentou uma ordem de filmagem que também incluía a segunda base dos Ibaraki Overwatchers e o Castelo de Sega. nnn_percent marcou em uma imagem do mapa os andaimes, árvores e outros elementos perto do castelo n e explicou o que fazer caso atrapalhassem a filmagem. [Conversas sobre a gravação do vídeo](https://discord.com/channels/737538781024092170/1087649463008497737) [Ordem de filmagem compartilhada por Asutan](https://discord.com/channels/737538781024092170/1087649463008497737/1087649958418718720) [Mapa compartilhado por nnn_percent](https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224)
 
+No mesmo dia, ゆり chamou os jogadores para se reunirem para a gravação do vídeo promocional. Depois de gravar, agradeceu a quem ajudou e disse que passaria à edição. Em 22 de março, Dari compartilhou quatro imagens da gravação do dia anterior. [Convocação para a gravação](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Agradecimento a quem ajudou na gravação](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Imagens da gravação compartilhadas por Dari](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
+
 Para o Ace Fest Offline na primavera de 2023, Gui publicou os anúncios oficiais e はっ explicou onde quem não pudesse ir ao local poderia participar online. [Anúncio do evento](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Anúncio sobre a participação](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 
 Em 8 de abril de 2023, `Rina''` convidou as pessoas a participar do encontro presencial de primavera no canal Refeitório Ace da época. [Convite para o encontro de primavera](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
@@ -386,6 +388,8 @@ Em 10 de agosto de 2024, Gui compartilhou dois links para reuniões públicas so
 O vídeo “&#26032;A&#39894;PV&#25913;&#35330;&#29256;”, de 9 de outubro de 2023, está como não listado no canal do YouTube com o nome de ゆり. O antigo Discord também conserva um registro do vídeo. O vídeo mostra Ace Town, a prefeitura, o recinto do A-Fes, o antigo Império Sega e os distritos de estilo livre, japonês e ocidental de Eirin-tai. O vídeo também mostra o túnel de Eirin. Perto do fim, uma cena de grupo mostra os nomes de jogador KITUNEKO0605, Moon_666, nnn_percent e \_BE\_Merutak. O trecho final também inclui fotos de grupo e um mapa do mundo antigo. Algumas fotografias de grupo e o mapa no final creditam no ecrã o site do Aceserver.
 
 O vídeo credita os jogadores do Aceserver como protagonistas, Yuri (&#24736;) pelo planejamento e pela realização e Buraki como produtor. Os créditos finais indicam Buraki e Yuri (&#24736;) na edição, Yuri (&#24736;) na gravação, Sousuke e Buraki na orientação técnica e Sega, take, Edamame e Hatsu no apoio. O vídeo também reconhece a colaboração da equipe do servidor e dos apoiadores. Na galeria do mundo antigo, as fotografias são creditadas a Sega, take, Buraki e Edamame. Os créditos indicam DOVA-SYNDROME e Maou Damashii (&#39764;&#29579;&#39746;) como fontes das músicas. [Publicação do vídeo no arquivo do Discord](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
+
+Em 9 de outubro, CP-sinzin abriu um tópico no antigo Discord para preservar o vídeo. O vídeo também mostra o portão de Eirin-tai por volta de 15:41, o distrito UCC de Eirin-tai por volta de 22:19, a cidade da região árida por volta de 24:20, o País da Neve por volta de 25:52 e o Castelo A por volta de 26:59. [Registro de criação do tópico de arquivo](https://discord.com/channels/737538781024092170/779569416438415421/1160871088956375114)
 
 O vídeo também mostra o dirigível Karomiru, a Rua dos Postes de Luz e a fazenda do Aceserver. O Castelo de Sega, sugerido por taiyaki5190 como local de filmagem, aparece por volta de 13:19. A sede da Equipe Eirin, uma réplica do Parlamento Húngaro que Buraki concluiu depois de assumir a construção, aparece por volta de 17:43. Na cena do castelo, o vídeo exibe o título da faixa “&#31070;&#27005;&#35617;”, de &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853;. A pista de corrida de barcos aparece por volta de 5:19, o armazém compartilhado de Eirin aos 16:50 e o complexo Ikebukuro Sunshine City em construção aos 19:41. [Prévia oficial da faixa](https://opentracks.com/bgm/detail/4193) [Publicação que sugeriu filmar o Castelo de Sega](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
 

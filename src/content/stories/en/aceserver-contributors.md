@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:a838246cad5bce4175b0aeb78ff49789385cd1125287c4d8f5580fc3cdf136ab
+sourceHash: sha256:5bbc0209b8d09c1179110ad6219dd07dba6d180693b8096afaaf2650fc93721f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -307,6 +307,8 @@ The plan ゆり put together on March 12, 2023 included a proposed filming route
 
 On March 21, 2023, あすたん set up a place to discuss filming and shared a shooting order that also included the Ibaraki Overwatchers’ second base and Sega Castle. nnn_percent marked scaffolding, trees, and other features near n Castle on a map image and explained what to do if they got in the way of filming. [Discussion about filming the promo](https://discord.com/channels/737538781024092170/1087649463008497737) [Filming order shared by Asutan](https://discord.com/channels/737538781024092170/1087649463008497737/1087649958418718720) [Map shared by nnn_percent](https://discord.com/channels/737538781024092170/1087649463008497737/1087658590686429224)
 
+That day, ゆり called players together for the promotional video. After filming, ゆり thanked those who helped and said editing was next. On March 22, Dari shared four images from the previous day’s shoot. [Call to gather for filming](https://discord.com/channels/737538781024092170/779569416438415421/1087635621629132892) [Thanks to the filming participants](https://discord.com/channels/737538781024092170/779569416438415421/1087729239001935915) [Dari’s images from the shoot](https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686)
+
 For Ace Fest Offline in spring 2023, Gui posted the official announcements and はっ shared where people who could not attend in person could join online. [Event announcement](https://discord.com/channels/737538781024092170/774152638450237460/1091302323298521181) [Participation announcement](https://discord.com/channels/737538781024092170/774152638450237460/1092392407229804544)
 
 On April 8, 2023, `Rina''` invited people to join the spring meetup in the Ace Cafeteria channel. [Invitation to the spring meetup](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
@@ -386,6 +388,8 @@ On August 10, 2024, Gui shared two links to public discussions about planning th
 The October 9, 2023 video “&#26032;A&#39894;PV&#25913;&#35330;&#29256;” is unlisted on the YouTube channel under ゆり’s name. A record of the video is also preserved in the old Discord. The video visits Ace Town, city hall, the A-Fes venue, the former Sega Empire, and Eirin-tai’s freestyle, Japanese-style, and Western-style districts. The video also shows the Eirin Tunnel. Near the end, the in-game names KITUNEKO0605, Moon_666, nnn_percent, and \_BE\_Merutak appear in a group scene. The closing section also includes group photos and a map of the old world. Some of the group photos and the map near the end carry an on-screen credit to the Aceserver website.
 
 The video credits Aceserver’s players as the cast, Yuri (&#24736;) for planning and production, and Buraki as producer. The closing staff credits list Buraki and Yuri (&#24736;) for editing, Yuri (&#24736;) for filming, Sousuke and Buraki for technical guidance, and Sega, take, Edamame, and Hatsu for support. The video also credits the server staff and supporters for their help. The old-world gallery credits Sega, take, Buraki, and Edamame with supplying photographs. The credits list DOVA-SYNDROME and Maou Damashii (&#39764;&#29579;&#39746;) as music sources. [PV sharing post in the Discord archive](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
+
+On October 9, CP-sinzin opened a thread in the old Discord to preserve the video. The footage also shows the gate to Eirin-tai around 15:41, Eirin-tai’s UCC district around 22:19, the drylands town around 24:20, Snow Country around 25:52, and A Castle around 26:59. [Record of the video archive thread’s creation](https://discord.com/channels/737538781024092170/779569416438415421/1160871088956375114)
 
 The footage also shows the Karomiru airship, Streetlamp Street, and the Aceserver farm. Sega Castle, proposed for filming by taiyaki5190, appears at about 13:19. The Eirin Team’s headquarters, a recreation of the Hungarian Parliament Building completed by Buraki after taking over construction, appears at about 17:43. The Sega Castle scene displays the title of the track “&#31070;&#27005;&#35617;” by &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853;. The boat racing course appears at about 5:19, Eirin’s shared warehouse at 16:50, and Ikebukuro Sunshine City under construction at 19:41. [Official preview for the track](https://opentracks.com/bgm/detail/4193) [Post proposing Sega Castle for filming](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
 
