@@ -141,24 +141,48 @@ export function preparePortalCorpusOutput(corpus) {
   }
 
   // Shorten the duplicated display snippets without changing searchable text or vector IDs.
-  const compactCorpus = {
-    ...corpus,
-    chunks: corpus.chunks.map((chunk) => ({
-      ...chunk,
-      metadata: {
-        ...chunk.metadata,
-        excerpt: createExcerpt(chunk.metadata.excerpt, COMPACT_EXCERPT_LENGTH),
-      },
-    })),
+  function compact(maxLength) {
+    const compactCorpus = {
+      ...corpus,
+      chunks: corpus.chunks.map((chunk) => ({
+        ...chunk,
+        metadata: {
+          ...chunk.metadata,
+          excerpt: createExcerpt(chunk.metadata.excerpt, maxLength),
+        },
+      })),
+    }
+    const compactOutput = `${JSON.stringify(compactCorpus)}\n`
+    return {
+      corpus: compactCorpus,
+      serializedCorpus: compactOutput,
+      bytes: Buffer.byteLength(compactOutput, 'utf8'),
+    }
   }
-  const compactOutput = `${JSON.stringify(compactCorpus)}\n`
-  const corpusBytes = Buffer.byteLength(compactOutput, 'utf8')
-  if (corpusBytes > PORTAL_MAX_CORPUS_BYTES) {
-    throw new Error(
-      `Portal corpus is ${corpusBytes} bytes; the runtime limit is ${PORTAL_MAX_CORPUS_BYTES}.`,
-    )
+
+  let best = compact(COMPACT_EXCERPT_LENGTH)
+  if (best.bytes > PORTAL_MAX_CORPUS_BYTES) {
+    best = compact(1)
+    if (best.bytes > PORTAL_MAX_CORPUS_BYTES) {
+      throw new Error(
+        `Portal corpus is ${best.bytes} bytes even with minimal display excerpts; the runtime limit is ${PORTAL_MAX_CORPUS_BYTES}.`,
+      )
+    }
+
+    let lower = 2
+    let upper = COMPACT_EXCERPT_LENGTH - 1
+    while (lower <= upper) {
+      const length = Math.floor((lower + upper) / 2)
+      const candidate = compact(length)
+      if (candidate.bytes <= PORTAL_MAX_CORPUS_BYTES) {
+        best = candidate
+        lower = length + 1
+      } else {
+        upper = length - 1
+      }
+    }
   }
-  return { corpus: compactCorpus, serializedCorpus: compactOutput }
+  return { corpus: best.corpus, serializedCorpus: best.serializedCorpus }
 }
 
 export function extractPortalSearchDocument(html, htmlFile, distDir) {
