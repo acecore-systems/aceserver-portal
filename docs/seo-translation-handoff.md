@@ -12,4 +12,4 @@ SEO runnerは整形済み日本語に対し `node scripts/stage-seo-translation.
 
 ## 既存翻訳taskへの接続
 
-mainへの日本語Stories更新は、CMS commitでなくても、commit範囲の元正本・新正本・8訳不変が翻訳待ち宣言と一致するときに既存Copilot翻訳taskへ渡す。固定ページと任意の通常PRへ対象を広げない。既存の署名付きsource契約・重複PR検査・翻訳PRの検証とマージ条件は維持する。Draft branchでは翻訳taskを起動しない。
+mainへの日本語Stories更新は、CMS commitでなくても、commit範囲の元正本・新正本・8訳不変が翻訳待ち宣言と一致するときに既存Copilot翻訳taskへ渡す。通常の日本語編集は別の引継ぎ記録を生成する。既存の署名付きsource契約・重複PR検査・翻訳PRの検証とマージ条件は維持する。Draft branchでは翻訳taskを起動しない。

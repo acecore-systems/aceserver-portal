@@ -25,9 +25,12 @@ function addXDefaultAlternates(xml, file) {
     const japaneseAlternate = [...block.matchAll(/<xhtml:link\b[^>]*\/>/giu)]
       .map((match) => match[0])
       .find((tag) => attributeValue(tag, 'hreflang') === 'ja')
+    const ownJapaneseStory = block.match(
+      /<loc>(https:\/\/[^/<]+\/stories\/[a-z0-9_-]+\/)<\/loc>/u,
+    )?.[1]
     const href = japaneseAlternate
       ? attributeValue(japaneseAlternate, 'href')
-      : null
+      : ownJapaneseStory
     if (!href) {
       throw new Error(`${file}: Japanese alternate is missing from a URL entry`)
     }

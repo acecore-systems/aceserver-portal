@@ -1,5 +1,12 @@
 import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
+import {
+  collectFixed,
+  fixedModule,
+  fixedSourceHash,
+  manifest,
+  parsePending,
+} from './pending-translations.mjs'
 import { loadPending, hashText } from './stage-seo-translation.mjs'
 
 import {
@@ -102,6 +109,50 @@ export function isPendingSeoUpdate({
   })
 }
 
+export function isPendingNormalUpdate({
+  changedFiles,
+  baseSha,
+  headSha,
+  readAt,
+  fixedAt = (commit) => collectFixed(process.cwd(), commit),
+}) {
+  if (!baseSha || !changedFiles.length) return false
+  const before = parsePending(readAt(baseSha, manifest))
+  const after = parsePending(readAt(headSha, manifest))
+  return changedFiles.every((path) => {
+    const source = readAt(headSha, path)
+    const previous = readAt(baseSha, path)
+    if (source === null || source === previous) return false
+    if (path.startsWith('src/content/stories/')) {
+      const entry = after.stories[path]
+      if (
+        !entry ||
+        entry.sourceHash === before.stories[path]?.sourceHash ||
+        entry.sourceHash !== hashText(source)
+      )
+        return false
+      return TRANSLATED_LOCALES.every((locale) => {
+        const translated = path.replace(/\/([^/]+)$/u, '/' + locale + '/$1')
+        const prior = readAt(baseSha, translated)
+        return (
+          readAt(headSha, translated) === prior &&
+          entry.translations[locale] ===
+            (prior === null ? null : hashText(prior))
+        )
+      })
+    }
+    const entry = after.fixed
+    const current = readAt(headSha, fixedModule)
+    return Boolean(
+      entry &&
+      entry.sourceHash !== before.fixed?.sourceHash &&
+      entry.sourceHash === fixedSourceHash(fixedAt(headSha)) &&
+      current !== null &&
+      current === readAt(baseSha, fixedModule) &&
+      hashText(current) === entry.translationHash,
+    )
+  })
+}
 export function classifyCmsCommitSet(commits) {
   const contentCommits = commits.filter(
     (commit) => commit.parentShas.length < 2,
@@ -326,17 +377,24 @@ export function resolveTranslationTask() {
       headSha,
       readAt: readSourceFileAtCommit,
     })
+    const normal = isPendingNormalUpdate({
+      changedFiles,
+      baseSha,
+      headSha,
+      readAt: readSourceFileAtCommit,
+    })
+    const verified = pendingSeo || normal
     const classification = classifyCmsCommitSet(listCommits(baseSha, headSha))
     if (
-      !pendingSeo &&
+      !verified &&
       (classification === 'none' || classification === 'empty')
     ) {
       console.log(
-        'No direct CMS commit or verified pending SEO revision detected.',
+        'No direct CMS commit or verified Japanese translation handoff detected.',
       )
       return
     }
-    if (!pendingSeo && classification === 'mixed') {
+    if (!verified && classification === 'mixed') {
       throw new Error(
         'CMS and non-CMS commits are mixed; create the translation task manually after reviewing the source diff.',
       )

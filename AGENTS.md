@@ -13,10 +13,11 @@
 
 ## Stories の執筆
 
-`src/content/stories/` の新規記事・改訂では、[読みものの執筆・参考リンク・公開方針](docs/04_運用設計/05_読みものの執筆・参考リンク・公開方針.md)を読む。参加・遊び方・トラブルなど読者の疑問に答え、関連する参考URLをSEO改善の標準施策として掲載する。過去の出来事と現在の案内を分け、WIKIの可変情報を複製しない。変更した内容は8言語とsourceHashにも反映する。
+`src/content/stories/` の新規記事・改訂では、[読みものの執筆・参考リンク・公開方針](docs/04_運用設計/05_読みものの執筆・参考リンク・公開方針.md)を読む。参加・遊び方・トラブルなど読者の疑問に答え、関連する参考URLをSEO改善の標準施策として掲載する。過去の出来事と現在の案内を分け、WIKIの可変情報を複製しない。通常は日本語正本だけを編集し、npm run prepare:translation で引継ぎ記録を生成する。翻訳本文と既存の sourceHash は維持し、main 統合後に既存の翻訳処理へ渡す。多言語の更新を明示されたときは、対象訳を更新して通常の翻訳検証を通す。
 
 ## CMS とコンテンツ
 
+- 固定ページの通常編集も日本語正本を変更し、npm run prepare:translation で自動翻訳へ引き継ぐ。固定ルートの追加・削除はルートとリンクの移行を明示する。
 - CMS 編集対象は `src/content/pages/*.json` と `src/content/site/*.json` を正とする。
 - CMS JSONはGitHub GraphQL readで本文が省略されない448 KiB以下に限定し、runtime validatorと回帰テストの上限を同期する。
 - CMS content の shape は `src/content.config.ts` の Astro Content Collections schema に合わせる。
