@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
+sourceHash: sha256:87ec2c14264299d74d9b815ab1b2804c80086eae129a481d5f70ec1ea5234a8d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -213,7 +213,13 @@ On March 25, 2022, Mea (Kabushiki Gaisha Teiō) shared line art for a coloring p
 
 In April 2022, during preparations for the second Ace Fest, KOTA-SAN named キツネコ and others as responsible for setting up the venue and Mugi as responsible for making the teaser video. キツネコ reported creating a new potion gacha.
 
+On April 4, Hatt announced the second Ace Festival. Taibon said he had set aside gunpowder for the fireworks shop, and Kabushiki Gaisha Teio reported building a shop at the venue. [Hatt’s festival announcement](https://discord.com/channels/737538781024092170/774152638450237460/960381019993808916) [Gunpowder for the fireworks shop](https://discord.com/channels/737538781024092170/773171457487929344/965608102504308786) [Venue shop construction report](https://discord.com/channels/737538781024092170/773171457487929344/969080796499562497)
+
+On April 27, KOTA-SAN announced the PvP Cup winner’s prize. On April 30, KOTA-SAN told players that the world would stay at night during the festival and phantoms would be disabled. That day, Gui announced a main-server upgrade in response to the load from increased attendance. [PvP Cup prize announcement](https://discord.com/channels/737538781024092170/774152638450237460/968878499257516105) [World settings during the festival](https://discord.com/channels/737538781024092170/774152638450237460/969833569105092608) [Main-server upgrade announcement](https://discord.com/channels/737538781024092170/774152638450237460/969885358575718410)
+
 The official channel has recordings of the April 30 PvP Cup and the May 1 Ace Fest broadcast. [April 30 PvP Cup](https://www.youtube.com/watch?v=GSPs0_nNrus) [May 1 recording](https://www.youtube.com/watch?v=bTA-8EgoPiA)
+
+On April 30, Kitsuneko announced in-game that the PvP Cup final would be Master against tanto. \_BE\_edamameRex22 offered to give the winner two Totems of Undying. The official recording shows Master winning and tanto finishing as runner-up. After the match, tanto said the timing of his healing had cost him the match. [PvP Cup final matchup](https://discord.com/channels/737538781024092170/737538781024092173/969950039894016060) [Offer of two Totems of Undying](https://discord.com/channels/737538781024092170/737538781024092173/969950127936651275) [tanto’s post-match comments](https://discord.com/channels/737538781024092170/737538781024092173/969956702919196712) [Recording of the winner announcement](https://www.youtube.com/watch?v=GSPs0_nNrus&t=9535s)
 
 In April 2022, NCGpotechi prepared six possible sites for the Yasuragi no Mori building contest associated with the second Ace Fest. In May, KOTA-SAN announced that voting had been canceled. On May 15, YM reported completing their own build and shared a photo of it.
 

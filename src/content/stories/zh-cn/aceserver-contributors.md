@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
+sourceHash: sha256:87ec2c14264299d74d9b815ab1b2804c80086eae129a481d5f70ec1ea5234a8d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -213,7 +213,13 @@ Asutan 王国成立于 2022 年 12 月 18 日。官方 Wiki 的年表记载，�
 
 2022 年 4 月，在筹备第二届 Ace Fest 时，KOTA-SAN 介绍了负责会场准备的 キツネコ 等人，以及负责制作预告视频的 Mugi。キツネコ 报告称制作了新的药水扭蛋。
 
+4 月 4 日，Hatt 宣布举办第二届 Ace Festival。Taibon 表示自己为烟花店准备了火药，株式会社帝王报告已在会场建好一家店。 [Hatt 发布的活动公告](https://discord.com/channels/737538781024092170/774152638450237460/960381019993808916) [烟花店的火药准备](https://discord.com/channels/737538781024092170/773171457487929344/965608102504308786) [会场店铺的建造报告](https://discord.com/channels/737538781024092170/773171457487929344/969080796499562497)
+
+4 月 27 日，KOTA-SAN 公布了 PvP 杯冠军奖品。4 月 30 日，KOTA-SAN 告知玩家活动期间将固定为夜间，并关闭幻翼生成。同日，Gui 针对参与人数增长带来的负载，公布了主服务器升级消息。 [PvP 杯奖品公告](https://discord.com/channels/737538781024092170/774152638450237460/968878499257516105) [活动期间的世界设置](https://discord.com/channels/737538781024092170/774152638450237460/969833569105092608) [主服务器升级公告](https://discord.com/channels/737538781024092170/774152638450237460/969885358575718410)
+
 官方频道保留了 4 月 30 日 PvP 杯和 5 月 1 日 Ace Fest 直播的录像。 [4 月 30 日 PvP 杯](https://www.youtube.com/watch?v=GSPs0_nNrus) [5 月 1 日录像](https://www.youtube.com/watch?v=bTA-8EgoPiA)
+
+4 月 30 日，Kitsuneko 在游戏内公布了 PvP 杯的决赛对阵，Master 对 tanto。\_BE\_edamameRex22 表示愿意赠送冠军两个不死图腾。官方录像记录了 Master 夺冠、tanto 获亚军。赛后，tanto 认为自己的治疗时机影响了比赛结果。 [决赛对阵](https://discord.com/channels/737538781024092170/737538781024092173/969950039894016060) [提供两个不死图腾的提议](https://discord.com/channels/737538781024092170/737538781024092173/969950127936651275) [tanto 的赛后感想](https://discord.com/channels/737538781024092170/737538781024092173/969956702919196712) [冠军公布录像](https://www.youtube.com/watch?v=GSPs0_nNrus&t=9535s)
 
 2022年4月，NCGpotechi为与第二届 Ace Fest 相关的“Yasuragi no Mori”建筑比赛准备了六处候选地点。5月，KOTA-SAN宣布取消投票。5月15日，YM发图报告自己的建筑作品已经完成。
 

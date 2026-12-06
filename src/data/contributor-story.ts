@@ -564,6 +564,16 @@ export const contributorProfiles = [
     playerName: 'amechan0',
     image: '/uploads/contributors/amechan0.png',
   },
+  {
+    id: 'springFestivalPvpFinalist',
+    name: 'tanto',
+    month: '2022-04',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/969956702919196712',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'tanto',
+    image: '/uploads/contributors/tanto.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -659,6 +669,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      springFestivalPvpFinalist:
+        '第2回エースフェスのPvP杯で準優勝し、試合後に決勝を振り返りました。',
       cityHallPhotography: 'A鯖写真部の市役所紹介で撮影を担当しました。',
       facilityGuide:
         'クモトラップとネザー採掘場への行き方をまとめた資料を共有しました。',
@@ -807,6 +819,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      springFestivalPvpFinalist:
+        'Finished as runner-up in the second Ace Festival PvP Cup and reflected on the final after the match.',
       cityHallPhotography:
         'Photographed the city hall for the Aceserver photography club’s feature.',
       facilityGuide:
@@ -970,6 +984,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      springFestivalPvpFinalist:
+        '在第二届 Ace Festival 的 PvP 杯中获得亚军，并在赛后回顾了决赛。',
       cityHallPhotography: '为 Aceserver 摄影部的市政厅介绍拍摄了照片。',
       facilityGuide: '分享了前往蜘蛛刷怪塔和下界采掘场的路线资料。',
       buildingMaterialSupport: '在游戏中提供建材，支持了共同作业。',
@@ -1095,6 +1111,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      springFestivalPvpFinalist:
+        'Quedó subcampeón en la Copa PvP del segundo Ace Festival y comentó la final tras el combate.',
       cityHallPhotography:
         'Hizo las fotos del ayuntamiento para el artículo del club de fotografía de Aceserver.',
       facilityGuide:
@@ -1263,6 +1281,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      springFestivalPvpFinalist:
+        'Ficou em segundo lugar na Copa PvP do segundo Ace Festival e comentou a final após a partida.',
       cityHallPhotography:
         'Fotografou a prefeitura para a matéria do clube de fotografia do Aceserver.',
       facilityGuide:
@@ -1432,6 +1452,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      springFestivalPvpFinalist:
+        'A terminé deuxième de la Coupe PvP du deuxième Ace Festival et est revenu sur la finale après le match.',
       cityHallPhotography:
         'A photographié la mairie pour l’article du club photo d’Aceserver.',
       facilityGuide:
@@ -1600,6 +1622,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      springFestivalPvpFinalist:
+        '제2회 에이스 페스 PvP 컵에서 준우승하고 경기 후 결승전을 돌아봤습니다.',
       cityHallPhotography:
         '에이스서버 사진부의 시청 소개 글에 들어갈 사진을 촬영했습니다.',
       facilityGuide:
@@ -1754,6 +1778,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      springFestivalPvpFinalist:
+        'Belegte beim PvP-Cup des zweiten Ace Festivals den zweiten Platz und sprach anschließend über das Finale.',
       cityHallPhotography:
         'Fotografierte das Rathaus für den Beitrag des Aceserver-Fotoclubs.',
       facilityGuide:
@@ -1921,6 +1947,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      springFestivalPvpFinalist:
+        'Занял второе место в Кубке PvP второго Ace Festival и после боя рассказал о финале.',
       cityHallPhotography:
         'Сфотографировал ратушу для материала фотоклуба Aceserver.',
       facilityGuide:

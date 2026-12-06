@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
+sourceHash: sha256:87ec2c14264299d74d9b815ab1b2804c80086eae129a481d5f70ec1ea5234a8d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -213,7 +213,13 @@ Am 25. März 2022 teilte Mea (Kabushiki Gaisha Teiō) eine Ausmalvorlage mit dem
 
 Im April 2022, bei der Vorbereitung des zweiten Ace Fests, nannte KOTA-SAN キツネコ und weitere Beteiligte für die Vorbereitung des Veranstaltungsorts und Mugi für die Produktion des Vorschauvideos. キツネコ meldete, ein neues Trank-Gacha gebaut zu haben.
 
+Am 4. April kündigte Hatt das zweite Ace Festival an. Taibon berichtete, Schwarzpulver für den Feuerwerksladen zurückgelegt zu haben. Kabushiki Gaisha Teio meldete, dass ein Laden auf dem Veranstaltungsgelände gebaut worden war. [Festivalankündigung von Hatt](https://discord.com/channels/737538781024092170/774152638450237460/960381019993808916) [Schwarzpulver für den Feuerwerksladen](https://discord.com/channels/737538781024092170/773171457487929344/965608102504308786) [Bericht zum Ladenbau auf dem Gelände](https://discord.com/channels/737538781024092170/773171457487929344/969080796499562497)
+
+Am 27. April kündigte KOTA-SAN den Preis für den Sieg im PvP-Cup an. Am 30. April teilte KOTA-SAN mit, dass es während des Festivals im Spiel Nacht bleiben sollte und Phantome deaktiviert würden. Am selben Tag kündigte Gui angesichts der höheren Last durch viele Teilnehmer eine Verstärkung des Hauptservers an. [Ankündigung zum Preis des PvP-Cups](https://discord.com/channels/737538781024092170/774152638450237460/968878499257516105) [Welteinstellungen für das Festival](https://discord.com/channels/737538781024092170/774152638450237460/969833569105092608) [Ankündigung zur Verstärkung des Hauptservers](https://discord.com/channels/737538781024092170/774152638450237460/969885358575718410)
+
 Auf dem offiziellen Kanal gibt es Aufzeichnungen vom PvP-Pokal am 30. April und von der Ace-Fest-Übertragung am 1. Mai. [PvP-Pokal vom 30. April](https://www.youtube.com/watch?v=GSPs0_nNrus) [Aufzeichnung vom 1. Mai](https://www.youtube.com/watch?v=bTA-8EgoPiA)
+
+Am 30. April kündigte Kitsuneko im Spiel das Finale des PvP-Cups zwischen Master und tanto an. \_BE\_edamameRex22 bot an, dem Sieger zwei Totems der Unsterblichkeit zu geben. Die offizielle Aufzeichnung zeigt Master als Sieger und tanto auf dem zweiten Platz. Nach dem Spiel führte tanto die Niederlage auf den Zeitpunkt der Heilung zurück. [Paarung für das Finale](https://discord.com/channels/737538781024092170/737538781024092173/969950039894016060) [Angebot von zwei Totems der Unsterblichkeit](https://discord.com/channels/737538781024092170/737538781024092173/969950127936651275) [tantos Rückblick nach dem Spiel](https://discord.com/channels/737538781024092170/737538781024092173/969956702919196712) [Aufzeichnung der Bekanntgabe des Siegers](https://www.youtube.com/watch?v=GSPs0_nNrus&t=9535s)
 
 Im April 2022 bereitete NCGpotechi sechs mögliche Standorte für den Bauwettbewerb in Yasuragi no Mori im Rahmen des zweiten Ace Fest vor. Im Mai kündigte KOTA-SAN an, dass die Abstimmung abgesagt wurde. Am 15. Mai meldete YM die Fertigstellung des eigenen Bauwerks und teilte ein Foto davon.
 

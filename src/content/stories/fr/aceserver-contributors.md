@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:6e6fed8e4ee4dc91ddc75e18514636d4adf4f3acd96c48fe3531353b9e07c9d8
+sourceHash: sha256:87ec2c14264299d74d9b815ab1b2804c80086eae129a481d5f70ec1ea5234a8d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -213,7 +213,13 @@ Le 25 mars 2022, Mea (Kabushiki Gaisha Teiō) a partagé un dessin à colorier r
 
 En avril 2022, lors de la préparation du deuxième Ace Fest, KOTA-SAN a indiqué que キツネコ et d’autres personnes prépareraient le lieu et que Mugi réaliserait la vidéo d’annonce. キツネコ a annoncé avoir créé un nouveau gacha de potions.
 
+Le 4 avril, Hatt a annoncé le deuxième Ace Festival. Taibon a indiqué avoir mis de côté de la poudre à canon pour la boutique de feux d’artifice. Kabushiki Gaisha Teio a signalé avoir construit une boutique sur le lieu de l’événement. [Annonce du festival par Hatt](https://discord.com/channels/737538781024092170/774152638450237460/960381019993808916) [Poudre à canon pour la boutique de feux d’artifice](https://discord.com/channels/737538781024092170/773171457487929344/965608102504308786) [Publication sur la construction d’une boutique](https://discord.com/channels/737538781024092170/773171457487929344/969080796499562497)
+
+Le 27 avril, KOTA-SAN a annoncé la récompense de la Coupe PvP. Le 30 avril, KOTA-SAN a précisé que la nuit serait permanente et que les phantoms seraient désactivés pendant le festival. Le même jour, Gui a annoncé un renforcement du serveur principal pour absorber la charge liée à la hausse de la participation. [Annonce du prix de la Coupe PvP](https://discord.com/channels/737538781024092170/774152638450237460/968878499257516105) [Réglages du monde pendant le festival](https://discord.com/channels/737538781024092170/774152638450237460/969833569105092608) [Annonce du renforcement du serveur principal](https://discord.com/channels/737538781024092170/774152638450237460/969885358575718410)
+
 La chaîne officielle conserve les enregistrements de la coupe PvP du 30 avril et de la diffusion de l’Ace Fest le 1er mai. [Coupe PvP du 30 avril](https://www.youtube.com/watch?v=GSPs0_nNrus) [Enregistrement du 1er mai](https://www.youtube.com/watch?v=bTA-8EgoPiA)
+
+Le 30 avril, Kitsuneko a annoncé en jeu que Master et tanto se rencontreraient en finale de la Coupe PvP. \_BE\_edamameRex22 a proposé d’offrir deux totems d’immortalité au vainqueur. L’enregistrement officiel montre la victoire de Master et la deuxième place de tanto. Après le match, tanto a estimé que le moment choisi pour se soigner lui avait coûté la victoire. [Affiche de la finale](https://discord.com/channels/737538781024092170/737538781024092173/969950039894016060) [Offre de deux totems d’immortalité](https://discord.com/channels/737538781024092170/737538781024092173/969950127936651275) [Réaction de tanto après le match](https://discord.com/channels/737538781024092170/737538781024092173/969956702919196712) [Enregistrement de l’annonce du vainqueur](https://www.youtube.com/watch?v=GSPs0_nNrus&t=9535s)
 
 En avril 2022, NCGpotechi a préparé six emplacements possibles pour le concours de construction de Yasuragi no Mori prévu dans le cadre du deuxième Ace Fest. En mai, KOTA-SAN a annoncé l’annulation du vote. Le 15 mai, YM a signalé avoir terminé sa propre construction et en a partagé une photo.
 
