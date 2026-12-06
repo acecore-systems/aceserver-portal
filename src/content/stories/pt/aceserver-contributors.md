@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e6b6307871668508136cbafc4e118cebbe3ad0664558c8a97f55afbc6027f63c
+sourceHash: sha256:88b2842846b7ab10017f85989974de7e579543f39ab13fa4fe256a9b9c31d33d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -246,6 +246,8 @@ Em 21 de agosto de 2022, \_BE\_taibon0727 convidou os jogadores a participar de 
 Em outubro de 2022, nuu\_mink convidou os jogadores a visitar o cassino e o bar do POCKET ACES CASINO. Em 30 de outubro, anunciou uma atividade de Halloween prevista para o bar.
 
 Em 30 de outubro de 2022, \_BE\_Minksecond87 pediu que os jogadores se reunissem e se sentassem para uma foto de grupo dentro do jogo. [Convite para a foto de grupo](https://discord.com/channels/737538781024092170/737538781024092173/1036282746298970192)
+
+Em 10 e 11 de agosto de 2022, os jogadores conversaram no bate-papo público sobre quizzes a respeito de membros da comunidade do servidor. KOTA-SAN comentou os resultados do próprio quiz, e Edamame e Taiyaki compartilharam os seus. Feruno também participou e anunciou que havia criado o «BT Quiz», sobre BetweenTower. [Conversa sobre o quiz de KOTA](https://discord.com/channels/737538781024092170/773171457487929344/1006906416189149265) [Quiz de Edamame](https://discord.com/channels/737538781024092170/773171457487929344/1006937336917016626) [Quiz de Taiyaki](https://discord.com/channels/737538781024092170/773171457487929344/1007067501894586419) [Anúncio de Feruno sobre o BT Quiz](https://discord.com/channels/737538781024092170/773171457487929344/1006895171427913728)
 
 Em 8 de novembro de 2022, Feruno abriu um fórum no Discord para facilitar a busca pelas apresentações das comunidades. [Anúncio do fórum de comunidades](https://discord.com/channels/737538781024092170/774152638450237460/1039208383166816367)
 
@@ -781,7 +783,11 @@ Em 23 de março de 2022, shoyu compartilhou um vídeo curto em que nivelava o te
 
 Em 1º de março de 2022, Tomiryo apresentou um plano para montar um dispositivo de preparo de poções perto da plantação comunitária. No dia 2, はっ concordou com a construção e indicou um dispositivo já existente como referência.
 
+Em 30 de novembro de 2021, Mika pediu opiniões sobre a ideia de inverter as coisas. Caruna indicou um mod do Minecraft que muda a direção da gravidade e observou que seria preciso conversar com a equipe do servidor antes de instalá-lo. [Proposta de Mika](https://discord.com/channels/737538781024092170/773171457487929344/915043221812424716) [Publicação de Caruna sobre o mod](https://discord.com/channels/737538781024092170/773171457487929344/915047392762560532) [Página pública do mod](https://www.curseforge.com/minecraft/mc-mods/up-and-down-and-all-around)
+
 Em 31 de dezembro de 2021, Caruna perguntou como destacar uma escada no Império Subterrâneo. YM sugeriu combiná-la com a construção principal e se ofereceu para ajudar quando a obra começasse. [Conversa sobre a escada](https://discord.com/channels/737538781024092170/737538781024092173/926297571465523221) [Oferta de ajuda na obra](https://discord.com/channels/737538781024092170/737538781024092173/926298768209506324)
+
+Em 29 de janeiro de 2022, Mika compartilhou no bate-papo público uma conta no Twitter que convidava jogadores a ajudar a desenvolver a comunidade do Império Subterrâneo. [Convite para o Império Subterrâneo](https://discord.com/channels/737538781024092170/773171457487929344/936781508612616262)
 
 Em 28 de janeiro de 2022, ao relatar o trabalho para evitar o surgimento de monstros, \_BE\_InboardRex33 disse que os materiais fornecidos por Teio ajudaram muito. [Agradecimento pelos materiais](https://discord.com/channels/737538781024092170/737538781024092173/936290065959776327)
 
@@ -1223,6 +1229,8 @@ Em 4 de maio de 2022, KOTA-SAN compartilhou a página de um pacote de recursos q
 
 Em 4 de maio de 2022, KOTA-SAN informou que havia corrigido o mapa do mundo e desativado o chat pelo mapa. [Relato da correção do mapa](https://discord.com/channels/737538781024092170/737538781024092173/971262400026247218) [Relato da mudança no chat do mapa](https://discord.com/channels/737538781024092170/737538781024092173/971263237632978974)
 
+Em 25 de maio de 2022, KOTA-SAN pediu ajuda para testar um plugin de comerciantes ambulantes e compartilhou a página do Wandering Trades. Morita sugeriu ajustes com base nas diferenças entre o comportamento dos comerciantes do jogo original e o dos gerenciados pelo plugin. [Pedido de ajuda para testar o plugin](https://discord.com/channels/737538781024092170/773171457487929344/978770601734996038) [Publicação com a página do plugin](https://discord.com/channels/737538781024092170/773171457487929344/978771497709613108) [Sugestões de configuração de Morita](https://discord.com/channels/737538781024092170/773171457487929344/978908637609226271) [Página pública do Wandering Trades](https://www.spigotmc.org/resources/wandering-trades-easily-customize-wandering-traders-1-16-5-1-21-8.79068/)
+
 Em 4 e 7 de maio de 2022, Braki mostrou os terrenos onde era possível construir no conjunto habitacional comum e indicou apartamentos já disponíveis. [Orientação sobre terrenos disponíveis](https://discord.com/channels/737538781024092170/737538781024092173/971079185000968236) [Orientação sobre apartamentos](https://discord.com/channels/737538781024092170/737538781024092173/972433257666850846)
 
 Em 6 de maio de 2022, Braki lembrou que はっ já havia mostrado onde ficava a fazenda de discos musicais. Na mesma conversa, Moon\_666 explicou como a fazenda funcionava. [Lembrança da ajuda de はっ](https://discord.com/channels/737538781024092170/737538781024092173/972048488617615410) [Explicação do funcionamento da fazenda](https://discord.com/channels/737538781024092170/737538781024092173/972048063600410675)
@@ -1449,6 +1457,8 @@ Em novembro de 2025, sekisei propôs uma loja vinculada às Ace Coins para cargo
 
 Em 31 de dezembro de 2025, sekisei prorrogou o acesso ao servidor temático «Season Creative» até 7 de janeiro e procurou alguém para assumir sua administração. No mesmo anúncio, informou que a votação da final do concurso de servidores temáticos estava prevista para terminar em 5 de janeiro. [Prorrogação do acesso, busca por administrador e anúncio da final](https://discord.com/channels/737538781024092170/774152638450237460/1455755990103494741)
 
+Em 16 de novembro de 2024, atarimesurume perguntou onde encontrar um mapa geral. sekisei respondeu com o link para o mapa do mundo. [Pergunta sobre o mapa geral](https://discord.com/channels/737538781024092170/773171457487929344/1307293630972563497) [Mapa indicado por sekisei](https://discord.com/channels/737538781024092170/773171457487929344/1307293717069168650)
+
 Em 1º de janeiro de 2026, Merutak compartilhou o link do mapa e comentou que a entrada “nointo” parecia exibir o mundo antigo. [Indicação de Merutak para encontrar o mapa antigo](https://discord.com/channels/737538781024092170/773171457487929344/1456146540187095152)
 
 Em dezembro de 2025, sekisei publicou orientações para usar o servidor temático Season Creative. Em janeiro de 2026, informou que havia transferido a gestão do servidor para sh31415. [Guia do Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Relato da transferência da gestão](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
@@ -1496,6 +1506,8 @@ Em 30 de setembro de 2026, End&#12539;コッカー partilhou um vídeo de tercei
 Em outubro de 2026, sekisei propôs que quem chegasse ao lobby pela primeira vez passasse por um mundo introdutório antes de seguir para o lobby normal. End&#12539;コッカー compartilhou o [mapa oficial dos mundos](/pt/world-map/) para consultar o servidor de sobrevivência e outros mundos e propôs explicar os comandos, a terminologia do servidor e Shop no guia. Em 21 de outubro, End&#12539;コッカー informou que o lobby introdutório estava pronto. Duas imagens que publicou naquele dia mostravam um púlpito com as regras e um portal.
 
 Em 26 de outubro de 2026, End&#12539;コッカー propôs preparar e publicar uma versão inicial da mensagem do lobby e depois fazer acréscimos e edições periódicas.
+
+Em 1º de outubro de 2026, amaizaya perguntou onde consultar os comandos do servidor. cokk indicou a lista de comandos na Wiki oficial. [Pergunta sobre a lista de comandos](https://discord.com/channels/737538781024092170/773171457487929344/1555209669130063997) [Resposta de cokk](https://discord.com/channels/737538781024092170/773171457487929344/1555212021941665992) [Lista de comandos na Wiki oficial](https://asv-wiki.acecore.net/article/SurvivalCommand/)
 
 Em 8 de outubro de 2026, Asutan anunciou um plugin de desempenho para a edição Bedrock e informou que ele poderia atrasar a renderização de suportes de armadura e carrinhos de mina. [Anúncio do plugin de desempenho para Bedrock](https://discord.com/channels/737538781024092170/774152638450237460/1557611364711665667)
 
