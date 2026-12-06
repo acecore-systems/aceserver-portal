@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:2d5d3ad66238ba0f924d006e88d3391eb279117f7c8928459f2ed78f39a1c3d0
+sourceHash: sha256:1b3b03f2b48b667d42c1c8ba28e4592ed6cd7c29400493a367e314173731bd4c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -369,7 +369,9 @@ Ace 单轨二周年庆典前，sekisei 在官方公告中转发了 Take 的通�
 
 影片将 Ace 服务器的玩家列为主演，Yuri（悠）负责策划和制作，Buraki 担任制片人。 片尾工作人员名单中，Buraki 和 Yuri（悠）负责剪辑，Yuri（悠）负责拍摄，Sousuke 和 Buraki 提供技术指导，濑贺、take、枝豆和 Hatsu 提供支援。片中也感谢了服务器运营团队和支持者的协助。旧世界画廊注明照片由濑贺、take、Buraki 和枝豆提供。 影片注明音乐素材来自 DOVA-SYNDROME 和魔王魂。 [Discord 档案中的宣传片分享帖](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
-影片还拍到了卡罗米尔号、街灯街和 Aceserver 大农场。taiyaki5190 推荐作为拍摄地点的濑贺城约在 13 分 19 秒出现。Buraki 接手续建并完工的永琳队总部「匈牙利国会大厦」约在 17 分 43 秒出现。濑贺城的画面标出了 &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853; 创作的曲目《&#31070;&#27005;&#35617;》。 [曲目的官方试听页面](https://opentracks.com/bgm/detail/4193) [推荐拍摄濑贺城的帖子](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
+影片还拍到了卡罗米尔号、街灯街和 Aceserver 大农场。taiyaki5190 推荐作为拍摄地点的濑贺城约在 13 分 19 秒出现。Buraki 接手续建并完工的永琳队总部「匈牙利国会大厦」约在 17 分 43 秒出现。濑贺城的画面标出了 &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853; 创作的曲目《&#31070;&#27005;&#35617;》。约 5 分 19 秒出现水上赛艇场，16 分 50 秒出现永琳队的共享仓库，19 分 41 秒出现施工中的池袋太阳城。 [曲目的官方试听页面](https://opentracks.com/bgm/detail/4193) [推荐拍摄濑贺城的帖子](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
+
+约 28 分 56 秒开始出现的音乐鸣谢列出了 DOVA-SYNDROME 的《神乐谣》、Hajime Ryuzaki 的《[Typhoon Parade](https://opentracks.com/bgm/detail/3390)》、Kazuchi 的《[GO HAPPY](https://opentracks.com/bgm/detail/17174)》、Sharou 的《[SUMMER TRIANGLE](https://opentracks.com/bgm/detail/12983)》《[3:03 PM](https://www.tunecore.co.jp/the-magazine/newreleases/208942)》《[2:23 AM](https://opentracks.com/bgm/detail/13494)》、Manbou Nitouhei 的《[Wasurenagusa](https://opentracks.com/bgm/detail/9562)》，以及由 Ryuzaki 作曲、Mai Shiroi 作词并演唱的《[Immortality](https://canariarecords.bandcamp.com/track/immortality)》。魔王魂的《[Shining Star](https://maou.audio/14_shining_star/)》和《[Halzion](https://maou.audio/05_halzion/)》均由森田交一作词作曲，分别由诗步和 KEI 演唱。村上友太也参与了《Halzion》的吉他演奏。
 
 2023年9月27日，タケ在公开聊天频道分享了 Ace 单轨铁路问答。あすたん和柊分别表示答对了三题。 [Ace 单轨铁路问答](https://discord.com/channels/737538781024092170/773171457487929344/1156435508684128267) [あすたん的答题结果](https://discord.com/channels/737538781024092170/773171457487929344/1156460375244546068) [柊的答题结果](https://discord.com/channels/737538781024092170/773171457487929344/1156499596437106710)
 

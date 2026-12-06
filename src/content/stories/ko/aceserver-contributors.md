@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:2d5d3ad66238ba0f924d006e88d3391eb279117f7c8928459f2ed78f39a1c3d0
+sourceHash: sha256:1b3b03f2b48b667d42c1c8ba28e4592ed6cd7c29400493a367e314173731bd4c
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -369,7 +369,9 @@ Take no Niwa는 2022년 8월 6일 서버 중앙역에서 콜로세움 앞역까�
 
 크레디트에는 에이스서버 참가자가 주연으로, Yuri(&#24736;)가 기획·제작으로, Buraki가 프로듀서로 소개됩니다. 영상 끝부분에는 편집에 Buraki와 Yuri(&#24736;), 촬영에 Yuri(&#24736;), 기술 지도에 Sousuke와 Buraki, 지원에 Sega, take, Edamame, Hatsu가 이름을 올렸습니다. 서버 운영진과 서포터의 협력도 표기됐습니다. 옛 월드 갤러리의 사진 제공자는 Sega, take, Buraki, Edamame로 나옵니다. 음악 출처로 DOVA-SYNDROME과 마오다마시(&#39764;&#29579;&#39746;)가 표기되어 있습니다. [Discord 아카이브의 영상 공유 글](https://discord.com/channels/737538781024092170/1160805724352434289/1160871088515981312)
 
-영상에는 카로미루호와 가로등 거리, 에이스서버 대농장도 나옵니다. taiyaki5190이 촬영지로 제안한 세가성은 약 13분 19초에 등장합니다. Buraki가 건축을 이어받아 완성한 에이린대 본부 ‘헝가리 국회의사당’은 약 17분 43초에 나옵니다. 세가성 장면에는 &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853;의 곡 ‘&#31070;&#27005;&#35617;’ 제목이 표시됩니다. [곡의 공식 미리 듣기 페이지](https://opentracks.com/bgm/detail/4193) [세가성을 촬영지로 제안한 글](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
+영상에는 카로미루호와 가로등 거리, 에이스서버 대농장도 나옵니다. taiyaki5190이 촬영지로 제안한 세가성은 약 13분 19초에 등장합니다. Buraki가 건축을 이어받아 완성한 에이린대 본부 ‘헝가리 국회의사당’은 약 17분 43초에 나옵니다. 세가성 장면에는 &#12414;&#12435;&#12412;&#12358;&#20108;&#31561;&#20853;의 곡 ‘&#31070;&#27005;&#35617;’ 제목이 표시됩니다. 약 5분 19초에는 보트 경주장, 16분 50초에는 에이린 팀의 공동 창고, 19분 41초에는 공사 중인 이케부쿠로 선샤인 시티가 나옵니다. [곡의 공식 미리 듣기 페이지](https://opentracks.com/bgm/detail/4193) [세가성을 촬영지로 제안한 글](https://discord.com/channels/737538781024092170/1085549186449154168/1085554499021721621)
+
+약 28분 56초부터 나오는 음악 크레디트에는 DOVA-SYNDROME의 「Kagurauta」와 함께 Hajime Ryuzaki의 「[Typhoon Parade](https://opentracks.com/bgm/detail/3390)」, Kazuchi의 「[GO HAPPY](https://opentracks.com/bgm/detail/17174)」, Sharou의 「[SUMMER TRIANGLE](https://opentracks.com/bgm/detail/12983)」, 「[3:03 PM](https://www.tunecore.co.jp/the-magazine/newreleases/208942)」, 「[2:23 AM](https://opentracks.com/bgm/detail/13494)」, Manbou Nitouhei의 「[Wasurenagusa](https://opentracks.com/bgm/detail/9562)」, 그리고 Ryuzaki가 작곡하고 Mai Shiroi가 작사·노래를 맡은 「[Immortality](https://canariarecords.bandcamp.com/track/immortality)」이 나옵니다. MaouDamashii의 「[Shining Star](https://maou.audio/14_shining_star/)」와 「[Halzion](https://maou.audio/05_halzion/)」은 Koichi Morita가 작사·작곡했고, 각각 Shiho와 KEI가 불렀습니다. 「Halzion」에는 Yuta Murakami도 기타 연주로 참여했습니다.
 
 2023년 9월 27일, 타케는 공개 채팅에서 에이스 모노레일 퀴즈를 공유했습니다. 아스탄과 히이라기는 각각 세 문제를 맞혔다고 답했습니다. [에이스 모노레일 퀴즈](https://discord.com/channels/737538781024092170/773171457487929344/1156435508684128267) [아스탄의 결과](https://discord.com/channels/737538781024092170/773171457487929344/1156460375244546068) [히이라기의 결과](https://discord.com/channels/737538781024092170/773171457487929344/1156499596437106710)
 
