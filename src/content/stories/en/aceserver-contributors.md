@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:69d7b29d7b7ecae6f09eba5527db31c2add25a0200fffeffc880e695f0a7ea30
+sourceHash: sha256:32ede7e40cb49107f4343c80e7624fe2d8d06b6c4deda43c6c0d45985906d00d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -181,6 +181,8 @@ On January 14, 2022, \_BE\_nikumaru514 said in the in-game chat that they would 
 
 On February 18, 2022, Kfemoka\_kfe wrote promotional text for Aceserver and asked people to help spread the word in places that allowed promotion, including Discord servers. [Promotional text and request for help spreading the word](https://discord.com/channels/737538781024092170/773171457487929344/944159265260732486)
 
+On February 25, 2022, Mugi shared an Ace Server icon prototype with a white “A” and “AceServer” lettering on a blue-purple background. [Mugi’s icon prototype](https://discord.com/channels/737538781024092170/773171457487929344/946647820889370675)
+
 On February 25, 2022, Gui recalled having the impression that icons made by volunteers had been adopted in various places connected with Aceserver. [Recollection about volunteer-made icons](https://discord.com/channels/737538781024092170/773171457487929344/946673256465825843)
 
 On March 5, 2022, YM1529 asked players to gather with their Nether Stars and pointed out where to take a group photo. [Group photo location](https://discord.com/channels/737538781024092170/737538781024092173/949567820822372372)
@@ -206,6 +208,8 @@ On April 19, 2022, Gui announced that Ace Server had been accepted into the offi
 In May 2022, キツネコ announced an alternative boat race using a course built by Hako_Otoko. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 On May 22, 2022, Edamame announced that an event had ended and asked players to count the Nether Stars they had collected. Edamame then invited them to a commemorative photo. [Call to count Nether Stars](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Invitation to the photo](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
+On April 4, 2022, Dari shared an Iroha Festival screenshot in general chat. It shows participants gathered on a red-and-white floor. [Dari’s Iroha Festival screenshot](https://discord.com/channels/737538781024092170/773171457487929344/960371240885948446)
 
 On July 22, 2022, Take shared a video on Discord documenting the Iroha Festival fireworks and other scenes. [Iroha Festival video post](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
@@ -314,6 +318,10 @@ In August 2023, Take no Niwa announced a broad overhaul of stations and tracks. 
 In the August 7, 2023 report on the first anniversary festival for Ace Monorail’s opening, タケ thanked visitors BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239, and mallosan_52, as well as event sponsor sekisei0077. The report credited a sky mob tower, a blaze farm, and a raid farm for providing materials. [First anniversary festival report](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 
 In the archived station naming thread, ゆり proposed “Wall Maria and Peace,” Edamame (edamameRex_java) proposed “Katto Cake Station,” and CP-sinzin proposed “Bunke Station.” In the call for suggestions, タケ described it as the only junction station on Line 1 at the time and shared views of the station exterior and of the sea from the platform. [Call for station names](https://discord.com/channels/737538781024092170/1124669938293035008/1124669944966152245) [Yuri’s proposal](https://discord.com/channels/737538781024092170/1124669938293035008/1128663441306042448) [Edamame’s proposal](https://discord.com/channels/737538781024092170/1124669938293035008/1128668925975085157) [CP-sinzin’s proposal](https://discord.com/channels/737538781024092170/1124669938293035008/1131000303383224352) [Images shared with the call](https://discord.com/channels/737538781024092170/1124669938293035008/1124671167811305594)
+
+On July 22, 2023, Take compiled the 28-page in-game A Server Guidebook for the new server’s first anniversary, covering 45 facilities in the main world. The contents include the monorail, mob farms, shops, shared facilities, and landmarks. The entry for the sky XP mob farm credits its builders, Yukke (yukke\_11) and Taiyaki (taiyaki5190). [Guidebook covering 45 facilities](https://discord.com/channels/737538781024092170/773171457487929344/1132190723345756180) [Contents and mob farm credits](https://discord.com/channels/737538781024092170/773171457487929344/1132191287651606578) [First-anniversary project](https://discord.com/channels/737538781024092170/773171457487929344/1132192496752013433)
+
+The next day, July 23, Take announced that the guidebook had been published and that players could pick up a free copy from the chest at the noticeboard in front of A Station. [Guidebook publication and distribution](https://discord.com/channels/737538781024092170/779569416438415421/1132504241911636069)
 
 On July 23, 2023, タケ reported that Ace Monorail Line 1 was complete as a loop and that the new station was named “Kattoke” after Edamame’s “Katto Cake” proposal. On August 7, タケ announced the completion of the rail depot and shared that it had hosted the first anniversary festival fireworks. [Line 1 loop completion](https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202) [Rail depot completion report](https://discord.com/channels/737538781024092170/779569416438415421/1137779370627453038)
 
@@ -1252,6 +1260,8 @@ On October 26, 2023, Syake checked the wiki and reported being unable to find wh
 In December 2023, after winning a PvP competition, taiyaki5190 asked for ideas for new Azkaban items. Barrel2next proposed armor and a sword that would produce an effect when used together. nnn\_percent proposed a consumable item that would let players pass through blocks temporarily. [Call for item ideas](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Armor and sword proposal](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposal for an item that lets players pass through blocks](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
 In January 2024, あすたん opened a Discord server, the Ace Server Leaderboard Archive (ASLA), to collect records from Aceserver. They explained the participation rules and how to submit records. あすたん also posted lists covering mining, statistics, and ingots. キツネコ, Feruno, and Taiyaki sent statistics to the submissions channel, and Tabekirareta Potechi proposed candidates for records such as the first castle. [ASLA launch announcement](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
+
+On January 10, 2024, Asutan asked for volunteers to draw an icon for ASLA. On January 12, Yuri shared a design featuring a crowned character and a version with a different background. On January 13, Mugi submitted pixel art featuring a trophy, a pickaxe, and a sword, and offered to share the original-size image if needed. [Call for icon designs](https://discord.com/channels/737538781024092170/773171457487929344/1194492036150210632) [Yuri’s icon proposal](https://discord.com/channels/737538781024092170/773171457487929344/1195367004606058547) [Alternate background](https://discord.com/channels/737538781024092170/773171457487929344/1195367588977459271) [Mugi’s pixel art proposal](https://discord.com/channels/737538781024092170/773171457487929344/1195395934134210631)
 
 On March 26, 2024, Mugi explained that supporters at the time helped the server team and guided newcomers. [Supporter responsibilities at the time](https://discord.com/channels/737538781024092170/773171457487929344/1222193389349372005)
 

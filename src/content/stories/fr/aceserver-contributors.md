@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:69d7b29d7b7ecae6f09eba5527db31c2add25a0200fffeffc880e695f0a7ea30
+sourceHash: sha256:32ede7e40cb49107f4343c80e7624fe2d8d06b6c4deda43c6c0d45985906d00d
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -181,6 +181,8 @@ Le 14 janvier 2022, \_BE\_nikumaru514 a annoncé dans le chat du jeu le début p
 
 Le 18 février 2022, Kfemoka\_kfe a rédigé un texte pour faire connaître Aceserver et a demandé de l’aide pour le diffuser dans les espaces où la promotion était autorisée, notamment sur des serveurs Discord. [Texte de présentation et appel à aider à sa diffusion](https://discord.com/channels/737538781024092170/773171457487929344/944159265260732486)
 
+Le 25 février 2022, Mugi a partagé un prototype d’icône pour Ace Server avec un « A » blanc et la mention « AceServer » sur un fond bleu et violet. [Prototype d’icône de Mugi](https://discord.com/channels/737538781024092170/773171457487929344/946647820889370675)
+
 Le 25 février 2022, Gui a dit avoir l’impression que des icônes créées par des bénévoles avaient été adoptées dans différents espaces liés à Aceserver. [Souvenir au sujet des icônes créées par des bénévoles](https://discord.com/channels/737538781024092170/773171457487929344/946673256465825843)
 
 Le 5 mars 2022, YM1529 a invité les participants à se rassembler avec leurs étoiles du Nether et leur a montré où prendre la photo souvenir. [Lieu de la photo](https://discord.com/channels/737538781024092170/737538781024092173/949567820822372372)
@@ -206,6 +208,8 @@ Le 19 avril 2022, Gui a annoncé qu’Ace Server avait rejoint le programme offi
 En mai 2022, キツネコ a annoncé une course de bateaux alternative sur un circuit construit par Hako_Otoko. [Message d’origine](https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390)
 
 Le 22 mai 2022, Edamame a annoncé la fin d’un événement et demandé aux joueurs de compter les étoiles du Nether collectées. Edamame les a ensuite invités à prendre une photo souvenir. [Appel à compter les étoiles du Nether](https://discord.com/channels/737538781024092170/737538781024092173/977943248062541824) [Invitation à la photo](https://discord.com/channels/737538781024092170/737538781024092173/977943825110679612)
+
+Le 4 avril 2022, Dari a partagé une capture du festival Iroha dans le salon général. On y voit des participants réunis sur un sol rouge et blanc. [Capture du festival Iroha partagée par Dari](https://discord.com/channels/737538781024092170/773171457487929344/960371240885948446)
 
 Le 22 juillet 2022, Take a partagé sur Discord une vidéo du feu d’artifice du festival Iroha et d’autres scènes. [Vidéo du festival Iroha](https://discord.com/channels/737538781024092170/882222021617012756/999883206729928726)
 
@@ -314,6 +318,10 @@ En août 2023, Take no Niwa a annoncé une réfection générale des gares et de
 Dans le compte rendu du 7 août 2023 sur la fête du premier anniversaire de l’ouverture d’Ace Monorail, タケ a remercié les visiteurs BURAKI_UTALOVE\_, yukke_11, edamameRex_java, \_BE_nanashi91239 et mallosan_52, ainsi que sekisei0077 pour son parrainage. Le compte rendu cite une tour à créatures en altitude, une ferme à blazes et une ferme à raids pour l’apport de matériaux. [Compte rendu du premier anniversaire](https://discord.com/channels/737538781024092170/779569416438415421/1137777672425050163)
 
 Dans le fil archivé consacré au nom de la gare, ゆり a proposé « Mur Maria et paix », Edamame (edamameRex_java) a proposé « Gare de Katto Cake » et CP-sinzin a proposé « Gare de Bunke ». Dans son appel, タケ a indiqué qu’il s’agissait alors de la seule gare de bifurcation de la ligne 1 et a joint des images de l’extérieur et de la vue sur la mer depuis le quai. [Appel à propositions](https://discord.com/channels/737538781024092170/1124669938293035008/1124669944966152245) [Proposition de Yuri](https://discord.com/channels/737538781024092170/1124669938293035008/1128663441306042448) [Proposition d’Edamame](https://discord.com/channels/737538781024092170/1124669938293035008/1128668925975085157) [Proposition de CP-sinzin](https://discord.com/channels/737538781024092170/1124669938293035008/1131000303383224352) [Images jointes à l’appel](https://discord.com/channels/737538781024092170/1124669938293035008/1124671167811305594)
+
+Le 22 juillet 2023, pour le premier anniversaire du nouveau serveur, Take a préparé le Guide du serveur A, un livre de 28 pages dans le jeu qui présente 45 installations du monde principal. Le sommaire couvre le monorail, les fermes à créatures, les boutiques, les installations communes et les sites à visiter. La fiche de la ferme aérienne à expérience indique les noms de ses constructeurs, Yukke (yukke\_11) et Taiyaki (taiyaki5190). [Guide des 45 installations](https://discord.com/channels/737538781024092170/773171457487929344/1132190723345756180) [Sommaire et auteurs de la ferme](https://discord.com/channels/737538781024092170/773171457487929344/1132191287651606578) [Projet du premier anniversaire](https://discord.com/channels/737538781024092170/773171457487929344/1132192496752013433)
+
+Le lendemain, le 23 juillet, Take a annoncé la parution du guide et précisé que les joueurs pouvaient prendre un exemplaire gratuit dans le coffre du panneau d’affichage devant la station A. [Parution et distribution du guide](https://discord.com/channels/737538781024092170/779569416438415421/1132504241911636069)
 
 Le 23 juillet 2023, タケ a annoncé que la ligne 1 du monorail Ace formait désormais une boucle et que la nouvelle gare portait le nom « Kattoke », inspiré de la proposition « Katto Cake » d’Edamame. Le 7 août, タケ a également annoncé que le dépôt ferroviaire était terminé et précisé que le feu d’artifice du premier anniversaire avait eu lieu à cet endroit. [Achèvement de la boucle de la ligne 1](https://discord.com/channels/737538781024092170/779569416438415421/1132502826476634202) [Annonce de l’achèvement du dépôt](https://discord.com/channels/737538781024092170/779569416438415421/1137779370627453038)
 
@@ -1252,6 +1260,8 @@ Le 26 octobre 2023, Syake a consulté le wiki et a indiqué ne pas avoir trouvé
 En décembre 2023, après avoir remporté une compétition PvP, taiyaki5190 a demandé des idées de nouveaux objets pour Azkaban. Barrel2next a proposé une armure et une épée dont l’utilisation conjointe produirait un effet. nnn\_percent a proposé un consommable qui permettrait de traverser les blocs temporairement. [Appel à proposer des objets](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Proposition d’une armure et d’une épée](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposition d’un objet pour traverser les blocs](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
 En janvier 2024, あすたん a ouvert le serveur Discord Ace Server Leaderboard Archive (ASLA) pour rassembler les records d’Aceserver. あすたん a présenté les règles de participation et la procédure de dépôt des records. あすたん a aussi publié des listes sur le minage, les statistiques et les lingots. キツネコ, Feruno et Taiyaki ont transmis des statistiques sur le salon des contributions, et Tabekirareta Potechi a proposé des entrées possibles pour des catégories comme celle du premier château. [Annonce de l’ouverture d’ASLA](https://discord.com/channels/737538781024092170/774152638450237460/1194455016841416804)
+
+Le 10 janvier 2024, Asutan a cherché des volontaires pour dessiner une icône pour l’ASLA. Le 12, Yuri a partagé une proposition avec un personnage couronné et une variante sur un autre fond. Le 13, Mugi a proposé une illustration en pixels avec un trophée, une pioche et une épée, et a offert de fournir l’image dans ses dimensions d’origine au besoin. [Appel à dessiner l’icône](https://discord.com/channels/737538781024092170/773171457487929344/1194492036150210632) [Proposition d’icône de Yuri](https://discord.com/channels/737538781024092170/773171457487929344/1195367004606058547) [Variante sur un autre fond](https://discord.com/channels/737538781024092170/773171457487929344/1195367588977459271) [Proposition en pixels de Mugi](https://discord.com/channels/737538781024092170/773171457487929344/1195395934134210631)
 
 Le 26 mars 2024, Mugi a expliqué qu’à l’époque, les personnes chargées de l’assistance aidaient l’équipe du serveur et guidaient les nouveaux venus. [Rôle de l’assistance à l’époque](https://discord.com/channels/737538781024092170/773171457487929344/1222193389349372005)
 
