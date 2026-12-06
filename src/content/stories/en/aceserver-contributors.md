@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:0c97e7fd3767e9c9722a450cd7374fecf494bce749a4605c50d11f34eb334982
+sourceHash: sha256:a8f68967a2ff68d12be49074418c8ce2410059a7e65fe2d334ee477e4f4904cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -353,6 +353,8 @@ On August 16, 2023, Take reported the founding of the Ace Monorail Bamboo Compan
 
 In August 2023, Yuri announced that players could vote for physical combat or magic for the Ace Festival summer event at the buildings in front of City Hall. On the day, Yuri also shared a broadcast with an overview of the event from above. [Summer event announcement and voting instructions](https://discord.com/channels/737538781024092170/774152638450237460/1138970605362876557) [Broadcast with an overview of the event](https://discord.com/channels/737538781024092170/774152638450237460/1139874444215586856) The July announcement named Gui and Yuri as captains for the physical combat side and Hatt and Meru for the magic side. The official August 12 broadcast is available as a recording. [Team captains and event schedule](https://discord.com/channels/737538781024092170/774152638450237460/1129912104552517682) [Official summer festival recording](https://www.youtube.com/watch?v=oCuCHHE1wf8)
 
+At the start of the recording, Yuri hosted the event and explained how it came about. [Yuri introduces the event as host](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
+
 On August 20, 2023, Aceserver’s official YouTube channel published a communication lesson on expressing opinions kindly, taught by Hatt. The description identifies Hatt as someone who helped resolve communication problems on the server at the time. [Communication lesson with Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Video shared on Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) In the same series, Hatt covered how to handle disagreements in the first lesson on August 13 and how to keep a conversation going in the third lesson on September 3. [Announcement of lesson one](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Lesson on disagreements](https://www.youtube.com/watch?v=JQMP62SQrA0) [Announcement of lesson three](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Lesson on keeping a conversation going](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 On August 25, 2023, &#26570; offered to help with mining and other tasks when online and able to pitch in. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details about mining and other tasks](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -398,6 +400,8 @@ On November 16, 2023, asutarisucu published version 1.0.0 of the Minecraft plugi
 On December 9, AcrobatSniper was announced in-game as a winter PvP tournament, with registration open until just before the start. [Tournament announcement](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Registration notice](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 On December 9, 2023, Asutan shared streams for the winter event’s AcrobatSniper tournament and the second part, in which players looked for places from photo clues. Both recordings are available on the official Ace Server channel. [AcrobatSniper broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [Official AcrobatSniper recording](https://www.youtube.com/watch?v=YzC75SLrPwM) [Part two broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [Official part two recording](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+In the second broadcast, players discussed the firework rockets that were not consumed, and the event plugin was introduced. [Plugin introduction in the second broadcast](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) At the start of the AcrobatSniper broadcast, Master\_Yinfe introduced himself as the camera operator and host, directed players to the venue, and explained the bow-only rules. [Master_Yinfe hosts and explains the tournament](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
 In winter 2023, edamameRex_java invited players to submit builds for a tag game map still in development. Aceserver on the Run was also announced as postponed around that time.
 
@@ -582,6 +586,8 @@ In December 2025, building on ゆり’s proposal, sekisei suggested recruiting 
 On November 12, 2025, cokk announced plans for players to build a snowy mountain course together, followed by a race and a team snowball fight. [Winter course and games announcement](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 For the event at the end of 2025, ハルビィ, セキセイ and タケ helped with the snowy mountain race. セキセイ developed the snowball fight PvP plugin. 山田 built the venue and ゆり supported live commentary and event operations. Participants also helped with the rehearsal. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) On December 28, Tsukikami Yuri shared the official broadcast for the event. [Broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Official year-end event recording](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+In the snowball match recording, the Notre-Dame Cathedral seen at the venue was introduced as Yamada’s build. [Showcase of Yamada’s Notre-Dame Cathedral](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 
 A December 2025 announcement explained how players could join a planned photo shoot for a new header image at Tōgenkyō Shrine. [Photo shoot invitation](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 

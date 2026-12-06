@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:0c97e7fd3767e9c9722a450cd7374fecf494bce749a4605c50d11f34eb334982
+sourceHash: sha256:a8f68967a2ff68d12be49074418c8ce2410059a7e65fe2d334ee477e4f4904cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -353,6 +353,8 @@ Take no Niwa 在当时的公告里记录了 2022 年 8 月 6 日服务器中央�
 
 2023年8月，Yuri 公告 Ace Festival 夏季活动的投票方式，玩家可以在市政厅前的建筑里选择支持物理攻击或魔法。活动当天，Yuri 还分享了能俯瞰会场的直播。 [夏季活动公告与投票指引](https://discord.com/channels/737538781024092170/774152638450237460/1138970605362876557) [会场全景直播](https://discord.com/channels/737538781024092170/774152638450237460/1139874444215586856) 7月的公告列出两队队长，物理队为 Gui 和 Yuri，魔法队为 Hatt 和 Meru。8月12日的官方直播可以回看。 [双方队长与活动日程](https://discord.com/channels/737538781024092170/774152638450237460/1129912104552517682) [夏季活动官方录像](https://www.youtube.com/watch?v=oCuCHHE1wf8)
 
+录像开头，Yuri 担任主持，并介绍了活动的策划经过。 [Yuri 主持并介绍活动由来](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
+
 2023 年 8 月 20 日，Aceserver 官方 YouTube 频道发布了由 Hatt 讲授的沟通课程，主题是如何友善地表达意见。视频简介介绍说，Hatt 当时负责协助解决服务器内的沟通问题。 [Hatt 的沟通课程](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Discord 上的视频分享](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) 同一系列中，Hatt 在8月13日的第一讲介绍如何处理意见分歧，并在9月3日的第三讲分享如何让闲聊继续下去。 [第一讲发布公告](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [如何处理意见分歧](https://www.youtube.com/watch?v=JQMP62SQrA0) [第三讲发布公告](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [如何延续聊天](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 2023年8月25日，柊表示，自己在线时可以帮忙采矿或做其他力所能及的工作。 [主动提出协助](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [关于采矿等工作的补充](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -398,6 +400,8 @@ Ace 单轨二周年庆典前，sekisei 在官方公告中转发了 Take 的通�
 12月9日，冬季活动的 PvP 比赛 AcrobatSniper 在游戏内发布公告，报名一直开放到开赛前不久。 [比赛公告](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [报名通知](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 2023年12月9日，Asutan 分别分享了冬季活动 AcrobatSniper 赛事和第二部分的直播。第二部分让玩家根据照片寻找地点，两场直播的录像都保留在 Ace Server 官方频道。 [AcrobatSniper 直播公告](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [AcrobatSniper 官方录像](https://www.youtube.com/watch?v=YzC75SLrPwM) [第二部分直播公告](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [第二部分官方录像](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+第二部分的直播提到不会消耗的烟花火箭，也介绍了活动使用的插件。 [第二部分的插件介绍](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) AcrobatSniper 直播开头，Master\_Yinfe 介绍自己负责镜头和流程，并引导玩家前往会场，说明只使用弓的对战规则。 [Master_Yinfe 主持并讲解比赛](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
 2023 年冬天，edamameRex_java 为正在制作的捉人游戏地图征集建筑作品。同一时期，也有公告宣布 Aceserver 追逃企划延期。
 
@@ -582,6 +586,8 @@ sh31415 发布了 8 月 15 日夏祭的举办公告。当天，miin2000 向 Yuri
 2025 年 11 月 12 日，cokk 宣布冬季活动计划，邀请玩家共同修建雪山赛道，之后举办竞速和团队雪球大战。 [冬季活动赛道修建与比赛公告](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 在2025年末活动中，ハルビィ、セキセイ和タケ协助了雪山竞速，セキセイ开发了雪球大战PvP插件。山田建造会场，ゆり协助现场解说与活动进行。 参与者也协助了彩排。 [原帖](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) 12月28日活动当天，Tsukikami Yuri 分享了官方直播。 [活动直播公告](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [年末活动官方录像](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+雪球对战的录像中，解说将画面中的巴黎圣母院介绍为山田建造的作品。 [山田建造的巴黎圣母院](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 
 2025 年 12 月的公告介绍了在桃源乡神社拍摄新页眉图片的计划和拍摄流程，并邀请大家参与。 [拍摄参与公告](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 

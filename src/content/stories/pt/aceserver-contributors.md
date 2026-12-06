@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:0c97e7fd3767e9c9722a450cd7374fecf494bce749a4605c50d11f34eb334982
+sourceHash: sha256:a8f68967a2ff68d12be49074418c8ce2410059a7e65fe2d334ee477e4f4904cc
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -353,6 +353,8 @@ Em 16 de agosto de 2023, Take noticiou a criação da empresa do Monotrilho Ace 
 
 Em agosto de 2023, Yuri explicou que os jogadores podiam votar em combate físico ou magia para o evento de verão do Ace Festival nos edifícios em frente à prefeitura. No dia do evento, também compartilhou uma transmissão com vista aérea do local. [Anúncio do evento de verão e instruções de votação](https://discord.com/channels/737538781024092170/774152638450237460/1138970605362876557) [Transmissão com visão geral do evento](https://discord.com/channels/737538781024092170/774152638450237460/1139874444215586856) O anúncio de julho apontava Gui e Yuri como capitães do lado físico e Hatt e Meru como capitães do lado mágico. A transmissão oficial de 12 de agosto está disponível como gravação. [Capitães e programação do evento](https://discord.com/channels/737538781024092170/774152638450237460/1129912104552517682) [Gravação oficial do evento de verão](https://www.youtube.com/watch?v=oCuCHHE1wf8)
 
+No começo da gravação, Yuri apresentou o evento e contou como surgiu a ideia. [Yuri apresenta o evento e sua origem](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
+
 Em 20 de agosto de 2023, o canal oficial do Aceserver no YouTube publicou uma aula de Hatt sobre como expressar opiniões com gentileza. A descrição informa que, na época, Hatt ajudava a resolver problemas de comunicação no servidor. [Aula de comunicação com Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Vídeo compartilhado no Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) Na mesma série, Hatt abordou como lidar com divergências na primeira aula, em 13 de agosto, e como manter uma conversa na terceira, em 3 de setembro. [Anúncio da primeira aula](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Aula sobre divergências](https://www.youtube.com/watch?v=JQMP62SQrA0) [Anúncio da terceira aula](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Aula sobre como manter uma conversa](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 Em 25 de agosto de 2023, &#26570; se ofereceu para ajudar com mineração e outras tarefas que pudesse fazer quando estivesse online. [Oferta de ajuda](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Detalhes sobre mineração e outras tarefas](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -398,6 +400,8 @@ Em 16 de novembro de 2023, asutarisucu publicou no GitHub a versão 1.0.0 do plu
 A 9 de dezembro, AcrobatSniper foi anunciado no jogo como torneio PvP do evento de inverno. As inscrições ficaram abertas até pouco antes do início. [Anúncio do torneio](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Aviso de inscrições](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 Em 9 de dezembro de 2023, Asutan divulgou as transmissões de AcrobatSniper e da segunda parte do evento de inverno, em que os jogadores procuravam locais com pistas fotográficas. As duas gravações estão no canal oficial do Ace Server. [Anúncio da transmissão de AcrobatSniper](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [Gravação oficial de AcrobatSniper](https://www.youtube.com/watch?v=YzC75SLrPwM) [Anúncio da segunda transmissão](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [Gravação oficial da segunda parte](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+Na segunda transmissão, os jogadores falaram dos foguetes de fogos de artifício que não se consumiam, e o plugin do evento foi apresentado. [Apresentação do plugin na segunda transmissão](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) No início da transmissão de AcrobatSniper, Master\_Yinfe apresentou-se como responsável pela câmera e pela condução do torneio. Orientou os jogadores até o local e explicou as regras da disputa com arcos. [Condução e explicação do torneio por Master_Yinfe](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
 No fim de 2023, edamameRex_java pediu contribuições de construções para um mapa de pega-pega em desenvolvimento. Na mesma época, foi anunciado o adiamento de Aceserver em Fuga.
 
@@ -582,6 +586,8 @@ Em dezembro de 2025, levando em conta também a proposta de ゆり, sekisei suge
 Em 12 de novembro de 2025, cokk anunciou que os jogadores construiriam juntos um percurso em uma montanha nevada para depois participar de uma corrida e de uma batalha de bolas de neve por equipes. [Anúncio da pista e das provas de inverno](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 No evento do fim de 2025, ハルビィ, セキセイ e タケ ajudaram na corrida na montanha nevada. セキセイ desenvolveu o plugin de batalha de bolas de neve PvP. 山田 construiu o espaço e ゆり ajudou na narração ao vivo e na condução do evento. Participantes também ajudaram no ensaio. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) Em 28 de dezembro, Tsukikami Yuri divulgou a transmissão oficial do evento. [Anúncio da transmissão](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Gravação oficial do evento de fim de ano](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+Na gravação da batalha de bolas de neve, a Catedral de Notre-Dame que aparece no local foi apresentada como uma construção de Yamada. [Apresentação da Catedral de Notre-Dame de Yamada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 
 Um anúncio de dezembro de 2025 explicou como participar de uma sessão de fotos prevista no santuário Tōgenkyō para criar uma nova imagem de cabeçalho. [Convite para a sessão de fotos](https://discord.com/channels/737538781024092170/774152638450237460/1455820341988298905)
 
