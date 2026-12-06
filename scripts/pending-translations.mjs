@@ -1,3 +1,8 @@
+import {
+  fixedSourceText,
+  fixedTranslationModule,
+  pendingTranslationManifest,
+} from '../src/i18n/fixed-handoff.ts'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
@@ -6,13 +11,12 @@ import { pathToFileURL } from 'node:url'
 import {
   hashSourceText,
   isJapaneseTranslationSource,
-  normalizeSourceText,
   TRANSLATED_LOCALES,
 } from './translation-source-contract.mjs'
 import { loadPending as loadSeoPending } from './stage-seo-translation.mjs'
 
-export const manifest = 'src/i18n/pending-translations.json'
-export const fixedModule = 'src/i18n/translations.ts'
+export const manifest = pendingTranslationManifest
+export const fixedModule = fixedTranslationModule
 export const storyPrefix = 'src/content/stories/'
 const empty = () => ({ version: 1, stories: {}, fixed: null })
 const sha = /^[a-f0-9]{64}$/u
@@ -57,17 +61,8 @@ export function gitFile(root, ref, path) {
 }
 
 export function fixedSourceHash(sources) {
-  return (
-    'sha256:' +
-    hashSourceText(
-      Object.entries(sources)
-        .sort(([a], [b]) => (a < b ? -1 : 1))
-        .map(([path, value]) => path + '\n' + normalizeSourceText(value))
-        .join('\n'),
-    )
-  )
+  return 'sha256:' + hashSourceText(fixedSourceText(sources))
 }
-
 export function parsePending(text) {
   if (text === null) return empty()
   const value = JSON.parse(text)

@@ -33,6 +33,9 @@ import {
   isRecord,
 } from './_github-api.ts'
 
+import { pendingTranslationManifest } from '../../../src/i18n/fixed-handoff.ts'
+import { prepareCmsTranslationHandoff } from './_translation-handoff.ts'
+
 type GraphqlPayload = {
   query: string
   variables: Record<string, unknown>
@@ -198,6 +201,14 @@ async function handleCommitMutation({
     ...commitInput.deletions.map(({ path }) => path),
   ]
   const requestId = crypto.randomUUID()
+  const handoff = await prepareCmsTranslationHandoff(
+    commitInput.additions,
+    mainSha,
+    token,
+  )
+  const additions = handoff
+    ? [...commitInput.additions, handoff]
+    : commitInput.additions
   const mutation = buildCmsCommitMutation(commitInput.additions)
   let githubResult: unknown
 
@@ -213,7 +224,7 @@ async function handleCommitMutation({
             },
             expectedHeadOid: mainSha,
             fileChanges: {
-              additions: commitInput.additions.map(({ path, contents }) => ({
+              additions: additions.map(({ path, contents }) => ({
                 path,
                 contents,
               })),
@@ -232,7 +243,7 @@ async function handleCommitMutation({
     })
   } catch (error) {
     githubResult = await recoverAmbiguousCommit({
-      commitInput,
+      commitInput: { ...commitInput, additions },
       error,
       expectedHeadOid: mainSha,
       requestId,
@@ -244,7 +255,7 @@ async function handleCommitMutation({
     ensureCommitSucceeded(githubResult)
   } catch (error) {
     githubResult = await recoverAmbiguousCommit({
-      commitInput,
+      commitInput: { ...commitInput, additions },
       error,
       expectedHeadOid: mainSha,
       requestId,
@@ -841,7 +852,33 @@ async function buildRecoveredCommitResult({
 
   const actualPaths = new Set<string>()
 
-  for (const file of details.files) {
+  const files = [...details.files]
+  if (
+    commitInput.additions.length + commitInput.deletions.length >
+    MAX_CHANGE_COUNT
+  ) {
+    const tail = await githubJson<unknown>({
+      path:
+        '/repos/' +
+        CMS_REPOSITORY.owner +
+        '/' +
+        CMS_REPOSITORY.name +
+        '/commits/' +
+        commitOid +
+        '?per_page=100&page=2',
+      token,
+    })
+    if (
+      !isRecord(tail) ||
+      tail.sha !== commitOid ||
+      !Array.isArray(tail.files)
+    ) {
+      throw new Error('Recovered GitHub commit detail continuation is invalid')
+    }
+    files.push(...tail.files)
+  }
+
+  for (const file of files) {
     if (
       !isRecord(file) ||
       typeof file.filename !== 'string' ||
@@ -927,7 +964,8 @@ async function buildRecoveredCommitResult({
   }
 
   commitInput.additions.forEach(({ path, byteSize }, index) => {
-    if (byteSize > MAX_GRAPHQL_BLOB_SIZE) return
+    if (path === pendingTranslationManifest || byteSize > MAX_GRAPHQL_BLOB_SIZE)
+      return
 
     const oid = blobShas.get(path)
 
