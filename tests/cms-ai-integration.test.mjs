@@ -18,7 +18,10 @@ test('CMS AIは共通会話UIとService Bindingだけをサイトへ組み込む
   assert.match(admin, /\/admin\/ai-panel\.js/)
   assert.match(client, /\/admin\/api\/ai/)
   assert.match(client, /sessionEndpoint/)
-  assert.doesNotMatch(client, /reasoningEffort|reasoning_effort|考える深さ|高いほど|利用量が増える/)
+  assert.doesNotMatch(
+    client,
+    /reasoningEffort|reasoning_effort|考える深さ|高いほど|利用量が増える/,
+  )
   assert.match(client, /type="submit">送信/)
   assert.match(client, /data\.set\(['"]instruction['"]/)
   assert.match(client, /data\.append\(['"]images['"]/)
