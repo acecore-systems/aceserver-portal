@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
+sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -734,6 +734,8 @@ On November 8, Golden Cocker Sub shared six screenshots showing item trades and 
 On November 18, 2026, Take no Niwa shared a video showing the drawing process for an illustration titled “Darts sekisei” in Aceserver’s public Discord art channel. [Drawing video shared by Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 On November 30, 2026, Golden Cocker Sub reported installing the core of a large build and carrying out an expedition in the End. They shared seven images on the same board, and Yukke replied with a suggestion for toggling the schematic overlay. [Core installation report](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Post with seven images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Reply about the schematic overlay](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+On December 6, 2026, cokk shared a photo of a build in progress in the End. The photo shows a circular structure overhead, and cokk said the outer perimeter still needed to be built. [Photo of the build in the End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Update on the outer perimeter](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
 ## Building and joint projects
 
@@ -1527,7 +1529,7 @@ On October 2, 2025, Take\_no\_niwa showed that player health was now displayed a
 
 On October 6 and 27, 2025, あすたん reported setting up a way to review the minigame settings together on screen.
 
-From late October to early November 2025, ゆり organized and posted separate sets of rules in the official Discord rules forum. The posts covered general rules, the survival server, content, seasons, setting up concept servers, the community, and Discord. [General rules post](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Community rules post](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Discord rules post](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Survival server rules](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Content server rules](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Rules for setting up a concept server](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929)
+From late October to early November 2025, ゆり organized and posted separate sets of rules in the official Discord rules forum. The posts covered general rules, the survival server, content, seasons, setting up concept servers, the community, and Discord. [General rules post](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Community rules post](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Discord rules post](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Survival server rules](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Content server rules](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Rules for setting up a concept server](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929) [Publication of the Season Server rules](https://discord.com/channels/737538781024092170/1433833713606594570/1433833713606594570)
 
 On November 1, 2025, sekisei announced that the day’s maintenance would launch the Survival, Season and Concept servers and introduce a new account-linking system. The announcement also invited proposals for the Concept server. [Announcement of the three server launches and call for proposals](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
@@ -1548,6 +1550,8 @@ On November 16, 2024, atarimesurume asked where to find an overview map. sekisei
 On January 1, 2026, Merutak shared a world map link and noted that the entry marked “nointo” appeared to show the old world. [Merutak’s note about finding the old map](https://discord.com/channels/737538781024092170/773171457487929344/1456146540187095152)
 
 In December 2025, sekisei posted a guide to using the Season Creative concept server. In January 2026, sekisei reported handing its management over to sh31415. [Season Creative guide](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Management handover report](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+On December 1, sekisei also explained that players could use WorldEdit and how to mark out planned building areas for others to see. [WorldEdit and building plot guidance](https://discord.com/channels/737538781024092170/1445004286793879602/1445004308998393969)
 
 On July 22, 2026, sekisei announced the release of the trading plugin and posted illustrated instructions. [Trading plugin release and instructions](https://discord.com/channels/737538781024092170/779569416438415421/1529303034960678913)
 

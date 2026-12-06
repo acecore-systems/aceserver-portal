@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
+sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -734,6 +734,8 @@ Am 8. November teilte Golden Cocker Sub im öffentlichen Materialthread zum Even
 Am 18. November 2026 teilte Take no Niwa im öffentlichen Kunstkanal von Aceserver auf Discord ein Video zur Entstehung der Zeichnung „Darts sekisei“. [Von Take no Niwa geteiltes Zeichenvideo](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 Am 30. November 2026 berichtete Golden Cocker Sub, den Kern eines großen Bauwerks eingesetzt und eine Expedition ins Ende unternommen zu haben. Im selben Kanal wurden sieben Bilder geteilt. Yukke schlug in einer Antwort vor, wie sich die Bauplan-Einblendung umschalten lässt. [Bericht zum Einsetzen des Kerns](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Beitrag mit sieben Bilder](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Antwort zur Bauplan-Einblendung](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+Am 6. Dezember 2026 teilte cokk ein Foto eines laufenden Bauprojekts im End. Darauf ist eine kreisförmige Struktur in der Luft zu sehen. cokk schrieb, dass der äußere Rand noch gebaut werden musste. [Foto vom Bauprojekt im End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Meldung zum äußeren Rand](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
 ## Bau und gemeinsame Projekte
 
@@ -1527,7 +1529,7 @@ Am 2. Oktober 2025 zeigte Take\_no\_niwa, dass die Lebenspunkte der Spieler nun 
 
 Am 6. und am 27. Oktober 2025 berichtete あすたん, eine Möglichkeit eingerichtet zu haben, die Minispieleinstellungen auf dem Bildschirm zu bündeln und einzusehen.
 
-Von Ende Oktober bis Anfang November 2025 ordnete ゆり die Regeln und veröffentlichte sie als einzelne Beiträge im offiziellen Discord-Regelforum. Die Beiträge behandelten die allgemeinen Regeln, den Survival-Server, Inhalte, Saisons, die Einrichtung von Konzeptservern, die Community und Discord. [Beitrag zu den allgemeinen Regeln](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Beitrag zu den Community-Regeln](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Beitrag zu den Discord-Regeln](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Regeln des Survival-Servers](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Regeln des Content-Servers](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Regeln für die Einrichtung eines Konzeptservers](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929)
+Von Ende Oktober bis Anfang November 2025 ordnete ゆり die Regeln und veröffentlichte sie als einzelne Beiträge im offiziellen Discord-Regelforum. Die Beiträge behandelten die allgemeinen Regeln, den Survival-Server, Inhalte, Saisons, die Einrichtung von Konzeptservern, die Community und Discord. [Beitrag zu den allgemeinen Regeln](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Beitrag zu den Community-Regeln](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Beitrag zu den Discord-Regeln](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Regeln des Survival-Servers](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Regeln des Content-Servers](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Regeln für die Einrichtung eines Konzeptservers](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929) [Veröffentlichung der Saisonserver-Regeln](https://discord.com/channels/737538781024092170/1433833713606594570/1433833713606594570)
 
 Am 1. November 2025 kündigte sekisei an, dass mit den Wartungsarbeiten an diesem Tag der Survival-, Saison- und Konzeptserver starten und ein neues System zur Kontoverknüpfung eingeführt würde. Zugleich bat sekisei um Vorschläge für den Konzeptserver. [Ankündigung der drei Serverstarts und Aufruf zu Vorschlägen](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
@@ -1548,6 +1550,8 @@ Am 16. November 2024 fragte atarimesurume nach einer Übersichtskarte. sekisei a
 Am 1. Januar 2026 teilte Merutak den Link zur Weltkarte und wies darauf hin, dass der Eintrag „nointo“ offenbar die alte Welt zeigte. [Merutaks Hinweis zur Karte der alten Welt](https://discord.com/channels/737538781024092170/773171457487929344/1456146540187095152)
 
 Im Dezember 2025 veröffentlichte sekisei eine Anleitung zur Nutzung des Konzeptservers Season Creative. Im Januar 2026 meldete sekisei, die Verwaltung an sh31415 übergeben zu haben. [Anleitung zu Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Bericht zur Übergabe der Verwaltung](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+Am 1. Dezember erklärte sekisei außerdem, dass WorldEdit verfügbar war und wie geplante Bauflächen für andere Spieler erkennbar markiert werden konnten. [WorldEdit und Markierung von Bauflächen](https://discord.com/channels/737538781024092170/1445004286793879602/1445004308998393969)
 
 Am 22. Juli 2026 kündigte sekisei die Veröffentlichung des Handels-Plugins an und veröffentlichte eine bebilderte Anleitung. [Veröffentlichung und Anleitung für das Handels-Plugin](https://discord.com/channels/737538781024092170/779569416438415421/1529303034960678913)
 

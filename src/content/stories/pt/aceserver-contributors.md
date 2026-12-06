@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
+sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -734,6 +734,8 @@ Em 8 de novembro, Golden Cocker Sub compartilhou seis imagens com as trocas de i
 Em 18 de novembro de 2026, Take no Niwa compartilhou no canal público de arte do Aceserver no Discord um vídeo da criação da ilustração “Dardos sekisei”. [Vídeo do processo de desenho de Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 Em 30 de novembro de 2026, Golden Cocker Sub informou que instalou o núcleo de uma construção de grande porte e fez uma incursão no End. Compartilhou sete imagens no mesmo mural, e Yukke sugeriu em resposta como alternar a exibição do esquema. [Relatório da instalação do núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicação com sete imagens](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Resposta sobre a exibição do esquema](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+Em 6 de dezembro de 2026, cokk compartilhou uma foto de uma construção em andamento no End. A imagem mostra uma estrutura circular suspensa, e cokk informou que o perímetro externo ainda precisava ser construído. [Foto da construção no End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Atualização sobre o perímetro externo](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
 ## Construção e projetos em equipe
 
@@ -1527,7 +1529,7 @@ Em 2 de outubro de 2025, Take\_no\_niwa mostrou que a vida dos jogadores já apa
 
 Em 6 e 27 de outubro de 2025, あすたん informou que havia preparado um sistema para reunir e conferir as configurações dos minijogos na tela.
 
-Entre o fim de outubro e o início de novembro de 2025, ゆり organizou e publicou separadamente as regras gerais, do servidor de sobrevivência, de conteúdo, de temporadas, de criação de servidores temáticos, da comunidade e do Discord, no fórum de regras do Discord oficial. [Publicação das regras gerais](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Publicação das regras da comunidade](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Publicação das regras do Discord](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Regras do servidor de sobrevivência](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Regras do servidor de conteúdo](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Regras para criar um servidor temático](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929)
+Entre o fim de outubro e o início de novembro de 2025, ゆり organizou e publicou separadamente as regras gerais, do servidor de sobrevivência, de conteúdo, de temporadas, de criação de servidores temáticos, da comunidade e do Discord, no fórum de regras do Discord oficial. [Publicação das regras gerais](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Publicação das regras da comunidade](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Publicação das regras do Discord](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Regras do servidor de sobrevivência](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Regras do servidor de conteúdo](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Regras para criar um servidor temático](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929) [Publicação das regras do servidor de temporada](https://discord.com/channels/737538781024092170/1433833713606594570/1433833713606594570)
 
 Em 1º de novembro de 2025, sekisei anunciou que a manutenção daquele dia iniciaria os servidores de Sobrevivência, Temporada e Conceito e introduziria um novo sistema de vinculação de contas. O anúncio também convidou a comunidade a enviar propostas para o servidor de Conceito. [Anúncio dos três servidores e chamada de propostas](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
@@ -1548,6 +1550,8 @@ Em 16 de novembro de 2024, atarimesurume perguntou onde encontrar um mapa geral.
 Em 1º de janeiro de 2026, Merutak compartilhou o link do mapa e comentou que a entrada “nointo” parecia exibir o mundo antigo. [Indicação de Merutak para encontrar o mapa antigo](https://discord.com/channels/737538781024092170/773171457487929344/1456146540187095152)
 
 Em dezembro de 2025, sekisei publicou orientações para usar o servidor temático Season Creative. Em janeiro de 2026, informou que havia transferido a gestão do servidor para sh31415. [Guia do Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Relato da transferência da gestão](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+Em 1º de dezembro, sekisei também explicou que os jogadores podiam usar o WorldEdit e como sinalizar as áreas onde pretendiam construir. [Uso do WorldEdit e sinalização de áreas de construção](https://discord.com/channels/737538781024092170/1445004286793879602/1445004308998393969)
 
 Em 22 de julho de 2026, sekisei anunciou o lançamento do plugin de comércio e publicou instruções ilustradas. [Lançamento e instruções do plugin de comércio](https://discord.com/channels/737538781024092170/779569416438415421/1529303034960678913)
 

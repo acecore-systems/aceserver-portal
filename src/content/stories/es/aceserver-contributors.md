@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
+sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -734,6 +734,8 @@ El 8 de noviembre, Golden Cocker Sub compartió seis capturas con los intercambi
 El 18 de noviembre de 2026, Take no Niwa compartió en el canal público de arte de Aceserver en Discord un vídeo del proceso de dibujo de una ilustración titulada «Dardos sekisei». [Vídeo del proceso de dibujo de Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 El 30 de noviembre de 2026, Golden Cocker Sub informó que instaló el núcleo de una gran construcción y realizó una incursión en el End. Compartió siete imágenes en el mismo tablón, y Yukke respondió con una sugerencia para activar o desactivar la superposición del plano. [Informe de instalación del núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicación con siete imágenes](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Respuesta sobre la superposición del plano](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+El 6 de diciembre de 2026, cokk compartió una foto de una construcción en curso en el End. La imagen muestra una estructura circular en altura y cokk indicó que aún quedaba por construir el perímetro exterior. [Foto de la construcción en el End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Actualización sobre el perímetro exterior](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
 ## Construcción y proyectos en equipo
 
@@ -1527,7 +1529,7 @@ El 2 de octubre de 2025, Take\_no\_niwa mostró que la salud de los jugadores ya
 
 El 6 y el 27 de octubre de 2025, あすたん informó de que había preparado un sistema para reunir y consultar los ajustes de los minijuegos en pantalla.
 
-Entre finales de octubre y principios de noviembre de 2025, ゆり organizó y publicó por separado las reglas generales, las del servidor de supervivencia, las de contenido y temporadas, las de creación de servidores temáticos, las de la comunidad y las de Discord en el foro oficial de reglas de Discord. [Publicación de las reglas generales](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Publicación de las reglas de la comunidad](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Publicación de las reglas de Discord](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Reglas del servidor de supervivencia](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Reglas del servidor de contenidos](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Reglas para crear un servidor temático](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929)
+Entre finales de octubre y principios de noviembre de 2025, ゆり organizó y publicó por separado las reglas generales, las del servidor de supervivencia, las de contenido y temporadas, las de creación de servidores temáticos, las de la comunidad y las de Discord en el foro oficial de reglas de Discord. [Publicación de las reglas generales](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Publicación de las reglas de la comunidad](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Publicación de las reglas de Discord](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Reglas del servidor de supervivencia](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Reglas del servidor de contenidos](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Reglas para crear un servidor temático](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929) [Publicación de las reglas del servidor de temporada](https://discord.com/channels/737538781024092170/1433833713606594570/1433833713606594570)
 
 El 1 de noviembre de 2025, sekisei anunció que el mantenimiento de ese día pondría en marcha los servidores de Supervivencia, Temporada y Concepto e introduciría un nuevo sistema de vinculación de cuentas. También solicitó propuestas para el servidor de Concepto. [Anuncio de los tres servidores y convocatoria de propuestas](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
@@ -1548,6 +1550,8 @@ El 16 de noviembre de 2024, atarimesurume preguntó dónde encontrar un mapa gen
 El 1 de enero de 2026, Merutak compartió el enlace del mapa y señaló que la entrada «nointo» parecía mostrar el mundo anterior. [Indicación de Merutak para encontrar el mapa anterior](https://discord.com/channels/737538781024092170/773171457487929344/1456146540187095152)
 
 En diciembre de 2025, sekisei explicó cómo usar Season Creative, un servidor temático. En enero de 2026, informó de que había traspasado su administración a sh31415. [Guía de Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Informe del traspaso de la administración](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+El 1 de diciembre, sekisei también explicó que se podía usar WorldEdit y cómo señalizar las parcelas previstas para que otros jugadores pudieran identificarlas. [Uso de WorldEdit y señalización de parcelas](https://discord.com/channels/737538781024092170/1445004286793879602/1445004308998393969)
 
 El 22 de julio de 2026, sekisei anunció el lanzamiento del plugin de comercio y publicó instrucciones ilustradas. [Lanzamiento e instrucciones del plugin de comercio](https://discord.com/channels/737538781024092170/779569416438415421/1529303034960678913)
 

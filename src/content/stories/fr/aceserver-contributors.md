@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:0fcfe601acb23425d45b35a211bed4b0c0ff5a7c47b38c363c2eb19ea04b57ae
+sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -734,6 +734,8 @@ Le 8 novembre, Golden Cocker Sub a publié six captures d’écran montrant les 
 Le 18 novembre 2026, Take no Niwa a partagé sur le salon public d’art du Discord d’Aceserver une vidéo montrant la réalisation d’une illustration intitulée « Darts sekisei ». [Vidéo de dessin partagée par Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 Le 30 novembre 2026, Golden Cocker Sub a annoncé la pose du noyau d’une grande construction et une expédition dans l’End. Sept images ont été publiées sur le même tableau, et Yukke a suggéré en réponse une commande pour afficher ou masquer le plan. [Rapport sur la pose du noyau](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publication de sept images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Réponse sur l’affichage du plan](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+Le 6 décembre 2026, cokk a partagé une photo d’un chantier dans l’End. On y voit une structure circulaire en hauteur, et cokk a indiqué que le périmètre extérieur restait à construire. [Photo du chantier dans l’End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [État du périmètre extérieur](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
 ## Construction et projets collectifs
 
@@ -1527,7 +1529,7 @@ Le 2 octobre 2025, Take\_no\_niwa a montré que la santé des joueurs s’affich
 
 Les 6 et 27 octobre 2025, あすたん a signalé avoir mis en place un moyen de regrouper et de consulter les réglages des mini-jeux à l’écran.
 
-Entre la fin octobre et le début novembre 2025, ゆり a organisé et publié séparément les règles générales, celles du serveur de survie, du contenu et des saisons, de la création de serveurs thématiques, de la communauté et du Discord sur le forum des règles du Discord officiel. [Publication des règles générales](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Publication des règles de la communauté](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Publication des règles du Discord](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Règles du serveur de survie](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Règles du serveur de contenu](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Règles de création d’un serveur à thème](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929)
+Entre la fin octobre et le début novembre 2025, ゆり a organisé et publié séparément les règles générales, celles du serveur de survie, du contenu et des saisons, de la création de serveurs thématiques, de la communauté et du Discord sur le forum des règles du Discord officiel. [Publication des règles générales](https://discord.com/channels/737538781024092170/1433831969816449064/1433831969816449064) [Publication des règles de la communauté](https://discord.com/channels/737538781024092170/1433830521238061227/1433830521238061227) [Publication des règles du Discord](https://discord.com/channels/737538781024092170/1433957818674970654/1433957818674970654) [Règles du serveur de survie](https://discord.com/channels/737538781024092170/1433832748753354824/1433832748753354824) [Règles du serveur de contenu](https://discord.com/channels/737538781024092170/1433835084900733049/1433835084900733049) [Règles de création d’un serveur à thème](https://discord.com/channels/737538781024092170/1433834298825506929/1433834298825506929) [Publication des règles du serveur saisonnier](https://discord.com/channels/737538781024092170/1433833713606594570/1433833713606594570)
 
 Le 1er novembre 2025, sekisei a annoncé que la maintenance du jour lancerait les serveurs Survie, Saison et Concept et introduirait un nouveau système d’association des comptes. L’annonce invitait aussi la communauté à proposer des idées pour le serveur Concept. [Annonce des trois serveurs et appel à propositions](https://discord.com/channels/737538781024092170/774152638450237460/1433837939388846203)
 
@@ -1548,6 +1550,8 @@ Le 16 novembre 2024, atarimesurume a demandé où trouver une carte d’ensemble
 Le 1er janvier 2026, Merutak a partagé le lien de la carte et indiqué que l’entrée « nointo » semblait correspondre à l’ancien monde. [Indication de Merutak pour retrouver l’ancienne carte](https://discord.com/channels/737538781024092170/773171457487929344/1456146540187095152)
 
 En décembre 2025, sekisei a publié un guide pour utiliser le serveur thématique Season Creative. En janvier 2026, sekisei a indiqué en avoir transmis la gestion à sh31415. [Guide de Season Creative](https://discord.com/channels/737538781024092170/1445004286793879602/1445004286793879602) [Compte rendu du transfert de gestion](https://discord.com/channels/737538781024092170/1445004286793879602/1460090096475832425)
+
+Le 1er décembre, sekisei a également indiqué que WorldEdit était disponible et expliqué comment délimiter les parcelles prévues pour que les autres joueurs puissent les repérer. [WorldEdit et délimitation des parcelles](https://discord.com/channels/737538781024092170/1445004286793879602/1445004308998393969)
 
 Le 22 juillet 2026, sekisei a annoncé la sortie de l’extension de commerce et a publié un mode d’emploi illustré. [Mise à disposition de l’extension de commerce et mode d’emploi](https://discord.com/channels/737538781024092170/779569416438415421/1529303034960678913)
 
