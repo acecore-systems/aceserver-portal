@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:a8f68967a2ff68d12be49074418c8ce2410059a7e65fe2d334ee477e4f4904cc
+sourceHash: sha256:70a69d51a946b618455dee8b9451e342da362d7e9b47d408b9089fe17f9ef417
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -159,11 +159,15 @@ Le même mois, pour célébrer l’achèvement du musée d’art de LibraI, KOTA
 
 En mai 2021, KOTA-SAN a annoncé la fin du programme de deux jours de l’Ace Fest, lancé à son initiative, et a remercié キツネコ d’avoir assuré l’essentiel de l’installation du lieu, à la base des Ibaraki Overwatchers. KOTA-SAN avait aussi créé et partagé la première affiche provisoire annonçant l’événement.
 
+La chaîne officielle conserve trois enregistrements de la fête des 29 et 30 mai. [29 mai, première diffusion](https://www.youtube.com/watch?v=odlH97QpxRQ) [29 mai, seconde diffusion](https://www.youtube.com/watch?v=TAVYXXB6_TU) [Enregistrement du 30 mai](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
 En mai 2021, &#24535;&#19978;&#12495;&#12472;&#12513; a annoncé une diffusion en mode survie sur Aceserver à laquelle le public pouvait participer. Game\_Tokumei a annoncé prévoir une diffusion sur la construction d’un piège de fourmilion. En juillet, &#31070;&#30000;&#12495;&#12525;&#12453; a annoncé une diffusion consacrée à la construction de la tour de Raiponce.
 
 Le 17 juin 2021, KOTA-SAN a annoncé sur le Discord officiel le lancement à titre d’essai du compte Instagram d’Aceserver et a proposé un concours de captures d’écran pour marquer l’occasion. [Lancement à titre d’essai du compte Instagram](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)
 
 Dans les archives de l’ancien salon Discord d’E-ha Radio, KOTA-SAN a soutenu l’émission en 2021 en sollicitant des messages d’auditeurs et en présentant le contenu et les horaires. はっ a également annoncé la prochaine émission et le thème des messages.
+
+Le numéro zéro du 28 juin était une répétition. Le 5 juillet, Hatt s’est présenté comme animateur principal de la première émission et KOTA-SAN comme coanimateur. La chaîne officielle conserve aussi le deuxième numéro du 21 août et l’émission spéciale de l’été suivant. [Présentations du numéro zéro](https://www.youtube.com/watch?v=v39e-uacOOU&t=116s) [Présentation des animateurs du premier numéro](https://www.youtube.com/watch?v=9ni2F4Wlhx4&t=67s) [Enregistrement du deuxième numéro](https://www.youtube.com/watch?v=vNqeb3PJyAQ) [Émission spéciale de l’été 2022](https://www.youtube.com/watch?v=a4vgJnywy6o)
 
 À l’automne 2021, てぃあ a aménagé un espace pour les décorations de Noël à côté de l’hôtel de ville, construit le sapin et invité les joueurs à participer à la décoration. YM a annoncé avoir construit une maison de Noël.
 
@@ -206,6 +210,8 @@ Le 20 mars 2022, taka8621 a dit à Taibon qu’un événement de réinitialisati
 Le 25 mars 2022, Mea (Kabushiki Gaisha Teiō) a partagé un dessin à colorier représentant l’hôtel de ville et le comptoir commercial d’Aceserver. Le même jour, KITUNEKO0605 a publié une version mise en couleur en créditant Mea pour le dessin original. [Dessin original à colorier](https://discord.com/channels/737538781024092170/882218927055331369/956600761876381707) [Description des bâtiments par Mea](https://discord.com/channels/737538781024092170/882218927055331369/956605126406209607) [Version mise en couleur par KITUNEKO0605](https://discord.com/channels/737538781024092170/882218927055331369/956591402811289601)
 
 En avril 2022, lors de la préparation du deuxième Ace Fest, KOTA-SAN a indiqué que キツネコ et d’autres personnes prépareraient le lieu et que Mugi réaliserait la vidéo d’annonce. キツネコ a annoncé avoir créé un nouveau gacha de potions.
+
+La chaîne officielle conserve les enregistrements de la coupe PvP du 30 avril et de la diffusion de l’Ace Fest le 1er mai. [Coupe PvP du 30 avril](https://www.youtube.com/watch?v=GSPs0_nNrus) [Enregistrement du 1er mai](https://www.youtube.com/watch?v=bTA-8EgoPiA)
 
 En avril 2022, NCGpotechi a préparé six emplacements possibles pour le concours de construction de Yasuragi no Mori prévu dans le cadre du deuxième Ace Fest. En mai, KOTA-SAN a annoncé l’annulation du vote. Le 15 mai, YM a signalé avoir terminé sa propre construction et en a partagé une photo.
 
@@ -263,6 +269,8 @@ En décembre 2022, &#12383;&#12356;&#12420;&#12365; (taiyaki5190) a ouvert deux 
 
 Pour l’Ace Fest in Christmas Life de décembre 2022, ゆり a présenté le programme, avec la cérémonie d’ouverture et la diffusion en direct, et expliqué comment s’inscrire à la troisième Coupe Ace. Dans l’annonce du 24 décembre, ゆり a indiqué comme site principal le stade Edamame et les environs du comptoir d’échange de l’équipe du serveur. Le dôme LuMiSIA était annoncé pour la ligue de qualification de la Coupe Ace. [Annonce des lieux de l’événement](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872) Sur le forum, Yuri a aussi annoncé un échange de cadeaux le premier jour et précisé que la personne gagnante pourrait nommer le stade Edamame. [Programme sur le forum](https://discord.com/channels/737538781024092170/779569416438415421/1056125005865435137) [Droit de nommer le stade](https://discord.com/channels/737538781024092170/779569416438415421/1056171073139384320)
 
+Au début de la diffusion du 25 décembre, Yuri a été présenté comme organisateur de l’événement. [Enregistrement du 24 décembre](https://www.youtube.com/watch?v=3q-s5AvluUY) [Présentation de l’organisateur le 25 décembre](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
+
 Yuri a publié l’ordre et les règles des matchs de la troisième Coupe Ace, puis une image du jeu annotée avec le tableau final. Le 25 décembre, Yuri a de nouveau donné rendez-vous aux joueurs au dôme LuMiSIA avant la deuxième journée. En janvier, Mugi a annoncé la fusion des rôles Discord des vainqueurs et des finalistes des trois premières coupes en un rôle par classement. [Ordre et règles des matchs](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Tableau de la phase finale](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Rendez-vous de la deuxième journée](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Regroupement des rôles de la coupe](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
 
 タケ a aussi annoncé le programme du réveillon 2022–2023 à Tōgenkyō. L’annonce présentait l’Association des chasseurs, dont faisaient partie タケ et コッカー, comme organisatrice et Taibon comme collaborateur.
@@ -304,6 +312,8 @@ Pour l’Ace Fest Offline du printemps 2023, Gui a publié les annonces officiel
 Le 8 avril 2023, `Rina''` a invité les joueurs à participer à la rencontre en personne du printemps dans le salon Cantine Ace de l’époque. [Invitation à la rencontre du printemps](https://discord.com/channels/737538781024092170/840559799129210890/1094260207175094313)
 
 En avril 2023, ゆり et Inuneko ont chacun partagé sur Discord la vidéo promotionnelle officielle de la deuxième saison d’Ace Server. [Vidéo officielle de la saison 2, publiée le 19 avril 2023](https://www.youtube.com/watch?v=03XvopRIHCc) [Publication de ゆり](https://discord.com/channels/737538781024092170/882222021617012756/1098251543209332766) [Publication d’Inuneko](https://discord.com/channels/737538781024092170/882222021617012756/1099119201798602794)
+
+Yuri a monté la courte présentation du serveur publiée le 5 mai sur la chaîne officielle. [Présentation du serveur montée par Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE)
 
 En mars 2023, Yukke a expliqué comment réserver des places VIP pour les spectateurs et ce qu’elles comprenaient. En avril, dans un fil archivé du tableau d’affichage, entoYamKalRZO64 a commenté les tracés proposés et relevé celui qui ressemblait le plus à un circuit ainsi que celui qui se distinguait par sa forme inhabituelle. entoYamKalRZO64 a partagé dix tracés dessinés sur une carte du terrain ainsi qu’un fond de carte sur lequel ajouter d’autres tracés. [Informations sur les places VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Commentaire sur un tracé proposé](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Fond de carte pour de nouveaux tracés](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Commentaire sur un tracé inhabituel](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Un tracé dessiné sur la carte du terrain](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Un autre tracé du circuit](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
 
@@ -480,6 +490,8 @@ En août 2024, la communauté de la Nation libre a sollicité des propositions e
 Le tableau de répartition des tâches du festival prévoyait qu’Ohagi organise le jeu du chat et prépare les commandes, entre autres, et que miin aide à résoudre les problèmes pendant la chasse aux objets et le concours de pêche. Il attribuait aussi à sekisei les changements de serveur entre les activités tout au long de la fête et l’appui au jeu du chat et au PvP sous-marin, et à sh l’organisation et la préparation du PvP sous-marin. Le 4 octobre 2024, sh31415 a indiqué où récupérer les prix du festival d’été.
 
 Le 7 décembre 2024, Take a présenté le programme de l’événement de fin d’année Tsunagu ASF et a invité la communauté à y contribuer. [Programme de Tsunagu ASF](https://discord.com/channels/737538781024092170/774152638450237460/1314611106907688960)
+
+Le tournoi PvP du même événement a été diffusé le 24 décembre sur la chaîne officielle. [Tournoi PvP du Tsunagu ASF](https://www.youtube.com/watch?v=V_EH0cc5wvM)
 
 En novembre 2024, Take no Niwa a invité les communautés à préparer un événement de fin d’année reliant les joueurs et les villes. Le 24 décembre, Hatt a annoncé une émission spéciale d’E-ha Radio. Le titre de la diffusion affiché dans l’annonce mentionne hatt, Tsukikami Yuri et Kitsuneko. [Appel aux communautés pour l’événement de fin d’année](https://discord.com/channels/737538781024092170/779569416438415421/1307359641872764949) [Annonce de l’émission spéciale](https://discord.com/channels/737538781024092170/774152638450237460/1321045940185993258)
 
@@ -668,6 +680,8 @@ Merutak a publié le tableau, les scores intermédiaires et les résultats finau
 Merutak a annoncé qu’il était aussi possible de suivre les matchs dans le mode tournoi du jeu. Après l’événement, Merutak a annoncé un objet cosmétique exclusif du système économique pour les participants et les vainqueurs. [Informations pour suivre les matchs dans le jeu](https://discord.com/channels/737538781024092170/1533997135127777450/1534155431281426564) [Annonce des récompenses pour les participants et les vainqueurs](https://discord.com/channels/737538781024092170/1533997135127777450/1534179267796009051)
 
 Le 30 avril 2026, sekisei a annoncé une vente d’essai à durée limitée en mai pour des articles proposés par plusieurs membres de l’équipe. [Annonce de la vente d’essai de l’équipe](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
+
+Auparavant, la diffusion du réveillon du 31 décembre 2025 avait présenté le projet de vendre des produits réalisés en collaboration avec l’équipe du serveur. [Annonce des produits lors du réveillon](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2395s)
 
 En août 2026, sekisei et ふーや ont annoncé un CTF commun sous forme de chasse au trésor en ligne, où des énigmes comme des codes permettent de trouver des drapeaux. Aceserver CTF2026 a débuté le 28 août. [Annonce de coorganisation](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Annonce du début](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 
@@ -1107,6 +1121,8 @@ En août 2025, &#12415;&#12389;&#12364;&#12397; a présenté une gare de la lign
 
 En août 2025, pendant les travaux à Ibaraki Coliseum, Take no Niwa a annoncé l’interruption entre A et Kashino. sh31415 a installé une boîte à dons pour les feux d’artifice et demandé de l’aide à la fabrication. Le numéro du 7 septembre d’AMN a présenté le prolongement vers Shinsoku Muscle et le poste de signalisation. En novembre, &#12405;&#12540;&#12420; a annoncé avoir construit une tour à monstres dans la saison alpha. [Interruption pendant les travaux](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [Dons de feux d’artifice](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [Prolongement à Shinsoku Muscle](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [Tour à monstres de la saison alpha](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
+La chaîne officielle conserve l’enregistrement de la fête d’été 2025 d’Aceserver, organisée le 30 août. [Enregistrement de la fête d’été 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
 Le 8 avril 2026, 山田 a proposé de construire une ville éloignée du centre et d’y chercher des habitants. shiina a exprimé son intérêt et indiqué pouvoir aider à construire.
 
 Le 14 avril 2026, Moon\_666 a construit les Appartements du Manoir forestier sur le serveur de survie. Moon\_666 a aussi annoncé l’ouverture d’une voie de glace pour les bateaux reliant plusieurs zones, notamment du côté du marché central. [Compte rendu sur les appartements et la voie de glace](https://discord.com/channels/737538781024092170/1437442902547759125/1493580742066966651)
@@ -1510,6 +1526,8 @@ Le 12 avril 2026, End&#12539;コッカー a proposé de consacrer les réunions 
 En mai 2026, End&#12539;コッカー a proposé d’améliorer les textes du portail et la présentation des photos. En juin, End&#12539;コッカー a indiqué avoir demandé à &#35377;&#21487;&#12385;&#12419; de mettre en place un moyen de faire défiler d’un geste les images de constructions Minecraft sans gêner la navigation.
 
 Le 23 juillet 2026, sekisei a présenté trois thèmes prévus pour les présentations techniques. Le programme comprenait une initiation à Java pour créer des extensions Minecraft, une présentation sur Internet et les serveurs pour faire fonctionner un serveur Minecraft sous Linux, et des projets d’électronique pour un travail de recherche autonome. Le 31 juillet, sekisei a annoncé la première présentation sur les serveurs et Internet et a orienté les participants vers une vidéo montrant les étapes de préparation. End&#12539;コッカー a relayé le rappel. [Thèmes prévus des présentations](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Annonce de la présentation technique](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
+
+Dans une vidéo d’introduction publiée le 25 juillet, sekisei a expliqué le déroulement des trois jours de formation et les préparatifs. Le même jour, une courte vidéo produite par sekisei a montré comment utiliser ensemble Yukkuri Movie Maker et VOICEPEAK pour produire des vidéos. [Introduction au cours technique de sekisei](https://www.youtube.com/watch?v=jW3rnFezgX4) [Vidéo courte de sekisei sur la production vidéo](https://www.youtube.com/watch?v=YCqrWXvfca8)
 
 En juillet 2026, lors d’une réflexion sur l’introduction de la monnaie du jeu au comptoir d’échange géré par l’équipe du serveur, sekisei a partagé les anciens taux d’échange. sekisei a signalé avoir développé l’échange d’objets contre d’autres objets et prévu de le tester. Merutak a proposé de permettre l’échange d’émeraudes contre de la monnaie du jeu pour une durée limitée. あすたん a suggéré d’exclure des échanges les objets qu’on pouvait produire en grande quantité, et End&#12539;コッカー a proposé de revoir l’organisation des taux d’échange à la vente. End&#12539;コッカー a également partagé un tableau indiquant la quantité requise et le prix de vente de chaque objet échangé.
 
