@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
+sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1133,6 +1133,8 @@ Le 5 février 2022, mugishino a partagé le guide vidéo officiel des installati
 
 Le 6 février 2022, はっくん a orienté un joueur vers les guides de la chaîne YouTube officielle et lui a indiqué où trouver de la pierre et du bois. [Lien vers les guides vidéo](https://discord.com/channels/737538781024092170/737538781024092173/939767445479104532) [Où trouver de la pierre et du bois](https://discord.com/channels/737538781024092170/737538781024092173/939767947608600666)
 
+Le même jour, Caruna a partagé dans le salon public un guide pour rejoindre la ferme à araignées et la mine du Nether. Les itinéraires partaient respectivement de la voie ferrée reliant la mairie aux logements communs et du portail du Nether au deuxième étage du centre d’échange. [Guide des installations partagé par Caruna](https://discord.com/channels/737538781024092170/773171457487929344/939781213621714945)
+
 Le 9 février 2022, はっくん a indiqué avoir remis à Sega environ dix boîtes de Shulker de pierre la veille. [Compte rendu de la livraison de pierre](https://discord.com/channels/737538781024092170/737538781024092173/940896670760198165)
 
 Le 10 février 2022, Hachi (\_BE\_kurenohachi) a proposé des instructions illustrées de captures d’écran pour les nouvelles recrues. [Proposition de guides avec captures](https://discord.com/channels/737538781024092170/737538781024092173/941287799615795250)
@@ -1148,6 +1150,8 @@ Le 17 avril 2022, Braki a indiqué avoir pris des captures pour signaler une sit
 Le 21 avril 2022, \_BE\_taibon0727 a montré des logements possibles et l’entrepôt commun à une personne qui cherchait où vivre, puis a proposé de l’aider à réunir des matériaux. [Possibilités de logement](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Offre d’aide pour les matériaux](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Indications sur l’entrepôt commun](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
 Le 29 avril 2022, Edamame a proposé un plugin permettant de s’asseoir sur les escaliers. taka8621 a indiqué où consulter les critères de sélection des mods et plugins. [Proposition pour s’asseoir sur les escaliers](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Guide des critères de sélection](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
+Les 29 et 30 avril 2022, un guide d’accueil des nouveaux joueurs a été publié dans le salon public. Le brouillon et la version révisée expliquent comment rejoindre Discord, se connecter depuis Minecraft, récupérer l’équipement de départ et découvrir les installations communes. [Brouillon du guide d’accueil](https://discord.com/channels/737538781024092170/773171457487929344/969570291959349248) [Version révisée avec des étapes supplémentaires](https://discord.com/channels/737538781024092170/773171457487929344/969831242105245707)
 
 Le 2 mai 2022, KOTA-SAN a montré à Mutsuki\_WTR, qui cherchait des matériaux, où était stockée la laine et lui a indiqué qu’elle était en libre-service. [Indications sur le lieu de stockage de la laine](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
@@ -1285,7 +1289,7 @@ Le 4 octobre 2023, あすたん a annoncé que la configuration des permissions 
 
 Le 26 octobre 2023, Syake a consulté le wiki et a indiqué ne pas avoir trouvé les versions de Minecraft prises en charge par le serveur.
 
-Le 21 novembre 2023, Asutan a partagé une configuration recommandée de mods côté client pour Fabric 1.20.1. Après l’annonce d’Asutan de passer au partage de liens, mugishino a proposé de renvoyer à la page CurseForge de chaque mod. [Configuration recommandée de mods](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Réponse sur le passage aux liens](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Proposition de renvoyer aux pages sources](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+Le 21 novembre 2023, Asutan a partagé une configuration recommandée de mods côté client pour Fabric 1.20.1. Après l’annonce d’Asutan de passer au partage de liens, mugishino a proposé de renvoyer à la page CurseForge de chaque mod. [Configuration recommandée de mods](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Réponse sur le passage aux liens](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Proposition de renvoyer aux pages sources](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479) Le même jour, Asutan a partagé une liste de 42 liens. [Liste de liens vers les mods](https://discord.com/channels/737538781024092170/773171457487929344/1176381074608234547)
 
 En décembre 2023, après avoir remporté une compétition PvP, taiyaki5190 a demandé des idées de nouveaux objets pour Azkaban. Barrel2next a proposé une armure et une épée dont l’utilisation conjointe produirait un effet. nnn\_percent a proposé un consommable qui permettrait de traverser les blocs temporairement. [Appel à proposer des objets](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Proposition d’une armure et d’une épée](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposition d’un objet pour traverser les blocs](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 

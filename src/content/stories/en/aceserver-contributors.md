@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
+sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1133,6 +1133,8 @@ On February 5, 2022, mugishino shared the official video guide to Ace Server’s
 
 On February 6, 2022, はっくん directed a player to guides on the official YouTube channel and explained where to find stone and wood. [Reference to the video guides](https://discord.com/channels/737538781024092170/737538781024092173/939767445479104532) [Where to find stone and wood](https://discord.com/channels/737538781024092170/737538781024092173/939767947608600666)
 
+In public chat that day, Caruna shared a guide to the spider farm and the Nether mine. It pointed readers to the railway from the city hall toward the shared housing and to the Nether portal on the trading hall’s second floor, respectively. [Facility guide shared by Caruna](https://discord.com/channels/737538781024092170/773171457487929344/939781213621714945)
+
 On February 9, 2022, はっくん said that about ten shulker boxes of stone had been delivered to Sega the day before. [Stone delivery report](https://discord.com/channels/737538781024092170/737538781024092173/940896670760198165)
 
 On February 10, 2022, Hachi (\_BE\_kurenohachi) proposed using screenshots in instructions to help new players follow the steps. [Proposal for screenshots in guides](https://discord.com/channels/737538781024092170/737538781024092173/941287799615795250)
@@ -1148,6 +1150,8 @@ On April 17, 2022, Braki said they had taken screenshots of an in-game situation
 On April 21, 2022, \_BE\_taibon0727 showed a player looking for a place to live some housing options and the shared storage area, and offered to help gather building materials. [Housing options](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Offer to gather materials](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Shared storage guidance](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
 On 29 April 2022, Edamame proposed a plugin that would let players sit on stairs. taka8621 pointed readers to the criteria used to assess proposed mods and plugins. [Proposal for sitting on stairs](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Guide to the adoption criteria](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
+On 29 and 30 April 2022, a guide for welcoming new players was posted in public chat. The draft and revised version cover joining Discord, connecting through Minecraft, collecting starter equipment, and touring the shared facilities. [Draft welcome guide](https://discord.com/channels/737538781024092170/773171457487929344/969570291959349248) [Revised guide with expanded steps](https://discord.com/channels/737538781024092170/773171457487929344/969831242105245707)
 
 On May 2, 2022, KOTA-SAN showed Mutsuki\_WTR, who was looking for building materials, where wool was stored and said it was free to use. [Guidance at the wool storage area](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
@@ -1285,7 +1289,7 @@ On October 4, 2023, あすたん reported that the permissions for commands used
 
 On October 26, 2023, Syake checked the wiki and reported being unable to find which Minecraft versions the server supported.
 
-On 21 November 2023, Asutan shared a recommended setup of client-side mods for Fabric 1.20.1. After Asutan said they would switch to sharing links, mugishino suggested linking to each mod’s CurseForge page. [Recommended mod setup](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Reply on switching to links](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Suggestion to link to the source pages](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+On 21 November 2023, Asutan shared a recommended setup of client-side mods for Fabric 1.20.1. After Asutan said they would switch to sharing links, mugishino suggested linking to each mod’s CurseForge page. [Recommended mod setup](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Reply on switching to links](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Suggestion to link to the source pages](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479) Later that day, Asutan shared a list of 42 links. [List of mod links](https://discord.com/channels/737538781024092170/773171457487929344/1176381074608234547)
 
 In December 2023, after winning a PvP competition, taiyaki5190 asked for ideas for new Azkaban items. Barrel2next proposed armor and a sword that would produce an effect when used together. nnn\_percent proposed a consumable item that would let players pass through blocks temporarily. [Call for item ideas](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Armor and sword proposal](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Proposal for an item that lets players pass through blocks](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 

@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
+sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1133,6 +1133,8 @@ El 5 de febrero de 2022, mugishino compartió como referencia el vídeo oficial 
 
 El 6 de febrero de 2022, はっくん recomendó los vídeos de ayuda del canal oficial de YouTube e indicó dónde conseguir piedra y madera. [Referencia a los vídeos de ayuda](https://discord.com/channels/737538781024092170/737538781024092173/939767445479104532) [Dónde conseguir piedra y madera](https://discord.com/channels/737538781024092170/737538781024092173/939767947608600666)
 
+Ese mismo día, Caruna compartió en el chat público una guía para llegar a la granja de arañas y a la mina del Nether. Las indicaciones partían, respectivamente, de la vía que unía el ayuntamiento con las viviendas compartidas y del portal del Nether en la segunda planta del mercado. [Guía de instalaciones compartida por Caruna](https://discord.com/channels/737538781024092170/773171457487929344/939781213621714945)
+
 El 9 de febrero de 2022, はっくん dijo que el día anterior había entregado a Sega unas diez cajas de shulker llenas de piedra. [Informe de la entrega de piedra](https://discord.com/channels/737538781024092170/737538781024092173/940896670760198165)
 
 El 10 de febrero de 2022, Hachi (\_BE\_kurenohachi) propuso acompañar las instrucciones para jugadores nuevos con capturas de pantalla. [Propuesta de guías con capturas](https://discord.com/channels/737538781024092170/737538781024092173/941287799615795250)
@@ -1148,6 +1150,8 @@ El 17 de abril de 2022, Braki dijo que había tomado capturas para informar de u
 El 21 de abril de 2022, \_BE\_taibon0727 mostró opciones de vivienda y el almacén compartido a un jugador que buscaba dónde vivir, y se ofreció a ayudarle a reunir materiales. [Opciones de vivienda](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Oferta de ayuda con materiales](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Orientación sobre el almacén común](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
 El 29 de abril de 2022, Edamame propuso un complemento para que los jugadores pudieran sentarse en las escaleras. taka8621 señaló dónde consultar los criterios para incorporar mods y complementos. [Propuesta para sentarse en las escaleras](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Guía de criterios de incorporación](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
+El 29 y el 30 de abril de 2022 se publicó en el chat público una guía para recibir a nuevos jugadores. El borrador y la versión revisada explican cómo unirse a Discord, conectarse desde Minecraft, recoger el equipo inicial y conocer las instalaciones comunes. [Borrador de la guía de bienvenida](https://discord.com/channels/737538781024092170/773171457487929344/969570291959349248) [Versión revisada con más pasos](https://discord.com/channels/737538781024092170/773171457487929344/969831242105245707)
 
 El 2 de mayo de 2022, KOTA-SAN mostró a Mutsuki\_WTR, que buscaba materiales de construcción, dónde se guardaba la lana y le dijo que podía usarla libremente. [Orientación en el almacén de lana](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
@@ -1285,7 +1289,7 @@ El 4 de octubre de 2023, あすたん informó de que había terminado la config
 
 El 26 de octubre de 2023, Syake revisó la wiki y dijo que no había encontrado qué versiones de Minecraft admitía el servidor.
 
-El 21 de noviembre de 2023, Asutan compartió una configuración recomendada de mods de cliente para Fabric 1.20.1. Tras el anuncio de Asutan de que pasaría a compartir enlaces, mugishino sugirió enlazar a la página de cada mod en CurseForge. [Configuración de mods recomendada](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Respuesta sobre el cambio a enlaces](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Propuesta de enlazar a las páginas de origen](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+El 21 de noviembre de 2023, Asutan compartió una configuración recomendada de mods de cliente para Fabric 1.20.1. Tras el anuncio de Asutan de que pasaría a compartir enlaces, mugishino sugirió enlazar a la página de cada mod en CurseForge. [Configuración de mods recomendada](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Respuesta sobre el cambio a enlaces](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Propuesta de enlazar a las páginas de origen](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479) Ese mismo día, Asutan compartió una lista de 42 enlaces. [Lista de enlaces a los mods](https://discord.com/channels/737538781024092170/773171457487929344/1176381074608234547)
 
 En diciembre de 2023, tras ganar una competición PvP, taiyaki5190 pidió ideas para nuevos objetos de Azkaban. Barrel2next propuso una armadura y una espada que producirían un efecto al usarlas juntas. nnn\_percent propuso un objeto consumible que permitiría atravesar bloques temporalmente. [Solicitud de ideas para objetos](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Propuesta de armadura y espada](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Propuesta de objeto para atravesar bloques](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 

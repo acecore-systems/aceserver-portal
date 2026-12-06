@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:472ddae7ea609c546b359c69aad17c0862f3855783f997ab75caf58fa2ba5634
+sourceHash: sha256:b37ba107a0bd83e90abf7562c1d7e36b4a4a7eb3e78292187ea33d63a01d1966
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -1133,6 +1133,8 @@ Am 5. Februar 2022 teilte mugishino das offizielle Video zu den Einrichtungen vo
 
 Am 6. Februar 2022 verwies はっくん auf Anleitungen im offiziellen YouTube-Kanal und erklärte, wo Stein und Holz zu finden waren. [Hinweis auf die Videoanleitungen](https://discord.com/channels/737538781024092170/737538781024092173/939767445479104532) [Hinweise zu Stein und Holz](https://discord.com/channels/737538781024092170/737538781024092173/939767947608600666)
 
+Am selben Tag teilte Caruna im öffentlichen Chat einen Wegweiser zur Spinnenfarm und zur Nether-Mine. Als Orientierungspunkte dienten die Bahnstrecke vom Rathaus zu den Gemeinschaftsunterkünften und das Netherportal im zweiten Stock des Handelsgebäudes. [Von Caruna geteilter Wegweiser](https://discord.com/channels/737538781024092170/773171457487929344/939781213621714945)
+
 Am 9. Februar 2022 berichtete はっくん, am Vortag etwa zehn Shulkerkisten mit Stein an Sega übergeben zu haben. [Bericht zur Steinlieferung](https://discord.com/channels/737538781024092170/737538781024092173/940896670760198165)
 
 Am 10. Februar 2022 schlug Hachi (\_BE\_kurenohachi) bebilderte Anleitungen mit Screenshots für neue Spielende vor. [Vorschlag für bebilderte Anleitungen](https://discord.com/channels/737538781024092170/737538781024092173/941287799615795250)
@@ -1148,6 +1150,8 @@ Am 17. April 2022 berichtete Braki von Screenshots für eine Meldung zu einer Si
 Am 21. April 2022 zeigte \_BE\_taibon0727 einer Person auf der Suche nach einem Wohnort mögliche Unterkünfte und das Gemeinschaftslager und bot Hilfe beim Sammeln von Baumaterial an. [Wohnmöglichkeiten](https://discord.com/channels/737538781024092170/737538781024092173/966664383537246240) [Angebot zur Materialhilfe](https://discord.com/channels/737538781024092170/737538781024092173/966664949306900500) [Hinweis zum Gemeinschaftslager](https://discord.com/channels/737538781024092170/737538781024092173/966665029959176232)
 
 Am 29. April 2022 schlug Edamame ein Plugin vor, mit dem sich Spieler auf Treppen setzen können. taka8621 verwies auf die Kriterien für die Aufnahme von Mods und Plugins. [Vorschlag für das Sitzen auf Treppen](https://discord.com/channels/737538781024092170/773171457487929344/969555665800536094) [Hinweis auf die Auswahlkriterien](https://discord.com/channels/737538781024092170/773171457487929344/969558523316944926)
+
+Am 29. und 30. April 2022 erschien im öffentlichen Chat eine Anleitung zur Begrüßung neuer Spieler. Der Entwurf und die überarbeitete Fassung beschreiben den Discord-Beitritt, die Verbindung über Minecraft, die Abholung der Startausrüstung und die Führung zu den Gemeinschaftseinrichtungen. [Entwurf des Willkommensleitfadens](https://discord.com/channels/737538781024092170/773171457487929344/969570291959349248) [Überarbeitete Fassung mit zusätzlichen Schritten](https://discord.com/channels/737538781024092170/773171457487929344/969831242105245707)
 
 Am 2. Mai 2022 zeigte KOTA-SAN Mutsuki\_WTR auf der Suche nach Baumaterial das Wolllager und erklärte, dass die Wolle frei verwendet werden konnte. [Hinweis am Wolllager](https://discord.com/channels/737538781024092170/737538781024092173/970488428900798514)
 
@@ -1285,7 +1289,7 @@ Am 4. Oktober 2023 berichtete あすたん, dass die Berechtigungen für Befehle
 
 Am 26. Oktober 2023 prüfte Syake das Wiki und berichtete, keine Angaben zu den vom Server unterstützten Minecraft-Versionen gefunden zu haben.
 
-Am 21. November 2023 teilte Asutan eine Empfehlung für clientseitige Mods unter Fabric 1.20.1. Nachdem Asutan angekündigt hatte, künftig Links zu teilen, schlug mugishino vor, auf die CurseForge-Seite des jeweiligen Mods zu verlinken. [Empfohlene Mod-Zusammenstellung](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Antwort zur Umstellung auf Links](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Vorschlag, auf die Quellseiten zu verlinken](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479)
+Am 21. November 2023 teilte Asutan eine Empfehlung für clientseitige Mods unter Fabric 1.20.1. Nachdem Asutan angekündigt hatte, künftig Links zu teilen, schlug mugishino vor, auf die CurseForge-Seite des jeweiligen Mods zu verlinken. [Empfohlene Mod-Zusammenstellung](https://discord.com/channels/737538781024092170/773171457487929344/1176352690004037642) [Antwort zur Umstellung auf Links](https://discord.com/channels/737538781024092170/773171457487929344/1176375032646209596) [Vorschlag, auf die Quellseiten zu verlinken](https://discord.com/channels/737538781024092170/773171457487929344/1176377650277777479) Noch am selben Tag teilte Asutan eine Liste mit 42 Links. [Liste mit Mod-Links](https://discord.com/channels/737538781024092170/773171457487929344/1176381074608234547)
 
 Im Dezember 2023 bat taiyaki5190 nach einem PvP-Sieg um Ideen für neue Gegenstände in Azkaban. Barrel2next schlug eine Rüstung und ein Schwert vor, die in Kombination einen Effekt auslösen sollten. nnn\_percent schlug einen verbrauchbaren Gegenstand vor, mit dem Spieler vorübergehend durch Blöcke gehen könnten. [Aufruf zu Gegenstandsideen](https://discord.com/channels/737538781024092170/1183387092395495505/1183387096975679518) [Vorschlag für Rüstung und Schwert](https://discord.com/channels/737538781024092170/1183387092395495505/1183447073572519998) [Vorschlag für einen Gegenstand zum Durchqueren von Blöcken](https://discord.com/channels/737538781024092170/1183387092395495505/1183688251878420480)
 
