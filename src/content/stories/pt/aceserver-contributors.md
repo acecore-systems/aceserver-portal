@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:197511ecb20b4072f230b6b575f7af51c02eb289287ad7d1087e4a205b88dda9
+sourceHash: sha256:b7455918ca66bbf53323303bb9ab197d8f54198188826a6a058a1a7294c2fadf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -14,6 +14,8 @@ imageAlt: Cidade do mundo principal de Aceserver, capturada no mapa público em 
 ---
 
 Da primeira Wiki à organização de eventos e à integração dos chats, relembramos contribuições ao Aceserver documentadas em anúncios, relatos e registros de canais antigos do Discord oficial.
+
+A wiki antiga também registrava os apoiadores que ajudavam a equipe em suas áreas de especialidade e os assistentes que colaboravam na divulgação e na organização de eventos. [Funções descritas na wiki antiga](https://asv-wiki.acecore.net/article/discord-roles/) [Sobre a equipe](https://asv-wiki.acecore.net/article/about-management-team/)
 
 ## Os primeiros dias
 
@@ -129,7 +131,7 @@ Em julho de 2023, ゆり apresentou, em um anúncio da Ace Lab, a aliança entre
 
 O Reino de Asutan foi fundado em 18 de dezembro de 2022. Segundo a cronologia da wiki oficial, em 3 de janeiro de 2023 ele se uniu ao Império Sega. Em 22 de fevereiro, saiu do império e começou a colaborar com o Reino de Kuwa. [Cronologia do Reino de Asutan](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
 
-Em julho de 2023, あすたん apresentou o Reino de Asutan como uma comunidade que fornecia materiais e ajudava na preparação do terreno e em escavações a céu aberto. Em agosto, Yukke mostrou fotos das instalações e dos equipamentos do Reino de Kuwa e informou que os membros podiam usá-los. Em 1º de agosto, o Reino de Asutan também iniciou a construção de uma loja para distribuir os materiais que produzia. [Início da construção da loja](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
+Em julho de 2023, あすたん apresentou o Reino de Asutan como uma comunidade que fornecia materiais e ajudava na preparação do terreno e em escavações a céu aberto. Em agosto, Yukke mostrou fotos das instalações e dos equipamentos do Reino de Kuwa e informou que os membros podiam usá-los. Em 1º de agosto, o Reino de Asutan também iniciou a construção de uma loja para distribuir os materiais que produzia. [Início da construção da loja](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5) [Sobre o Reino de Kuwa](https://asv-wiki.acecore.net/article/hoe-kingdom/)
 
 Em setembro de 2023, タケ apresentou a Companhia Take do Monotrilho Ace, com Take\_no\_niwa como líder e sekisei0077 e HeroTree como membros iniciais. Também explicou como o grupo funcionava e como entrar em contato. タケ também anunciou o reconhecimento do Monotrilho Ace como comunidade na época e orientou como usar seus serviços.
 
@@ -699,7 +701,7 @@ Em 10 de janeiro de 2021, akarin3050 informou ter criado um dispositivo que impe
 
 Em 14 de janeiro de 2021, KOTA-SAN convidou jogadores a ajudar nas construções da Associação de Turismo do Ace Server. KITUNEKO0605 respondeu que podia ajudar. [Pedido de ajuda para as construções da Associação de Turismo](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Resposta de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
-Em 19 de janeiro de 2021, AristOf\_bird propôs que os visitantes do Beco Yokai, ainda em construção, encontrassem livros e lessem histórias pelo caminho. Também convidou outros jogadores a escrever histórias de terror para o local. [Proposta para o Beco Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Ideia de encontrar livros pelo caminho](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convite para escrever histórias de terror](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+Em 18 de janeiro de 2021, AristOf\_bird propôs que os visitantes do Beco Yokai, ainda em construção, encontrassem livros e lessem histórias pelo caminho. Também convidou outros jogadores a escrever histórias de terror para o local. [Proposta para o Beco Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Ideia de encontrar livros pelo caminho](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convite para escrever histórias de terror](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 Em 26 de janeiro de 2021, Jagdsolid informou que a cabana de pesca estava pronta. [Relato da conclusão da cabana de pesca](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 

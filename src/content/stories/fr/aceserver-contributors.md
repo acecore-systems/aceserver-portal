@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:197511ecb20b4072f230b6b575f7af51c02eb289287ad7d1087e4a205b88dda9
+sourceHash: sha256:b7455918ca66bbf53323303bb9ab197d8f54198188826a6a058a1a7294c2fadf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -14,6 +14,8 @@ imageAlt: Ville du monde principal d’Aceserver, capturée sur la carte publiqu
 ---
 
 Des débuts du Wiki à l’organisation d’événements et à l’intégration du chat, voici quelques contributions à Aceserver retracées à partir des annonces, des comptes rendus et des archives d’anciens salons du Discord officiel.
+
+L’ancien wiki décrivait aussi les bénévoles qui aidaient l’équipe dans leur domaine et les assistants qui contribuaient à la communication et aux événements. [Rôles décrits dans l’ancien wiki](https://asv-wiki.acecore.net/article/discord-roles/) [À propos de l’équipe](https://asv-wiki.acecore.net/article/about-management-team/)
 
 ## Les débuts
 
@@ -129,7 +131,7 @@ En juillet 2023, ゆり a présenté, dans une annonce d’Ace Lab, l’alliance
 
 Le royaume d’Asutan a été fondé le 18 décembre 2022. Selon la chronologie du wiki officiel, il a fusionné avec l’Empire Sega le 3 janvier 2023. Le 22 février, il a quitté l’empire et commencé à collaborer avec le royaume de Kuwa. [Chronologie du royaume d’Asutan](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
 
-En juillet 2023, あすたん a présenté le royaume d’Asutan comme une communauté qui fournissait des matériaux et aidait à niveler le terrain et à creuser à ciel ouvert. En août, Yukke a montré des photos des installations et équipements du royaume de Kuwa et expliqué que les membres pouvaient les utiliser. Le 1er août, le royaume d’Asutan a aussi commencé à construire une boutique pour distribuer les matériaux qu’il produisait. [Début de la construction de la boutique](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
+En juillet 2023, あすたん a présenté le royaume d’Asutan comme une communauté qui fournissait des matériaux et aidait à niveler le terrain et à creuser à ciel ouvert. En août, Yukke a montré des photos des installations et équipements du royaume de Kuwa et expliqué que les membres pouvaient les utiliser. Le 1er août, le royaume d’Asutan a aussi commencé à construire une boutique pour distribuer les matériaux qu’il produisait. [Début de la construction de la boutique](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5) [À propos du royaume de Kuwa](https://asv-wiki.acecore.net/article/hoe-kingdom/)
 
 En septembre 2023, タケ a présenté la Compagnie Take du monorail Ace. La présentation indiquait Take\_no\_niwa comme responsable et sekisei0077 et HeroTree comme premiers membres. Elle expliquait aussi le fonctionnement du groupe et comment le contacter. タケ a aussi annoncé que le monorail Ace avait été reconnu comme communauté et précisé comment utiliser ses services.
 
@@ -699,7 +701,7 @@ Le 10 janvier 2021, akarin3050 a annoncé avoir réalisé un dispositif qui emp�
 
 Le 14 janvier 2021, KOTA-SAN a invité les joueurs à aider aux constructions de l'association de tourisme d'Ace Server. KITUNEKO0605 a répondu pouvoir donner un coup de main. [Appel à l'aide pour les constructions de l'association](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Réponse de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
-Le 19 janvier 2021, AristOf\_bird a proposé que les visiteurs de la ruelle des yōkai, encore en construction, puissent trouver des livres et lire des histoires en chemin. AristOf\_bird a invité les autres joueurs à écrire des histoires effrayantes pour le parcours. [Projet de la ruelle des yōkai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idée de chercher des livres en chemin](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Appel aux histoires effrayantes](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+Le 18 janvier 2021, AristOf\_bird a proposé que les visiteurs de la ruelle des yōkai, encore en construction, puissent trouver des livres et lire des histoires en chemin. AristOf\_bird a invité les autres joueurs à écrire des histoires effrayantes pour le parcours. [Projet de la ruelle des yōkai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idée de chercher des livres en chemin](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Appel aux histoires effrayantes](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 Le 26 janvier 2021, Jagdsolid a annoncé que la cabane de pêche était terminée. [Annonce de l’achèvement de la cabane de pêche](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 

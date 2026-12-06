@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:197511ecb20b4072f230b6b575f7af51c02eb289287ad7d1087e4a205b88dda9
+sourceHash: sha256:b7455918ca66bbf53323303bb9ab197d8f54198188826a6a058a1a7294c2fadf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -14,6 +14,8 @@ imageAlt: 2026 年 10 月在公开地图上截取的 Aceserver 主世界街景
 ---
 
 从早期 Wiki 上线，到筹办活动和打通聊天，这里根据官方 Discord 公告、活动报告和旧频道的记录，回顾大家为 Aceserver 做出的部分贡献。
+
+旧版 Wiki 也记录了运用专长协助运营的支持者，以及负责宣传和活动策划、执行的助理。 [旧版 Wiki 的角色介绍](https://asv-wiki.acecore.net/article/discord-roles/) [运营团队介绍](https://asv-wiki.acecore.net/article/about-management-team/)
 
 ## 建服初期
 
@@ -129,7 +131,7 @@ taka8621 在同一讨论中说，自己还提议加入蜘蛛网、镶金黑石�
 
 Asutan 王国成立于 2022 年 12 月 18 日。官方 Wiki 的年表记载，该王国于 2023 年 1 月 3 日并入 Sega 帝国，2 月 22 日退出，并于同一天开始与 Kuwa 王国合作。 [Asutan 王国活动年表](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
 
-2023年7月，あすたん将 Asutan 王国介绍为提供材料并协助整地和露天挖掘的社区。8月，Yukke配图介绍 Kuwa 王国的设施与装置，并说明成员可以使用它们。 8 月 1 日，Asutan 王国还启动了商店建设，计划在这里分发王国生产的材料。 [商店动工记录](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
+2023年7月，あすたん将 Asutan 王国介绍为提供材料并协助整地和露天挖掘的社区。8月，Yukke配图介绍 Kuwa 王国的设施与装置，并说明成员可以使用它们。 8 月 1 日，Asutan 王国还启动了商店建设，计划在这里分发王国生产的材料。 [商店动工记录](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5) [Kuwa 王国介绍](https://asv-wiki.acecore.net/article/hoe-kingdom/)
 
 2023年9月，タケ介绍了 Ace Monorail Take 公司，列出负责人 Take\_no\_niwa 和初期成员 sekisei0077、HeroTree，并说明了运营和咨询方式。タケ还告知大家，Ace Monorail 当时已被认定为社区，并说明如何使用其服务。
 
@@ -699,7 +701,7 @@ Merutak 告知玩家也可以在游戏内通过锦标赛模式观战。活动结
 
 2021年1月14日，KOTA-SAN 招募玩家协助 Ace Server 观光协会的建造工作。KITUNEKO0605 回复说可以帮忙。 [观光协会建造协助招募](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [KITUNEKO0605 的回复](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
-2021年1月19日，AristOf\_bird 提议把正在建造的「妖怪小巷」做成让访客边走边找书读故事的地方，并向玩家征集供沿途阅读的怪谈。 [妖怪小巷构想](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [沿途找书的提议](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [怪谈征集](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+2021年1月18日，AristOf\_bird 提议把正在建造的「妖怪小巷」做成让访客边走边找书读故事的地方，并向玩家征集供沿途阅读的怪谈。 [妖怪小巷构想](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [沿途找书的提议](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [怪谈征集](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 2021年1月26日，Jagdsolid 报告说钓鱼小屋已经完工。 [钓鱼小屋完工报告](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 

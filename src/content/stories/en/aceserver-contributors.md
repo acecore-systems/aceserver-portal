@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:197511ecb20b4072f230b6b575f7af51c02eb289287ad7d1087e4a205b88dda9
+sourceHash: sha256:b7455918ca66bbf53323303bb9ab197d8f54198188826a6a058a1a7294c2fadf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -14,6 +14,8 @@ imageAlt: A main-world city on Aceserver, captured on the public map in October 
 ---
 
 From the early Wiki to planning events and linking chats, these are some of the contributions to Aceserver documented in official Discord announcements, event reports, and records from earlier channels.
+
+The old wiki also documented supporters who helped the team in their areas of expertise and assistants who helped with publicity and events. [Role descriptions from the old wiki](https://asv-wiki.acecore.net/article/discord-roles/) [About the team](https://asv-wiki.acecore.net/article/about-management-team/)
 
 ## The early days
 
@@ -129,7 +131,7 @@ In July 2023, ゆり introduced an alliance between the Village of the Moon God 
 
 Asutan Kingdom was founded on December 18, 2022. Its official wiki timeline records that it merged with the Sega Empire on January 3, 2023, then left the empire and began working with Kuwa Kingdom on February 22. [Asutan Kingdom timeline](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
 
-In July 2023, あすたん introduced Asutan Kingdom as a community that supplied materials and helped with land clearing and open-pit excavation. In August, Yukke shared photos of Kuwa Kingdom’s facilities and equipment and explained that members could use them. On August 1, Asutan Kingdom also began building a shop to distribute materials it produced. [Record of the shop construction](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
+In July 2023, あすたん introduced Asutan Kingdom as a community that supplied materials and helped with land clearing and open-pit excavation. In August, Yukke shared photos of Kuwa Kingdom’s facilities and equipment and explained that members could use them. On August 1, Asutan Kingdom also began building a shop to distribute materials it produced. [Record of the shop construction](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5) [About Kuwa Kingdom](https://asv-wiki.acecore.net/article/hoe-kingdom/)
 
 In September 2023, タケ introduced the Ace Monorail Take Company, listing Take\_no\_niwa as leader and sekisei0077 and HeroTree as early members. The introduction also covered how the group operated and how to contact it. タケ also announced that Ace Monorail had been recognized as a community at the time and explained how to use its services.
 
@@ -699,7 +701,7 @@ On January 10, 2021, akarin3050 reported making a device that kept a minecart fr
 
 On January 14, 2021, KOTA-SAN invited players to help with Ace Server Tourism Association builds. KITUNEKO0605 replied that they could help out. [Call for help with Tourism Association builds](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [KITUNEKO0605’s reply](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
-On January 19, 2021, AristOf\_bird proposed turning the Yokai Alley build into a place where visitors could find books and read stories as they walked. They invited others to write ghost stories for it. [Yokai Alley proposal](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea for finding books on the walk](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Call for ghost stories](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+On January 18, 2021, AristOf\_bird proposed turning the Yokai Alley build into a place where visitors could find books and read stories as they walked. They invited others to write ghost stories for it. [Yokai Alley proposal](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea for finding books on the walk](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Call for ghost stories](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 On January 26, 2021, Jagdsolid reported that the fishing hut was finished. [Fishing hut completion report](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 

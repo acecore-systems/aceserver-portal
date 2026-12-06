@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:197511ecb20b4072f230b6b575f7af51c02eb289287ad7d1087e4a205b88dda9
+sourceHash: sha256:b7455918ca66bbf53323303bb9ab197d8f54198188826a6a058a1a7294c2fadf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -14,6 +14,8 @@ imageAlt: Ciudad del mundo principal de Aceserver, capturada en el mapa público
 ---
 
 Desde la primera Wiki hasta la organización de eventos y la conexión de chats, repasamos algunas aportaciones a Aceserver recogidas en anuncios, informes y registros de antiguos canales del Discord oficial.
+
+La antigua wiki también documentaba a los colaboradores que ayudaban al equipo en sus especialidades y a los asistentes que apoyaban la difusión y la organización de eventos. [Funciones descritas en la antigua wiki](https://asv-wiki.acecore.net/article/discord-roles/) [Sobre el equipo](https://asv-wiki.acecore.net/article/about-management-team/)
 
 ## Los comienzos
 
@@ -129,7 +131,7 @@ En julio de 2023, ゆり presentó en un anuncio de Ace Lab la alianza entre la 
 
 El Reino de Asutan se fundó el 18 de diciembre de 2022. Según la cronología de la wiki oficial, se fusionó con el Imperio Sega el 3 de enero de 2023. El 22 de febrero salió del imperio y empezó a colaborar con el Reino de Kuwa. [Cronología del Reino de Asutan](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
 
-En julio de 2023, あすたん presentó el Reino de Asutan como una comunidad que suministraba materiales y ayudaba a preparar terrenos y excavar a cielo abierto. En agosto, Yukke mostró fotos de las instalaciones y los equipos del Reino de Kuwa e indicó que sus miembros podían usarlos. El 1 de agosto, el Reino de Asutan también empezó a construir una tienda para distribuir los materiales que producía. [Inicio de la construcción de la tienda](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
+En julio de 2023, あすたん presentó el Reino de Asutan como una comunidad que suministraba materiales y ayudaba a preparar terrenos y excavar a cielo abierto. En agosto, Yukke mostró fotos de las instalaciones y los equipos del Reino de Kuwa e indicó que sus miembros podían usarlos. El 1 de agosto, el Reino de Asutan también empezó a construir una tienda para distribuir los materiales que producía. [Inicio de la construcción de la tienda](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5) [Sobre el Reino de Kuwa](https://asv-wiki.acecore.net/article/hoe-kingdom/)
 
 En septiembre de 2023, タケ presentó la Compañía Take del Monorraíl Ace e identificó a Take\_no\_niwa como responsable y a sekisei0077 y HeroTree como miembros iniciales. También explicó cómo funcionaba el grupo y cómo contactar con él. タケ también anunció que el Monorraíl Ace había obtenido el reconocimiento como comunidad y explicó cómo usar sus servicios.
 
@@ -699,7 +701,7 @@ El 10 de enero de 2021, akarin3050 contó que había construido un dispositivo q
 
 El 14 de enero de 2021, KOTA-SAN pidió ayuda con las construcciones de la Asociación de Turismo de Ace Server. KITUNEKO0605 respondió que podía echar una mano. [Petición de ayuda de la Asociación de Turismo](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Respuesta de KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
-El 19 de enero de 2021, AristOf\_bird propuso que los visitantes del Callejón Yokai, aún en construcción, encontraran libros y leyeran historias mientras paseaban. Invitó a otros jugadores a escribir relatos de miedo para el recorrido. [Propuesta del Callejón Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea para encontrar libros durante el paseo](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convocatoria de relatos de miedo](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+El 18 de enero de 2021, AristOf\_bird propuso que los visitantes del Callejón Yokai, aún en construcción, encontraran libros y leyeran historias mientras paseaban. Invitó a otros jugadores a escribir relatos de miedo para el recorrido. [Propuesta del Callejón Yokai](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idea para encontrar libros durante el paseo](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Convocatoria de relatos de miedo](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 El 26 de enero de 2021, Jagdsolid informó de que la caseta de pesca estaba terminada. [Anuncio de la finalización de la caseta de pesca](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 

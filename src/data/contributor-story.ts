@@ -414,6 +414,26 @@ export const contributorProfiles = [
     playerName: 'CPsinzin',
     image: '/uploads/contributors/cpsinzin.png',
   },
+  {
+    id: 'kotaNightGuide',
+    name: 'MKOTA_SAN',
+    month: '2021-05',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/837878690108932136',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'MKOTA_SAN',
+    image: '/uploads/contributors/mkota_san.png',
+  },
+  {
+    id: 'yokaiAlleyStories',
+    name: 'AristOf_bird',
+    month: '2021-01',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'AristOf_bird',
+    image: '/uploads/contributors/aristof_bird.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -509,6 +529,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      kotaNightGuide:
+        'ゲーム内チャットで、就寝すると夜がスキップされる当時の仕組みを案内しました。',
+      yokaiAlleyStories: '建築中の「妖怪横丁」で読める怪談を募りました。',
       guiEarlyCommandHelp:
         'ゲーム内チャットで、プレイヤーの頭を出すコマンドの書き方を案内しました。',
       cokkaRecreationContest:
@@ -631,6 +654,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      kotaNightGuide:
+        'Explained in game chat how sleeping skipped the night at the time.',
+      yokaiAlleyStories:
+        'Invited players to contribute ghost stories for Yokai Alley while it was under construction.',
       guiEarlyCommandHelp:
         'Explained in game chat how to write a command that gives you a player head.',
       cokkaRecreationContest:
@@ -764,6 +791,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      kotaNightGuide: '在游戏聊天中介绍了当时通过睡觉跳过夜晚的机制。',
+      yokaiAlleyStories: '为正在建造的妖怪小巷征集供玩家阅读的怪谈。',
       guiEarlyCommandHelp: '在游戏聊天中说明了获取玩家头颅的命令写法。',
       cokkaRecreationContest:
         '参加了 Tsunagu ASF 的复刻建筑比赛，名字出现在结果公告中。',
@@ -868,6 +897,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      kotaNightGuide:
+        'Explicó en el chat del juego cómo funcionaba entonces el salto de la noche al dormir.',
+      yokaiAlleyStories:
+        'Pidió relatos de miedo para el Callejón Yokai mientras se construía.',
       guiEarlyCommandHelp:
         'Explicó en el chat del juego cómo escribir el comando para obtener una cabeza de jugador.',
       cokkaRecreationContest:
@@ -1006,6 +1039,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      kotaNightGuide:
+        'Explicou no bate-papo do jogo como dormir fazia a noite passar naquela época.',
+      yokaiAlleyStories:
+        'Pediu histórias de terror para o Beco Yokai enquanto ele estava em construção.',
       guiEarlyCommandHelp:
         'Explicou no bate-papo do jogo como escrever o comando para obter a cabeça de um jogador.',
       cokkaRecreationContest:
@@ -1145,6 +1182,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      kotaNightGuide:
+        'A expliqué dans le chat du jeu comment le fait de dormir permettait à l’époque de passer la nuit.',
+      yokaiAlleyStories:
+        'A invité les joueurs à proposer des histoires de fantômes pour la ruelle des yōkai, alors en construction.',
       guiEarlyCommandHelp:
         'A expliqué dans le chat du jeu comment écrire la commande pour obtenir une tête de joueur.',
       cokkaRecreationContest:
@@ -1283,6 +1324,9 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      kotaNightGuide:
+        '당시 게임 채팅에서 잠을 자면 밤을 건너뛸 수 있는 방식을 안내했습니다.',
+      yokaiAlleyStories: '건축 중이던 요괴 골목에서 읽을 괴담을 모집했습니다.',
       guiEarlyCommandHelp:
         '게임 채팅에서 플레이어 머리를 얻는 명령어를 어떻게 작성하는지 안내했습니다.',
       cokkaRecreationContest:
@@ -1409,6 +1453,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      kotaNightGuide:
+        'Erklärte im Spielchat, wie man damals durch Schlafen die Nacht übersprang.',
+      yokaiAlleyStories:
+        'Sammelte Gruselgeschichten für die Yokai-Gasse, die sich damals im Bau befand.',
       guiEarlyCommandHelp:
         'Erklärte im Spielchat, wie man einen Befehl schreibt, um einen Spielerkopf zu erhalten.',
       cokkaRecreationContest:
@@ -1546,6 +1594,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      kotaNightGuide:
+        'Объяснил в игровом чате, как в то время можно было пропустить ночь с помощью сна.',
+      yokaiAlleyStories:
+        'Предложил игрокам прислать страшные истории для строящегося Переулка ёкаев.',
       guiEarlyCommandHelp:
         'Объяснил в игровом чате, как написать команду для получения головы игрока.',
       cokkaRecreationContest:

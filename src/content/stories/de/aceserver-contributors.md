@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:197511ecb20b4072f230b6b575f7af51c02eb289287ad7d1087e4a205b88dda9
+sourceHash: sha256:b7455918ca66bbf53323303bb9ab197d8f54198188826a6a058a1a7294c2fadf
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -14,6 +14,8 @@ imageAlt: Stadt in der Hauptwelt von Aceserver, aufgenommen auf der öffentliche
 ---
 
 Vom frühen Wiki über die Planung von Events bis zur Chat-Verknüpfung. Wir blicken auf Beiträge zu Aceserver zurück, die in Ankündigungen, Berichten und Aufzeichnungen aus früheren Kanälen im offiziellen Discord dokumentiert sind.
+
+Im alten Wiki wurden auch Unterstützer beschrieben, die das Team mit ihrem Fachwissen unterstützten, und Assistenten, die bei der Öffentlichkeitsarbeit und bei Veranstaltungen mitwirkten. [Rollen im alten Wiki](https://asv-wiki.acecore.net/article/discord-roles/) [Über das Team](https://asv-wiki.acecore.net/article/about-management-team/)
 
 ## Die Anfänge
 
@@ -129,7 +131,7 @@ Im Juli 2023 stellte ゆり in einer Ankündigung von Ace Lab die Allianz zwisch
 
 Das Königreich Asutan wurde am 18. Dezember 2022 gegründet. Laut der Chronik im offiziellen Wiki schloss es sich am 3. Januar 2023 mit dem Sega-Reich zusammen. Am 22. Februar verließ es das Reich und begann, mit dem Königreich Kuwa zusammenzuarbeiten. [Chronik des Königreichs Asutan](https://asv-wiki.acecore.net/article/asutan-kingdom/#%E6%B4%BB%E5%8B%95%E5%B9%B4%E8%A1%A8)
 
-Im Juli 2023 stellte あすたん das Königreich Asutan als Gemeinschaft vor, die Materialien bereitstellte und bei der Geländevorbereitung und beim Tagebau half. Im August zeigte Yukke Fotos der Einrichtungen und Anlagen des Königreichs Kuwa und erklärte, dass Mitglieder sie nutzen konnten. Am 1. August begann das Königreich Asutan außerdem mit dem Bau eines Ladens, über den es selbst produzierte Materialien verteilen wollte. [Baubeginn des Ladens](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5)
+Im Juli 2023 stellte あすたん das Königreich Asutan als Gemeinschaft vor, die Materialien bereitstellte und bei der Geländevorbereitung und beim Tagebau half. Im August zeigte Yukke Fotos der Einrichtungen und Anlagen des Königreichs Kuwa und erklärte, dass Mitglieder sie nutzen konnten. Am 1. August begann das Königreich Asutan außerdem mit dem Bau eines Ladens, über den es selbst produzierte Materialien verteilen wollte. [Baubeginn des Ladens](https://asv-wiki.acecore.net/article/asutan-kingdom/#2023%E5%B9%B48%E6%9C%881%E6%97%A5%E3%81%82%E3%81%99%E3%81%9F%E3%82%93%E7%8E%8B%E5%9B%BD%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E5%BB%BA%E8%A8%AD%E7%9D%80%E5%B7%A5) [Über das Königreich Kuwa](https://asv-wiki.acecore.net/article/hoe-kingdom/)
 
 Im September 2023 stellte タケ die Ace-Monorail-Gesellschaft Take vor. In der Vorstellung standen Take\_no\_niwa als Leiter sowie sekisei0077 und HeroTree als frühe Mitglieder. Sie erklärte auch, wie die Gruppe arbeitete und wie man sie erreichen konnte. タケ gab auch bekannt, dass die Ace-Monorail damals als Gemeinschaft anerkannt worden war, und erklärte die Nutzung ihrer Dienste.
 
@@ -699,7 +701,7 @@ Am 10. Januar 2021 berichtete akarin3050, eine Vorrichtung gebaut zu haben, die 
 
 Am 14. Januar 2021 suchte KOTA-SAN Helfer für die Bauprojekte des Tourismusverbands von Ace Server. KITUNEKO0605 antwortete, dass er dabei aushelfen könne. [Aufruf zur Mithilfe beim Tourismusverband](https://discord.com/channels/737538781024092170/737538781024092173/799089195959320616) [Antwort von KITUNEKO0605](https://discord.com/channels/737538781024092170/737538781024092173/799089450168614972)
 
-Am 19. Januar 2021 schlug AristOf\_bird vor, die im Bau befindliche Yokai-Gasse so zu gestalten, dass Besucher beim Rundgang Bücher finden und Geschichten lesen konnten. Dafür wurden Gruselgeschichten gesucht. [Entwurf für die Yokai-Gasse](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idee zur Büchersuche beim Rundgang](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Aufruf für Gruselgeschichten](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
+Am 18. Januar 2021 schlug AristOf\_bird vor, die im Bau befindliche Yokai-Gasse so zu gestalten, dass Besucher beim Rundgang Bücher finden und Geschichten lesen konnten. Dafür wurden Gruselgeschichten gesucht. [Entwurf für die Yokai-Gasse](https://discord.com/channels/737538781024092170/737538781024092173/800627530503421962) [Idee zur Büchersuche beim Rundgang](https://discord.com/channels/737538781024092170/737538781024092173/800627783033421874) [Aufruf für Gruselgeschichten](https://discord.com/channels/737538781024092170/737538781024092173/800628845073793034)
 
 Am 26. Januar 2021 meldete Jagdsolid, dass die Angelhütte fertig war. [Fertigstellung der Angelhütte](https://discord.com/channels/737538781024092170/737538781024092173/803288639739396096)
 
