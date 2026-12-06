@@ -494,6 +494,36 @@ export const contributorProfiles = [
     playerName: 'Flare1011',
     image: '/uploads/contributors/flare1011.png',
   },
+  {
+    id: 'pvFilmingPhoto',
+    name: 'Nightmare_SOUND',
+    month: '2023-03',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1088049402444271686',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/Nightmare_SOUND.png
+    playerName: 'Nightmare_SOUND',
+    image: '/uploads/contributors/nightmare_sound.png',
+  },
+  {
+    id: 'lobbyBuildAndPhotography',
+    name: 'mallooo052',
+    month: '2024-09',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1289225216630722570',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'mallooo052',
+    image: '/uploads/contributors/mallooo052.png',
+  },
+  {
+    id: 'casinoConstruction',
+    name: '_BE_StrangeDownp',
+    month: '2024-09',
+    source:
+      'https://discord.com/channels/737538781024092170/779569416438415421/1289225625948913696',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/_BE_StrangeDownp.png
+    playerName: '_BE_StrangeDownp',
+    image: '/uploads/contributors/_be_strangedownp.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -589,6 +619,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      pvFilmingPhoto:
+        '旧ワールドPVの撮影会で共有された写真に、ゲーム内表示名が写っています。',
+      lobbyBuildAndPhotography:
+        'ロビーの建築を手がけ、写真部の記事の写真も撮影しました。',
+      casinoConstruction:
+        'POCKET ACES CASINOの制作に参加し、写真部の記事で副支配人として紹介されました。',
       archiveRoomPhoto:
         '「エースサーバー百景」に、チェストが並ぶ部屋の写真を寄せました。',
       welcomeAutomationProposal:
@@ -726,6 +762,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      pvFilmingPhoto:
+        'Their in-game name appears in a photo shared from the old-world promotional video shoot.',
+      lobbyBuildAndPhotography:
+        'Helped build the lobby and took the photographs used in the Photography Club article.',
+      casinoConstruction:
+        'Helped build POCKET ACES CASINO and was named deputy manager in the Photography Club article.',
       archiveRoomPhoto:
         'Shared a photo of a room lined with chests for the Aceserver scenery archive.',
       welcomeAutomationProposal:
@@ -875,6 +917,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      pvFilmingPhoto: '游戏内显示名出现在旧世界宣传片拍摄活动的照片中。',
+      lobbyBuildAndPhotography: '参与建造大厅，并为摄影部的文章拍摄照片。',
+      casinoConstruction:
+        '参与建造 POCKET ACES CASINO，摄影部的文章将其介绍为副经理。',
       archiveRoomPhoto:
         '为「Aceserver 百景」分享了一张摆着一排排箱子的房间照片。',
       welcomeAutomationProposal:
@@ -992,6 +1038,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      pvFilmingPhoto:
+        'Su nombre de juego aparece en una foto compartida de la grabación del vídeo promocional del mundo antiguo.',
+      lobbyBuildAndPhotography:
+        'Ayudó a construir el vestíbulo y tomó las fotos utilizadas en el artículo del Club de Fotografía.',
+      casinoConstruction:
+        'Ayudó a construir el POCKET ACES CASINO y el artículo del club lo presentó como subgerente.',
       archiveRoomPhoto:
         'Compartió una foto de una sala llena de cofres para el archivo de paisajes de Aceserver.',
       welcomeAutomationProposal:
@@ -1146,6 +1198,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      pvFilmingPhoto:
+        'Seu nome no jogo aparece em uma foto compartilhada da gravação do vídeo promocional do mundo antigo.',
+      lobbyBuildAndPhotography:
+        'Ajudou a construir o lobby e tirou as fotos usadas na matéria do clube de fotografia.',
+      casinoConstruction:
+        'Ajudou a construir o POCKET ACES CASINO e foi apresentado como subgerente na matéria do clube de fotografia.',
       archiveRoomPhoto:
         'Compartilhou uma foto de uma sala cheia de baús para o arquivo de paisagens do Aceserver.',
       welcomeAutomationProposal:
@@ -1301,6 +1359,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      pvFilmingPhoto:
+        'Son nom en jeu apparaît sur une photo partagée du tournage de la vidéo promotionnelle de l’ancien monde.',
+      lobbyBuildAndPhotography:
+        'A participé à la construction du lobby et pris les photos utilisées dans l’article du club de photographie.',
+      casinoConstruction:
+        'A participé à la construction du POCKET ACES CASINO et a été présenté comme responsable adjoint dans l’article du club.',
       archiveRoomPhoto:
         'A partagé une photo d’une salle bordée de coffres pour les archives des paysages d’Aceserver.',
       welcomeAutomationProposal:
@@ -1455,6 +1519,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      pvFilmingPhoto:
+        '옛 월드 홍보 영상 촬영 모임에서 공유된 사진에 게임 내 이름이 보입니다.',
+      lobbyBuildAndPhotography:
+        '로비 건축에 참여했고 사진부 기사에 실린 사진을 촬영했습니다.',
+      casinoConstruction:
+        'POCKET ACES CASINO 제작에 참여했고 사진부 기사에서 부지배인으로 소개되었습니다.',
       archiveRoomPhoto:
         '‘에이스서버 백경’에 상자가 늘어선 방의 사진을 공유했습니다.',
       welcomeAutomationProposal:
@@ -1596,6 +1666,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      pvFilmingPhoto:
+        'Der Spielername ist auf einem geteilten Foto vom Dreh des Werbevideos der alten Welt zu sehen.',
+      lobbyBuildAndPhotography:
+        'Half beim Bau der Lobby und nahm die Bilder für den Artikel des Fotoclubs auf.',
+      casinoConstruction:
+        'Half beim Bau des POCKET ACES CASINO und wurde im Artikel des Fotoclubs als stellvertretender Leiter vorgestellt.',
       archiveRoomPhoto:
         'Teilte ein Foto eines Raums voller Truhen für das Landschaftsarchiv von Aceserver.',
       welcomeAutomationProposal:
@@ -1749,6 +1825,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      pvFilmingPhoto:
+        'Игровое имя видно на снимке, опубликованном после съёмки рекламного ролика старого мира.',
+      lobbyBuildAndPhotography:
+        'Участвовал в строительстве лобби и сделал фотографии для статьи фотоклуба.',
+      casinoConstruction:
+        'Участвовал в строительстве POCKET ACES CASINO и был представлен в статье фотоклуба как заместитель управляющего.',
       archiveRoomPhoto:
         'Поделился снимком комнаты с рядами сундуков для архива пейзажей Aceserver.',
       welcomeAutomationProposal:

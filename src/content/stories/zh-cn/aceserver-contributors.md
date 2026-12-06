@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:47332f45b04f8b94301909f4674beaef6e194f760422e3fad9cea419c13419ad
+sourceHash: sha256:6f5f63d07413bb86bf0e392cc55da8e3d432df181861dcc4b7907e42e93b101f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -495,7 +495,7 @@ sh31415 发布了 8 月 15 日夏祭的举办公告。当天，miin2000 向 Yuri
 
 2024 年 2 月，Take no Niwa 宣布开通单轨铁路官方 YouTube 频道，5 月分享重新剪辑的 Ace 铁道宣传片。8 月，他预告单轨铁路两周年的特别运行和新站开通。sh31415 则说明了夏祭跳蚤市场的地点和摊位使用规则。 [官方 YouTube 频道开通](https://discord.com/channels/737538781024092170/779569416438415421/1211123197542662235) [铁道宣传片改订版](https://discord.com/channels/737538781024092170/779569416438415421/1243868284328087573) [两周年特别运行和新站](https://discord.com/channels/737538781024092170/779569416438415421/1267876848428384298) [跳蚤市场摊位指南](https://discord.com/channels/737538781024092170/779569416438415421/1272040469345468416)
 
-2024 年 8 月，自由之国社群为自由丘线新站征名并投票，最终确定站名「白菱」。9 月，taibon852 宣布重启活动的 Ace Server 摄影部发表了新成员撰写的三篇文章，以照片介绍大厅、市政厅和 POCKET ACES CASINO。 [白菱站站名征集与投票结果](https://discord.com/channels/737538781024092170/779569416438415421/1278938397242691596) [摄影部复活与大厅文章](https://discord.com/channels/737538781024092170/779569416438415421/1289225216630722570) [市政厅文章](https://discord.com/channels/737538781024092170/779569416438415421/1289225489461936129) [赌场文章](https://discord.com/channels/737538781024092170/779569416438415421/1289225625948913696)
+2024 年 8 月，自由之国社群为自由丘线新站征名并投票，最终确定站名「白菱」。9 月，taibon852 宣布重启活动的 Ace Server 摄影部发表了新成员撰写的三篇文章，以照片介绍大厅、市政厅和 POCKET ACES CASINO。摄影部还在公开公告板上征集拍摄地点，邀请玩家推荐自己引以为豪的建筑和景观。 [白菱站站名征集与投票结果](https://discord.com/channels/737538781024092170/779569416438415421/1278938397242691596) [摄影部征集拍摄地点](https://discord.com/channels/737538781024092170/779569416438415421/1289225707586850887)
 
 当天的分工表安排 Ohagi 负责捉人游戏的运营及命令等准备工作，miin 协助处理寻物比赛和钓鱼比赛中的问题。sekisei 被列为负责全程各活动之间的服务器切换，并协助捉人游戏和水下 PvP，sh 也被列为负责水下 PvP 的运营与准备工作。 2024年10月4日，sh31415 告知了夏祭奖品的领取地点。
 
@@ -519,11 +519,11 @@ sh31415 发布了 8 月 15 日夏祭的举办公告。当天，miin2000 向 Yuri
 
 2024 年 9 月，Yukke 向 Aceserver 摄影社征集拍摄地点的建议，并介绍了相册投稿位置。9 月 27 日，taibon852 发布了大厅、市政厅和 POCKET ACES CASINO 的照片与介绍文章。
 
-相册把**大厅**介绍为 2022 年 6 月比赛入选作品的重制版。相册记载，建造由 mallooo052、BM\_tsukiyurikun\_ 和 \_BE\_Minksecond87 负责，摄影由 mallooo052 负责，编辑由 Take\_no\_niwa 负责。
+相册把**大厅**介绍为 2022 年 6 月比赛入选作品的重制版。相册记载，建造由 mallooo052、BM\_tsukiyurikun\_ 和 \_BE\_Minksecond87 负责，摄影由 mallooo052 负责，编辑由 Take\_no\_niwa 负责。 [摄影部复活与大厅文章](https://discord.com/channels/737538781024092170/779569416438415421/1289225216630722570)
 
-**市政厅**由 BM\_yurikun、\_BE\_golden\_cokka 和 taiyaki5190 建造，yukyaa 摄影，Harubie 编辑。
+**市政厅**由 BM\_yurikun、\_BE\_golden\_cokka 和 taiyaki5190 建造，yukyaa 摄影，Harubie 编辑。 [市政厅文章](https://discord.com/channels/737538781024092170/779569416438415421/1289225489461936129)
 
-**POCKET ACES CASINO** 由 \_BE\_StrangeDownp、\_BE\_Minksecond87、mallooo052、KITUNEKO0605、yukke\_11、\_BE\_Zakk893 和 \_BE\_taibon0727 建造，Lopila 摄影，taibon0727 编辑。
+**POCKET ACES CASINO** 由 \_BE\_StrangeDownp、\_BE\_Minksecond87、mallooo052、KITUNEKO0605、yukke\_11、\_BE\_Zakk893 和 \_BE\_taibon0727 建造，Lopila 摄影，taibon0727 编辑。同一篇介绍提到，\_BE\_StrangeDownp 是副经理，\_BE\_Minksecond87 是经理。 [赌场文章](https://discord.com/channels/737538781024092170/779569416438415421/1289225625948913696)
 
 2024 年年底，タケ出了 Ace 单轨问答题，并公布答题投票的截止时间。Yukke 介绍了 PvP Ace 杯的选手登记方式。
 

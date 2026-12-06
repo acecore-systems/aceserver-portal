@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:47332f45b04f8b94301909f4674beaef6e194f760422e3fad9cea419c13419ad
+sourceHash: sha256:6f5f63d07413bb86bf0e392cc55da8e3d432df181861dcc4b7907e42e93b101f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -495,7 +495,7 @@ Am 17. August 2024 schlug Pluto vor, nach Teams für den Angelwettbewerb zu such
 
 Im Februar 2024 kündigte Take no Niwa den offiziellen YouTube-Kanal der Monorail an, im Mai teilte er ein neu geschnittenes Werbevideo der Ace Railway. Im August kündigte er Sonderfahrten und eine Bahnhofseröffnung zum zweiten Jubiläum an. sh31415 erklärte den Austragungsort des Flohmarkts und die Nutzung der Standflächen. [Eröffnung des offiziellen YouTube-Kanals](https://discord.com/channels/737538781024092170/779569416438415421/1211123197542662235) [Neu geschnittenes Werbevideo](https://discord.com/channels/737538781024092170/779569416438415421/1243868284328087573) [Sonderbetrieb zum Jubiläum](https://discord.com/channels/737538781024092170/779569416438415421/1267876848428384298) [Informationen für Flohmarktstände](https://discord.com/channels/737538781024092170/779569416438415421/1272040469345468416)
 
-Im August 2024 sammelte das Gemeinwesen der Freien Nation Namensvorschläge für den neuen Bahnhof der Jiyūgaoka-Linie und wählte per Abstimmung Shirabishi. Im September kündigte taibon852 an, dass der wieder aktive Fotoclub drei Artikel neuer Mitglieder mit Fotos der Lobby, des Rathauses und des POCKET ACES CASINO veröffentlicht hatte. [Namensabstimmung für Shirabishi](https://discord.com/channels/737538781024092170/779569416438415421/1278938397242691596) [Rückkehr des Fotoclubs und Lobby-Artikel](https://discord.com/channels/737538781024092170/779569416438415421/1289225216630722570) [Artikel über das Rathaus](https://discord.com/channels/737538781024092170/779569416438415421/1289225489461936129) [Artikel über das Casino](https://discord.com/channels/737538781024092170/779569416438415421/1289225625948913696)
+Im August 2024 sammelte das Gemeinwesen der Freien Nation Namensvorschläge für den neuen Bahnhof der Jiyūgaoka-Linie und wählte per Abstimmung Shirabishi. Im September kündigte taibon852 an, dass der wieder aktive Fotoclub drei Artikel neuer Mitglieder mit Fotos der Lobby, des Rathauses und des POCKET ACES CASINO veröffentlicht hatte. Am öffentlichen schwarzen Brett bat der Fotoclub die Spieler, ihre liebsten Bauten und Landschaften für weitere Aufnahmen vorzuschlagen. [Namensabstimmung für Shirabishi](https://discord.com/channels/737538781024092170/779569416438415421/1278938397242691596) [Aufruf des Fotoclubs für Aufnahmeorte](https://discord.com/channels/737538781024092170/779569416438415421/1289225707586850887)
 
 Laut Aufgabenplan war Ohagi für die Leitung des Fangspiels und die Vorbereitung von Befehlen und weiteren Dingen vorgesehen. miin sollte bei Problemen während der Gegenstandssuche und des Angelwettbewerbs helfen. Der Plan sah außerdem sekisei für die Serverwechsel zwischen den Programmpunkten während des gesamten Fests und die Unterstützung beim Fangspiel und Unterwasser-PvP vor und sh für die Leitung und Vorbereitung des Unterwasser-PvP. Am 4. Oktober 2024 erklärte sh31415, wo die Preise des Sommerfests abgeholt werden konnten.
 
@@ -519,11 +519,11 @@ Am 26. Dezember 2024 kündigte Yuri „Aceservers Initial D“ an, ein für Silv
 
 Im September 2024 bat Yukke den Fotoclub von Aceserver um Vorschläge für Aufnahmeorte und erklärte, wo Beiträge zum Album veröffentlicht werden konnten. Am 27. September veröffentlichte taibon852 Fotos und Artikel über die Lobby, das Rathaus und POCKET ACES CASINO.
 
-Das Album beschrieb die **Lobby** als Neuauflage eines beim Wettbewerb im Juni 2022 ausgewählten Werks. Es nannte mallooo052, BM\_tsukiyurikun\_ und \_BE\_Minksecond87 für den Bau, mallooo052 für die Fotos und Take\_no\_niwa für die Bearbeitung.
+Das Album beschrieb die **Lobby** als Neuauflage eines beim Wettbewerb im Juni 2022 ausgewählten Werks. Es nannte mallooo052, BM\_tsukiyurikun\_ und \_BE\_Minksecond87 für den Bau, mallooo052 für die Fotos und Take\_no\_niwa für die Bearbeitung. [Rückkehr des Fotoclubs und Lobby-Artikel](https://discord.com/channels/737538781024092170/779569416438415421/1289225216630722570)
 
-Beim **Rathaus** nannte das Album BM\_yurikun, \_BE\_golden\_cokka und taiyaki5190 für den Bau, yukyaa für die Fotos und Harubie für die Bearbeitung.
+Beim **Rathaus** nannte das Album BM\_yurikun, \_BE\_golden\_cokka und taiyaki5190 für den Bau, yukyaa für die Fotos und Harubie für die Bearbeitung. [Artikel über das Rathaus](https://discord.com/channels/737538781024092170/779569416438415421/1289225489461936129)
 
-Bei **POCKET ACES CASINO** nannte das Album \_BE\_StrangeDownp, \_BE\_Minksecond87, mallooo052, KITUNEKO0605, yukke\_11, \_BE\_Zakk893 und \_BE\_taibon0727 für den Bau, Lopila für die Fotos und taibon0727 für die Bearbeitung.
+Bei **POCKET ACES CASINO** nannte das Album \_BE\_StrangeDownp, \_BE\_Minksecond87, mallooo052, KITUNEKO0605, yukke\_11, \_BE\_Zakk893 und \_BE\_taibon0727 für den Bau, Lopila für die Fotos und taibon0727 für die Bearbeitung. Derselbe Artikel nannte \_BE\_StrangeDownp als stellvertretenden Leiter und \_BE\_Minksecond87 als Leiter. [Artikel über das Casino](https://discord.com/channels/737538781024092170/779569416438415421/1289225625948913696)
 
 Ende 2024 stellte タケ ein Ace-Monorail-Quiz und teilte den Abstimmungsschluss mit. Yukke erklärte die Anmeldung für den PvP Ace Cup.
 
