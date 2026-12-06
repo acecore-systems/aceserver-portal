@@ -444,6 +444,56 @@ export const contributorProfiles = [
     playerName: 'NocolorMercury80',
     image: '/uploads/contributors/nocolormercury80.png',
   },
+  {
+    id: 'archiveRoomPhoto',
+    name: 'dont_stop',
+    month: '2022-06',
+    source:
+      'https://discord.com/channels/737538781024092170/981561783707906118/981564578313937006',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/dont_stop.png
+    playerName: 'dont_stop',
+    image: '/uploads/contributors/dont_stop.png',
+  },
+  {
+    id: 'welcomeAutomationProposal',
+    name: 'sya_ri',
+    month: '2021-08',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/874516224946610216',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'sya_ri',
+    image: '/uploads/contributors/sya_ri.png',
+  },
+  {
+    id: 'betweenTowerNoneViolet',
+    name: 'none_violet',
+    month: '2021-01',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/none_violet.png
+    playerName: 'none_violet',
+    image: '/uploads/contributors/none_violet.png',
+  },
+  {
+    id: 'betweenTowerTaisa68',
+    name: 'taisa68',
+    month: '2021-01',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'taisa68',
+    image: '/uploads/contributors/taisa68.png',
+  },
+  {
+    id: 'betweenTowerFlare1011',
+    name: 'Flare1011',
+    month: '2021-01',
+    source:
+      'https://discord.com/channels/737538781024092170/774152638450237460/798378478293614643',
+    // Java profile base and outer face, 2026-12-06.
+    playerName: 'Flare1011',
+    image: '/uploads/contributors/flare1011.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -539,6 +589,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discordの元投稿',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      archiveRoomPhoto:
+        '「エースサーバー百景」に、チェストが並ぶ部屋の写真を寄せました。',
+      welcomeAutomationProposal:
+        'サーバーに初めて参加した人を判定し、案内を自動化する方法を提案しました。',
+      betweenTowerNoneViolet:
+        'ピクセルアートを中心に活動するBetween Towerの初期メンバーとして紹介されました。',
+      betweenTowerTaisa68:
+        'ピクセルアートを中心に活動するBetween Towerの初期メンバーとして紹介されました。',
+      betweenTowerFlare1011:
+        'ピクセルアートを中心に活動するBetween Towerの初期メンバーとして紹介されました。',
       circuitBuildingIdeas:
         'サーキットの空き地2か所に建てるものの案を、ゲーム内チャットで募りました。',
       kotaNightGuide:
@@ -666,6 +726,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Original Discord post',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      archiveRoomPhoto:
+        'Shared a photo of a room lined with chests for the Aceserver scenery archive.',
+      welcomeAutomationProposal:
+        'Proposed a way to detect first-time players and automate their welcome.',
+      betweenTowerNoneViolet:
+        'Named as an early member of Between Tower, a group focused on pixel art.',
+      betweenTowerTaisa68:
+        'Named as an early member of Between Tower, a group focused on pixel art.',
+      betweenTowerFlare1011:
+        'Named as an early member of Between Tower, a group focused on pixel art.',
       circuitBuildingIdeas:
         'Invited players in the in-game chat to suggest builds for two empty plots at the circuit.',
       kotaNightGuide:
@@ -805,6 +875,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 原帖',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      archiveRoomPhoto:
+        '为「Aceserver 百景」分享了一张摆着一排排箱子的房间照片。',
+      welcomeAutomationProposal:
+        '提出识别首次加入服务器的玩家并自动发送欢迎指南的方法。',
+      betweenTowerNoneViolet:
+        '在早期名册中被列为像素艺术创作小组 Between Tower 的成员。',
+      betweenTowerTaisa68:
+        '在早期名册中被列为像素艺术创作小组 Between Tower 的成员。',
+      betweenTowerFlare1011:
+        '在早期名册中被列为像素艺术创作小组 Between Tower 的成员。',
       circuitBuildingIdeas: '在游戏聊天中征集赛车场两处空地的建筑方案。',
       kotaNightGuide: '在游戏聊天中介绍了当时通过睡觉跳过夜晚的机制。',
       yokaiAlleyStories: '为正在建造的妖怪小巷征集供玩家阅读的怪谈。',
@@ -912,6 +992,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      archiveRoomPhoto:
+        'Compartió una foto de una sala llena de cofres para el archivo de paisajes de Aceserver.',
+      welcomeAutomationProposal:
+        'Propuso una forma de detectar a los jugadores que entraban por primera vez y automatizar su bienvenida.',
+      betweenTowerNoneViolet:
+        'Figura entre los primeros integrantes de Between Tower, un grupo centrado en el arte de píxeles.',
+      betweenTowerTaisa68:
+        'Figura entre los primeros integrantes de Between Tower, un grupo centrado en el arte de píxeles.',
+      betweenTowerFlare1011:
+        'Figura entre los primeros integrantes de Between Tower, un grupo centrado en el arte de píxeles.',
       circuitBuildingIdeas:
         'Pidió en el chat del juego propuestas para construir en dos parcelas libres del circuito.',
       kotaNightGuide:
@@ -1056,6 +1146,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      archiveRoomPhoto:
+        'Compartilhou uma foto de uma sala cheia de baús para o arquivo de paisagens do Aceserver.',
+      welcomeAutomationProposal:
+        'Propôs uma forma de reconhecer quem entrava pela primeira vez no servidor e automatizar as boas-vindas.',
+      betweenTowerNoneViolet:
+        'Foi citado entre os primeiros integrantes do Between Tower, grupo voltado à arte em pixels.',
+      betweenTowerTaisa68:
+        'Foi citado entre os primeiros integrantes do Between Tower, grupo voltado à arte em pixels.',
+      betweenTowerFlare1011:
+        'Foi citado entre os primeiros integrantes do Between Tower, grupo voltado à arte em pixels.',
       circuitBuildingIdeas:
         'Pediu no chat do jogo sugestões de construções para dois terrenos livres no circuito.',
       kotaNightGuide:
@@ -1201,6 +1301,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      archiveRoomPhoto:
+        'A partagé une photo d’une salle bordée de coffres pour les archives des paysages d’Aceserver.',
+      welcomeAutomationProposal:
+        'A proposé un moyen de reconnaître les nouveaux joueurs et d’automatiser leur accueil.',
+      betweenTowerNoneViolet:
+        'Figure parmi les premiers membres de Between Tower, un groupe consacré au pixel art.',
+      betweenTowerTaisa68:
+        'Figure parmi les premiers membres de Between Tower, un groupe consacré au pixel art.',
+      betweenTowerFlare1011:
+        'Figure parmi les premiers membres de Between Tower, un groupe consacré au pixel art.',
       circuitBuildingIdeas:
         'A sollicité dans le chat du jeu des idées de construction pour deux parcelles libres du circuit.',
       kotaNightGuide:
@@ -1345,6 +1455,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordPostLink: 'Discord 원문',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      archiveRoomPhoto:
+        '‘에이스서버 백경’에 상자가 늘어선 방의 사진을 공유했습니다.',
+      welcomeAutomationProposal:
+        '서버에 처음 접속한 플레이어를 감지해 환영 안내를 자동화하는 방법을 제안했습니다.',
+      betweenTowerNoneViolet:
+        '픽셀 아트를 중심으로 활동하는 Between Tower의 초기 멤버로 소개되었습니다.',
+      betweenTowerTaisa68:
+        '픽셀 아트를 중심으로 활동하는 Between Tower의 초기 멤버로 소개되었습니다.',
+      betweenTowerFlare1011:
+        '픽셀 아트를 중심으로 활동하는 Between Tower의 초기 멤버로 소개되었습니다.',
       circuitBuildingIdeas:
         '게임 채팅에서 서킷의 빈 부지 두 곳에 지을 건축물의 아이디어를 모집했습니다.',
       kotaNightGuide:
@@ -1476,6 +1596,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      archiveRoomPhoto:
+        'Teilte ein Foto eines Raums voller Truhen für das Landschaftsarchiv von Aceserver.',
+      welcomeAutomationProposal:
+        'Schlug vor, neue Spieler beim ersten Beitritt zu erkennen und ihre Begrüßung zu automatisieren.',
+      betweenTowerNoneViolet:
+        'Wurde als frühes Mitglied von Between Tower vorgestellt, einer Gruppe für Pixelkunst.',
+      betweenTowerTaisa68:
+        'Wurde als frühes Mitglied von Between Tower vorgestellt, einer Gruppe für Pixelkunst.',
+      betweenTowerFlare1011:
+        'Wurde als frühes Mitglied von Between Tower vorgestellt, einer Gruppe für Pixelkunst.',
       circuitBuildingIdeas:
         'Sammelte im Spielchat Bauideen für zwei freie Grundstücke an der Rennstrecke.',
       kotaNightGuide:
@@ -1619,6 +1749,16 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      archiveRoomPhoto:
+        'Поделился снимком комнаты с рядами сундуков для архива пейзажей Aceserver.',
+      welcomeAutomationProposal:
+        'Предложил распознавать игроков при первом входе и автоматизировать приветствие.',
+      betweenTowerNoneViolet:
+        'Был представлен как один из первых участников Between Tower, группы, занимавшейся пиксель-артом.',
+      betweenTowerTaisa68:
+        'Был представлен как один из первых участников Between Tower, группы, занимавшейся пиксель-артом.',
+      betweenTowerFlare1011:
+        'Был представлен как один из первых участников Between Tower, группы, занимавшейся пиксель-артом.',
       circuitBuildingIdeas:
         'Предложил игрокам в игровом чате поделиться идеями для застройки двух свободных участков на автодроме.',
       kotaNightGuide:
