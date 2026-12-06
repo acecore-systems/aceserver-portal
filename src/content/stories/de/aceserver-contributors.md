@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
+sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -469,7 +469,7 @@ Zum Jahreswechsel 2022 kündigte Take no Niwa an, über Discord teilzunehmen, w�
 
 Am 4. März 2024 teilte Take no Niwa das 30-minütige Hintergrundmusikvideo „Seijaku no Fanfare“. Laut Videobeschreibung filmte Take no Niwa die im Hintergrund verwendete Landschaft auf dem Ace Server. [Beitrag zum Musikvideo und Aufnahmenachweis](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
-Am 5. März 2024 kündigte mugishino das für den 16. Mai geplante Kreativprojekt Hatt Collab an und verwies auf die Regeln und Materialien. [Ankündigung von Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753)
+Am 5. März 2024 kündigte mugishino das für den 16. Mai geplante Kreativprojekt Hatt Collab an und verwies auf die Regeln und Materialien. [Ankündigung von Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753) Am 16. Mai gab はっ den Start des Projekts bekannt. [Ankündigung zum Start von Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1240643810653110334)
 
 Am 12. März 2024 wurde eine von Harubie erstellte PvE-Karte auf Discord zum Download angekündigt. Version 2.0 erschien noch am selben Tag. Der Download für Version 2.0 enthielt Weltdaten im Format der Java Edition. [Ankündigung der PvE-Karte](https://discord.com/channels/737538781024092170/1216934048719442030) [Beitrag zum Download von Version 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
@@ -510,6 +510,8 @@ Am 25. Juli 2024 teilte Take no Niwa Bilder der Schilder am Bahnhof Rumishi. In 
 Am 2. August 2024 teilte momiji9823 im Spielchat den Beitritt zum Veranstaltungsteam mit. Bei den Vorbereitungen am 15. August hieß es, dass Ohagi parallel zum PvP beim Feuerwerk helfen sollte. Auch miin2000 bot Hilfe an. [Beitritt zum Veranstaltungsteam](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Vorbereitung des Feuerwerks](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [Hilfsangebot von miin2000](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
 sh31415 kündigte das Sommerfest am 15. August an. Am Veranstaltungstag meldete miin2000 Yuri, dass die ersten drei Reihen des Feuerwerks bereit waren, und erkundigte sich bei usualparrot nach den großen Feuerwerkskörpern in der vierten Reihe. Der offizielle Stream zeigt den Austausch vor dem Start. miin2000 bedankte sich bei usualparrot für die Hilfe und schrieb im Spielchat, dass Take den Fest-Skin erstellt hatte. [Ankündigung des Sommerfests](https://discord.com/channels/737538781024092170/774152638450237460/1272941342510546964) [Stand der Feuerwerksvorbereitung](https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566) [Rückfrage zu den großen Feuerwerkskörpern](https://discord.com/channels/737538781024092170/737538781024092173/1273607258609287251) [Dank an usualparrot](https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140) [Angabe zum Fest-Skin](https://discord.com/channels/737538781024092170/737538781024092173/1273619022654607371)
+
+Im öffentlichen Tagesprogramm kündigte sekisei Fangen, das Nachrichtenstaffelspiel mit minimaler Abstraktion, ein Unterwasser-PvP-Turnier, einen Wettlauf um gesuchte Gegenstände und einen Angelwettbewerb für Teams an. [Tagesprogramm des Sommerfests](https://discord.com/channels/737538781024092170/774152638450237460/1274280776619528214)
 
 Beim Sommerfest am 17. August 2024 erläuterte sekisei die Regeln und die Teameinteilung des Angelwettbewerbs und gab den Start bekannt. sh stellte die Ultra-Gegenstandssuche vor, erklärte die Teilnahme und teilte am nächsten Tag ein Video der offiziellen Übertragung. In den Aufzeichnungen zur Vorbereitung des Sommerfests erwähnte sh, dass Ohagi das Gebäude für den Flohmarkt gebaut hatte. はっ erläuterte den Ablauf und die Teameinteilung des Nachrichtenstaffelspiels mit minimaler Abstraktion. [Offizielle Übertragung des Nachrichtenstaffelspiels mit minimaler Abstraktion](https://www.youtube.com/live/Fy27JdYPero)
 

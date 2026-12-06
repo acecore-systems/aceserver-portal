@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
+sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -469,7 +469,7 @@ Pour le réveillon 2022, Take no Niwa a annoncé qu’il participerait sur Disco
 
 Le 4 mars 2024, Take no Niwa a partagé une vidéo de musique d’ambiance de 30 minutes, « Seijaku no Fanfare ». La description attribue à Take no Niwa la prise de vues du paysage d’Ace Server utilisé en arrière-plan. [Publication de la vidéo musicale et crédit de prise de vues](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
-Le 5 mars 2024, mugishino a annoncé l’événement créatif Hatt Collab, prévu le 16 mai, et indiqué où consulter les règles et les ressources. [Annonce de Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753)
+Le 5 mars 2024, mugishino a annoncé l’événement créatif Hatt Collab, prévu le 16 mai, et indiqué où consulter les règles et les ressources. [Annonce de Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753) Le 16 mai, はっ a annoncé le début de l’événement. [Annonce du début de Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1240643810653110334)
 
 Le 12 mars 2024, une carte PvE à télécharger créée par Harubie a été annoncée sur Discord. La version 2.0 est sortie le même jour. Le téléchargement de la version 2.0 contenait les données du monde au format Java Edition. [Annonce de la carte PvE](https://discord.com/channels/737538781024092170/1216934048719442030) [Publication du téléchargement de la version 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
@@ -510,6 +510,8 @@ Le 25 juillet 2024, Take no Niwa a partagé des images des panneaux de la gare d
 Le 2 août 2024, momiji9823 a indiqué dans le chat du jeu avoir rejoint l’équipe événementielle. Pendant les préparatifs du festival d’été, le 15 août, un message a indiqué qu’Ohagi aiderait à préparer les feux d’artifice pendant l’épreuve PvP. miin2000 a également proposé son aide. [Arrivée dans l’équipe événementielle](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Préparation des feux d’artifice](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [Offre d’aide de miin2000](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
 sh31415 a annoncé le festival d’été du 15 août. Le jour même, miin2000 a informé Yuri que les trois premières rangées de feux d’artifice étaient prêtes et a vérifié avec usualparrot la préparation des gros feux de la quatrième rangée. La diffusion officielle montre cet échange avant le tir. miin2000 a remercié usualparrot pour son aide et indiqué dans le chat du jeu que Take avait créé le skin du festival. [Annonce du festival d’été](https://discord.com/channels/737538781024092170/774152638450237460/1272941342510546964) [Point sur la préparation des feux d’artifice](https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566) [Vérification des gros feux d’artifice](https://discord.com/channels/737538781024092170/737538781024092173/1273607258609287251) [Remerciements à usualparrot](https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140) [Crédit du skin du festival](https://discord.com/channels/737538781024092170/737538781024092173/1273619022654607371)
+
+Dans le programme public de la journée, sekisei a annoncé un jeu du chat, le jeu de transmission de messages par abstraction minimale, un tournoi de JcJ sous l’eau, une course pour trouver des objets demandés et un concours de pêche par équipes. [Programme de la fête d’été](https://discord.com/channels/737538781024092170/774152638450237460/1274280776619528214)
 
 Lors de la fête d’été du 17 août 2024, sekisei a expliqué les règles et la répartition des équipes du concours de pêche, puis en a annoncé le début. sh a présenté l’Ultra Chasse aux objets et indiqué comment y participer, puis a partagé le lendemain une vidéo de la diffusion officielle. Dans les archives de la préparation de la fête, sh a indiqué qu’Ohagi avait construit le bâtiment du marché aux puces. はっ a expliqué le déroulement et la formation des équipes du jeu de transmission de messages par abstraction minimale. [Diffusion officielle du jeu de messages par abstraction minimale](https://www.youtube.com/live/Fy27JdYPero)
 

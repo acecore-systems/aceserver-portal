@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
+sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -469,7 +469,7 @@ Para o evento de fim de 2022, Take no Niwa disse que participaria pelo Discord e
 
 Em 4 de março de 2024, Take no Niwa compartilhou o vídeo de 30 minutos de música de fundo “Seijaku no Fanfare”. A descrição credita a Take no Niwa a gravação da paisagem do Ace Server usada como fundo. [Publicação do vídeo musical e crédito pela gravação](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
-Em 5 de março de 2024, mugishino anunciou o evento criativo Hatt Collab, previsto para 16 de maio, e indicou onde encontrar o regulamento e os materiais. [Anúncio do Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753)
+Em 5 de março de 2024, mugishino anunciou o evento criativo Hatt Collab, previsto para 16 de maio, e indicou onde encontrar o regulamento e os materiais. [Anúncio do Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753) Em 16 de maio, はっ anunciou o início do evento. [Anúncio de início do Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1240643810653110334)
 
 Em 12 de março de 2024, um mapa PvE criado por Harubie foi anunciado no Discord para download. A versão 2.0 foi publicada no mesmo dia. O ficheiro da versão 2.0 continha os dados do mundo no formato da Java Edition. [Anúncio do mapa PvE](https://discord.com/channels/737538781024092170/1216934048719442030) [Publicação de distribuição da versão 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
@@ -510,6 +510,8 @@ Em 25 de julho de 2024, Take no Niwa compartilhou imagens das placas da estaçã
 A 2 de agosto de 2024, momiji9823 contou no chat do jogo que tinha entrado na equipa de eventos. Na preparação da festa de verão, a 15 de agosto, foi anunciado que Ohagi ajudaria a preparar o fogo de artifício durante o PvP. miin2000 também se ofereceu para ajudar. [Entrada na equipa de eventos](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Preparação do fogo de artifício](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [Oferta de ajuda de miin2000](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
 sh31415 anunciou a festa de verão de 15 de agosto. No próprio dia, miin2000 informou Yuri de que as três primeiras filas de fogo de artifício estavam prontas e confirmou com usualparrot a preparação dos foguetes maiores na quarta fila. A transmissão oficial mostra a conversa antes do lançamento. miin2000 agradeceu a ajuda de usualparrot e disse no chat do jogo que Take tinha criado a skin da festa. [Anúncio da festa de verão](https://discord.com/channels/737538781024092170/774152638450237460/1272941342510546964) [Relato da preparação do fogo de artifício](https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566) [Confirmação dos foguetes maiores](https://discord.com/channels/737538781024092170/737538781024092173/1273607258609287251) [Agradecimento a usualparrot](https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140) [Autoria da skin da festa](https://discord.com/channels/737538781024092170/737538781024092173/1273619022654607371)
+
+Na programação pública do dia, sekisei anunciou um pega-pega, o jogo de transmissão de mensagens por abstração mínima, um torneio PvP subaquático, uma corrida para conseguir os itens pedidos e uma competição de pesca em equipes. [Programação do festival de verão](https://discord.com/channels/737538781024092170/774152638450237460/1274280776619528214)
 
 No festival de verão de 17 de agosto de 2024, sekisei explicou as regras e a divisão das equipes do torneio de pesca e anunciou seu início. sh apresentou a Busca Ultra por Itens e explicou como participar. No dia seguinte, compartilhou um vídeo da transmissão oficial. Nos registros de preparação do festival, sh informou que Ohagi havia construído o prédio do mercado de pulgas. はっ explicou o andamento e a divisão das equipes do jogo de repasse de mensagens por abstração mínima. [Transmissão oficial do jogo de mensagens por abstração mínima](https://www.youtube.com/live/Fy27JdYPero)
 

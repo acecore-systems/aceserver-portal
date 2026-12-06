@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
+sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -469,7 +469,7 @@ For the 2022 year-end event, Take no Niwa said he would join through Discord and
 
 On March 4, 2024, Take no Niwa shared the 30-minute background music video “Seijaku no Fanfare.” The description credits Take no Niwa for filming the Ace Server scenery used as the background. [Music video post and background footage credit](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
-On March 5, 2024, mugishino announced the Hatt Collab creative event planned for May 16 and told participants where to find the rules and materials. [Hatt Collab announcement](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753)
+On March 5, 2024, mugishino announced the Hatt Collab creative event planned for May 16 and told participants where to find the rules and materials. [Hatt Collab announcement](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753) On May 16, はっ announced the start of the event. [Hatt Collab opening announcement](https://discord.com/channels/737538781024092170/774152638450237460/1240643810653110334)
 
 On March 12, 2024, a downloadable PvE map made by Harubie was announced on Discord, and version 2.0 was released the same day. The version 2.0 download contained world data in the Java Edition format. [PvE map announcement](https://discord.com/channels/737538781024092170/1216934048719442030) [Version 2.0 download post](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
@@ -510,6 +510,8 @@ On July 25, 2024, Take no Niwa shared images of the Rumishi station signs. In a 
 On August 2, 2024, momiji9823 said in game chat that they had joined the event staff. During summer festival preparations on August 15, a message said that Ohagi would help prepare fireworks while PvP was underway, and miin2000 offered to pitch in. [Joining the event staff](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Fireworks preparation](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [miin2000’s offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
 sh31415 announced the August 15 summer festival. On the day, miin2000 reported to Yuri that the first three rows of fireworks were ready and checked with usualparrot about the large fireworks in the fourth row. The official stream shows the exchange before the launch. miin2000 thanked usualparrot for helping and said in game chat that Take had made the festival skin. [Summer festival announcement](https://discord.com/channels/737538781024092170/774152638450237460/1272941342510546964) [Fireworks preparation update](https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566) [Check on the large fireworks](https://discord.com/channels/737538781024092170/737538781024092173/1273607258609287251) [Thanks to usualparrot](https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140) [Festival skin credit](https://discord.com/channels/737538781024092170/737538781024092173/1273619022654607371)
+
+In the public schedule for that day, sekisei announced tag, the Minimal Abstraction Message Relay, an underwater PvP tournament, a race to find requested items, and a team fishing competition. [Summer festival schedule](https://discord.com/channels/737538781024092170/774152638450237460/1274280776619528214)
 
 At the summer festival on August 17, 2024, sekisei explained the fishing competition’s rules and team assignments and announced its start. sh introduced the Ultra Item Hunt and explained how to join, then shared a video of the official broadcast the next day. In the festival preparation records, sh noted that Ohagi had built the flea market building. はっ explained how the Minimal Abstraction Message Relay game would run and how its teams were divided. [Official Minimal Abstraction Message Relay broadcast](https://www.youtube.com/live/Fy27JdYPero)
 

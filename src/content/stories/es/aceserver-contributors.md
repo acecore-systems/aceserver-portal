@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:aa2132c681c93c7b3da8c493645622f7f144cbe9eaf80a59ded2f8b8007d0154
+sourceHash: sha256:66c4e5aa06f0d488cda4843c09f801caea17919720774f121da078bfc8bbb516
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -469,7 +469,7 @@ Para fin de año de 2022, Take no Niwa anunció que participaría por Discord y 
 
 El 4 de marzo de 2024, Take no Niwa compartió el video de música de fondo de 30 minutos «Seijaku no Fanfare». La descripción acredita a Take no Niwa por la grabación del paisaje de Ace Server que aparece de fondo. [Publicación del video musical y crédito de grabación](https://discord.com/channels/737538781024092170/882218642459205672/1214208070155116594)
 
-El 5 de marzo de 2024, mugishino anunció el evento creativo Hatt Collab, previsto para el 16 de mayo, e indicó dónde consultar las reglas y los materiales. [Anuncio de Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753)
+El 5 de marzo de 2024, mugishino anunció el evento creativo Hatt Collab, previsto para el 16 de mayo, e indicó dónde consultar las reglas y los materiales. [Anuncio de Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1214548069312499753) El 16 de mayo, はっ anunció el inicio del evento. [Anuncio de inicio de Hatt Collab](https://discord.com/channels/737538781024092170/774152638450237460/1240643810653110334)
 
 El 12 de marzo de 2024 se anunció en Discord un mapa PvE descargable creado por Harubie y ese mismo día se publicó la versión 2.0. La descarga de la versión 2.0 incluía los datos del mundo en el formato de Java Edition. [Anuncio del mapa PvE](https://discord.com/channels/737538781024092170/1216934048719442030) [Publicación de descarga de la versión 2.0](https://discord.com/channels/737538781024092170/1216934048719442030/1216934770957750464)
 
@@ -510,6 +510,8 @@ El 25 de julio de 2024, Take no Niwa compartió imágenes de los carteles de la 
 El 2 de agosto de 2024, momiji9823 contó en el chat del juego que se había incorporado al equipo de eventos. Durante los preparativos del festival de verano, el 15 de agosto, se anunció que Ohagi ayudaría a preparar los fuegos artificiales mientras se jugaba PvP, y miin2000 se ofreció a colaborar. [Incorporación al equipo de eventos](https://discord.com/channels/737538781024092170/737538781024092173/1268873747029430313) [Preparación de los fuegos artificiales](https://discord.com/channels/737538781024092170/737538781024092173/1273601146887606273) [Oferta de ayuda de miin2000](https://discord.com/channels/737538781024092170/737538781024092173/1273599122502455296)
 
 sh31415 anunció el festival de verano del 15 de agosto. Ese día, miin2000 informó a Yuri de que las primeras tres filas de fuegos artificiales estaban listas y consultó a usualparrot sobre los fuegos grandes de la cuarta fila. La transmisión oficial muestra el intercambio previo al lanzamiento. miin2000 dio las gracias a usualparrot por su ayuda y contó en el chat del juego que Take había hecho la skin del festival. [Anuncio del festival de verano](https://discord.com/channels/737538781024092170/774152638450237460/1272941342510546964) [Informe sobre la preparación de los fuegos artificiales](https://discord.com/channels/737538781024092170/737538781024092173/1273607090912362566) [Comprobación de los fuegos grandes](https://discord.com/channels/737538781024092170/737538781024092173/1273607258609287251) [Agradecimiento a usualparrot](https://discord.com/channels/737538781024092170/737538781024092173/1273611975695536140) [Crédito de la skin del festival](https://discord.com/channels/737538781024092170/737538781024092173/1273619022654607371)
+
+En el programa público de ese día, sekisei anunció un juego de persecución, el juego de transmisión de mensajes por abstracción mínima, un torneo de PvP bajo el agua, una carrera para conseguir objetos pedidos y un concurso de pesca por equipos. [Programa del festival de verano](https://discord.com/channels/737538781024092170/774152638450237460/1274280776619528214)
 
 En el festival de verano del 17 de agosto de 2024, sekisei presentó las reglas y los equipos del concurso de pesca y anunció su comienzo. sh presentó la Gran Búsqueda de Objetos, explicó cómo participar y al día siguiente compartió un video de la retransmisión oficial. En los registros de preparación del festival, sh indicó que Ohagi había construido el edificio del mercadillo. はっ explicó el funcionamiento y los equipos del juego de transmisión de mensajes por abstracción mínima. [Retransmisión oficial del juego de mensajes por abstracción mínima](https://www.youtube.com/live/Fy27JdYPero)
 
