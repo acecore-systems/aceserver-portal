@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:d9275ac9484f5ea289cfcc525962990cc3205dc316aec1a4855af06790b1fbb3
+sourceHash: sha256:a838246cad5bce4175b0aeb78ff49789385cd1125287c4d8f5580fc3cdf136ab
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -886,6 +886,8 @@ Im Juni 2022 erklärte yanyan_fafnir die Teilnahmebedingungen für den Wettbewer
 Am 1. Juni 2022 kündigte Hatt an, dass die neue Lobby beim Wiederaufbau des Servers gemeinsam mit den Spielenden entstehen sollte, und bat um Vorschläge zum Baumodus und Thema. Am 4. Juni folgte eine öffentliche Umfrage zu den vorgeschlagenen Themen. [Aufruf zum gemeinsamen Bau der neuen Lobby](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Abstimmung über das Lobbythema](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
 
 Im Juni 2022 stellte はっ in einem Thread ein Konzept für den Lobbybau vor. edamameRex_java schlug eine Anordnung nach dem Vorbild der früheren Lobby vor. Am 3. Juni schlug taka8621 vor, den Wechsel zur neuen Lobby selbst in das Szenario einzubauen. Als Alternative nannte taka8621 den Nachbau früherer Lobbys. [Konzept für den Lobbybau](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Vorschlag nach dem Vorbild der früheren Lobby](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Vorschläge zum Lobbywechsel und zu früheren Lobbys](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
+
+Yukke schlug eine schwebende Lobby vor, darunter einen Bereich im Nether-Stil mit einem Portal nach Azkaban. edamameRex_java regte an, eine schwebende Insel per Aufzug mit einem Unterwasserbereich zu verbinden. Moon\_666 schlug vor, erst die nötigen Funktionen zu sammeln und Platz für spätere Erweiterungen einzuplanen, bevor die Gesamtgestaltung festgelegt würde. [Vorschlag für eine schwebende Lobby mit Portal darunter](https://discord.com/channels/737538781024092170/981569254031769700/981574119554437180) [Aufzug zwischen Insel und Unterwasserbereich](https://discord.com/channels/737538781024092170/981569254031769700/981575804154699776) [Vorschlag für Funktionen und Erweiterungsfläche](https://discord.com/channels/737538781024092170/981569254031769700/981599177291235328)
 
 &#32313;&#28218;?&#24385; teilte eine Skizze einer schwebenden Insel in einer Unterwasserkuppel, und edamameRex_java ergänzte ein Bild aus dem Spiel mit einem Glasbau unter Wasser. Moon_666 teilte zwei Aquariumbilder als Anregung. &#12356;&#12396;&#12397;&#12371; steuerte Bilder mit verschneiten schwebenden Inseln und einem spiralförmigen Turm bei. [Skizze der Unterwasserkuppel](https://discord.com/channels/737538781024092170/981569254031769700/981586163057963018) [Glasbau unter Wasser](https://discord.com/channels/737538781024092170/981569254031769700/981592501246890065) [Aquariumbilder als Anregung](https://discord.com/channels/737538781024092170/981569254031769700/982240799070760980) [Verschneite schwebende Inseln](https://discord.com/channels/737538781024092170/981569254031769700/981857714810552341) [Turmbild als Anregung](https://discord.com/channels/737538781024092170/981569254031769700/982612514149924925)
 

@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:d9275ac9484f5ea289cfcc525962990cc3205dc316aec1a4855af06790b1fbb3
+sourceHash: sha256:a838246cad5bce4175b0aeb78ff49789385cd1125287c4d8f5580fc3cdf136ab
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -886,6 +886,8 @@ Em junho de 2022, yanyan_fafnir explicou as regras para participar do concurso d
 Em 1º de junho de 2022, Hatt anunciou que o novo lobby seria construído com os jogadores durante a reconstrução do servidor e pediu sugestões para o modo de construção e o tema. Em 4 de junho, foi aberta uma votação pública entre os temas propostos. [Convite para construir o novo lobby em conjunto](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Votação sobre o tema do lobby](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
 
 Em junho de 2022, はっ compartilhou uma ideia em uma discussão sobre a construção do lobby. edamameRex_java propôs um layout inspirado no lobby anterior. Em 3 de junho, taka8621 propôs incorporar a própria mudança para o novo lobby ao cenário ou recriar lobbies de épocas anteriores. [Conceito para a construção do lobby](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Proposta inspirada no lobby anterior](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Propostas para a mudança de lobby e os lobbies anteriores](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
+
+Yukke sugeriu um lobby flutuante com uma área no estilo do Nether e um portal para Azkaban logo abaixo. edamameRex_java propôs ligar uma ilha flutuante a uma área submersa por elevador. Moon\_666 sugeriu listar as funções necessárias e reservar espaço para futuras ampliações antes de definir o desenho geral. [Proposta de lobby flutuante e portal no nível inferior](https://discord.com/channels/737538781024092170/981569254031769700/981574119554437180) [Elevador entre a ilha e a área submersa](https://discord.com/channels/737538781024092170/981569254031769700/981575804154699776) [Proposta de funções e espaço para ampliação](https://discord.com/channels/737538781024092170/981569254031769700/981599177291235328)
 
 &#32313;&#28218;?&#24385; compartilhou um esboço de uma ilha flutuante dentro de uma cúpula submersa, e edamameRex_java acrescentou uma imagem do jogo com uma estrutura de vidro debaixo d’água. Moon_666 compartilhou duas imagens de aquários como referência, e &#12356;&#12396;&#12397;&#12371; compartilhou referências de ilhas flutuantes nevadas e de uma torre em espiral. [Esboço da cúpula submersa](https://discord.com/channels/737538781024092170/981569254031769700/981586163057963018) [Estrutura de vidro debaixo d’água](https://discord.com/channels/737538781024092170/981569254031769700/981592501246890065) [Imagens de aquários como referência](https://discord.com/channels/737538781024092170/981569254031769700/982240799070760980) [Ilhas flutuantes nevadas](https://discord.com/channels/737538781024092170/981569254031769700/981857714810552341) [Imagem de referência da torre](https://discord.com/channels/737538781024092170/981569254031769700/982612514149924925)
 

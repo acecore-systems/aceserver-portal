@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:d9275ac9484f5ea289cfcc525962990cc3205dc316aec1a4855af06790b1fbb3
+sourceHash: sha256:a838246cad5bce4175b0aeb78ff49789385cd1125287c4d8f5580fc3cdf136ab
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -886,6 +886,8 @@ In June 2022, yanyan_fafnir explained how to enter the floating-island contest t
 On June 1, 2022, Hatt announced plans to build a new lobby with players as part of rebuilding the server and asked for input on the building mode and theme. A public poll on the proposed lobby themes followed on June 4. [Call for help and ideas for the new lobby](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Public poll on lobby themes](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
 
 In June 2022, はっ shared a lobby concept in a thread about the build. edamameRex_java suggested a layout inspired by the earlier lobby. On June 3, taka8621 suggested making the move to the new lobby part of its premise or recreating lobbies from earlier periods. [Lobby concept](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Proposal inspired by the earlier lobby](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Proposals for the new lobby and earlier lobbies](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
+
+Yukke suggested a lobby floating in the sky, with a Nether-style area and a gate to Azkaban below it. edamameRex_java proposed an elevator between a floating island and an underwater area. Moon\_666 suggested listing the functions the lobby needed and reserving space for future additions before settling on the overall design. [Sky lobby and lower gate proposal](https://discord.com/channels/737538781024092170/981569254031769700/981574119554437180) [Elevator between the island and the underwater area](https://discord.com/channels/737538781024092170/981569254031769700/981575804154699776) [Proposal for features and room to expand](https://discord.com/channels/737538781024092170/981569254031769700/981599177291235328)
 
 &#32313;&#28218;?&#24385; shared a sketch of a floating island under a submerged dome, and edamameRex_java added an in-game picture of an underwater glass structure. Moon_666 shared two aquarium reference images, and &#12356;&#12396;&#12397;&#12371; shared references showing snowy floating islands and a spiral tower. [Underwater dome sketch](https://discord.com/channels/737538781024092170/981569254031769700/981586163057963018) [Underwater glass structure](https://discord.com/channels/737538781024092170/981569254031769700/981592501246890065) [Aquarium reference images](https://discord.com/channels/737538781024092170/981569254031769700/982240799070760980) [Snowy floating islands](https://discord.com/channels/737538781024092170/981569254031769700/981857714810552341) [Tower reference image](https://discord.com/channels/737538781024092170/981569254031769700/982612514149924925)
 

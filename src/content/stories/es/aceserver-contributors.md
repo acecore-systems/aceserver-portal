@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:d9275ac9484f5ea289cfcc525962990cc3205dc316aec1a4855af06790b1fbb3
+sourceHash: sha256:a838246cad5bce4175b0aeb78ff49789385cd1125287c4d8f5580fc3cdf136ab
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -886,6 +886,8 @@ En junio de 2022, yanyan_fafnir explicó cómo participar en el concurso de isla
 El 1 de junio de 2022, Hatt anunció que el nuevo vestíbulo se construiría con los jugadores como parte de la reconstrucción del servidor y pidió opiniones sobre el modo de construcción y el tema. El 4 de junio se abrió una encuesta pública para elegir entre las propuestas. [Convocatoria para colaborar en el nuevo vestíbulo](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Encuesta sobre el tema del vestíbulo](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
 
 En junio de 2022, はっ compartió su idea en un hilo dedicado al diseño del vestíbulo. edamameRex_java propuso un diseño inspirado en el vestíbulo anterior. El 3 de junio, taka8621 sugirió integrar el traslado al nuevo vestíbulo en la ambientación o recrear vestíbulos de etapas anteriores. [Propuesta de diseño del vestíbulo](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Propuesta inspirada en el vestíbulo anterior](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Propuestas sobre el traslado y los vestíbulos anteriores](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
+
+Yukke propuso un vestíbulo flotante con una zona al estilo del Nether y un portal a Azkaban debajo. edamameRex_java planteó conectar una isla flotante con una zona submarina mediante un ascensor. Moon\_666 sugirió hacer primero una lista de las funciones necesarias y reservar espacio para futuras ampliaciones antes de decidir el diseño general. [Propuesta de vestíbulo flotante y portal inferior](https://discord.com/channels/737538781024092170/981569254031769700/981574119554437180) [Ascensor entre la isla y la zona submarina](https://discord.com/channels/737538781024092170/981569254031769700/981575804154699776) [Propuesta de funciones y espacio para ampliar](https://discord.com/channels/737538781024092170/981569254031769700/981599177291235328)
 
 &#32313;&#28218;?&#24385; compartió un boceto de una isla flotante dentro de una cúpula submarina, y edamameRex_java añadió una captura de una estructura de cristal bajo el agua. Moon_666 compartió dos imágenes de acuarios como referencia, e &#12356;&#12396;&#12397;&#12371; aportó imágenes de islas flotantes nevadas y de una torre en espiral. [Boceto de la cúpula submarina](https://discord.com/channels/737538781024092170/981569254031769700/981586163057963018) [Estructura de cristal bajo el agua](https://discord.com/channels/737538781024092170/981569254031769700/981592501246890065) [Imágenes de acuarios como referencia](https://discord.com/channels/737538781024092170/981569254031769700/982240799070760980) [Islas flotantes nevadas](https://discord.com/channels/737538781024092170/981569254031769700/981857714810552341) [Imagen de referencia de una torre](https://discord.com/channels/737538781024092170/981569254031769700/982612514149924925)
 

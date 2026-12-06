@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:d9275ac9484f5ea289cfcc525962990cc3205dc316aec1a4855af06790b1fbb3
+sourceHash: sha256:a838246cad5bce4175b0aeb78ff49789385cd1125287c4d8f5580fc3cdf136ab
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-06T00:00:00+09:00
 tags:
@@ -886,6 +886,8 @@ En juin 2022, yanyan_fafnir a expliqué comment participer au concours d’îles
 Le 1er juin 2022, Hatt a annoncé que le nouveau hall serait construit avec les joueurs dans le cadre de la reconstruction du serveur et a demandé leur avis sur le mode de construction et le thème. Le 4 juin, un sondage public a été ouvert pour départager les thèmes proposés. [Appel à la construction collective du hall](https://discord.com/channels/737538781024092170/774152638450237460/981569443622699049) [Sondage sur le thème du hall](https://discord.com/channels/737538781024092170/779569416438415421/982646198211059743)
 
 En juin 2022, はっ a présenté son idée dans un fil consacré à la conception du hall. edamameRex_java a proposé un agencement inspiré du hall précédent. Le 3 juin, taka8621 a proposé d’intégrer le passage au nouveau hall dans son scénario, ou de recréer les halls d’époques précédentes. [Concept pour la construction du hall](https://discord.com/channels/737538781024092170/981569254031769700/981569389306466354) [Proposition inspirée du hall précédent](https://discord.com/channels/737538781024092170/981569254031769700/981572980993847466) [Propositions sur le passage au nouveau hall et les anciens halls](https://discord.com/channels/737538781024092170/981569254031769700/982223863800823808)
+
+Yukke a proposé un lobby flottant avec, en dessous, une zone inspirée du Nether et un portail vers Azkaban. edamameRex_java a suggéré de relier une île flottante à une zone sous-marine par un ascenseur. Moon\_666 a proposé de lister les fonctions nécessaires et de réserver de la place pour les futurs ajouts avant d’arrêter le plan d’ensemble. [Proposition de lobby flottant et de portail en contrebas](https://discord.com/channels/737538781024092170/981569254031769700/981574119554437180) [Ascenseur entre l’île et la zone sous-marine](https://discord.com/channels/737538781024092170/981569254031769700/981575804154699776) [Proposition sur les fonctions et la place à réserver](https://discord.com/channels/737538781024092170/981569254031769700/981599177291235328)
 
 &#32313;&#28218;?&#24385; a partagé un croquis d’île flottante sous un dôme immergé, et edamameRex_java a ajouté une capture d’une structure de verre sous l’eau. Moon_666 a partagé deux références d’aquariums, et &#12356;&#12396;&#12397;&#12371; des images d’îles flottantes enneigées et d’une tour en spirale. [Croquis du dôme immergé](https://discord.com/channels/737538781024092170/981569254031769700/981586163057963018) [Structure de verre sous l’eau](https://discord.com/channels/737538781024092170/981569254031769700/981592501246890065) [Images d’aquariums servant de référence](https://discord.com/channels/737538781024092170/981569254031769700/982240799070760980) [Îles flottantes enneigées](https://discord.com/channels/737538781024092170/981569254031769700/981857714810552341) [Image de référence pour la tour](https://discord.com/channels/737538781024092170/981569254031769700/982612514149924925)
 
