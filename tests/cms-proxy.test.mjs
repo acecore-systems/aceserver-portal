@@ -52,6 +52,8 @@ const contentPath =
 const validContentBase64 = (
   await readFile(new URL(`../${contentPath}`, import.meta.url))
 ).toString('base64')
+const pendingTranslationPath = 'src/i18n/pending-translations.json'
+const translationModulePath = 'src/i18n/translations.ts'
 const validPngBase64 = Buffer.from([
   0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0x00, 0x00, 0x00, 0x0d, 0x49,
   0x48, 0x44, 0x52, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01, 0x08, 0x02,
@@ -569,6 +571,11 @@ test('Sveltia CMS 0.191のcontent queryをCMS対象blobだけ許可する', asyn
 
 test('画像と本文をexpected HEAD付きの1 commitでmainへ直接保存する', async () => {
   const calls = []
+  const changed = JSON.parse(
+    Buffer.from(validContentBase64, 'base64').toString('utf8'),
+  )
+  changed.pageName = '日本語見出しを編集'
+  const changedBase64 = Buffer.from(JSON.stringify(changed)).toString('base64')
 
   mockGitHub(async (url, init, body) => {
     calls.push({ url, init, body })
@@ -587,8 +594,25 @@ test('画像と本文をexpected HEAD付きの1 commitでmainへ直接保存す�
       assert.equal(body.variables.input.expectedHeadOid, mainSha)
       assert.deepEqual(
         body.variables.input.fileChanges.additions.map(({ path }) => path),
-        ['public/uploads/example.png', contentPath],
+        ['public/uploads/example.png', contentPath, pendingTranslationPath],
       )
+      const pending = JSON.parse(
+        Buffer.from(
+          body.variables.input.fileChanges.additions.at(-1).contents,
+          'base64',
+        ).toString('utf8'),
+      )
+      assert.equal(pending.version, 1)
+      assert.deepEqual(pending.stories, {})
+      assert.notEqual(
+        pending.fixed.previousSourceHash,
+        pending.fixed.sourceHash,
+      )
+      assert.equal(
+        pending.fixed.previousSources[contentPath],
+        Buffer.from(validContentBase64, 'base64').toString('utf8'),
+      )
+      assert.equal(isAllowedCmsWritePath(pendingTranslationPath), false)
       assert.match(body.variables.input.message.body, /CMS editor: @editor/)
       assert.match(
         body.variables.input.message.body,
@@ -629,7 +653,7 @@ test('画像と本文をexpected HEAD付きの1 commitでmainへ直接保存す�
               },
               {
                 path: contentPath,
-                contents: validContentBase64,
+                contents: changedBase64,
               },
             ],
             deletions: [],
@@ -654,7 +678,16 @@ test('画像と本文をexpected HEAD付きの1 commitでmainへ直接保存す�
 })
 
 test('commit応答が不明でも固有ID付きmain commitから成功応答へ復旧する', async () => {
-  const contentBlobSha = gitBlobOid(validContentBase64)
+  const request = graphqlRequest()
+  const payload = await request.json()
+  const input = payload.variables.input.fileChanges.additions[0]
+  const edited = JSON.parse(
+    Buffer.from(input.contents, 'base64').toString('utf8'),
+  )
+  edited.pageName = '復旧を検証する日本語'
+  input.contents = Buffer.from(JSON.stringify(edited)).toString('base64')
+  const contentBlobSha = gitBlobOid(input.contents)
+  let internalBlobSha
   let requestId = ''
   let mutationCount = 0
 
@@ -665,6 +698,9 @@ test('commit応答が不明でも固有ID付きmain commitから成功応答へ�
 
     if (url.endsWith('/graphql')) {
       mutationCount += 1
+      const internal = body.variables.input.fileChanges.additions.at(-1)
+      assert.equal(internal.path, pendingTranslationPath)
+      internalBlobSha = gitBlobOid(internal.contents)
       requestId = body.variables.input.message.body
         .split('\n')
         .find((line) => line.startsWith('CMS-Request-ID: '))
@@ -688,7 +724,10 @@ test('commit応答が不明でも固有ID付きmain commitから成功応答へ�
     if (url.endsWith(`/commits/${topicSha}?per_page=100`)) {
       return jsonResponse({
         sha: topicSha,
-        files: [{ filename: contentPath, status: 'modified' }],
+        files: [
+          { filename: contentPath, status: 'modified' },
+          { filename: pendingTranslationPath, status: 'modified' },
+        ],
       })
     }
 
@@ -703,6 +742,12 @@ test('commit応答が不明でも固有ID付きmain commitから成功応答へ�
             sha: contentBlobSha,
             type: 'blob',
           },
+          {
+            mode: '100644',
+            path: pendingTranslationPath,
+            sha: internalBlobSha,
+            type: 'blob',
+          },
         ],
       })
     }
@@ -710,7 +755,9 @@ test('commit応答が不明でも固有ID付きmain commitから成功応答へ�
     throw new Error(`Unexpected GitHub request: ${url}`)
   })
 
-  const response = await handleGraphql({ request: graphqlRequest() })
+  const response = await handleGraphql({
+    request: graphqlRequest({ variables: payload.variables }),
+  })
   const result = await response.json()
 
   assert.equal(response.status, 200)
@@ -1110,6 +1157,36 @@ function mockGitHub(
       })
     }
 
+    if (
+      url.endsWith('/graphql') &&
+      body.query?.includes('query CmsTranslationBaseline')
+    ) {
+      const repository = {}
+      const blob = async (file) => ({
+        text: await readFile(new URL('../' + file, import.meta.url), 'utf8'),
+        isTruncated: false,
+      })
+      for (const directory of ['pages', 'site']) {
+        const dir = 'src/content/' + directory
+        assert.ok(body.query.includes(mainSha + ':' + dir))
+        repository[directory] = {
+          entries: await Promise.all(
+            (await readdir(new URL('../' + dir, import.meta.url)))
+              .filter((file) => file.endsWith('.json'))
+              .map(async (name) => ({
+                name,
+                type: 'blob',
+                object: await blob(dir + '/' + name),
+              })),
+          ),
+        }
+      }
+      assert.ok(body.query.includes(mainSha + ':' + translationModulePath))
+      assert.ok(body.query.includes(mainSha + ':' + pendingTranslationPath))
+      repository.translations = await blob(translationModulePath)
+      repository.pending = await blob(pendingTranslationPath)
+      return jsonResponse({ data: { repository } })
+    }
     return handler(url, init, body)
   }
 }

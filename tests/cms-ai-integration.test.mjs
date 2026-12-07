@@ -42,6 +42,10 @@ test('CMS AIは共通会話UIとService Bindingだけをサイトへ組み込む
   assert.match(workflow, /pull-requests: write/)
   assert.match(workflow, /persist-credentials: false/)
   assert.match(workflow, /timeout-minutes: 45/)
-  assert.match(workflow, /acecore-systems\/cms-ai\/runner@v1/)
+  assert.match(
+    workflow,
+    /acecore-systems\/cms-ai\/runner@[a-f0-9]{40}(?:\r?\n|$)/u,
+  )
+  assert.match(workflow, /prepare-portal-translations:\s*'true'/u)
   assert.doesNotMatch(workflow, /pr merge|auto.?merge/i)
 })

@@ -23,7 +23,7 @@ on:
         required: false
         type: string
       dry_run:
-        description: Print the task without calling the Copilot agent API
+        description: Print the existing task without calling any model API
         required: false
         default: false
         type: boolean
@@ -34,6 +34,7 @@ permissions:
 
 jobs:
   create-translation-task:
+    if: vars.PORTAL_OPENAI_TRANSLATION_ENABLED != 'true' || inputs.dry_run
     runs-on: ubuntu-latest
 
     steps:
@@ -61,3 +62,43 @@ jobs:
           INPUT_CHANGED_FILES: ${{ inputs.changed_files }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
         run: node scripts/create-translation-task.mjs
+
+  submit-translation-batch:
+    if: github.ref == 'refs/heads/main' && vars.PORTAL_OPENAI_TRANSLATION_ENABLED == 'true' && !inputs.dry_run
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out trusted main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Create repository-local translation app token
+        id: app
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.TRANSLATION_BOT_CLIENT_ID }}
+          private-key: ${{ secrets.TRANSLATION_BOT_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: read
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - run: npm ci
+
+      - name: Submit translation Batch
+        env:
+          OPENAI_TRANSLATION_API_KEY: ${{ secrets.OPENAI_TRANSLATION_API_KEY }}
+          PORTAL_TRANSLATION_CONTRACT_SECRET: ${{ secrets.PORTAL_TRANSLATION_CONTRACT_SECRET }}
+          GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          GITHUB_EVENT_BEFORE: ${{ github.event.before }}
+          INPUT_BASE_SHA: ${{ inputs.base_sha }}
+          INPUT_HEAD_SHA: ${{ inputs.head_sha }}
+          INPUT_CHANGED_FILES: ${{ inputs.changed_files }}
+        run: node scripts/openai-translation-batch.mjs submit

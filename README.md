@@ -68,6 +68,8 @@ Storiesの新規執筆と改訂は、[読みものの執筆・参考リンク・
 
 ### 翻訳PRの自動検証とマージ
 
+通常の編集では日本語原本を編集し、npm run prepare:translation で引継ぎ記録を作ります。既存訳を保持したままPRを統合すると自動で翻訳を依頼します。
+
 CMSが日本語正本を`main`へ直接保存すると、`Create Translation Task`がCopilotへ
 8言語の追従PRを依頼します。`Merge Translation PR`は、Copilotの署名済みactor、
 同一repositoryの`copilot/` branch、固定タイトル、タスク生成時に記録した日本語正本の

@@ -13,10 +13,11 @@
 
 ## Stories の執筆
 
-`src/content/stories/` の新規記事・改訂では、[読みものの執筆・参考リンク・公開方針](docs/04_運用設計/05_読みものの執筆・参考リンク・公開方針.md)を読む。参加・遊び方・トラブルなど読者の疑問に答え、関連する参考URLをSEO改善の標準施策として掲載する。過去の出来事と現在の案内を分け、WIKIの可変情報を複製しない。変更した内容は8言語とsourceHashにも反映する。
+`src/content/stories/` の新規記事・改訂では、[読みものの執筆・参考リンク・公開方針](docs/04_運用設計/05_読みものの執筆・参考リンク・公開方針.md)を読む。参加・遊び方・トラブルなど読者の疑問に答え、関連する参考URLをSEO改善の標準施策として掲載する。過去の出来事と現在の案内を分け、WIKIの可変情報を複製しない。通常は日本語正本だけを編集し、npm run prepare:translation で引継ぎ記録を生成する。翻訳本文と既存の sourceHash は維持し、main 統合後に既存の翻訳処理へ渡す。多言語の更新を明示されたときは、対象訳を更新して通常の翻訳検証を通す。
 
 ## CMS とコンテンツ
 
+- 固定ページの通常編集も日本語正本を変更し、npm run prepare:translation で自動翻訳へ引き継ぐ。固定ルートの追加・削除はルートとリンクの移行を明示する。
 - CMS 編集対象は `src/content/pages/*.json` と `src/content/site/*.json` を正とする。
 - CMS JSONはGitHub GraphQL readで本文が省略されない448 KiB以下に限定し、runtime validatorと回帰テストの上限を同期する。
 - CMS content の shape は `src/content.config.ts` の Astro Content Collections schema に合わせる。
@@ -24,11 +25,11 @@
 - 公開 URL は `slug` ベースの route を正とし、CMS editable content に `path` を戻さない。
 - `main` は本番ソースの唯一の正とし、Cloudflare Pages の production deploy 元も GitHub 連携の `main` にする。
 - CMSログインはAcecoreID / Accessで統一する。署名済み連携GitHub数値IDからrepositoryの現在push権限を毎回照合し、共通admin権限で置き換えない。
-- CMS のpublication branchは `main` にし、同一originのREST / GraphQL proxyがGitHub user、repository権限、書き込みpath、最新HEADを検証して、CMS管理対象だけをexpected HEAD付きの1 commitで `main` へ直接保存する。
+- CMS のpublication branchは `main` にし、同一originのREST / GraphQL proxyがGitHub user、repository権限、書き込みpath、最新HEADを検証して、CMS管理対象とproxyが生成する翻訳引継ぎだけをexpected HEAD付きの1 commitで `main` へ直接保存する。
 - Sveltia CMSではEditorial Workflowが未実装のため、`publish_mode: editorial_workflow` の設定だけで保存経路を成立させたと判断しない。
 - Cherry / HattのCloudflare Access認証型とは認証情報とbackend actorを共用しない。content-only制約とatomicなdirect commitという書き込み方針だけを揃える。
 - `cms-content` のような恒久的な CMS 投稿受け皿 branch は使わない。
-- source code、schema、CMS設定、workflowの変更はPRとCIを通して `main` に入れる。direct commitはproxy allowlist内のCMSコンテンツとメディアだけに限定する。
+- source code、schema、CMS設定、workflowの変更はPRとCIを通して `main` に入れる。direct commitはproxy allowlist内のCMSコンテンツとメディア、およびproxy自身が補う翻訳引継ぎに限定する。
 - GitHub Appはrepository単位で分離する。Portal専用WorkerがContents writeだけの短期installation tokenを発行し、PagesはPrivate Service Bindingで取得する。App private keyはPagesへ配布しない。
 
 ## 検証
