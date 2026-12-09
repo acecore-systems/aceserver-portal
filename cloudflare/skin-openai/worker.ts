@@ -1,4 +1,4 @@
-import { isMetaSkinDesignModel } from '../../config/skin-design-model.ts'
+import { resolveMetaSkinDesignModel } from '../../config/skin-design-model.ts'
 
 type Env = { META_API_KEY_STORE?: { get(): Promise<string> } }
 
@@ -42,7 +42,6 @@ function isSkinRequest(value: unknown): value is Record<string, unknown> {
         'stream',
       ].includes(key),
     ) &&
-    isMetaSkinDesignModel(body.model) &&
     body.max_completion_tokens === 12_000 &&
     body.reasoning_effort === 'medium' &&
     body.store === false &&
@@ -76,6 +75,8 @@ export default {
       return new Response(null, { status: 400 })
     }
     if (!isSkinRequest(parsed)) return new Response(null, { status: 400 })
+    const model = resolveMetaSkinDesignModel(parsed.model)
+    if (!model) return new Response(null, { status: 400 })
 
     let apiKey: string
     try {
@@ -92,7 +93,7 @@ export default {
           Authorization: `Bearer ${apiKey}`,
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(parsed),
+        body: JSON.stringify({ ...parsed, model }),
         signal: AbortSignal.timeout(240_000),
       })
       if (!response.ok) {
