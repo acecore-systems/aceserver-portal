@@ -12,10 +12,8 @@ export function selectedSkinDesignModel(): string | null {
     : null
 }
 
-export function isMetaSkinDesignModel(model: unknown): model is string {
-  // Existing installations can explicitly pin the supported pre-policy model.
-  return (
-    typeof model === 'string' &&
-    (model === selectedSkinDesignModel() || model === 'muse-ember-1.0')
-  )
+export function resolveMetaSkinDesignModel(model: unknown): string | null {
+  const selected = selectedSkinDesignModel()
+  // An older Pages deployment or environment can still name the previous model.
+  return model === selected || model === 'muse-ember-1.0' ? selected : null
 }
