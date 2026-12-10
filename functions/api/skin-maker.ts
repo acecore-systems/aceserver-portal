@@ -1,5 +1,5 @@
 import {
-  isMetaSkinDesignModel,
+  resolveMetaSkinDesignModel,
   selectedSkinDesignModel,
 } from '../../config/skin-design-model.ts'
 import {
@@ -56,7 +56,7 @@ function available(env: SkinEnv) {
     !!env.SKIN_QUOTA_SALT &&
     (isWorkersSkinModel(model)
       ? !!env.AI
-      : isMetaSkinDesignModel(model) && !!env.SKIN_OPENAI_SERVICE) &&
+      : !!resolveMetaSkinDesignModel(model) && !!env.SKIN_OPENAI_SERVICE) &&
     !!env.SEARCH_RATE_LIMIT_DB &&
     !!env.SKIN_TURNSTILE_SITE_KEY
   )
@@ -78,7 +78,8 @@ async function generateDesign(
       signal: AbortSignal.timeout(240_000),
     })
   }
-  if (!isMetaSkinDesignModel(model) || !env.SKIN_OPENAI_SERVICE)
+  const metaModel = resolveMetaSkinDesignModel(model)
+  if (!metaModel || !env.SKIN_OPENAI_SERVICE)
     throw new Error('ai_configuration')
   const response = await env.SKIN_OPENAI_SERVICE.fetch(
     'https://skin-openai.internal/v1/chat',
@@ -87,7 +88,7 @@ async function generateDesign(
       headers: {
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ model, ...modelInput(input) }),
+      body: JSON.stringify({ model: metaModel, ...modelInput(input) }),
       signal: AbortSignal.timeout(240_000),
     },
   )
