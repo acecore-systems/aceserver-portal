@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
+sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -650,6 +650,8 @@ sekisei는 당일 공개 일정에서 술래잡기, 최소 추상화 메시지 �
 설산 경주에서 참가자들은 한 명씩 보트를 타고 얼음 코스를 달려 기록을 겨뤘습니다. 방송에서는 CPsinzin이 1위로 발표됐습니다. [설산 보트 경주](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [1위 발표](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
 
 눈싸움은 최대 네 팀이 참가하며, 보통 5분 동안 얻은 점수의 합계로 승부를 가린다고 설명했습니다. 상대를 얼리거나 쓰러뜨리고 보너스 눈 골렘을 쓰러뜨리면 점수를 얻을 수 있습니다. 삽으로 얼어붙은 팀원을 해동할 수도 있습니다. [눈싸움 규칙 설명](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
+
+눈싸움이 재개된 뒤에는 CPsinzin과 izaiza28이 경기하는 모습이 보입니다. 경기 종료 시점의 게임 채팅에는 Harubie, taiyaki5190, YMDa3, \_BE\_coiny9860가 빨간 팀 선수로 표시됐습니다. [재개된 눈싸움 경기](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5866s) [경기 종료 시 채팅에 표시된 빨간 팀 이름](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s)
 
 눈싸움 녹화에서는 경기장에 보이는 노트르담 대성당을 야마다가 지은 건축물로 소개했습니다. [야마다가 지은 노트르담 대성당](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

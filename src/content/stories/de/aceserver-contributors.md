@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
+sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -650,6 +650,8 @@ Beim Event Ende 2025 halfen ハルビィ, セキセイ und タケ beim Rennen im
 Beim Rennen im Schneegebirge fuhren die Teilnehmenden einzeln mit Booten über eine Eisstrecke und kämpften um die beste Zeit. In der Übertragung wurde CPsinzin als Erstplatzierter genannt. [Bootsrennen im Schneegebirge](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [Bekanntgabe des ersten Platzes](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
 
 Laut der Regelerklärung zur Schneeballschlacht konnten bis zu vier Teams antreten. Wer in der normalerweise fünfminütigen Runde die meisten Punkte erzielte, gewann. Das Einfrieren oder Besiegen gegnerischer Spieler sowie das Besiegen von Bonus-Schneegolems brachte Punkte. Eingefrorene Teammitglieder konnten mit einer Schaufel aufgetaut werden. [Regeln der Schneeballschlacht](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
+
+In der neu gestarteten Schneeballschlacht sind CPsinzin und izaiza28 im Spiel zu sehen. Beim Spielende erscheinen Harubie, taiyaki5190, YMDa3 und \_BE\_coiny9860 im Spielchat als Mitglieder des roten Teams. [Spiel nach dem Neustart](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5866s) [Namen des roten Teams im Chat zum Spielende](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s)
 
 In der Aufzeichnung der Schneeballschlacht wurde die am Veranstaltungsort sichtbare Kathedrale Notre-Dame als Bauwerk von Yamada vorgestellt. [Vorstellung von Yamadas Kathedrale Notre-Dame](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

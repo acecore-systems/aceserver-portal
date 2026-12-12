@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
+sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -650,6 +650,8 @@ En el evento de finales de 2025, ハルビィ, セキセイ y タケ ayudaron co
 En la carrera en la montaña nevada, los participantes recorrieron uno por uno un circuito de hielo en bote y compitieron por el mejor tiempo. En la retransmisión se anunció a CPsinzin como ganador. [Carrera de botes en la montaña nevada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [Anuncio del primer puesto](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
 
 Según las reglas de la batalla de bolas de nieve, podían participar hasta cuatro equipos y ganaba el que sumara más puntos en una partida que normalmente duraba cinco minutos. Se obtenían puntos al congelar o derrotar a rivales y al derrotar a gólems de nieve de bonificación. Los jugadores podían descongelar a un compañero con una pala. [Explicación de las reglas de la batalla de bolas de nieve](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
+
+Tras reiniciarse la batalla de bolas de nieve, se ve a CPsinzin e izaiza28 en plena partida. Al final, el chat del juego muestra a Harubie, taiyaki5190, YMDa3 y \_BE\_coiny9860 como integrantes del equipo rojo. [Partida tras el reinicio](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5866s) [Nombres del equipo rojo en el chat al final de la partida](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s)
 
 En la grabación de la batalla de bolas de nieve, la catedral de Notre-Dame que aparece en el recinto se presentó como una construcción de Yamada. [Presentación de la catedral de Notre-Dame de Yamada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

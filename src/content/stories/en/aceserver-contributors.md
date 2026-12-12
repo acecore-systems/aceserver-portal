@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
+sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -650,6 +650,8 @@ For the event at the end of 2025, ハルビィ, セキセイ and タケ helped w
 In the snowy mountain race, players took turns driving boats along an ice course and competed for the fastest time. The broadcast announced CPsinzin as the first-place finisher. [Snowy mountain boat race](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [First-place announcement](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
 
 The snowball fight rules allowed up to four teams, with the highest total score winning a match that usually lasted five minutes. Freezing or defeating opponents and defeating bonus snow golems earned points. Players could use a shovel to thaw a frozen teammate. [Snowball fight rules](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
+
+CPsinzin and izaiza28 are visible playing in the snowball match after it restarted. At the end of the match, in-game chat shows Harubie, taiyaki5190, YMDa3, and \_BE\_coiny9860 playing for the red team. [Play after the restart](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5866s) [Red team names in the end-of-match chat](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s)
 
 In the snowball match recording, the Notre-Dame Cathedral seen at the venue was introduced as Yamada’s build. [Showcase of Yamada’s Notre-Dame Cathedral](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

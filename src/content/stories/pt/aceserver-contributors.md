@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
+sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -650,6 +650,8 @@ No evento do fim de 2025, ハルビィ, セキセイ e タケ ajudaram na corrid
 Na corrida na montanha nevada, os participantes percorreram de barco, um por vez, um circuito de gelo e disputaram o menor tempo. A transmissão anunciou CPsinzin em primeiro lugar. [Corrida de barcos na montanha nevada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [Anúncio do primeiro lugar](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
 
 As regras da batalha de bolas de neve previam até quatro equipes e a vitória da equipe com mais pontos em uma partida que normalmente durava cinco minutos. Congelar ou derrotar adversários e derrotar golens de neve que valiam bônus rendia pontos. Era possível descongelar um colega de equipe com uma pá. [Explicação das regras da batalha de bolas de neve](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
+
+Depois que a batalha de bolas de neve recomeçou, a gravação mostra CPsinzin e izaiza28 jogando. No fim da partida, o chat do jogo mostra Harubie, taiyaki5190, YMDa3 e \_BE\_coiny9860 como integrantes da equipe vermelha. [Partida após o reinício](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5866s) [Nomes da equipe vermelha no chat ao fim da partida](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s)
 
 Na gravação da batalha de bolas de neve, a Catedral de Notre-Dame que aparece no local foi apresentada como uma construção de Yamada. [Apresentação da Catedral de Notre-Dame de Yamada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

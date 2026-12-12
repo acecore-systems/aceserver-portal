@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
+sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -650,6 +650,8 @@ Pour l’événement de fin 2025, ハルビィ, セキセイ et タケ ont aidé
 Lors de la course en montagne enneigée, les participants ont parcouru à tour de rôle un circuit de glace en bateau pour réaliser le meilleur temps. La diffusion a annoncé que CPsinzin avait terminé premier. [Course de bateaux en montagne enneigée](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [Annonce de la première place](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
 
 La bataille de boules de neige pouvait opposer jusqu’à quatre équipes. Le total de points départageait les équipes au bout d’une partie qui durait normalement cinq minutes. Geler ou éliminer des adversaires et vaincre des golems de neige bonus rapportait des points. Une pelle permettait de dégeler un coéquipier. [Explication des règles de la bataille de boules de neige](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
+
+Après le redémarrage de la bataille de boules de neige, on voit CPsinzin et izaiza28 jouer. À la fin de la manche, le chat du jeu affiche Harubie, taiyaki5190, YMDa3 et \_BE\_coiny9860 dans l’équipe rouge. [Partie après le redémarrage](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5866s) [Noms de l’équipe rouge dans le chat en fin de manche](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s)
 
 Dans la rediffusion du combat de boules de neige, la cathédrale Notre-Dame que l’on voit sur place a été présentée comme une construction de Yamada. [Présentation de la cathédrale Notre-Dame de Yamada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

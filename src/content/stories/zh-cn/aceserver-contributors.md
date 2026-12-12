@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
+sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -650,6 +650,8 @@ sekisei 在当天的公开公告中介绍了捉人游戏、最小抽象化传话
 雪山竞速中，参与者轮流驾船通过冰道，比拼用时。直播宣布 CPsinzin 获得第一名。 [雪山划船竞速](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [第一名公布](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
 
 雪球对战的规则说明提到，每场比赛最多有 4 支队伍，通常限时 5 分钟，按总分决胜。冰冻或击败对手、击败奖励雪傀儡都能得分。玩家可以用锹为冻住的队友解冻。 [雪球对战规则说明](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
+
+雪球对战重新开始后，录像中可以看到 CPsinzin 和 izaiza28 正在参赛。比赛结束时，游戏聊天中显示 Harubie、taiyaki5190、YMDa3 和 \_BE\_coiny9860 属于红队。 [重新开始后的雪球对战](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5866s) [比赛结束时聊天中显示的红队队员](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s)
 
 雪球对战的录像中，解说将画面中的巴黎圣母院介绍为山田建造的作品。 [山田建造的巴黎圣母院](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 
