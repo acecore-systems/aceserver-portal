@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
+sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -344,6 +344,8 @@ Im Abspann steht ゆり für Kamera, Schnitt und Regie. Die Spielerinnen und Spi
 Yuri schnitt das kurze Vorstellungsvideo des Servers, das der offizielle Kanal am 5. Mai veröffentlichte. In der Videobeschreibung wird Maou Damashii als Quelle der Soundeffekte genannt. [Von Yuri geschnittenes Vorstellungsvideo](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Quelle der Soundeffekte](https://maou.audio/)
 
 Im März 2023 erklärte Yukke, wie VIP-Zuschauerplätze reserviert werden konnten und was sie umfassten. Im April kommentierte entoYamKalRZO64 in einem archivierten Thread an der Pinnwand mehrere Streckenentwürfe und beschrieb, welcher am ehesten wie eine Rennstrecke aussah und welcher durch seine ungewöhnliche Form auffiel. entoYamKalRZO64 teilte zehn Entwürfe auf einer Geländekarte und eine Vorlage, auf der andere weitere Entwürfe einzeichnen konnten. [Hinweise zu den VIP-Plätzen](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Kommentar zu einem Streckenentwurf](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Vorlage für neue Entwürfe](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Kommentar zu einer ungewöhnlichen Streckenführung](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Ein auf der Geländekarte eingezeichneter Streckenentwurf](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Ein weiterer Streckenentwurf](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
+
+Am 1. Mai 2023 schlug entoYamKalRZO64 im Spielchat vor, Regeln für ein Zeitfahren aufzustellen. oisiisyouyu stimmte zu. Neben einem Standardlauf schlug entoYamKalRZO64 Kategorien vor, in denen man die Strecke verlassen oder sich kriechend fortbewegen durfte. Der Name der Strecke und die offizielle Einführung der Regeln sind unbestätigt. [Vorschlag für ein Zeitfahren](https://discord.com/channels/737538781024092170/737538781024092173/1102592210748313670) [Antwort von oisiisyouyu](https://discord.com/channels/737538781024092170/737538781024092173/1102592429271556226) [Vorgeschlagene Kategorien](https://discord.com/channels/737538781024092170/737538781024092173/1102592609840545823)
 
 Yukke erklärte auch den Weg durch das Rathausportal zum Zuschauerbereich und kündigte einen Weg aus Knochenblöcken als Markierung für den Veranstaltungstag an. [Weg zum Zuschauerbereich](https://discord.com/channels/737538781024092170/779569416438415421/1089539945758216334)
 

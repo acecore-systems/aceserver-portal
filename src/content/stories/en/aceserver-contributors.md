@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
+sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -344,6 +344,8 @@ The end credits name ゆり for filming, editing, and direction, the Aceserver p
 Yuri edited the short introduction to the server released on the official channel on May 5. The video description credits Maou Damashii for the sound effects. [Server introduction edited by Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Sound effects source](https://maou.audio/)
 
 In March 2023, Yukke posted instructions for reserving VIP spectator seats and explained what they included. In April, in an archived bulletin-board thread, entoYamKalRZO64 commented on proposed layouts, including which looked most like a circuit and which stood out for its unusual shape. entoYamKalRZO64 shared ten layouts drawn on a map of the terrain, along with a base map that others could draw on. [VIP seating instructions](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comments on a proposed layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Base map for new layouts](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comments on an unusual layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [One course design drawn on the terrain map](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Another course layout](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
+
+On May 1, 2023, entoYamKalRZO64 suggested drawing up time trial rules in the in-game chat, and oisiisyouyu agreed. Alongside a standard run, entoYamKalRZO64 proposed categories that allowed going off the course or used crawling. The course name and whether the rules were formally adopted remain unconfirmed. [Time trial proposal](https://discord.com/channels/737538781024092170/737538781024092173/1102592210748313670) [Reply from oisiisyouyu](https://discord.com/channels/737538781024092170/737538781024092173/1102592429271556226) [Proposed categories](https://discord.com/channels/737538781024092170/737538781024092173/1102592609840545823)
 
 Yukke also gave directions to the spectator venue through the city hall gate and said a bone-block path would mark the way on the day. [Directions to the spectator venue](https://discord.com/channels/737538781024092170/779569416438415421/1089539945758216334)
 

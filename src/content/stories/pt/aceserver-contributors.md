@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
+sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -344,6 +344,8 @@ Nos créditos finais, ゆり aparece como responsável pela filmagem, edição e
 Yuri editou a apresentação curta do servidor que o canal oficial publicou em 5 de maio. A descrição do vídeo credita os efeitos sonoros a Maou Damashii. [Apresentação do servidor editada por Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Fonte dos efeitos sonoros](https://maou.audio/)
 
 Em março de 2023, Yukke explicou como reservar lugares VIP para assistir e quais benefícios estavam incluídos. Em abril, num tópico arquivado do mural, entoYamKalRZO64 comentou os traçados propostos e indicou qual se parecia mais com um circuito e qual se destacava pelo formato incomum. entoYamKalRZO64 compartilhou dez traçados desenhados sobre um mapa do terreno, além de um mapa-base para desenhar outras propostas. [Orientações sobre os lugares VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comentário sobre um traçado proposto](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Mapa-base para novos traçados](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comentário sobre um traçado incomum](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Um traçado desenhado no mapa do terreno](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Outro traçado do circuito](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
+
+Em 1º de maio de 2023, entoYamKalRZO64 sugeriu no chat do jogo criar regras para uma prova contra o relógio, e oisiisyouyu concordou. Além de uma categoria normal, entoYamKalRZO64 propôs categorias em que seria permitido sair da pista ou em que os participantes avançariam rastejando. O nome da pista e a adoção oficial das regras seguem sem confirmação. [Proposta de prova contra o relógio](https://discord.com/channels/737538781024092170/737538781024092173/1102592210748313670) [Resposta de oisiisyouyu](https://discord.com/channels/737538781024092170/737538781024092173/1102592429271556226) [Categorias propostas](https://discord.com/channels/737538781024092170/737538781024092173/1102592609840545823)
 
 Yukke também explicou como chegar ao local dos espectadores pelo portal da prefeitura e avisou que um caminho de blocos de osso marcaria a rota no dia do evento. [Caminho para o local dos espectadores](https://discord.com/channels/737538781024092170/779569416438415421/1089539945758216334)
 

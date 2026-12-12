@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
+sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -344,6 +344,8 @@ Au générique de fin, ゆり est crédité pour la prise de vues, le montage et
 Yuri a monté la courte présentation du serveur publiée le 5 mai sur la chaîne officielle. La description de la vidéo indique que les effets sonores proviennent de Maou Damashii. [Présentation du serveur montée par Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Source des effets sonores](https://maou.audio/)
 
 En mars 2023, Yukke a expliqué comment réserver des places VIP pour les spectateurs et ce qu’elles comprenaient. En avril, dans un fil archivé du tableau d’affichage, entoYamKalRZO64 a commenté les tracés proposés et relevé celui qui ressemblait le plus à un circuit ainsi que celui qui se distinguait par sa forme inhabituelle. entoYamKalRZO64 a partagé dix tracés dessinés sur une carte du terrain ainsi qu’un fond de carte sur lequel ajouter d’autres tracés. [Informations sur les places VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Commentaire sur un tracé proposé](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Fond de carte pour de nouveaux tracés](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Commentaire sur un tracé inhabituel](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Un tracé dessiné sur la carte du terrain](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Un autre tracé du circuit](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
+
+Le 1er mai 2023, entoYamKalRZO64 a proposé dans le chat du jeu de définir les règles d’un contre-la-montre. oisiisyouyu a approuvé l’idée. En plus d’une catégorie standard, entoYamKalRZO64 a suggéré des catégories autorisant les sorties de piste ou imposant de se déplacer en rampant. Le nom du parcours et l’adoption officielle des règles restent à confirmer. [Proposition de contre-la-montre](https://discord.com/channels/737538781024092170/737538781024092173/1102592210748313670) [Réponse de oisiisyouyu](https://discord.com/channels/737538781024092170/737538781024092173/1102592429271556226) [Catégories proposées](https://discord.com/channels/737538781024092170/737538781024092173/1102592609840545823)
 
 Yukke a également indiqué comment rejoindre l’espace des spectateurs par le portail de la mairie. Un chemin en blocs d’os devait servir de repère le jour de l’événement. [Itinéraire vers l’espace des spectateurs](https://discord.com/channels/737538781024092170/779569416438415421/1089539945758216334)
 

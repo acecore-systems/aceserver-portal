@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
+sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -344,6 +344,8 @@ En los créditos finales, ゆり figura a cargo de la filmación, la edición y 
 Yuri editó el breve vídeo de presentación del servidor que el canal oficial publicó el 5 de mayo. La descripción del vídeo atribuye los efectos de sonido a Maou Damashii. [Presentación del servidor editada por Yuri](https://www.youtube.com/watch?v=rMmc6GhfNfE) [Fuente de los efectos de sonido](https://maou.audio/)
 
 En marzo de 2023, Yukke explicó cómo reservar localidades VIP para espectadores y qué incluían. En abril, en un hilo archivado del tablón, entoYamKalRZO64 comentó varios trazados propuestos y señaló cuál se parecía más a un circuito y cuál destacaba por su forma inusual. entoYamKalRZO64 compartió diez trazados dibujados sobre un mapa del terreno y un mapa base en el que se podían dibujar otros recorridos. [Instrucciones sobre las localidades VIP](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [Comentario sobre un trazado propuesto](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [Mapa base para otros recorridos](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [Comentario sobre un trazado inusual](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [Un trazado dibujado sobre el mapa del terreno](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [Otro trazado del circuito](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
+
+El 1 de mayo de 2023, entoYamKalRZO64 propuso en el chat del juego redactar reglas para una contrarreloj, y oisiisyouyu estuvo de acuerdo. Además de una modalidad normal, entoYamKalRZO64 propuso categorías en las que se permitiera salir del recorrido o avanzar arrastrándose. El nombre del recorrido y la adopción oficial de las reglas siguen sin confirmarse. [Propuesta de contrarreloj](https://discord.com/channels/737538781024092170/737538781024092173/1102592210748313670) [Respuesta de oisiisyouyu](https://discord.com/channels/737538781024092170/737538781024092173/1102592429271556226) [Categorías propuestas](https://discord.com/channels/737538781024092170/737538781024092173/1102592609840545823)
 
 Yukke también explicó cómo llegar al recinto de espectadores por el portal del ayuntamiento e indicó que el día del evento habría un camino de bloques de hueso para señalar la ruta. [Ruta al recinto de espectadores](https://discord.com/channels/737538781024092170/779569416438415421/1089539945758216334)
 

@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
+sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -344,6 +344,8 @@ Biwahoshi 提议把自己制作的东西列为宣传视频的拍摄候选。 [Bi
 5 月 5 日，官方频道发布了由 Yuri 剪辑的服务器介绍短片。 视频简介注明音效来自魔王魂。 [Yuri 剪辑的服务器介绍](https://www.youtube.com/watch?v=rMmc6GhfNfE) [音效来源](https://maou.audio/)
 
 2023年3月，Yukke说明了观赛VIP席的申请方式和所含权益。4月，entoYamKalRZO64在公告板的归档讨论串中点评了几种路线设计，指出哪一种最像赛道，以及哪一种轮廓独特。 entoYamKalRZO64 分享了画在地形图上的十种赛道方案，还提供了一张可供大家画上新方案的底图。 [VIP席指南](https://discord.com/channels/737538781024092170/1089540183373906001/1089541186819211394) [赛道设计点评](https://discord.com/channels/737538781024092170/1102238180104749116/1102240233724051616) [供绘制新路线的底图](https://discord.com/channels/737538781024092170/1102238180104749116/1102238555490758656) [对一条独特赛道的点评](https://discord.com/channels/737538781024092170/1102238180104749116/1102240332457984091) [画在地形图上的一份赛道方案](https://discord.com/channels/737538781024092170/1102238180104749116/1102238287659282483) [另一种布局的赛道方案](https://discord.com/channels/737538781024092170/1102238180104749116/1102239575792943174)
+
+2023年5月1日，entoYamKalRZO64 在游戏聊天中提议制定计时挑战的规则，oisiisyouyu 表示赞同。除了常规跑法，entoYamKalRZO64 还提出了允许离开赛道和采用爬行方式的组别。赛道名称以及规则是否正式采用仍未确认。 [计时挑战提议](https://discord.com/channels/737538781024092170/737538781024092173/1102592210748313670) [oisiisyouyu 的回应](https://discord.com/channels/737538781024092170/737538781024092173/1102592429271556226) [组别构想](https://discord.com/channels/737538781024092170/737538781024092173/1102592609840545823)
 
 Yukke 也介绍了从市政厅传送门前往观赛场地的路线，并说明活动当天可沿骨块铺成的道路前往。 [前往观赛场地的路线](https://discord.com/channels/737538781024092170/779569416438415421/1089539945758216334)
 
