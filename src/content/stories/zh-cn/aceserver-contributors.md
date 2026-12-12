@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
+sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -736,6 +736,8 @@ Merutak 告知玩家也可以在游戏内通过锦标赛模式观战。活动结
 2026年4月30日，sekisei 公告部分运营成员推出的周边将在5月进行限时试售。 [运营成员周边试售公告](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
 
 此前，2025 年 12 月 31 日的跨年直播介绍了推出运营成员合作周边的计划。 [跨年直播中的周边公告](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2395s)
+
+同一场直播中，Sega 代表 Centuries 回顾了服务器上的活动，并表示希望新的一年继续帮忙。跨年时，画面显示 00:00:00，并出现彩色光束和烟花。Take no Niwa 在游戏聊天中发出了新年祝福。直播和 cokk 的公告都提到，倒计时后计划举行末影龙讨伐计时挑战。 [Sega 的发言](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=1227s) [跨年倒计时和烟花](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2853s) [末影龙讨伐计时挑战公告](https://discord.com/channels/737538781024092170/774152638450237460/1455930878504206366)
 
 2026年8月，sekisei和ふーや宣布共同举办线上CTF寻宝比赛，参与者解开密码等谜题寻找旗标。Aceserver CTF2026于8月28日开幕。 [共同举办公告](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [开幕报告](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 

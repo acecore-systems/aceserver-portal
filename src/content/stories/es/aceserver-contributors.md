@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
+sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -736,6 +736,8 @@ Merutak indicó que también se podía ver la competición desde el modo torneo 
 El 30 de abril de 2026, sekisei anunció una venta de prueba por tiempo limitado en mayo, con productos de varios miembros del equipo. [Anuncio de la venta de prueba del equipo](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
 
 Antes, en la emisión de fin de año del 31 de diciembre de 2025, se anunciaron planes para vender artículos creados en colaboración con el equipo del servidor. [Anuncio de los artículos en la emisión de fin de año](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2395s)
+
+En esa emisión, Sega habló en nombre de Centuries, repasó las actividades en el servidor y expresó su deseo de seguir colaborando en el nuevo año. A medianoche, aparecieron en pantalla las 00:00:00, haces de luz de distintos colores y fuegos artificiales. Take no Niwa felicitó el Año Nuevo en el chat del juego. Tanto la emisión como el anuncio de cokk indicaron que tras la cuenta atrás estaba previsto un reto cronometrado para derrotar al dragón del End. [Intervención de Sega](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=1227s) [Cuenta atrás y fuegos artificiales de Año Nuevo](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2853s) [Anuncio del reto cronometrado del dragón del End](https://discord.com/channels/737538781024092170/774152638450237460/1455930878504206366)
 
 En agosto de 2026, sekisei y ふーや anunciaron un CTF conjunto de búsqueda del tesoro en línea, con acertijos como criptogramas para encontrar banderas. Aceserver CTF2026 comenzó el 28 de agosto. [Anuncio de organización conjunta](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Informe de apertura](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
+sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -736,6 +736,8 @@ Merutak told players they could also spectate in the game’s tournament mode. A
 On April 30, 2026, sekisei announced a limited trial sale in May of merchandise from several team members. [Team merchandise trial sale announcement](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
 
 Earlier, the December 31, 2025 countdown broadcast announced plans for merchandise made in collaboration with the server team. [Merchandise announcement in the countdown broadcast](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2395s)
+
+Speaking for Centuries during the broadcast, Sega looked back on activities on the server and said they wanted to keep helping in the new year. At midnight, the screen showed 00:00:00, colored beams and fireworks, and Take no Niwa posted a New Year’s greeting in game chat. The broadcast and cokk’s announcement said a timed Ender Dragon challenge was planned for after the countdown. [Sega’s remarks](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=1227s) [New Year countdown and fireworks](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2853s) [Announcement of the timed Ender Dragon challenge](https://discord.com/channels/737538781024092170/774152638450237460/1455930878504206366)
 
 In August 2026, sekisei and ふーや announced a jointly hosted online CTF treasure hunt where players solve puzzles such as ciphers to find flags. Aceserver CTF2026 began on August 28. [Co-host announcement](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Opening report](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 

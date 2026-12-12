@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
+sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -736,6 +736,8 @@ Merutak wies darauf hin, dass die Spiele auch im Turniermodus des Spiels verfolg
 Am 30. April 2026 kündigte sekisei für Mai einen zeitlich begrenzten Testverkauf mit Artikeln von mehreren Teammitgliedern an. [Ankündigung des Testverkaufs](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
 
 Zuvor waren im Silvester-Livestream vom 31. Dezember 2025 Pläne für Fanartikel vorgestellt worden, die Mitglieder des Serverteams gemeinsam entwickelten. [Ankündigung der Fanartikel im Silvester-Livestream](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2395s)
+
+In derselben Übertragung sprach Sega für die Gruppe Centuries, blickte auf die Aktivitäten auf dem Server zurück und sagte, auch im neuen Jahr weiter mithelfen zu wollen. Um Mitternacht waren 00:00:00, farbige Lichtstrahlen und Feuerwerk zu sehen. Take no Niwa schickte Neujahrsgrüße im Spielchat. Die Übertragung und der Beitrag von cokk kündigten für die Zeit nach dem Countdown einen Wettlauf an, bei dem es darum ging, den Enderdrachen möglichst schnell zu besiegen. [Segas Ansprache](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=1227s) [Countdown und Feuerwerk zum Jahreswechsel](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2853s) [Ankündigung des Wettlaufs gegen den Enderdrachen](https://discord.com/channels/737538781024092170/774152638450237460/1455930878504206366)
 
 Im August 2026 kündigten sekisei und ふーや gemeinsam einen Online-CTF-Wettbewerb als Schatzsuche an, bei dem Rätsel wie Geheimschriften zu Flaggen führen. Aceserver CTF2026 begann am 28. August. [Ankündigung der gemeinsamen Veranstaltung](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Bericht zum Start](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 

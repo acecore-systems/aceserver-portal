@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
+sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -736,6 +736,8 @@ Merutak avisou que também era possível assistir às partidas pelo modo torneio
 Em 30 de abril de 2026, sekisei anunciou uma venda experimental por tempo limitado em maio, com produtos de alguns membros da equipe. [Anúncio da venda experimental da equipe](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
 
 Antes disso, a transmissão da virada de 31 de dezembro de 2025 apresentou planos de vender produtos feitos em colaboração com a equipe do servidor. [Anúncio dos produtos na transmissão da virada](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2395s)
+
+Na mesma transmissão, Sega falou em nome do grupo Centuries, relembrou as atividades no servidor e disse que queria continuar ajudando no ano novo. À meia-noite, a tela mostrou 00:00:00, feixes de luz coloridos e fogos de artifício, e Take no Niwa desejou feliz ano novo no chat do jogo. A transmissão e o anúncio de cokk informaram que, depois da contagem regressiva, estava previsto um desafio cronometrado para derrotar o Dragão do End. [Fala de Sega](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=1227s) [Contagem regressiva e fogos da virada](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2853s) [Anúncio do desafio cronometrado do Dragão do End](https://discord.com/channels/737538781024092170/774152638450237460/1455930878504206366)
 
 Em agosto de 2026, sekisei e ふーや anunciaram um CTF conjunto de caça ao tesouro on-line, com enigmas como cifras para encontrar bandeiras. Aceserver CTF2026 começou em 28 de agosto. [Anúncio da organização conjunta](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Relato de abertura](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 

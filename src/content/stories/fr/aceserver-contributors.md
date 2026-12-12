@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
+sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -736,6 +736,8 @@ Merutak a annoncé qu’il était aussi possible de suivre les matchs dans le mo
 Le 30 avril 2026, sekisei a annoncé une vente d’essai à durée limitée en mai pour des articles proposés par plusieurs membres de l’équipe. [Annonce de la vente d’essai de l’équipe](https://discord.com/channels/737538781024092170/774152638450237460/1499364714377908264)
 
 Auparavant, la diffusion du réveillon du 31 décembre 2025 avait présenté le projet de vendre des produits réalisés en collaboration avec l’équipe du serveur. [Annonce des produits lors du réveillon](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2395s)
+
+Pendant la même diffusion, Sega a pris la parole au nom du groupe Centuries, est revenu sur les activités du serveur et a dit vouloir continuer à aider pendant la nouvelle année. À minuit, on a vu à l’écran 00:00:00, des faisceaux colorés et des feux d’artifice. Take no Niwa a souhaité la bonne année dans le chat du jeu. La diffusion et l’annonce de cokk indiquaient qu’un défi chronométré contre l’Ender Dragon était prévu après le compte à rebours. [Intervention de Sega](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=1227s) [Compte à rebours et feu d’artifice du Nouvel An](https://www.youtube.com/watch?v=S0mcxOZsTsg&t=2853s) [Annonce du défi chronométré contre l’Ender Dragon](https://discord.com/channels/737538781024092170/774152638450237460/1455930878504206366)
 
 En août 2026, sekisei et ふーや ont annoncé un CTF commun sous forme de chasse au trésor en ligne, où des énigmes comme des codes permettent de trouver des drapeaux. Aceserver CTF2026 a débuté le 28 août. [Annonce de coorganisation](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Annonce du début](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 
