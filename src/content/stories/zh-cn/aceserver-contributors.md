@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
+sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -282,6 +282,8 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 12 月 25 日的直播开头介绍 Yuri 为活动主办人。 [12 月 24 日录像](https://www.youtube.com/watch?v=3q-s5AvluUY) [12 月 25 日直播中的主办人介绍](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
 Yuri 分享了第三届 Ace 杯的比赛顺序和规则，还发布了在游戏截图上标注的决赛对阵图。12 月 25 日，第二天的活动开始前，Yuri 也召集玩家到 LuMiSIA 巨蛋集合。次年 1 月，Mugi 宣布将前三届比赛分别设置的冠军和亚军 Discord 身份组，各合并为一个通用身份组。 [比赛顺序和规则](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [决赛对阵图](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [第二天的集合通知](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [赛事身份组合并公告](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+
+2022 年 12 月 25 日，Master\_Yinfe 在第三届 Ace 杯决赛中击败 Taiyaki（taiyaki5190），获得冠军。Taiyaki 在颁奖环节领取了亚军奖品。颁奖结束时，主办方宣布将由冠军为枝豆体育场命名，名称会在之后公布。 [决赛结果](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [冠亚军颁奖](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [体育场命名权的说明](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 
 2022 至 2023 年跨年期间，タケ发布了桃源乡跨年企划。公告介绍，タケ、コッカー等人所属的猎人协会负责主办，Taibon 提供协助。
 

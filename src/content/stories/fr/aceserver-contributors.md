@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
+sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -282,6 +282,8 @@ Pour l’Ace Fest in Christmas Life de décembre 2022, ゆり a présenté le pr
 Au début de la diffusion du 25 décembre, Yuri a été présenté comme organisateur de l’événement. [Enregistrement du 24 décembre](https://www.youtube.com/watch?v=3q-s5AvluUY) [Présentation de l’organisateur le 25 décembre](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
 Yuri a publié l’ordre et les règles des matchs de la troisième Coupe Ace, puis une image du jeu annotée avec le tableau final. Le 25 décembre, Yuri a de nouveau donné rendez-vous aux joueurs au dôme LuMiSIA avant la deuxième journée. En janvier, Mugi a annoncé la fusion des rôles Discord des vainqueurs et des finalistes des trois premières coupes en un rôle par classement. [Ordre et règles des matchs](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Tableau de la phase finale](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Rendez-vous de la deuxième journée](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Regroupement des rôles de la coupe](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+
+Le 25 décembre 2022, Master\_Yinfe a remporté la troisième Coupe Ace en battant Taiyaki (taiyaki5190) en finale. Taiyaki a reçu son prix de finaliste lors de la cérémonie. À la fin de la remise des prix, il a été annoncé que le vainqueur choisirait le nom du stade Edamame et que ce nom serait communiqué ultérieurement. [Résultat de la finale](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [Remise des prix au vainqueur et au finaliste](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [Annonce du droit de choisir le nom du stade](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 
 タケ a aussi annoncé le programme du réveillon 2022–2023 à Tōgenkyō. L’annonce présentait l’Association des chasseurs, dont faisaient partie タケ et コッカー, comme organisatrice et Taibon comme collaborateur.
 

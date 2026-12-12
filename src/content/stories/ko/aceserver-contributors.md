@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
+sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -282,6 +282,8 @@ edamameRex_java(Edamame)는 부스 운영을 알렸고 Moon_666도 부스에서 
 12월 25일 방송 초반에는 유리가 행사 주최자로 소개되었습니다. [12월 24일 녹화](https://www.youtube.com/watch?v=3q-s5AvluUY) [12월 25일의 주최자 소개](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
 Yuri는 제3회 에이스 컵의 경기 순서와 규칙을 공유하고, 게임 화면에 결승 토너먼트 구조를 그려 올렸습니다. 12월 25일에는 둘째 날 시작 전에 참가자들에게 LuMiSIA 돔으로 모여 달라고 안내했습니다. 이듬해 1월 Mugi는 첫 세 대회에 각각 있던 우승·준우승 Discord 역할을 순위별 공통 역할 하나씩으로 통합했다고 알렸습니다. [경기 순서와 규칙](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [결승 토너먼트 도식](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [둘째 날 모임 안내](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [대회 역할 통합 공지](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+
+2022년 12월 25일 열린 제3회 에이스 컵 결승에서 Master\_Yinfe가 타이야키(taiyaki5190)를 꺾고 우승했습니다. 타이야키는 시상식에서 준우승 상품을 받았습니다. 시상식 막바지에는 우승자가 에다마메 스타디움의 이름을 정하고 추후 공지할 예정이라고 안내했습니다. [결승 결과](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [우승·준우승 시상](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [스타디움 명명권 안내](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 
 タケ는 2022년에서 2023년으로 넘어가는 도원향 연말 기획을 안내했습니다. 공지에는 タケ와 コッカー 등이 속한 헌터 협회가 주최하고 Taibon이 협력한다고 소개됐습니다.
 

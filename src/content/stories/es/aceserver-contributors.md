@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
+sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -282,6 +282,8 @@ Para el Ace Fest in Christmas Life de diciembre de 2022, ゆり publicó el prog
 Al comienzo de la emisión del 25 de diciembre, se presentó a Yuri como responsable de organizar el evento. [Grabación del 24 de diciembre](https://www.youtube.com/watch?v=3q-s5AvluUY) [Presentación del organizador el 25 de diciembre](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
 Yuri compartió el orden y las reglas de los enfrentamientos de la tercera Copa Ace, además de una imagen del juego anotada con el cuadro final. El 25 de diciembre volvió a convocar a los jugadores en la cúpula LuMiSIA antes de la segunda jornada. En enero, Mugi anunció que los roles de Discord de los campeones y subcampeones de las tres primeras copas se habían reunido en un rol por puesto. [Orden y reglas de los enfrentamientos](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Cuadro de la fase final](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Convocatoria de la segunda jornada](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Unificación de roles de la copa](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+
+El 25 de diciembre de 2022, Master\_Yinfe ganó la tercera Copa Ace al derrotar a Taiyaki (taiyaki5190) en la final. Taiyaki recibió el premio de subcampeón en la ceremonia. Al cerrar la entrega, se anunció que el ganador elegiría el nombre del estadio Edamame y que el nombre se comunicaría más adelante. [Resultado de la final](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [Premios al campeón y al subcampeón](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [Anuncio sobre el derecho a dar nombre al estadio](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 
 タケ también anunció el plan de fin de año 2022–2023 en Tōgenkyō. El anuncio presentó como organizadora a la Asociación de Cazadores, de la que formaban parte タケ y コッカー, y a Taibon como colaborador.
 

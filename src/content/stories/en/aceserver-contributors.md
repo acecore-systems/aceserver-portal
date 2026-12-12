@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
+sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -282,6 +282,8 @@ For Ace Fest in Christmas Life in December 2022, ゆり shared the schedule, inc
 At the start of the December 25 broadcast, Yuri was introduced as the organizer. [December 24 recording](https://www.youtube.com/watch?v=3q-s5AvluUY) [Organizer introduction on December 25](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
 Yuri shared the third Ace Cup’s match order and rules, then posted an annotated in-game picture showing the final bracket. On December 25, Yuri also called players to LuMiSIA Dome before the second day began. In January, Mugi announced that separate Discord roles for the winners and runners-up of the first three cups had been consolidated into one role for each placement. [Match order and rules](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Final bracket diagram](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Day-two gathering notice](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Cup role consolidation](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+
+On December 25, 2022, Master\_Yinfe defeated Taiyaki (taiyaki5190) in the final to win the third Ace Cup. Taiyaki received a runner-up prize at the awards ceremony. The closing announcement said the winner would choose the name of Edamame Stadium and the name would be announced later. [Final result](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [Winner and runner-up awards](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [Announcement about the stadium naming rights](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 
 タケ also announced New Year’s plans at Tōgenkyō for 2022–2023. The announcement named the Hunters’ Association, which included タケ and コッカー, as organizer and Taibon as a collaborator.
 

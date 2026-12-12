@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
+sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -282,6 +282,8 @@ Para o Ace Fest in Christmas Life de dezembro de 2022, ゆり divulgou a program
 No início da transmissão de 25 de dezembro, Yuri foi apresentado como organizador do evento. [Gravação de 24 de dezembro](https://www.youtube.com/watch?v=3q-s5AvluUY) [Apresentação do organizador em 25 de dezembro](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
 Yuri compartilhou a ordem e as regras dos confrontos da terceira Copa Ace e publicou uma imagem do jogo anotada com a chave final. Em 25 de dezembro, também chamou os jogadores ao Domo LuMiSIA antes do segundo dia. Em janeiro, Mugi anunciou que os cargos do Discord para campeões e vice-campeões das três primeiras copas foram reunidos em um cargo para cada colocação. [Ordem e regras dos confrontos](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Diagrama da chave final](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Ponto de encontro do segundo dia](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Unificação dos cargos da copa](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+
+Em 25 de dezembro de 2022, Master\_Yinfe venceu a terceira Copa Ace ao derrotar Taiyaki (taiyaki5190) na final. Taiyaki recebeu o prêmio de vice-campeão na cerimônia. No encerramento da premiação, foi anunciado que o campeão escolheria o nome do Estádio Edamame e que o nome seria divulgado posteriormente. [Resultado da final](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [Premiação do campeão e do vice-campeão](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [Anúncio sobre o direito de nomear o estádio](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 
 タケ também anunciou a programação da virada de 2022 para 2023 em Tōgenkyō. O aviso apresentou a Associação de Caçadores, que incluía タケ e コッカー, como organizadora e Taibon como colaborador.
 
