@@ -71,7 +71,10 @@ const statusIcons = {
             {monthFormat.format(new Date(profile.month))}
           </time>
           <a href={profile.source}>
-            {copy.discordPostLink} <Icon name="arrow-up-right" />
+            {'sourceKind' in profile && profile.sourceKind === 'recording'
+              ? copy.recordingLink
+              : copy.discordPostLink}
+            <Icon name="arrow-up-right" />
           </a>
         </div>
       </li>

@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
+sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -395,6 +395,8 @@ Im August 2023 erklärte Yuri, dass Spielende für das Sommerevent des Ace Festi
 
 Zu Beginn der Aufzeichnung moderierte Yuri die Veranstaltung und erklärte, wie die Idee dazu entstanden war. [Yuri stellt die Veranstaltung und ihre Entstehung vor](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
 
+Gui gewann das Duell der Kapitäne und holte 20 Punkte für das Team für physischen Kampf. Im entscheidenden Match trat Junpei (junpei\_\_k) als Ersatz für das Magieteam an und besiegte Inuneko (inuneko7777). Damit sicherte sich das Magieteam den Gesamtsieg. [Ergebnis des Duells der Kapitäne](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8006s) [Entscheidendes Match und Gesamtsieg des Magieteams](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8477s)
+
 Am 20. August 2023 veröffentlichte der offizielle YouTube-Kanal von Aceserver eine Lektion von Hatt darüber, wie man Meinungen freundlich äußert. Laut Videobeschreibung half Hatt damals dabei, Kommunikationsprobleme auf dem Server zu lösen. [Kommunikationslektion mit Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Auf Discord geteiltes Video](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) In derselben Reihe sprach Hatt in der ersten Folge am 13. August über den Umgang mit Meinungsverschiedenheiten und in der dritten Folge am 3. September darüber, wie ein Gespräch im Fluss bleibt. [Ankündigung der ersten Folge](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Folge über Meinungsverschiedenheiten](https://www.youtube.com/watch?v=JQMP62SQrA0) [Ankündigung der dritten Folge](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Folge über den Gesprächsfluss](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 Am 25. August 2023 bot &#26570; an, beim Abbau von Rohstoffen und bei anderen Aufgaben zu helfen, wenn es während des Spielens möglich war. [Hilfsangebot](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details zum Rohstoffabbau und anderen Aufgaben](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -644,6 +646,10 @@ Im Dezember 2025 griff sekisei auch den Vorschlag von ゆり auf und regte an, M
 Am 12. November 2025 kündigte cokk an, mit Spielern einen Parcours auf einem Schneeberg zu bauen und anschließend ein Rennen und eine Schneeballschlacht in Teams auszutragen. [Ankündigung des Winterparcours und der Wettbewerbe](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 Beim Event Ende 2025 halfen ハルビィ, セキセイ und タケ beim Rennen im Schneegebirge. セキセイ entwickelte das Plugin für die PvP-Schneeballschlacht. 山田 baute den Veranstaltungsort und ゆり unterstützte die Live-Kommentierung und den Ablauf. Teilnehmende halfen auch bei der Probe. [Originalbeitrag](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) Am 28. Dezember verwies Tsukikami Yuri auf die offizielle Übertragung des Events. [Ankündigung der Übertragung](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Offizielle Aufzeichnung des Jahresendevents](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+Beim Rennen im Schneegebirge fuhren die Teilnehmenden einzeln mit Booten über eine Eisstrecke und kämpften um die beste Zeit. In der Übertragung wurde CPsinzin als Erstplatzierter genannt. [Bootsrennen im Schneegebirge](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [Bekanntgabe des ersten Platzes](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
+
+Laut der Regelerklärung zur Schneeballschlacht konnten bis zu vier Teams antreten. Wer in der normalerweise fünfminütigen Runde die meisten Punkte erzielte, gewann. Das Einfrieren oder Besiegen gegnerischer Spieler sowie das Besiegen von Bonus-Schneegolems brachte Punkte. Eingefrorene Teammitglieder konnten mit einer Schaufel aufgetaut werden. [Regeln der Schneeballschlacht](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
 
 In der Aufzeichnung der Schneeballschlacht wurde die am Veranstaltungsort sichtbare Kathedrale Notre-Dame als Bauwerk von Yamada vorgestellt. [Vorstellung von Yamadas Kathedrale Notre-Dame](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

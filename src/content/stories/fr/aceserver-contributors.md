@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
+sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -395,6 +395,8 @@ En août 2023, Yuri a expliqué que, pour l’événement d’été de l’Ace F
 
 Au début de la rediffusion, Yuri a présenté l’événement et expliqué comment l’idée était née. [Yuri présente l’événement et son origine](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
 
+Gui a remporté le duel des capitaines et marqué 20 points pour le camp du combat physique. Lors du match décisif, Junpei (junpei\_\_k), entré comme remplaçant du côté de la magie, a battu Inuneko (inuneko7777). Le camp de la magie a ainsi remporté l’épreuve. [Résultat du duel des capitaines](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8006s) [Match décisif et victoire du camp de la magie](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8477s)
+
 Le 20 août 2023, la chaîne YouTube officielle d’Aceserver a publié un cours de Hatt sur la manière d’exprimer son avis avec bienveillance. La description indique qu’à l’époque, Hatt aidait à résoudre les problèmes de communication sur le serveur. [Cours de communication avec Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Vidéo partagée sur Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) Dans la même série, Hatt a expliqué comment gérer les désaccords dans le premier cours, le 13 août, et comment faire durer une conversation dans le troisième, le 3 septembre. [Annonce du premier cours](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Cours sur les désaccords](https://www.youtube.com/watch?v=JQMP62SQrA0) [Annonce du troisième cours](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Cours sur la conversation](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 Le 25 août 2023, &#26570; a proposé d’aider à extraire des ressources et à accomplir d’autres tâches dans la mesure de ses possibilités pendant ses connexions. [Proposition d’aide](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Précisions sur l’extraction et les autres tâches](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -644,6 +646,10 @@ En décembre 2025, en s’appuyant aussi sur l’idée de ゆり, sekisei a prop
 Le 12 novembre 2025, cokk a annoncé un projet de construction collective d’un parcours sur une montagne enneigée, suivi d’une course et d’une bataille de boules de neige en équipe. [Annonce du parcours et des épreuves d’hiver](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 Pour l’événement de fin 2025, ハルビィ, セキセイ et タケ ont aidé à la course en montagne enneigée. セキセイ a développé le plugin de bataille de boules de neige PvP. 山田 a construit le lieu et ゆり a aidé aux commentaires en direct et au déroulement de l’événement. Des participants ont aussi aidé à la répétition. [Message d’origine](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) Le 28 décembre, Tsukikami Yuri a partagé la diffusion officielle de l’événement. [Annonce de la diffusion](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Rediffusion officielle de l’événement de fin d’année](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+Lors de la course en montagne enneigée, les participants ont parcouru à tour de rôle un circuit de glace en bateau pour réaliser le meilleur temps. La diffusion a annoncé que CPsinzin avait terminé premier. [Course de bateaux en montagne enneigée](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [Annonce de la première place](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
+
+La bataille de boules de neige pouvait opposer jusqu’à quatre équipes. Le total de points départageait les équipes au bout d’une partie qui durait normalement cinq minutes. Geler ou éliminer des adversaires et vaincre des golems de neige bonus rapportait des points. Une pelle permettait de dégeler un coéquipier. [Explication des règles de la bataille de boules de neige](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
 
 Dans la rediffusion du combat de boules de neige, la cathédrale Notre-Dame que l’on voit sur place a été présentée comme une construction de Yamada. [Présentation de la cathédrale Notre-Dame de Yamada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

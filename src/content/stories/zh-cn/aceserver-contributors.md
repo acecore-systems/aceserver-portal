@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
+sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -395,6 +395,8 @@ Take no Niwa 在当时的公告里记录了 2022 年 8 月 6 日服务器中央�
 
 录像开头，Yuri 担任主持，并介绍了活动的策划经过。 [Yuri 主持并介绍活动由来](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
 
+物理队的 Gui 赢得队长对决，拿到 20 分。决定总胜负的一场比赛中，作为魔法队替补出场的 Junpei（junpei\_\_k）击败了 Inuneko（inuneko7777），魔法队最终获胜。 [队长对决结果](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8006s) [决定胜负的比赛与魔法队最终获胜](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8477s)
+
 2023 年 8 月 20 日，Aceserver 官方 YouTube 频道发布了由 Hatt 讲授的沟通课程，主题是如何友善地表达意见。视频简介介绍说，Hatt 当时负责协助解决服务器内的沟通问题。 [Hatt 的沟通课程](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Discord 上的视频分享](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) 同一系列中，Hatt 在8月13日的第一讲介绍如何处理意见分歧，并在9月3日的第三讲分享如何让闲聊继续下去。 [第一讲发布公告](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [如何处理意见分歧](https://www.youtube.com/watch?v=JQMP62SQrA0) [第三讲发布公告](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [如何延续聊天](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 2023年8月25日，柊表示，自己在线时可以帮忙采矿或做其他力所能及的工作。 [主动提出协助](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [关于采矿等工作的补充](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -644,6 +646,10 @@ sekisei 在当天的公开公告中介绍了捉人游戏、最小抽象化传话
 2025 年 11 月 12 日，cokk 宣布冬季活动计划，邀请玩家共同修建雪山赛道，之后举办竞速和团队雪球大战。 [冬季活动赛道修建与比赛公告](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 在2025年末活动中，ハルビィ、セキセイ和タケ协助了雪山竞速，セキセイ开发了雪球大战PvP插件。山田建造会场，ゆり协助现场解说与活动进行。 参与者也协助了彩排。 [原帖](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) 12月28日活动当天，Tsukikami Yuri 分享了官方直播。 [活动直播公告](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [年末活动官方录像](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+雪山竞速中，参与者轮流驾船通过冰道，比拼用时。直播宣布 CPsinzin 获得第一名。 [雪山划船竞速](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [第一名公布](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
+
+雪球对战的规则说明提到，每场比赛最多有 4 支队伍，通常限时 5 分钟，按总分决胜。冰冻或击败对手、击败奖励雪傀儡都能得分。玩家可以用锹为冻住的队友解冻。 [雪球对战规则说明](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
 
 雪球对战的录像中，解说将画面中的巴黎圣母院介绍为山田建造的作品。 [山田建造的巴黎圣母院](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

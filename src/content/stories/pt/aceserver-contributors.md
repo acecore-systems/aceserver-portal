@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
+sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -395,6 +395,8 @@ Em agosto de 2023, Yuri explicou que os jogadores podiam votar em combate físic
 
 No começo da gravação, Yuri apresentou o evento e contou como surgiu a ideia. [Yuri apresenta o evento e sua origem](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
 
+Gui venceu o duelo de capitães e somou 20 pontos para o lado físico. Na partida decisiva, Junpei (junpei\_\_k) entrou como substituto da equipe de magia e derrotou Inuneko (inuneko7777), garantindo a vitória geral da equipe de magia. [Resultado do duelo de capitães](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8006s) [Partida decisiva e vitória da equipe de magia](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8477s)
+
 Em 20 de agosto de 2023, o canal oficial do Aceserver no YouTube publicou uma aula de Hatt sobre como expressar opiniões com gentileza. A descrição informa que, na época, Hatt ajudava a resolver problemas de comunicação no servidor. [Aula de comunicação com Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Vídeo compartilhado no Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) Na mesma série, Hatt abordou como lidar com divergências na primeira aula, em 13 de agosto, e como manter uma conversa na terceira, em 3 de setembro. [Anúncio da primeira aula](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Aula sobre divergências](https://www.youtube.com/watch?v=JQMP62SQrA0) [Anúncio da terceira aula](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Aula sobre como manter uma conversa](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 Em 25 de agosto de 2023, &#26570; se ofereceu para ajudar com mineração e outras tarefas que pudesse fazer quando estivesse online. [Oferta de ajuda](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Detalhes sobre mineração e outras tarefas](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -644,6 +646,10 @@ Em dezembro de 2025, levando em conta também a proposta de ゆり, sekisei suge
 Em 12 de novembro de 2025, cokk anunciou que os jogadores construiriam juntos um percurso em uma montanha nevada para depois participar de uma corrida e de uma batalha de bolas de neve por equipes. [Anúncio da pista e das provas de inverno](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 No evento do fim de 2025, ハルビィ, セキセイ e タケ ajudaram na corrida na montanha nevada. セキセイ desenvolveu o plugin de batalha de bolas de neve PvP. 山田 construiu o espaço e ゆり ajudou na narração ao vivo e na condução do evento. Participantes também ajudaram no ensaio. [Publicação original](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) Em 28 de dezembro, Tsukikami Yuri divulgou a transmissão oficial do evento. [Anúncio da transmissão](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Gravação oficial do evento de fim de ano](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+Na corrida na montanha nevada, os participantes percorreram de barco, um por vez, um circuito de gelo e disputaram o menor tempo. A transmissão anunciou CPsinzin em primeiro lugar. [Corrida de barcos na montanha nevada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [Anúncio do primeiro lugar](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
+
+As regras da batalha de bolas de neve previam até quatro equipes e a vitória da equipe com mais pontos em uma partida que normalmente durava cinco minutos. Congelar ou derrotar adversários e derrotar golens de neve que valiam bônus rendia pontos. Era possível descongelar um colega de equipe com uma pá. [Explicação das regras da batalha de bolas de neve](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
 
 Na gravação da batalha de bolas de neve, a Catedral de Notre-Dame que aparece no local foi apresentada como uma construção de Yamada. [Apresentação da Catedral de Notre-Dame de Yamada](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 

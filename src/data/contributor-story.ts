@@ -5,6 +5,7 @@ interface ContributorProfile {
   name: string
   month: string
   source: string
+  sourceKind?: 'recording'
   playerName: string
   image: string
 }
@@ -604,6 +605,16 @@ export const contributorProfiles = [
     playerName: 'yoshi_game',
     image: '/uploads/contributors/yoshi_game.png',
   },
+  {
+    id: 'summerEventDecidingMatch',
+    name: 'じゅんぺい',
+    month: '2023-08',
+    source: 'https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8477s',
+    sourceKind: 'recording',
+    // Java profile base and outer face, 2026-12-12.
+    playerName: 'junpei__k',
+    image: '/uploads/contributors/junpei__k.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -690,6 +701,7 @@ export interface ContributorStoryCopy {
   playerName: string
   skinAlt: string
   discordPostLink: string
+  recordingLink: string
   discordNote: string
   profileDetails: Record<ProfileId, string>
   boatCourse: string
@@ -712,8 +724,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'Minecraft ID',
     skinAlt: '{name}のMinecraftスキンの顔',
     discordPostLink: 'Discordの元投稿',
+    recordingLink: '公式録画',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      summerEventDecidingMatch:
+        'エースフェス夏の陣で魔法側の交代選手として出場し、勝敗を決める対戦に勝利しました。',
       railPassageSpace:
         '鉄道拠点の計画で、連絡通路を作る場所を確保すると引き受けました。',
       gunpowderGathering:
@@ -881,8 +896,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'Minecraft ID',
     skinAlt: 'Face of {name}’s Minecraft skin',
     discordPostLink: 'Original Discord post',
+    recordingLink: 'Official recording',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      summerEventDecidingMatch:
+        'Came in as a substitute for the magic side at the Ace Festival summer event and won the deciding match.',
       railPassageSpace:
         'Offered to set aside space for a connecting passage in the railway hub plan.',
       gunpowderGathering: 'Asked for help gathering gunpowder in the game.',
@@ -1064,8 +1082,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'Minecraft ID',
     skinAlt: '{name} 的 Minecraft 皮肤头像',
     discordPostLink: 'Discord 原帖',
+    recordingLink: '官方录像',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      summerEventDecidingMatch:
+        '在 Ace Festival 夏季活动中替补出场，代表魔法队赢下了决定胜负的一场比赛。',
       railPassageSpace: '在铁路据点的规划中，主动提出为连接通道预留空间。',
       gunpowderGathering: '在游戏中邀请其他玩家协助收集火药。',
       mapArtShowcase: '在游戏中展示了用 Minecraft 地图制作的大型地图画。',
@@ -1206,9 +1227,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'ID de Minecraft',
     skinAlt: 'Cara de la skin de Minecraft de {name}',
     discordPostLink: 'Publicación original en Discord',
+    recordingLink: 'Grabación oficial',
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      summerEventDecidingMatch:
+        'Entró como suplente del equipo de magia en el evento de verano del Ace Festival y ganó el encuentro decisivo.',
       railPassageSpace:
         'Se ofreció a reservar espacio para un pasadizo en el proyecto del centro ferroviario.',
       gunpowderGathering: 'Pidió ayuda para reunir pólvora en el juego.',
@@ -1394,9 +1418,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'ID do Minecraft',
     skinAlt: 'Rosto da skin de Minecraft de {name}',
     discordPostLink: 'Publicação original no Discord',
+    recordingLink: 'Gravação oficial',
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      summerEventDecidingMatch:
+        'Entrou como substituto da equipe de magia no evento de verão do Ace Festival e venceu a partida decisiva.',
       railPassageSpace:
         'Ofereceu-se para reservar espaço para uma passagem no projeto da base ferroviária.',
       gunpowderGathering: 'Pediu ajuda para juntar pólvora no jogo.',
@@ -1583,9 +1610,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'ID Minecraft',
     skinAlt: 'Visage du skin Minecraft de {name}',
     discordPostLink: 'Publication originale sur Discord',
+    recordingLink: 'Enregistrement officiel',
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      summerEventDecidingMatch:
+        'A remplacé un joueur du camp de la magie lors de l’événement d’été de l’Ace Festival et a remporté le match décisif.',
       railPassageSpace:
         'A proposé de réserver de la place pour un passage de liaison dans le projet de pôle ferroviaire.',
       gunpowderGathering:
@@ -1773,8 +1803,11 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'Minecraft ID',
     skinAlt: '{name}의 Minecraft 스킨 얼굴',
     discordPostLink: 'Discord 원문',
+    recordingLink: '공식 녹화',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      summerEventDecidingMatch:
+        '에이스 페스티벌 여름 행사에서 마법 팀의 교체 선수로 출전해 최종 승부를 가른 경기에서 이겼습니다.',
       railPassageSpace:
         '철도 거점 계획에서 연결 통로를 만들 공간을 확보하겠다고 했습니다.',
       gunpowderGathering:
@@ -1947,9 +1980,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'Minecraft-ID',
     skinAlt: 'Gesicht des Minecraft-Skins von {name}',
     discordPostLink: 'Originalbeitrag auf Discord',
+    recordingLink: 'Offizielle Aufzeichnung',
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      summerEventDecidingMatch:
+        'Trat beim Sommerevent des Ace Festivals als Ersatz für das Magieteam an und gewann das entscheidende Match.',
       railPassageSpace:
         'Bot an, im geplanten Eisenbahnknoten Platz für einen Verbindungsgang zu reservieren.',
       gunpowderGathering:
@@ -2135,9 +2171,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     playerName: 'ID в Minecraft',
     skinAlt: 'Лицо скина {name} в Minecraft',
     discordPostLink: 'Исходная запись в Discord',
+    recordingLink: 'Официальная запись',
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      summerEventDecidingMatch:
+        'Вышел на замену за команду магии на летнем Ace Festival и выиграл решающий матч.',
       railPassageSpace:
         'Взялся выделить место под соединительный проход в проекте железнодорожного узла.',
       gunpowderGathering: 'Попросил помочь собрать порох в игре.',

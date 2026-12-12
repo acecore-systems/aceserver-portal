@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
+sourceHash: sha256:8dec9b6b3f4568172239840705931176790e58297039d26afabf0dfc5df10523
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -395,6 +395,8 @@ In August 2023, Yuri announced that players could vote for physical combat or ma
 
 At the start of the recording, Yuri hosted the event and explained how it came about. [Yuri introduces the event as host](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=439s)
 
+Gui won the captains’ match and earned 20 points for the physical combat side. In the deciding match, Junpei (junpei\_\_k) came in as a substitute for the magic side and defeated Inuneko (inuneko7777), securing the overall win for the magic side. [Captains’ match result](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8006s) [Deciding match and the magic side’s overall win](https://www.youtube.com/watch?v=oCuCHHE1wf8&t=8477s)
+
 On August 20, 2023, Aceserver’s official YouTube channel published a communication lesson on expressing opinions kindly, taught by Hatt. The description identifies Hatt as someone who helped resolve communication problems on the server at the time. [Communication lesson with Hatt](https://www.youtube.com/watch?v=NnNBoKdGoOQ) [Video shared on Discord](https://discord.com/channels/737538781024092170/882222021617012756/1142803183329103923) In the same series, Hatt covered how to handle disagreements in the first lesson on August 13 and how to keep a conversation going in the third lesson on September 3. [Announcement of lesson one](https://discord.com/channels/737538781024092170/774152638450237460/1140218834549231698) [Lesson on disagreements](https://www.youtube.com/watch?v=JQMP62SQrA0) [Announcement of lesson three](https://discord.com/channels/737538781024092170/774152638450237460/1147859158322913341) [Lesson on keeping a conversation going](https://www.youtube.com/watch?v=u0HOfz3xaUw)
 
 On August 25, 2023, &#26570; offered to help with mining and other tasks when online and able to pitch in. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1144615366128042186) [Details about mining and other tasks](https://discord.com/channels/737538781024092170/737538781024092173/1144615414102507540)
@@ -644,6 +646,10 @@ In December 2025, building on ゆり’s proposal, sekisei suggested recruiting 
 On November 12, 2025, cokk announced plans for players to build a snowy mountain course together, followed by a race and a team snowball fight. [Winter course and games announcement](https://discord.com/channels/737538781024092170/774152638450237460/1438163743338008739)
 
 For the event at the end of 2025, ハルビィ, セキセイ and タケ helped with the snowy mountain race. セキセイ developed the snowball fight PvP plugin. 山田 built the venue and ゆり supported live commentary and event operations. Participants also helped with the rehearsal. [Original post](https://discord.com/channels/737538781024092170/774152638450237460/1454846975227854859) On December 28, Tsukikami Yuri shared the official broadcast for the event. [Broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1454813355742068841) [Official year-end event recording](https://www.youtube.com/watch?v=HFN7eY1vd1s)
+
+In the snowy mountain race, players took turns driving boats along an ice course and competed for the fastest time. The broadcast announced CPsinzin as the first-place finisher. [Snowy mountain boat race](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=1081s) [First-place announcement](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2404s)
+
+The snowball fight rules allowed up to four teams, with the highest total score winning a match that usually lasted five minutes. Freezing or defeating opponents and defeating bonus snow golems earned points. Players could use a shovel to thaw a frozen teammate. [Snowball fight rules](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=2976s)
 
 In the snowball match recording, the Notre-Dame Cathedral seen at the venue was introduced as Yamada’s build. [Showcase of Yamada’s Notre-Dame Cathedral](https://www.youtube.com/watch?v=HFN7eY1vd1s&t=3134s)
 
