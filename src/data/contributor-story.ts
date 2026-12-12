@@ -13,6 +13,9 @@ interface ContributorProfile {
 const boatRaceAnnouncement =
   'https://discord.com/channels/737538781024092170/774152638450237460/970291030152847390'
 
+const winterSnowballRecording =
+  'https://www.youtube.com/watch?v=HFN7eY1vd1s&t=5874s'
+
 export const contributorProfiles = [
   {
     id: 'chatBridge',
@@ -615,6 +618,26 @@ export const contributorProfiles = [
     playerName: 'junpei__k',
     image: '/uploads/contributors/junpei__k.png',
   },
+  {
+    id: 'winterSnowballYMDa3',
+    name: 'YMDa3',
+    month: '2025-12',
+    source: winterSnowballRecording,
+    sourceKind: 'recording',
+    // Java profile and official main map face matched, 2026-12-12.
+    playerName: 'YMDa3',
+    image: '/uploads/contributors/ymda3.png',
+  },
+  {
+    id: 'winterSnowballCoiny',
+    name: '_BE_coiny9860',
+    month: '2025-12',
+    source: winterSnowballRecording,
+    sourceKind: 'recording',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/_BE_coiny9860.png
+    playerName: '_BE_coiny9860',
+    image: '/uploads/contributors/be-coiny9860.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -727,6 +750,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: '公式録画',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      winterSnowballYMDa3: '年末イベントの雪合戦に赤チームで出場しました。',
+      winterSnowballCoiny: '年末イベントの雪合戦に赤チームで出場しました。',
       summerEventDecidingMatch:
         'エースフェス夏の陣で魔法側の交代選手として出場し、勝敗を決める対戦に勝利しました。',
       railPassageSpace:
@@ -899,6 +924,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: 'Official recording',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      winterSnowballYMDa3:
+        'Played on the red team in the year-end event’s snowball match.',
+      winterSnowballCoiny:
+        'Played on the red team in the year-end event’s snowball match.',
       summerEventDecidingMatch:
         'Came in as a substitute for the magic side at the Ace Festival summer event and won the deciding match.',
       railPassageSpace:
@@ -1085,6 +1114,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: '官方录像',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      winterSnowballYMDa3: '在年末活动的雪球对战中代表红队参赛。',
+      winterSnowballCoiny: '在年末活动的雪球对战中代表红队参赛。',
       summerEventDecidingMatch:
         '在 Ace Festival 夏季活动中替补出场，代表魔法队赢下了决定胜负的一场比赛。',
       railPassageSpace: '在铁路据点的规划中，主动提出为连接通道预留空间。',
@@ -1231,6 +1262,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      winterSnowballYMDa3:
+        'Jugó en el equipo rojo en la batalla de bolas de nieve del evento de fin de año.',
+      winterSnowballCoiny:
+        'Jugó en el equipo rojo en la batalla de bolas de nieve del evento de fin de año.',
       summerEventDecidingMatch:
         'Entró como suplente del equipo de magia en el evento de verano del Ace Festival y ganó el encuentro decisivo.',
       railPassageSpace:
@@ -1422,6 +1457,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      winterSnowballYMDa3:
+        'Jogou pela equipe vermelha na batalha de bolas de neve do evento de fim de ano.',
+      winterSnowballCoiny:
+        'Jogou pela equipe vermelha na batalha de bolas de neve do evento de fim de ano.',
       summerEventDecidingMatch:
         'Entrou como substituto da equipe de magia no evento de verão do Ace Festival e venceu a partida decisiva.',
       railPassageSpace:
@@ -1614,6 +1653,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      winterSnowballYMDa3:
+        'A joué dans l’équipe rouge lors de la bataille de boules de neige de l’événement de fin d’année.',
+      winterSnowballCoiny:
+        'A joué dans l’équipe rouge lors de la bataille de boules de neige de l’événement de fin d’année.',
       summerEventDecidingMatch:
         'A remplacé un joueur du camp de la magie lors de l’événement d’été de l’Ace Festival et a remporté le match décisif.',
       railPassageSpace:
@@ -1806,6 +1849,8 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: '공식 녹화',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      winterSnowballYMDa3: '연말 행사 눈싸움에 빨간 팀 선수로 참가했습니다.',
+      winterSnowballCoiny: '연말 행사 눈싸움에 빨간 팀 선수로 참가했습니다.',
       summerEventDecidingMatch:
         '에이스 페스티벌 여름 행사에서 마법 팀의 교체 선수로 출전해 최종 승부를 가른 경기에서 이겼습니다.',
       railPassageSpace:
@@ -1984,6 +2029,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      winterSnowballYMDa3:
+        'Trat bei der Schneeballschlacht zum Jahresende für das rote Team an.',
+      winterSnowballCoiny:
+        'Trat bei der Schneeballschlacht zum Jahresende für das rote Team an.',
       summerEventDecidingMatch:
         'Trat beim Sommerevent des Ace Festivals als Ersatz für das Magieteam an und gewann das entscheidende Match.',
       railPassageSpace:
@@ -2175,6 +2224,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      winterSnowballYMDa3:
+        'Играл за красную команду в битве снежками на мероприятии в конце года.',
+      winterSnowballCoiny:
+        'Играл за красную команду в битве снежками на мероприятии в конце года.',
       summerEventDecidingMatch:
         'Вышел на замену за команду магии на летнем Ace Festival и выиграл решающий матч.',
       railPassageSpace:
