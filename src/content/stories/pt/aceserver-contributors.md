@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9de1d63b95b779981d0f1ad513293c3994dcc3e32561b7b2356c40fb9db8dd8
+sourceHash: sha256:cf57e3ac07bfd888453a77bae44e8c8ce68ce8ef3bb93c7d187627b0c14525e1
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-13T00:00:00+09:00
 tags:
@@ -1222,6 +1222,8 @@ Em agosto de 2025, &#12415;&#12389;&#12364;&#12397; apresentou uma estação da 
 Durante as obras em Ibaraki Coliseum em agosto de 2025, Take no Niwa anunciou a suspensão entre A e Kashino. sh31415 instalou uma caixa de doações de fogos e chamou voluntários. A edição de 7 de setembro do AMN apresentou a extensão da linha 2 até Shinsoku Muscle e a nova cabine de sinalização. Em novembro, &#12405;&#12540;&#12420; informou que fez uma torre de monstros na temporada alfa. [Suspensão durante a reforma](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [Doações de fogos](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [Extensão até Shinsoku Muscle](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [Torre da temporada alfa](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 O canal oficial guarda a gravação do Festival de Verão do Aceserver de 2025, realizado em 30 de agosto. [Gravação do Festival de Verão de 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+Ento (NocolorMercury80) perguntou a Hatt no bate-papo do jogo se ele competiria ou narraria a corrida. Na transmissão, a resposta foi que ele ficaria na narração. Mais tarde, a corrida começou com narração ao vivo. [Pergunta a Hatt](https://discord.com/channels/737538781024092170/737538781024092173/1411334999059333141) [Resposta na transmissão](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4560s) [Narração da largada](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4784s)
 
 Na gravação, Inuneko (inuneko7777) é anunciado como vencedor de uma rodada de PvP, e Ento (NocolorMercury80) cruza primeiro a linha de chegada da última corrida de barcos. O evento Hassan começa com a explicação das regras do Fukuwarai, jogo em que os participantes montam um rosto com peças no Minecraft. Perto do fim, os fogos são lançados enquanto toca música. Depois, a gravação mostra a equipe dos fogos em fila e registra os agradecimentos. [Anúncio do vencedor da rodada de PvP](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Nome do competidor na tela](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Chegada da última corrida de barcos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Regras do Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Espetáculo de fogos de artifício](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Formação e agradecimentos após os fogos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 

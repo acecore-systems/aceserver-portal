@@ -14,7 +14,7 @@ import BaseLayout from '../layouts/BaseLayout.astro'
 import { contributorStoryCopy } from '../data/contributor-story'
 import pending from '../i18n/pending-translations.json'
 import Icon from './Icon.astro'
-import StoryContributorPanels from './StoryContributorPanels.astro'
+import { contributorsPath } from '../data/contributors-page'
 import '../styles/article-diagrams.css'
 
 interface Props {
@@ -225,11 +225,17 @@ const breadcrumbJsonLd = serializeJsonForHtmlScript({
         </div>
         {contributorCopy && (
           <nav class="story-panel-nav" aria-label={contributorCopy.navigation}>
-            <a href="#contributors">
+            <a
+              id="contributors"
+              href={localizePath(locale, contributorsPath + '#contributors')}
+            >
               <Icon name="users-round" />
               {contributorCopy.contributors}
             </a>
-            <a href="#roadmap">
+            <a
+              id="roadmap"
+              href={localizePath(locale, contributorsPath + '#roadmap')}
+            >
               <Icon name="map" />
               {contributorCopy.roadmap}
             </a>
@@ -249,9 +255,6 @@ const breadcrumbJsonLd = serializeJsonForHtmlScript({
             decoding="async"
           />
         </figure>
-      )}
-      {contributorCopy && (
-        <StoryContributorPanels locale={locale} copy={contributorCopy} />
       )}
       <div
         class="story-body"

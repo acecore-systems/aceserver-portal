@@ -1,0 +1,70 @@
+---
+import { contributorProfiles } from '../data/contributor-story'
+
+interface Props {
+  compact?: boolean
+}
+
+const { compact = false } = Astro.props
+const faces = contributorProfiles.slice(0, compact ? 6 : 12)
+---
+
+<div class:list={['mosaic', { compact }]} aria-hidden="true">
+  {faces.map((profile) => (
+    <span>
+      <img
+        src={profile.image}
+        width="64"
+        height="64"
+        alt={profile.name}
+        decoding="async"
+      />
+    </span>
+  ))}
+</div>
+
+<style>
+  .mosaic {
+    display: grid;
+    width: min(100%, 25rem);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(4px, 1.1vw, 10px);
+    flex-shrink: 0;
+  }
+
+  .compact {
+    width: clamp(4.25rem, 18vw, 8rem);
+    gap: 4px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  span {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border-radius: 12%;
+    background: var(--tile, #cceeea);
+  }
+
+  span:nth-child(4n + 2) {
+    --tile: #ffe2a7;
+  }
+  span:nth-child(4n + 3) {
+    --tile: #d8e5ff;
+  }
+  span:nth-child(4n + 4) {
+    --tile: #e5d8fa;
+  }
+  span:nth-child(5n) {
+    --tile: #f5dbe5;
+  }
+  span:nth-child(7n) {
+    --tile: #dcf0c1;
+  }
+
+  img {
+    width: 76%;
+    height: auto;
+    image-rendering: pixelated;
+  }
+</style>

@@ -1221,6 +1221,8 @@ Merutakは2026年3月の進捗投稿で、作業の途中で地下にビーコ�
 
 8月30日の「A鯖夏祭り2025」は、公式チャンネルに当日の配信が残っています。 [A鯖夏祭り2025の公式録画](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
+エント（NocolorMercury80）がゲーム内チャットでHattに実況側か選手側かを尋ね、配信では実況側で参加するとの応答がありました。その後、実況とともにレースがスタートしました。 [Hattへの質問](https://discord.com/channels/737538781024092170/737538781024092173/1411334999059333141) [配信での応答](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4560s) [スタートの実況](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4784s)
+
 録画では、対戦の1ラウンドでいぬねこ（inuneko7777）が勝者として紹介され、最終ボートレースではエント（NocolorMercury80）が最初にゴールしました。「ハッサンイベント」では、Minecraftで顔のパーツを並べる福笑いのルールが説明されました。終盤には音楽が流れる中で花火が打ち上がり、その後、花火チームが整列し、謝辞が述べられる場面も残っています。 [対戦ラウンドの勝者発表](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [選手名が映る場面](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [最終ボートレースのゴール](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [福笑いのルール説明](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [花火の打ち上げ](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [花火後の整列と謝辞](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
 「ハッサンイベント」は、開催後の謝辞でハッサンとshが担当として紹介されました。録画には、参加者が石の仕切りで区切られた区画に分かれ、「郵便局」をお題に建てたあと、仕切りを壊して互いの建築を見る場面も残っています。 [「郵便局」のお題と建て方](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11024s) [建築のお披露目](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11444s)

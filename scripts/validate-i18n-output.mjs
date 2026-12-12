@@ -45,6 +45,7 @@ const fixedPagePaths = [
   '/stories/',
   '/search/',
   '/alpha-diary/',
+  '/contributors/',
   '/skin-maker/',
   '/skin-maker/store/',
 ]

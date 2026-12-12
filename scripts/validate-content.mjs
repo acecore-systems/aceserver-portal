@@ -228,6 +228,7 @@ async function validatePages() {
   const routes = new Set(LOCALES.map((locale) => localizedRoute(locale, '/')))
   for (const locale of LOCALES) {
     routes.add(localizedRoute(locale, '/alpha-diary/'))
+    routes.add(localizedRoute(locale, '/contributors/'))
     routes.add(localizedRoute(locale, '/skin-maker/'))
     routes.add(localizedRoute(locale, '/skin-maker/store/'))
   }

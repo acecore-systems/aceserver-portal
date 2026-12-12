@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9de1d63b95b779981d0f1ad513293c3994dcc3e32561b7b2356c40fb9db8dd8
+sourceHash: sha256:cf57e3ac07bfd888453a77bae44e8c8ce68ce8ef3bb93c7d187627b0c14525e1
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-13T00:00:00+09:00
 tags:
@@ -1222,6 +1222,8 @@ Im August 2025 stellte &#12415;&#12389;&#12364;&#12397; einen Bahnhof der Shiwas
 Beim Umbau von Ibaraki Coliseum im August 2025 kündigte Take no Niwa die Sperrung zwischen A und Kashino an. sh31415 stellte eine Spendenkiste für Feuerwerk auf und bat um Mithilfe. AMN stellte am 7. September die Verlängerung der Linie 2 bis Shinsoku Muscle und die neue Signalstelle vor. Im November berichtete &#12405;&#12540;&#12420; über einen Monsterturm in Saison Alpha. [Sperrung während des Umbaus](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [Spenden für das Feuerwerk](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [Verlängerung bis Shinsoku Muscle](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [Monsterturm in Saison Alpha](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 Der offizielle Kanal bietet eine Aufzeichnung des Aceserver-Sommerfests 2025 vom 30. August. [Aufzeichnung des Sommerfests 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+Ento (NocolorMercury80) fragte Hatt im Spielchat, ob Hatt am Rennen teilnehmen oder es kommentieren würde. In der Übertragung wurde die Rolle am Kommentatorenplatz gewählt. Das Rennen begann später mit Livekommentar. [Frage an Hatt](https://discord.com/channels/737538781024092170/737538781024092173/1411334999059333141) [Antwort in der Übertragung](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4560s) [Kommentar zum Start](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4784s)
 
 In der Aufzeichnung wird Inuneko (inuneko7777) als Sieger einer PvP-Runde genannt. Ento (NocolorMercury80) erreicht beim letzten Bootsrennen als Erster das Ziel. Das Hassan-Event beginnt mit den Regeln für Fukuwarai, ein Spiel, bei dem hier in Minecraft Teile zu einem Gesicht zusammengesetzt werden. Gegen Ende steigt bei laufender Musik das Feuerwerk auf. Anschließend stellt sich das Feuerwerksteam in einer Reihe auf und es folgen Dankesworte. [Bekanntgabe des Siegers einer PvP-Runde](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Name beim Rennen im Bild](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Zieleinlauf beim letzten Bootsrennen](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Regeln für Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Aufstellung und Dankesworte nach dem Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 

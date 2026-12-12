@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:e9de1d63b95b779981d0f1ad513293c3994dcc3e32561b7b2356c40fb9db8dd8
+sourceHash: sha256:cf57e3ac07bfd888453a77bae44e8c8ce68ce8ef3bb93c7d187627b0c14525e1
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-13T00:00:00+09:00
 tags:
@@ -1222,6 +1222,8 @@ In August 2025, &#12415;&#12389;&#12364;&#12397; presented a station on the Shiw
 During the August 2025 Ibaraki Coliseum rebuild, Take no Niwa announced the closure between A and Kashino. sh31415 set up a fireworks donation box and invited players to help make fireworks. The September 7 issue of AMN featured the Line 2 extension to Shinsoku Muscle Station and its new signal box. In November, &#12405;&#12540;&#12420; reported building a mob tower in Season Alpha. [Closure during the rebuild](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [Fireworks donation box](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [Line 2 extension and Shinsoku Muscle Station](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [Season Alpha mob tower](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 An official recording is available for the August 30 Aceserver Summer Festival 2025. [Aceserver Summer Festival 2025 recording](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+Ento (NocolorMercury80) asked Hatt in the in-game chat whether Hatt would compete or commentate. The broadcast response was that Hatt would commentate, and the race later started with live commentary. [Question to Hatt](https://discord.com/channels/737538781024092170/737538781024092173/1411334999059333141) [Response on stream](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4560s) [Commentary at the start](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=4784s)
 
 In the recording, Inuneko (inuneko7777) is announced as the winner of one PvP round, and Ento (NocolorMercury80) finishes first in the final boat race. The Hassan event opens with the rules for Fukuwarai, a game played here in Minecraft by arranging pieces to make a face. Toward the end, fireworks go up as music plays, then the fireworks team lines up and words of thanks are shared. [PvP round winner announcement](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Racer name shown on screen](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Finish of the final boat race](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Fukuwarai rules](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Fireworks display](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Lineup and remarks after the fireworks](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
