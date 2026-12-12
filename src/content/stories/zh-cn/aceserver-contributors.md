@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
+sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -743,7 +743,9 @@ Merutak 告知玩家也可以在游戏内通过锦标赛模式观战。活动结
 
 2026 年 12 月 6 日，cokk 分享了末地中正在施工的建筑照片。照片中可以看到空中的圆形结构，cokk 表示外围部分仍有待建造。 [末地建筑的施工照片](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [外围施工进度](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
-2026 年 12 月 9 日，Take no Niwa 发布了《Ace Server News》（ASN）创刊号，向读者介绍运营会议的决定，并邀请读者提出意见和反馈。 [《Ace Server News》创刊号公告](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
+2026 年 12 月 9 日，Take no Niwa 发布了《Ace Server News》（ASN）创刊号，向读者介绍运营会议的决定，并邀请读者提出意见和反馈。
+
+在日期为 12 月 6 日的创刊号中，运营团队宣布计划停止运营赛季 Alpha。关闭时间和数据分发的相关安排将另行说明，团队也在考虑恢复生存服务器的版本更新。原 Season Creative 将继续作为创造模式的概念服运营。创刊号还宣布将调整 Discord 频道的名称和顺序，部分频道可能会被归档。运营团队计划每月召开一次例会，并通过 ASN 公布今后的运营方针。 [《Ace Server News》创刊号公告](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## 建筑与共同项目
 

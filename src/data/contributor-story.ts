@@ -622,10 +622,13 @@ export const festivalCredits = {
 
 interface RoadmapEntry {
   id: string
-  state: 'held' | 'ended' | 'postponed' | 'mentioned' | 'proposals'
+  state: 'held' | 'ended' | 'postponed' | 'mentioned' | 'proposals' | 'planned'
   date: string | null
   source: string
 }
+
+const aceServerNewsFirstIssue =
+  'https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362'
 
 export const roadmapEntries = [
   {
@@ -662,10 +665,22 @@ export const roadmapEntries = [
     date: null,
     source: 'https://asv-wiki.acecore.net/article/concept-server-guide/',
   },
+  {
+    id: 'seasonAlphaPhaseout',
+    state: 'planned',
+    date: null,
+    source: aceServerNewsFirstIssue,
+  },
+  {
+    id: 'discordChannelReorganization',
+    state: 'planned',
+    date: null,
+    source: aceServerNewsFirstIssue,
+  },
 ] as const satisfies readonly RoadmapEntry[]
 
 type RoadmapId = (typeof roadmapEntries)[number]['id']
-export const roadmapCheckedDate = '2026-12-06'
+export const roadmapCheckedDate = '2026-12-12'
 
 export interface ContributorStoryCopy {
   navigation: string
@@ -811,6 +826,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: '開催済み',
       ended: 'テスト終了',
       mentioned: '言及あり',
+      planned: '方針発表',
       proposals: '提案受付',
     },
     roadmapDetails: {
@@ -842,6 +858,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'プレイヤーが新しい遊び方を提案し、運営が内容を確認します。',
         link: '提案方法を読む',
+      },
+      seasonAlphaPhaseout: {
+        title: 'シーズンαの運用終了',
+        description:
+          '運営はシーズンαの運用を終了する方針を発表し、生活鯖のバージョン更新の再開を検討しています。',
+        link: 'Ace Server News創刊号の告知',
+      },
+      discordChannelReorganization: {
+        title: 'Discordチャンネルの再編',
+        description:
+          'チャンネル名や並び順を見直す方針が発表されました。一部のチャンネルはアーカイブされる可能性があります。',
+        link: 'Ace Server News創刊号の告知',
       },
     },
   },
@@ -980,6 +1008,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: 'Held',
       ended: 'Test ended',
       mentioned: 'Mentioned',
+      planned: 'Plan announced',
       proposals: 'Open to proposals',
     },
     roadmapDetails: {
@@ -1012,6 +1041,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Players can pitch a new way to play for the server team to review.',
         link: 'How to submit a proposal',
+      },
+      seasonAlphaPhaseout: {
+        title: 'Season Alpha phase-out',
+        description:
+          'The server team announced plans to end Season Alpha and is considering resuming version updates on the survival server.',
+        link: 'Announcement of the first issue of Ace Server News',
+      },
+      discordChannelReorganization: {
+        title: 'Discord channel reorganization',
+        description:
+          'The team announced plans to revise channel names and order. Some channels may be archived.',
+        link: 'Announcement of the first issue of Ace Server News',
       },
     },
   },
@@ -1112,6 +1153,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: '已举办',
       ended: '测试结束',
       mentioned: '已提及',
+      planned: '计划已公布',
       proposals: '征集提案',
     },
     roadmapDetails: {
@@ -1141,6 +1183,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         title: '玩法概念服提案',
         description: '玩家可以提出新的玩法，由服务器运营团队审核。',
         link: '查看提交流程',
+      },
+      seasonAlphaPhaseout: {
+        title: '赛季 Alpha 停运计划',
+        description:
+          '运营团队宣布计划停止运营赛季 Alpha，并在考虑恢复生存服务器的版本更新。',
+        link: '《Ace Server News》创刊号公告',
+      },
+      discordChannelReorganization: {
+        title: 'Discord 频道调整',
+        description:
+          '运营团队公布了调整频道名称和顺序的计划。部分频道可能会被归档。',
+        link: '《Ace Server News》创刊号公告',
       },
     },
   },
@@ -1284,6 +1338,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: 'Celebrado',
       ended: 'Prueba finalizada',
       mentioned: 'Mencionado',
+      planned: 'Plan anunciado',
       proposals: 'Se aceptan propuestas',
     },
     roadmapDetails: {
@@ -1316,6 +1371,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Los jugadores pueden proponer nuevas formas de jugar para que las evalúe el equipo del servidor.',
         link: 'Cómo enviar una propuesta',
+      },
+      seasonAlphaPhaseout: {
+        title: 'Cierre previsto de la temporada alfa',
+        description:
+          'El equipo del servidor anunció su plan de poner fin a la temporada alfa y estudia reanudar las actualizaciones de versión del servidor de supervivencia.',
+        link: 'Anuncio del primer número de Ace Server News',
+      },
+      discordChannelReorganization: {
+        title: 'Reorganización de los canales de Discord',
+        description:
+          'El equipo anunció que revisará los nombres y el orden de los canales. Algunos podrían archivarse.',
+        link: 'Anuncio del primer número de Ace Server News',
       },
     },
   },
@@ -1460,6 +1527,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: 'Realizado',
       ended: 'Teste encerrado',
       mentioned: 'Mencionado',
+      planned: 'Plano anunciado',
       proposals: 'Aberto a propostas',
     },
     roadmapDetails: {
@@ -1492,6 +1560,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Jogadores podem sugerir novas formas de jogar para a equipe do servidor avaliar.',
         link: 'Como enviar uma proposta',
+      },
+      seasonAlphaPhaseout: {
+        title: 'Encerramento previsto da temporada alfa',
+        description:
+          'A equipe anunciou o plano de encerrar a temporada alfa e avalia retomar as atualizações de versão do servidor de sobrevivência.',
+        link: 'Anúncio da primeira edição do Ace Server News',
+      },
+      discordChannelReorganization: {
+        title: 'Reorganização dos canais do Discord',
+        description:
+          'A equipe anunciou que vai revisar os nomes e a ordem dos canais. Alguns poderão ser arquivados.',
+        link: 'Anúncio da primeira edição do Ace Server News',
       },
     },
   },
@@ -1637,6 +1717,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: 'Terminé',
       ended: 'Test terminé',
       mentioned: 'Évoqué',
+      planned: 'Projet annoncé',
       proposals: 'Propositions ouvertes',
     },
     roadmapDetails: {
@@ -1669,6 +1750,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Les joueurs peuvent proposer de nouvelles façons de jouer à l’équipe du serveur.',
         link: 'Comment soumettre une proposition',
+      },
+      seasonAlphaPhaseout: {
+        title: 'Fin prévue de la saison alpha',
+        description:
+          'L’équipe a annoncé son intention de mettre fin à la saison alpha et envisage de reprendre les mises à jour de version du serveur de survie.',
+        link: 'Annonce du premier numéro d’Ace Server News',
+      },
+      discordChannelReorganization: {
+        title: 'Réorganisation des salons Discord',
+        description:
+          'L’équipe a annoncé que les noms et l’ordre des salons seraient revus. Certains salons pourraient être archivés.',
+        link: 'Annonce du premier numéro d’Ace Server News',
       },
     },
   },
@@ -1800,6 +1893,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: '개최 완료',
       ended: '테스트 종료',
       mentioned: '언급됨',
+      planned: '방침 발표',
       proposals: '제안 접수',
     },
     roadmapDetails: {
@@ -1830,6 +1924,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           '플레이어가 새로운 플레이 방식을 제안하면 운영팀이 내용을 검토합니다.',
         link: '제안 방법 안내',
+      },
+      seasonAlphaPhaseout: {
+        title: '시즌 알파 운영 종료 방침',
+        description:
+          '운영진은 시즌 알파의 운영을 종료할 방침을 발표했으며 생활 서버의 버전 업데이트 재개를 검토 중입니다.',
+        link: 'Ace Server News 창간호 공개 안내',
+      },
+      discordChannelReorganization: {
+        title: 'Discord 채널 개편',
+        description:
+          '운영진은 채널의 이름과 순서를 개편할 방침을 발표했습니다. 일부 채널은 보관 처리될 수 있습니다.',
+        link: 'Ace Server News 창간호 공개 안내',
       },
     },
   },
@@ -1973,6 +2079,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: 'Fand statt',
       ended: 'Test beendet',
       mentioned: 'Erwähnt',
+      planned: 'Plan angekündigt',
       proposals: 'Vorschläge willkommen',
     },
     roadmapDetails: {
@@ -2005,6 +2112,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Spieler können dem Serverteam neue Spielkonzepte zur Prüfung vorschlagen.',
         link: 'So reichst du einen Vorschlag ein',
+      },
+      seasonAlphaPhaseout: {
+        title: 'Geplantes Ende von Saison Alpha',
+        description:
+          'Das Serverteam hat angekündigt, den Betrieb von Saison Alpha beenden zu wollen, und prüft die Wiederaufnahme der Versionsupdates für den Survival-Server.',
+        link: 'Ankündigung der ersten Ausgabe der Ace Server News',
+      },
+      discordChannelReorganization: {
+        title: 'Neuordnung der Discord-Kanäle',
+        description:
+          'Das Team hat angekündigt, die Namen und die Reihenfolge der Kanäle zu überarbeiten. Einige Kanäle könnten archiviert werden.',
+        link: 'Ankündigung der ersten Ausgabe der Ace Server News',
       },
     },
   },
@@ -2144,6 +2263,7 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       held: 'Состоялось',
       ended: 'Тест завершён',
       mentioned: 'Упомянуто',
+      planned: 'План объявлен',
       proposals: 'Приём предложений',
     },
     roadmapDetails: {
@@ -2176,6 +2296,18 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
         description:
           'Игроки могут предлагать новые способы игры, а команда сервера рассмотрит идеи.',
         link: 'Как отправить предложение',
+      },
+      seasonAlphaPhaseout: {
+        title: 'Планы по завершению сезона «Альфа»',
+        description:
+          'Команда объявила о планах прекратить работу сезона «Альфа» и рассматривает возможность возобновления обновлений версии сервера выживания.',
+        link: 'Объявление о первом выпуске Ace Server News',
+      },
+      discordChannelReorganization: {
+        title: 'Реорганизация каналов Discord',
+        description:
+          'Команда объявила, что пересмотрит названия и порядок каналов. Некоторые каналы могут быть отправлены в архив.',
+        link: 'Объявление о первом выпуске Ace Server News',
       },
     },
   },

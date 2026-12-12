@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
+sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -743,7 +743,9 @@ Am 30. November 2026 berichtete Golden Cocker Sub, den Kern eines großen Bauwer
 
 Am 6. Dezember 2026 teilte cokk ein Foto eines laufenden Bauprojekts im End. Darauf ist eine kreisförmige Struktur in der Luft zu sehen. cokk schrieb, dass der äußere Rand noch gebaut werden musste. [Foto vom Bauprojekt im End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Meldung zum äußeren Rand](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
-Am 9. Dezember 2026 veröffentlichte Take no Niwa die erste Ausgabe der Ace Server News (ASN), um über die Beschlüsse aus den Sitzungen des Serverteams zu informieren. Die Leserschaft wurde um Rückmeldungen gebeten. [Ankündigung der ersten Ausgabe der Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
+Am 9. Dezember 2026 veröffentlichte Take no Niwa die erste Ausgabe der Ace Server News (ASN), um über die Beschlüsse aus den Sitzungen des Serverteams zu informieren. Die Leserschaft wurde um Rückmeldungen gebeten.
+
+In der ersten Ausgabe vom 6. Dezember kündigte das Serverteam an, den Betrieb von Saison Alpha beenden zu wollen. Der Zeitpunkt der Abschaltung und Einzelheiten zur Bereitstellung der Daten sollten separat bekannt gegeben werden. Das Team prüfte auch, ob die Versionsupdates für den Survival-Server wieder aufgenommen werden können. Der bisherige Season Creative bleibt als Konzeptserver im Kreativmodus bestehen. Die Ausgabe kündigte außerdem an, die Namen und die Reihenfolge der Discord-Kanäle zu überarbeiten. Einige Kanäle könnten archiviert werden. Das Team plant monatliche Sitzungen und will seine künftigen Vorhaben in ASN bekannt geben. [Ankündigung der ersten Ausgabe der Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Bau und gemeinsame Projekte
 

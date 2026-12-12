@@ -33,6 +33,7 @@ const statusIcons = {
   postponed: 'calendar-clock',
   mentioned: 'calendar-days',
   proposals: 'message-square-plus',
+  planned: 'calendar-days',
 } as const
 ---
 
@@ -137,9 +138,10 @@ const statusIcons = {
               {date && (
                 <time datetime={date}>{dateFormat.format(new Date(date))}</time>
               )}
-              {(state === 'mentioned' || state === 'postponed') && (
-                <span>{copy.unscheduled}</span>
-              )}
+              {!date &&
+                (state === 'mentioned' ||
+                  state === 'postponed' ||
+                  state === 'planned') && <span>{copy.unscheduled}</span>}
             </div>
             <h3>{entry.title}</h3>
             <p>{entry.description}</p>
@@ -374,7 +376,8 @@ const statusIcons = {
     content: '';
   }
 
-  .roadmap-item[data-state='mentioned'] {
+  .roadmap-item[data-state='mentioned'],
+  .roadmap-item[data-state='planned'] {
     --status-ink: #623c00;
     --status-fill: #ffecaa;
   }

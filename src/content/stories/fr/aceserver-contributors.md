@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
+sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -743,7 +743,9 @@ Le 30 novembre 2026, Golden Cocker Sub a annoncé la pose du noyau d’une grand
 
 Le 6 décembre 2026, cokk a partagé une photo d’un chantier dans l’End. On y voit une structure circulaire en hauteur, et cokk a indiqué que le périmètre extérieur restait à construire. [Photo du chantier dans l’End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [État du périmètre extérieur](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
-Le 9 décembre 2026, Take no Niwa a publié le premier numéro d’Ace Server News (ASN) pour faire connaître les décisions prises lors des réunions de l’équipe du serveur et a invité le lectorat à donner son avis. [Annonce du premier numéro d’Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
+Le 9 décembre 2026, Take no Niwa a publié le premier numéro d’Ace Server News (ASN) pour faire connaître les décisions prises lors des réunions de l’équipe du serveur et a invité le lectorat à donner son avis.
+
+Dans le premier numéro, daté du 6 décembre, l’équipe a annoncé son intention de mettre fin à la saison alpha. La date de fermeture et les modalités concernant la distribution des données devaient faire l’objet d’une annonce distincte. L’équipe envisageait aussi de reprendre les mises à jour de version du serveur de survie. Season Creative restera un serveur thématique en mode créatif. Le numéro annonçait aussi une révision des noms et de l’ordre des salons Discord, dont certains pourraient être archivés. L’équipe prévoit de se réunir une fois par mois et de communiquer ses prochaines orientations par l’intermédiaire d’ASN. [Annonce du premier numéro d’Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Construction et projets collectifs
 

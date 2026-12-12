@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
+sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -743,7 +743,9 @@ El 30 de noviembre de 2026, Golden Cocker Sub informó que instaló el núcleo d
 
 El 6 de diciembre de 2026, cokk compartió una foto de una construcción en curso en el End. La imagen muestra una estructura circular en altura y cokk indicó que aún quedaba por construir el perímetro exterior. [Foto de la construcción en el End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Actualización sobre el perímetro exterior](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
-El 9 de diciembre de 2026, Take no Niwa publicó el primer número de Ace Server News (ASN) para informar de las decisiones tomadas en las reuniones del equipo del servidor e invitó a los lectores a compartir sus opiniones. [Anuncio del primer número de Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
+El 9 de diciembre de 2026, Take no Niwa publicó el primer número de Ace Server News (ASN) para informar de las decisiones tomadas en las reuniones del equipo del servidor e invitó a los lectores a compartir sus opiniones.
+
+En el primer número, fechado el 6 de diciembre, el equipo del servidor anunció su plan de poner fin a la temporada alfa. Indicó que comunicaría por separado la fecha de cierre y los detalles sobre la distribución de datos, y que estudiaba reanudar las actualizaciones de versión del servidor de supervivencia. Season Creative continuará como servidor temático en modo creativo. El número también anunció que se revisarían los nombres y el orden de los canales de Discord, y que algunos podrían archivarse. El equipo tiene previsto reunirse una vez al mes y comunicar sus decisiones futuras a través de ASN. [Anuncio del primer número de Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Construcción y proyectos en equipo
 

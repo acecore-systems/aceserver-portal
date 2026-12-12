@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
+sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -743,7 +743,9 @@ On November 30, 2026, Golden Cocker Sub reported installing the core of a large 
 
 On December 6, 2026, cokk shared a photo of a build in progress in the End. The photo shows a circular structure overhead, and cokk said the outer perimeter still needed to be built. [Photo of the build in the End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Update on the outer perimeter](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
-On December 9, 2026, Take no Niwa published the first issue of Ace Server News (ASN) to share decisions made at server staff meetings and invited readers to give feedback. [Announcement of the first issue of Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
+On December 9, 2026, Take no Niwa published the first issue of Ace Server News (ASN) to share decisions made at server staff meetings and invited readers to give feedback.
+
+In the first issue, dated December 6, the server team announced plans to discontinue Season Alpha. The team said it would announce the timing and details regarding data distribution separately and was considering resuming version updates on the survival server. The former Season Creative will continue as a creative-mode concept server. The issue also announced plans to reorganize Discord by revising channel names and order, with some channels potentially being archived. The team plans to meet once a month and communicate future policies through ASN. [Announcement of the first issue of Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Building and joint projects
 

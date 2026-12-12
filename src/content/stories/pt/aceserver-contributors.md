@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
+sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -743,7 +743,9 @@ Em 30 de novembro de 2026, Golden Cocker Sub informou que instalou o núcleo de 
 
 Em 6 de dezembro de 2026, cokk compartilhou uma foto de uma construção em andamento no End. A imagem mostra uma estrutura circular suspensa, e cokk informou que o perímetro externo ainda precisava ser construído. [Foto da construção no End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Atualização sobre o perímetro externo](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
-Em 9 de dezembro de 2026, Take no Niwa publicou a primeira edição do Ace Server News (ASN) para divulgar as decisões tomadas nas reuniões da equipe do servidor e convidou os leitores a enviar suas opiniões. [Anúncio da primeira edição do Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
+Em 9 de dezembro de 2026, Take no Niwa publicou a primeira edição do Ace Server News (ASN) para divulgar as decisões tomadas nas reuniões da equipe do servidor e convidou os leitores a enviar suas opiniões.
+
+Na primeira edição, datada de 6 de dezembro, a equipe anunciou o plano de encerrar a temporada alfa. A data do encerramento e os detalhes sobre a distribuição de dados seriam divulgados separadamente. A equipe também avaliava retomar as atualizações de versão do servidor de sobrevivência. O Season Creative continuará como servidor temático em modo criativo. A edição anunciou ainda a revisão dos nomes e da ordem dos canais do Discord, com a possibilidade de arquivar alguns deles. A equipe planeja se reunir uma vez por mês e comunicar suas próximas decisões por meio do ASN. [Anúncio da primeira edição do Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Construção e projetos em equipe
 
