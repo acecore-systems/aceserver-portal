@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
+sourceHash: sha256:b87fa0e1a634991477ec98a054ac55f622416fb75fdf8283ce1cb3beb999d983
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -705,7 +705,7 @@ On March 8, 2026, End&#12539;コッカー started a forum thread for sharing pho
 
 On March 28, 2026, sh31415 used the thread for social media images to suggest a post hinting that something was about to begin in the End, and shared an image with the suggestion. The image showed glass platforms and hanging lanterns. [Suggested social media post](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image shared with the suggestion](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
-On February 19, 2026, End&#12539;コッカー shared wording for a call for help filming a game of tag in the lobby to promote Aceserver on YouTube.
+On February 19, 2026, End&#12539;コッカー shared wording for a call for help filming a game of tag in the lobby to promote Aceserver on YouTube. The public reminder scheduled about 30 minutes of tag from 22:00 Japan time on February 21. It asked players who were comfortable appearing in a YouTube promotional video to help with filming and reported that part of the lobby had been modified for the event. [Public reminder for lobby tag](https://discord.com/channels/737538781024092170/774152638450237460/1473945953789546568)
 
 On February 20 and 21, 2026, sekisei outlined a way to agree on topics at a general meeting before an open meeting, shared the open meeting proposal, and invited feedback.
 
@@ -751,7 +751,7 @@ Speaking for Centuries during the broadcast, Sega looked back on activities on t
 
 In August 2026, sekisei and ふーや announced a jointly hosted online CTF treasure hunt where players solve puzzles such as ciphers to find flags. Aceserver CTF2026 began on August 28. [Co-host announcement](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Opening report](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 
-On August 31, 2026, yanyan shared a call for players for “SUMMER NIGHT FESTA 2026 – Mugensai,” a Minecraft Java Edition event whose organizers had agreed to cross-promote with Aceserver. [Recruitment announcement shared by yanyan](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Official Mugensai website](https://snf2026.nyaisaba.com/)
+On August 31, 2026, yanyan shared a call for players for “SUMMER NIGHT FESTA 2026 – Mugensai,” a Minecraft Java Edition event whose organizers had agreed to cross-promote with Aceserver. The official site listed NUIDs as the organizer and September 3–12, 2026, as the event dates. [Recruitment announcement shared by yanyan](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Official Mugensai website](https://snf2026.nyaisaba.com/)
 
 On September 6, 20, and 30, 2026, End&#12539;コッカー submitted images and copy about builds, carpentry and real estate in the End, and railways for consideration for social media posts.
 
@@ -1117,7 +1117,7 @@ On May 5, 2023, Moon\_666 explained that several people were building a dungeon 
 
 In April 2023, あすたん explained what information was needed to apply for large builds at the time, and ゆり shared an application template. ゆり also outlined a plan for a tunnel where the course at the Kuwa Kingdom International Circuit crossed a mountain.
 
-On May 2, 2023, KOTA-SAN announced plans to start building the provisionally named Ace Prison the following day. [Announced plans to build Ace Prison](https://discord.com/channels/737538781024092170/773171457487929344/1102965633592852560)
+On May 2, 2023, KOTA-SAN announced plans to start building the provisionally named Ace Prison the following day. KOTA-SAN also asked for help with the build. On May 3, Moon shared a video explaining a Minecraft prison built overseas. [Announced plans to build Ace Prison](https://discord.com/channels/737538781024092170/773171457487929344/1102965633592852560) [Video about a prison shared by Moon](https://discord.com/channels/737538781024092170/773171457487929344/1102974933119815690)
 
 On July 30, 2023, sinragi\_lce\_1019 shared photos of a finished home and thanked the players who helped gather materials and with other work. [Photos of the finished home and acknowledgments](https://discord.com/channels/737538781024092170/779569416438415421/1135139794280775741)
 
@@ -1627,7 +1627,7 @@ On April 12, 2026, End&#12539;コッカー proposed using regular server team me
 
 In May 2026, End&#12539;コッカー suggested improving the portal’s wording and how it displayed photos. In June, they reported asking &#35377;&#21487;&#12385;&#12419; to implement a way to swipe through images of Minecraft builds without interrupting browsing.
 
-On July 23, 2026, sekisei outlined three planned topics for the technical talks. They included an introduction to Java for making Minecraft plugins, internet and server instruction aimed at running a Minecraft server on Linux, and hands-on electronics projects for independent study. On July 31, sekisei announced the first talk on servers and the internet and pointed participants to a video showing the preparation steps. End&#12539;コッカー shared the reminder. [Planned talk topics](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Technical talk announcement](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
+On July 23, 2026, sekisei outlined three planned topics for the technical talks. They included an introduction to Java for making Minecraft plugins, internet and server instruction aimed at running a Minecraft server on Linux, and hands-on electronics projects for independent study. On July 31, sekisei announced the first talk on servers and the internet and pointed participants to a video showing the preparation steps. End&#12539;コッカー shared the reminder. The announcement scheduled the start for 17:00 and said participants could join or leave during the talk. [Planned talk topics](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Technical talk announcement](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
 In an introductory video released on July 25, sekisei explained the plan for the three-day course and what to prepare. A short made by sekisei the same day showed how to use Yukkuri Movie Maker and VOICEPEAK together for video production. [Introduction to sekisei’s technical course](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekisei’s video production short](https://www.youtube.com/watch?v=YCqrWXvfca8) That day, sekisei also posted on the board asking attendees to follow the video’s preparation steps. [Preparation instructions on the board](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 

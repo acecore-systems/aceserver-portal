@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
+sourceHash: sha256:b87fa0e1a634991477ec98a054ac55f622416fb75fdf8283ce1cb3beb999d983
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -705,7 +705,7 @@ Am 8. März 2026 eröffnete End&#12539;コッカー im Forum einen Thread zum Te
 
 Am 28. März 2026 schlug sh31415 im Thread für Social-Media-Bilder einen Beitrag vor, der andeuten sollte, dass im Ende etwas beginnt. Dem Vorschlag fügte sh31415 ein Bild bei. Das Bild zeigte Glasplattformen und hängende Laternen. [Vorschlag für einen Social-Media-Beitrag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Bild zum Vorschlag](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
-Am 19. Februar 2026 teilte End&#12539;コッカー einen Text, der zur Mithilfe beim Filmen eines Fangspiels in der Lobby für die Öffentlichkeitsarbeit von Aceserver auf YouTube aufrief.
+Am 19. Februar 2026 teilte End&#12539;コッカー einen Text, der zur Mithilfe beim Filmen eines Fangspiels in der Lobby für die Öffentlichkeitsarbeit von Aceserver auf YouTube aufrief. Die öffentliche Erinnerung kündigte für den 21. Februar ab 22 Uhr japanischer Zeit ein etwa 30-minütiges Fangspiel an. Sie bat Personen, die mit einem Auftritt in einem Werbevideo auf YouTube einverstanden waren, um Hilfe bei den Aufnahmen und meldete, dass ein Teil der Lobby für das Event umgebaut worden war. [Öffentliche Erinnerung an das Fangspiel in der Lobby](https://discord.com/channels/737538781024092170/774152638450237460/1473945953789546568)
 
 Am 20. und 21. Februar 2026 schlug sekisei vor, die Themen vor einer offenen Besprechung in einer allgemeinen Sitzung abzustimmen, teilte den Vorschlag für die offene Besprechung und bat um Rückmeldungen.
 
@@ -751,7 +751,7 @@ In derselben Übertragung sprach Sega für die Gruppe Centuries, blickte auf die
 
 Im August 2026 kündigten sekisei und ふーや gemeinsam einen Online-CTF-Wettbewerb als Schatzsuche an, bei dem Rätsel wie Geheimschriften zu Flaggen führen. Aceserver CTF2026 begann am 28. August. [Ankündigung der gemeinsamen Veranstaltung](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Bericht zum Start](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 
-Am 31. August 2026 teilte yanyan im offiziellen Discord den Aufruf zur Teilnahme an „SUMMER NIGHT FESTA 2026 – Mugensai“. Die Veranstalter des Minecraft-Java-Edition-Events hatten mit Aceserver gegenseitige Werbung vereinbart. [Von yanyan geteilter Aufruf](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Offizielle Website von Mugensai](https://snf2026.nyaisaba.com/)
+Am 31. August 2026 teilte yanyan im offiziellen Discord den Aufruf zur Teilnahme an „SUMMER NIGHT FESTA 2026 – Mugensai“. Die Veranstalter des Minecraft-Java-Edition-Events hatten mit Aceserver gegenseitige Werbung vereinbart. Auf der offiziellen Website standen NUIDs als Veranstalter und der 3. bis 12. September 2026 als Veranstaltungszeitraum. [Von yanyan geteilter Aufruf](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Offizielle Website von Mugensai](https://snf2026.nyaisaba.com/)
 
 Am 6., 20. und 30. September 2026 reichte End&#12539;コッカー Bilder und Texte zu Bauwerken, zu Zimmerei und Immobilien im Ende und zur Eisenbahn für eine mögliche Veröffentlichung in sozialen Medien ein.
 
@@ -1117,7 +1117,7 @@ Am 5. Mai 2023 erklärte Moon\_666, dass mehrere Personen gemeinsam einen Dungeo
 
 Im April 2023 erklärte あすたん, welche Angaben damals für Anträge auf größere Bauvorhaben nötig waren. ゆり teilte eine Antragsvorlage und erläuterte außerdem den Plan für einen Tunnel auf dem Abschnitt der internationalen Rennstrecke des Königreichs Kuwa, der durch einen Berg führen sollte.
 
-Am 2. Mai 2023 kündigte KOTA-SAN an, am nächsten Tag mit dem Bau des Gefängnisses „Ace Prison“ zu beginnen. Der Name war vorläufig. [Ankündigung des geplanten Gefängnisbaus](https://discord.com/channels/737538781024092170/773171457487929344/1102965633592852560)
+Am 2. Mai 2023 kündigte KOTA-SAN an, am nächsten Tag mit dem Bau des Gefängnisses „Ace Prison“ zu beginnen. Der Name war vorläufig. KOTA-SAN bat außerdem um Hilfe beim Bau. Am 3. Mai teilte Moon ein Video, das ein im Ausland gebautes Minecraft-Gefängnis erklärte. [Ankündigung des geplanten Gefängnisbaus](https://discord.com/channels/737538781024092170/773171457487929344/1102965633592852560) [Von Moon geteiltes Video über ein Gefängnis](https://discord.com/channels/737538781024092170/773171457487929344/1102974933119815690)
 
 Am 30. Juli 2023 meldete sinragi\_lce\_1019 die Fertigstellung eines Hauses mit Fotos und bedankte sich bei allen, die beim Sammeln von Materialien oder bei anderen Arbeiten geholfen hatten. [Fotos des fertigen Hauses und Danksagung](https://discord.com/channels/737538781024092170/779569416438415421/1135139794280775741)
 
@@ -1627,7 +1627,7 @@ Am 12. April 2026 schlug End&#12539;コッカー vor, in den regelmäßigen Sitz
 
 Im Mai 2026 schlug End&#12539;コッカー vor, die Texte des Portals und die Darstellung der Fotos zu verbessern. Im Juni berichtete End&#12539;コッカー, &#35377;&#21487;&#12385;&#12419; um eine Funktion gebeten zu haben, mit der sich Bilder von Bauwerken aus Minecraft per Wischgeste ansehen ließen, ohne die Seitennutzung zu stören.
 
-Am 23. Juli 2026 nannte sekisei die geplanten Themen für die Technikvorträge. Dazu zählten eine Einführung in Java zum Entwickeln von Minecraft-Plugins, eine Einführung in Internet und Server zum Betreiben eines Minecraft-Servers unter Linux sowie Elektronikprojekte für selbstständiges Lernen. Am 31. Juli kündigte sekisei den ersten Vortrag über Server und das Internet an und verwies die Teilnehmenden auf ein Video mit den Vorbereitungsschritten. End&#12539;コッカー teilte den Hinweis erneut. [Geplante Vortragsthemen](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Ankündigung des technischen Vortrags](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
+Am 23. Juli 2026 nannte sekisei die geplanten Themen für die Technikvorträge. Dazu zählten eine Einführung in Java zum Entwickeln von Minecraft-Plugins, eine Einführung in Internet und Server zum Betreiben eines Minecraft-Servers unter Linux sowie Elektronikprojekte für selbstständiges Lernen. Am 31. Juli kündigte sekisei den ersten Vortrag über Server und das Internet an und verwies die Teilnehmenden auf ein Video mit den Vorbereitungsschritten. End&#12539;コッカー teilte den Hinweis erneut. Die Ankündigung nannte 17 Uhr als geplanten Beginn und erklärte, dass Teilnehmende auch während des Vortrags dazukommen oder gehen konnten. [Geplante Vortragsthemen](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Ankündigung des technischen Vortrags](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
 In einem Einführungsvideo vom 25. Juli erklärte sekisei den Ablauf des dreitägigen Kurses und die Vorbereitung. In einem am selben Tag produzierten Kurzvideo zeigte sekisei, wie Yukkuri Movie Maker und VOICEPEAK bei der Videoproduktion zusammenarbeiten. [Einführung in sekiseis Technikkurs](https://www.youtube.com/watch?v=jW3rnFezgX4) [sekiseis Kurzvideo zur Videoproduktion](https://www.youtube.com/watch?v=YCqrWXvfca8) Am selben Tag bat sekisei die Teilnehmenden auf dem Schwarzen Brett, die Vorbereitungsschritte aus dem Video zu befolgen. [Vorbereitungshinweise auf dem Schwarzen Brett](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 

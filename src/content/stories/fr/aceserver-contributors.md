@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
+sourceHash: sha256:b87fa0e1a634991477ec98a054ac55f622416fb75fdf8283ce1cb3beb999d983
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -705,7 +705,7 @@ Le 8 mars 2026, End&#12539;コッカー a ouvert un fil sur le forum pour partag
 
 Le 28 mars 2026, dans le fil consacré aux images pour les réseaux sociaux, sh31415 a proposé une publication laissant entendre que quelque chose allait commencer dans l’End et a joint une image. L’image montrait des plateformes en verre et des lanternes suspendues. [Proposition de publication pour les réseaux sociaux](https://discord.com/channels/737538781024092170/1480060237141508268/1487246454161543250) [Image jointe à la proposition](https://discord.com/channels/737538781024092170/1480060237141508268/1487246486428324012)
 
-Le 19 février 2026, End&#12539;コッカー a partagé un texte appelant à aider à filmer une partie de chat dans le hall pour promouvoir Aceserver sur YouTube.
+Le 19 février 2026, End&#12539;コッカー a partagé un texte appelant à aider à filmer une partie de chat dans le hall pour promouvoir Aceserver sur YouTube. Le rappel public prévoyait une partie de chat d’environ 30 minutes à partir de 22 h, heure du Japon, le 21 février. Il invitait les personnes d’accord pour apparaître dans une vidéo promotionnelle sur YouTube à aider au tournage et indiquait qu’une partie du hall avait été modifiée pour l’événement. [Rappel public de la partie de chat dans le hall](https://discord.com/channels/737538781024092170/774152638450237460/1473945953789546568)
 
 Les 20 et 21 février 2026, sekisei a proposé de s’accorder sur les sujets en réunion générale avant une réunion ouverte, a partagé le projet de réunion ouverte et a demandé des avis.
 
@@ -751,7 +751,7 @@ Pendant la même diffusion, Sega a pris la parole au nom du groupe Centuries, es
 
 En août 2026, sekisei et ふーや ont annoncé un CTF commun sous forme de chasse au trésor en ligne, où des énigmes comme des codes permettent de trouver des drapeaux. Aceserver CTF2026 a débuté le 28 août. [Annonce de coorganisation](https://discord.com/channels/737538781024092170/774152638450237460/1541785510094184449) [Annonce du début](https://discord.com/channels/737538781024092170/779569416438415421/1542704904055824394)
 
-Le 31 août 2026, yanyan a relayé sur le Discord officiel l’appel à participation de « SUMMER NIGHT FESTA 2026 – Mugensai », un événement Minecraft Java Edition dont les organisateurs avaient convenu d’une promotion mutuelle avec Aceserver. [Appel à participation relayé par yanyan](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Site officiel de Mugensai](https://snf2026.nyaisaba.com/)
+Le 31 août 2026, yanyan a relayé sur le Discord officiel l’appel à participation de « SUMMER NIGHT FESTA 2026 – Mugensai », un événement Minecraft Java Edition dont les organisateurs avaient convenu d’une promotion mutuelle avec Aceserver. Le site officiel indiquait NUIDs comme organisateur et donnait les dates du 3 au 12 septembre 2026. [Appel à participation relayé par yanyan](https://discord.com/channels/737538781024092170/774152638450237460/1543980177451917363) [Site officiel de Mugensai](https://snf2026.nyaisaba.com/)
 
 Les 6, 20 et 30 septembre 2026, End&#12539;コッカー a soumis des images et des textes sur des constructions, la menuiserie et l’immobilier dans l’End, ainsi que le chemin de fer, en vue d’une éventuelle publication sur les réseaux sociaux.
 
@@ -1117,7 +1117,7 @@ Le 5 mai 2023, Moon\_666 a expliqué que plusieurs personnes construisaient un d
 
 En avril 2023, あすたん a expliqué quelles informations étaient alors requises pour demander l’autorisation d’une construction de grande ampleur, et ゆり a partagé un modèle de demande. ゆり a aussi présenté le projet de faire passer dans un tunnel le tronçon montagneux du Circuit international du royaume de Kuwa.
 
-Le 2 mai 2023, KOTA-SAN a annoncé prévoir de commencer le lendemain la construction d’une prison provisoirement nommée « Prison Ace ». [Annonce du projet de construction de la Prison Ace](https://discord.com/channels/737538781024092170/773171457487929344/1102965633592852560)
+Le 2 mai 2023, KOTA-SAN a annoncé prévoir de commencer le lendemain la construction d’une prison provisoirement nommée « Prison Ace ». KOTA-SAN a aussi demandé de l’aide pour la construction. Le 3 mai, Moon a partagé une vidéo expliquant une prison construite dans Minecraft à l’étranger. [Annonce du projet de construction de la Prison Ace](https://discord.com/channels/737538781024092170/773171457487929344/1102965633592852560) [Vidéo sur une prison partagée par Moon](https://discord.com/channels/737538781024092170/773171457487929344/1102974933119815690)
 
 Le 30 juillet 2023, sinragi\_lce\_1019 a partagé des photos d’une maison terminée et a remercié celles et ceux qui avaient aidé à rassembler les matériaux et à effectuer d’autres tâches. [Photos de la maison terminée et remerciements](https://discord.com/channels/737538781024092170/779569416438415421/1135139794280775741)
 
@@ -1627,7 +1627,7 @@ Le 12 avril 2026, End&#12539;コッカー a proposé de consacrer les réunions 
 
 En mai 2026, End&#12539;コッカー a proposé d’améliorer les textes du portail et la présentation des photos. En juin, End&#12539;コッカー a indiqué avoir demandé à &#35377;&#21487;&#12385;&#12419; de mettre en place un moyen de faire défiler d’un geste les images de constructions Minecraft sans gêner la navigation.
 
-Le 23 juillet 2026, sekisei a présenté trois thèmes prévus pour les présentations techniques. Le programme comprenait une initiation à Java pour créer des extensions Minecraft, une présentation sur Internet et les serveurs pour faire fonctionner un serveur Minecraft sous Linux, et des projets d’électronique pour un travail de recherche autonome. Le 31 juillet, sekisei a annoncé la première présentation sur les serveurs et Internet et a orienté les participants vers une vidéo montrant les étapes de préparation. End&#12539;コッカー a relayé le rappel. [Thèmes prévus des présentations](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Annonce de la présentation technique](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
+Le 23 juillet 2026, sekisei a présenté trois thèmes prévus pour les présentations techniques. Le programme comprenait une initiation à Java pour créer des extensions Minecraft, une présentation sur Internet et les serveurs pour faire fonctionner un serveur Minecraft sous Linux, et des projets d’électronique pour un travail de recherche autonome. Le 31 juillet, sekisei a annoncé la première présentation sur les serveurs et Internet et a orienté les participants vers une vidéo montrant les étapes de préparation. End&#12539;コッカー a relayé le rappel. L’annonce prévoyait un début à 17 h et précisait que les participants pouvaient rejoindre ou quitter la séance en cours. [Thèmes prévus des présentations](https://discord.com/channels/737538781024092170/779569416438415421/1529527913395781672) [Annonce de la présentation technique](https://discord.com/channels/737538781024092170/774152638450237460/1532641413500633108)
 
 Dans une vidéo d’introduction publiée le 25 juillet, sekisei a expliqué le déroulement des trois jours de formation et les préparatifs. Le même jour, une courte vidéo produite par sekisei a montré comment utiliser ensemble Yukkuri Movie Maker et VOICEPEAK pour produire des vidéos. [Introduction au cours technique de sekisei](https://www.youtube.com/watch?v=jW3rnFezgX4) [Vidéo courte de sekisei sur la production vidéo](https://www.youtube.com/watch?v=YCqrWXvfca8) Le même jour, sekisei a aussi demandé sur le tableau d’annonces aux participants de suivre les étapes de préparation de la vidéo. [Consignes de préparation sur le tableau d’annonces](https://discord.com/channels/737538781024092170/779569416438415421/1530568479286104114)
 
