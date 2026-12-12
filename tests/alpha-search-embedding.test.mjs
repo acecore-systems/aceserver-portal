@@ -125,11 +125,16 @@ test('Productionの6つの検索bindingは同じVoyage世代を使う', async ()
     'acecore-systems',
     'world-foundation',
   ]
-  for (const name of indexes)
+  for (const name of indexes) {
+    const version = name === 'acecore-net' ? 'v2' : 'v1'
     assert.match(
       production,
-      new RegExp(`${name}-search-voyage-4-lite-1024-production-v1`, 'u'),
+      new RegExp(
+        `${name}-search-voyage-4-lite-1024-production-${version}`,
+        'u',
+      ),
     )
+  }
   assert.doesNotMatch(production, /search-bge-m3-1024-production-v1/u)
   assert.match(
     production,
