@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ Le même mois, pour célébrer l’achèvement du musée d’art de LibraI, KOTA
 En mai 2021, KOTA-SAN a annoncé la fin du programme de deux jours de l’Ace Fest, lancé à son initiative, et a remercié キツネコ d’avoir assuré l’essentiel de l’installation du lieu, à la base des Ibaraki Overwatchers. KOTA-SAN avait aussi créé et partagé la première affiche provisoire annonçant l’événement.
 
 La chaîne officielle conserve trois enregistrements de la fête des 29 et 30 mai. [29 mai, première diffusion](https://www.youtube.com/watch?v=odlH97QpxRQ) [29 mai, seconde diffusion](https://www.youtube.com/watch?v=TAVYXXB6_TU) [Enregistrement du 30 mai](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+Le 29 mai 2021, Master\_Yinfe a remporté la première Coupe Ace. Shari (sya_ri) a terminé deuxième et Melon Pan (Melon_pan0223) troisième. Après sa victoire, Master\_Yinfe a donné au lieu le nom de « Base des Ibaraki Overwatchers ». [Annonce du vainqueur](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [Annonce de la deuxième place](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [Annonce de la troisième place](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [Choix du nom du lieu par le vainqueur](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 En mai 2021, &#24535;&#19978;&#12495;&#12472;&#12513; a annoncé une diffusion en mode survie sur Aceserver à laquelle le public pouvait participer. Game\_Tokumei a annoncé prévoir une diffusion sur la construction d’un piège de fourmilion. En juillet, &#31070;&#30000;&#12495;&#12525;&#12453; a annoncé une diffusion consacrée à la construction de la tour de Raiponce.
 

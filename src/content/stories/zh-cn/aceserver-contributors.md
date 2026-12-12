@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ Asutan 王国成立于 2022 年 12 月 18 日。官方 Wiki 的年表记载，�
 2021 年 5 月，KOTA-SAN 报告称，自己发起的 Ace Fest 已结束为期两天的日程，并向主要负责会场布置的 キツネコ 致谢。会场设在 Ibaraki Overwatchers 的基地。 此前，KOTA-SAN 还制作并分享了首版活动预告海报。
 
 5 月 29 日至 30 日的活动在官方频道留有三段录像。 [5 月 29 日第一场直播](https://www.youtube.com/watch?v=odlH97QpxRQ) [5 月 29 日第二场直播](https://www.youtube.com/watch?v=TAVYXXB6_TU) [5 月 30 日录像](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+2021 年 5 月 29 日，Master\_Yinfe 获得首届 Ace 杯冠军，Shari（sya_ri）获得亚军，Melon Pan（Melon_pan0223）获得季军。夺冠后，Master\_Yinfe 将会场命名为“Ibaraki Overwatchers 基地”。 [冠军公布](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [亚军公布](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [季军公布](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [冠军为会场命名](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 2021 年 5 月，&#24535;&#19978;&#12495;&#12472;&#12513; 公布了观众可以参加的 Aceserver 生存直播，Game\_Tokumei 则预告了建造蚁狮陷坑的直播。7 月，&#31070;&#30000;&#12495;&#12525;&#12453; 公布了建造长发公主之塔的直播计划。
 

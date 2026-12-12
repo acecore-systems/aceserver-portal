@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ Im selben Monat rief KOTA-SAN zur Teilnahme am ersten Malwettbewerb auf, um die 
 Im Mai 2021 meldete KOTA-SAN den Abschluss des zweitägigen Programms des selbst initiierten Ace Fests. Der Dank ging an キツネコ, der den Veranstaltungsort am Stützpunkt der Ibaraki Overwatchers maßgeblich vorbereitet hatte. KOTA-SAN hatte auch das erste vorläufige Ankündigungsplakat erstellt und geteilt.
 
 Drei offizielle Aufzeichnungen zeigen das Festival am 29. und 30. Mai. [29. Mai, erster Livestream](https://www.youtube.com/watch?v=odlH97QpxRQ) [29. Mai, zweiter Livestream](https://www.youtube.com/watch?v=TAVYXXB6_TU) [Aufzeichnung vom 30. Mai](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+Am 29. Mai 2021 gewann Master\_Yinfe den ersten Ace Cup. Shari (sya_ri) belegte den zweiten Platz, Melon Pan (Melon_pan0223) den dritten. Nach seinem Sieg gab Master\_Yinfe dem Veranstaltungsort den Namen „Stützpunkt der Ibaraki Overwatchers“. [Bekanntgabe des Siegers](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [Bekanntgabe des zweiten Platzes](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [Bekanntgabe des dritten Platzes](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [Namensgebung durch den Sieger](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 Im Mai 2021 kündigte &#24535;&#19978;&#12495;&#12472;&#12513; einen Survival-Stream auf Aceserver an, bei dem Zuschauer mitspielen konnten. Game\_Tokumei kündigte einen Stream über den Bau einer Ameisenlöwenfalle an. Im Juli kündigte &#31070;&#30000;&#12495;&#12525;&#12453; einen Stream zum Bau von Rapunzels Turm an.
 

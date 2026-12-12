@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ Ese mismo mes, KOTA-SAN invitó a participar en el primer Concurso de Pintura pa
 En mayo de 2021, KOTA-SAN informó de que el Ace Fest que había puesto en marcha había completado su programa de dos días. Dio las gracias a キツネコ, que se encargó principalmente de preparar el recinto en la base de Ibaraki Overwatchers. KOTA-SAN también había preparado y compartido el primer cartel preliminar del evento.
 
 El canal oficial conserva tres grabaciones del festival de los días 29 y 30 de mayo. [29 de mayo, primera emisión](https://www.youtube.com/watch?v=odlH97QpxRQ) [29 de mayo, segunda emisión](https://www.youtube.com/watch?v=TAVYXXB6_TU) [Grabación del 30 de mayo](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+El 29 de mayo de 2021, Master\_Yinfe ganó la primera Copa Ace. Shari (sya_ri) fue subcampeón y Melon Pan (Melon_pan0223) quedó en tercer lugar. Tras ganar, Master\_Yinfe bautizó el recinto como «Base de Ibaraki Overwatchers». [Anuncio del campeón](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [Anuncio del subcampeón](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [Anuncio del tercer puesto](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [Elección del nombre del recinto por el ganador](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 En mayo de 2021, &#24535;&#19978;&#12495;&#12472;&#12513; anunció una transmisión de supervivencia en Aceserver en la que podían participar los espectadores. Game\_Tokumei anunció que planeaba retransmitir la construcción de un foso de hormiga león. En julio, &#31070;&#30000;&#12495;&#12525;&#12453; anunció una transmisión para construir la Torre de Rapunzel.
 

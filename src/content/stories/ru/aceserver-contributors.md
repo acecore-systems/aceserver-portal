@@ -2,7 +2,7 @@
 title: Люди, поддержавшие Aceserver
 description: Познакомьтесь с участниками Aceserver по их скинам Minecraft, загляните в хронику и дорожную карту событий и предложений игроков.
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ taka8621 сообщил, что гравий можно было получит�
 В мае 2021 года KOTA-SAN сообщил, что двухдневная программа фестиваля Ace Fest, который он запустил, завершилась. Он поблагодарил キツネコ за основную работу по подготовке площадки на базе Ibaraki Overwatchers. До этого KOTA-SAN также подготовил и опубликовал первый предварительный анонс в виде плаката.
 
 Три записи на официальном канале сохранили фестиваль 29 и 30 мая. [Первая трансляция 29 мая](https://www.youtube.com/watch?v=odlH97QpxRQ) [Вторая трансляция 29 мая](https://www.youtube.com/watch?v=TAVYXXB6_TU) [Запись 30 мая](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+29 мая 2021 года Master\_Yinfe выиграл первый Кубок Ace. Второе место занял Shari (sya_ri), третье — Melon Pan (Melon_pan0223). После победы Master\_Yinfe назвал площадку «База Ibaraki Overwatchers». [Объявление победителя](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [Объявление второго места](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [Объявление третьего места](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [Победитель выбирает название площадки](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 В мае 2021 года &#24535;&#19978;&#12495;&#12472;&#12513; анонсировал трансляцию игры в режиме выживания на Aceserver с участием зрителей. Game\_Tokumei объявил о планах провести трансляцию строительства ямы муравьиного льва. В июле &#31070;&#30000;&#12495;&#12525;&#12453; анонсировал трансляцию строительства башни Рапунцель.
 

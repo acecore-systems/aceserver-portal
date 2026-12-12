@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ Asutan 왕국은 2022년 12월 18일에 설립됐습니다. 공식 위키의 연
 2021년 5월, KOTA-SAN은 자신이 시작한 에이스 페스티벌의 이틀 일정이 끝났다고 보고했습니다. 이바라키 오버워처스 본거지에서 행사장 설치를 주로 맡은 キツネコ에게 감사 인사를 전했습니다. KOTA-SAN은 앞서 첫 임시 공지 포스터도 만들어 공유했습니다.
 
 5월 29일과 30일의 행사 모습은 공식 채널에 녹화 3편으로 남아 있습니다. [5월 29일 첫 방송](https://www.youtube.com/watch?v=odlH97QpxRQ) [5월 29일 두 번째 방송](https://www.youtube.com/watch?v=TAVYXXB6_TU) [5월 30일 녹화](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+2021년 5월 29일 제1회 에이스 컵에서는 Master\_Yinfe가 우승했고, 샤리(sya_ri)가 준우승, 멜론빵(Melon_pan0223)이 3위를 차지했습니다. 우승한 Master\_Yinfe는 행사장에 ‘이바라키 오버워처스 본거지’라는 이름을 붙였습니다. [우승자 발표](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [준우승자 발표](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [3위 발표](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [우승자의 행사장 명명](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 2021년 5월, &#24535;&#19978;&#12495;&#12472;&#12513;는 시청자가 참여할 수 있는 에이스서버 서바이벌 방송을 안내했고 Game\_Tokumei는 개미지옥을 만드는 방송을 예고했습니다. 7월에는 &#31070;&#30000;&#12495;&#12525;&#12453;가 라푼젤의 탑을 짓는 방송을 안내했습니다.
 

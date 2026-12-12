@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ No mesmo mês, para comemorar a conclusão do museu de arte de LibraI, KOTA-SAN 
 Em maio de 2021, KOTA-SAN informou que o Ace Fest que havia lançado tinha concluído a programação de dois dias. Agradeceu a キツネコ, que ficou à frente da preparação do local, na base dos Ibaraki Overwatchers. KOTA-SAN também havia criado e compartilhado o primeiro cartaz preliminar do evento.
 
 O canal oficial guarda três gravações do festival de 29 e 30 de maio. [29 de maio, primeira transmissão](https://www.youtube.com/watch?v=odlH97QpxRQ) [29 de maio, segunda transmissão](https://www.youtube.com/watch?v=TAVYXXB6_TU) [Gravação de 30 de maio](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+Em 29 de maio de 2021, Master\_Yinfe venceu a primeira Copa Ace. Shari (sya_ri) ficou em segundo lugar e Melon Pan (Melon_pan0223), em terceiro. Após a vitória, Master\_Yinfe deu ao local o nome de “Base dos Ibaraki Overwatchers”. [Anúncio do campeão](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [Anúncio do segundo lugar](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [Anúncio do terceiro lugar](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [Escolha do nome do local pelo campeão](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 Em maio de 2021, &#24535;&#19978;&#12495;&#12472;&#12513; anunciou uma transmissão de sobrevivência no Aceserver com participação dos espectadores. Game\_Tokumei anunciou que planejava transmitir a construção de um fosso de formiga-leão. Em julho, &#31070;&#30000;&#12495;&#12525;&#12453; anunciou uma transmissão para construir a Torre da Rapunzel.
 

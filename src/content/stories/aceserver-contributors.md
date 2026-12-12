@@ -159,6 +159,8 @@ taka8621はピグリン交易で砂利を入手できると伝えました。KOT
 
 5月29日から30日の開催の様子は、公式チャンネルの録画3本に残っています。 [5月29日の前半](https://www.youtube.com/watch?v=odlH97QpxRQ) [5月29日の後半](https://www.youtube.com/watch?v=TAVYXXB6_TU) [5月30日の録画](https://www.youtube.com/watch?v=eTLAjE9yMdw)
 
+2021年5月29日の第1回エース杯はMaster\_Yinfeが優勝し、シャリ（sya_ri）が準優勝、メロンパン（Melon_pan0223）が3位でした。優勝したMaster\_Yinfeは、会場を「茨城オーバーウォッチャーズ本拠地」と名付けました。 [優勝者の発表](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [準優勝者の発表](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [3位の発表](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [優勝者による会場の命名](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
+
 2021年5月、志上ハジメは視聴者が参加できるエースサーバーのサバイバル配信を案内し、Game\_Tokumeiは蟻地獄づくりの配信を予告しました。7月には神田ハロゥが「ラプンツェルの塔」の建築配信を案内しました。
 
 2021年6月17日、KOTA-SANはエースサーバーのInstagramを試験的に始めたと公式Discordで知らせ、開設記念のスクリーンショットコンテストを提案しました。 [Instagramの試験開設の告知](https://discord.com/channels/737538781024092170/774152638450237460/855069211943501835)

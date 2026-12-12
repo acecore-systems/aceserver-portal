@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:a200932912580c7fccfcc6945d76ab849d83c1b829e39f0c5b6934f4f0fbb9ee
+sourceHash: sha256:4e561475add078564a5b0bafaa08e77fc62acbc77d9f51c3e86943ea51307dc7
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -160,6 +160,8 @@ That same month, KOTA-SAN invited players to enter the first Painting Contest to
 In May 2021, KOTA-SAN reported that the Ace Fest they started had completed its two-day program. KOTA-SAN thanked キツネコ for leading the venue setup at the Ibaraki Overwatchers’ base. KOTA-SAN had also made and shared the first preliminary poster announcing the event.
 
 Three official recordings capture the festival on May 29 and 30. [May 29, first broadcast](https://www.youtube.com/watch?v=odlH97QpxRQ) [May 29, second broadcast](https://www.youtube.com/watch?v=TAVYXXB6_TU) [May 30 recording](https://www.youtube.com/watch?v=eTLAjE9yMdw)
+
+On May 29, 2021, Master\_Yinfe won the first Ace Cup. Shari (sya_ri) was runner-up, and Melon Pan (Melon_pan0223) placed third. After winning, Master\_Yinfe named the venue “Ibaraki Overwatchers’ Base.” [Winner announcement](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2473s) [Runner-up announcement](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2884s) [Third-place announcement](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=3190s) [Winner naming the venue](https://www.youtube.com/watch?v=TAVYXXB6_TU&t=2785s)
 
 In May 2021, &#24535;&#19978;&#12495;&#12472;&#12513; announced an Aceserver survival stream that viewers could join, and Game\_Tokumei announced plans to stream an antlion pit build. In July, &#31070;&#30000;&#12495;&#12525;&#12453; announced a stream for building Rapunzel’s Tower.
 
