@@ -35,6 +35,7 @@ jobs:
     name: Reconcile production index with the public portal
     if: >-
       vars.ACESERVER_PORTAL_VECTORIZE_SYNC_ENABLED == 'true' &&
+      (vars.PORTAL_BGE_SYNC_ENABLED != 'false' || vars.PORTAL_VOYAGE_SYNC_ENABLED == 'true') &&
       github.ref == 'refs/heads/main' &&
       !(github.event_name == 'workflow_dispatch' && inputs.voyage_probe == true) &&
       (
