@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:1364fed52761cac36e683bd3b0806155b39ca43ced1be1bd3816df0fb3d8030f
+sourceHash: sha256:61958f0e77f376539593498912d9d2a13bcdaafd18f452e166d7bdac34b31e41
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -498,6 +498,8 @@ Le 12 mars 2024, une carte PvE à télécharger créée par Harubie a été anno
 Dans le message de la version 3.0, Pluto a annoncé qu’un pack de ressources était fourni pour le monde et recommandé des groupes d’environ trois à cinq joueurs. La version 3.1 a complété les instructions et corrigé des bugs. Les annonces des versions 3.2 et 3.3 mentionnaient des ajustements de difficulté et des améliorations de la carte. Le téléchargement de la version 3.3 contenait les données du monde « &#12473;&#12479;&#12531;&#12500;&#12540;&#12489; » et son pack de ressources. Les téléchargements des versions 3.0 à 3.2 contenaient aussi les données du monde et un pack de ressources au format ZIP. [Annonce de la version 3.0](https://discord.com/channels/737538781024092170/1216934048719442030/1217705674666938378) [Modifications de la version 3.1](https://discord.com/channels/737538781024092170/1216934048719442030/1217972784563749005) [Modifications de la version 3.2](https://discord.com/channels/737538781024092170/1216934048719442030/1218107358295887933) [Modifications de la version 3.3](https://discord.com/channels/737538781024092170/1216934048719442030/1218131501774798898)
 
 Le 5 mai 2024, sekisei a annoncé qu’il préparait une version améliorée d’Ace Guesser, déjà joué lors d’un événement précédent. Take, qui avait conçu la première édition, a participé à la préparation. sekisei a ensuite communiqué l’heure de début et le contact pour Ace Guesser v2. À l’été, Pluto a annoncé un événement de parkour. [Préparation et contributions à Ace Guesser v2](https://discord.com/channels/737538781024092170/779569416438415421/1236504660987220100)
+
+Le 24 mai, sekisei a annoncé que la fin d’Ace Guesser v2 était prévue pour le dimanche 26 mai et que le bot de soumission des réponses serait arrêté à partir du lundi 27 mai. Les personnes qui n’avaient pas encore joué ont été invitées à participer avant la clôture. [Annonce de la clôture d’Ace Guesser v2](https://discord.com/channels/737538781024092170/774152638450237460/1243487676158578749)
 
 En avril 2024, ゆり a annoncé un épisode d’E-ha Radio dont la distribution principale indiquait Master et Yuri-kun. La participation de コタ et はっ a été annoncée pour l’émission spéciale d’août. KOTA-SAN a indiqué avoir aménagé un étang de pêche et annoncé l’annulation de la diffusion prévue ce jour-là.
 
