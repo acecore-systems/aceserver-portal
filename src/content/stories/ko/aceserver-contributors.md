@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
+sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1182,6 +1182,8 @@ Merutak은 2026년 3월 진행 보고에서 지하에 신호기를 설치하고,
 2025년 8월, Take no Niwa는 이바라키 콜로세움역 개수 중 A역에서 가시노역까지의 운휴를 알렸습니다. sh31415는 폭죽 기부 상자를 설치하고 제작 협력을 모집했습니다. 9월 7일 AMN은 신소쿠 머슬역까지의 2호선 연장과 신호소 설치를 소개했습니다. 11월에는 &#12405;&#12540;&#12420;가 시즌 알파에 몬스터 타워를 건설했다고 전했습니다. [개수 중 구간 운휴](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [폭죽 기부와 제작 모집](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [신소쿠 머슬역과 2호선 연장](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [시즌 알파 몬스터 타워](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 8월 30일 열린 2025년 에이스서버 여름 축제의 방송은 공식 채널에 남아 있습니다. [2025년 에이스서버 여름 축제 녹화](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+녹화에서는 이누네코(inuneko7777)가 PvP 한 라운드의 승자로 소개됐고, 엔토(entosan)는 마지막 보트 경주에서 가장 먼저 결승선을 통과했습니다. 핫산 이벤트는 Minecraft에서 얼굴의 각 부분을 배치하는 후쿠와라이의 규칙 설명으로 시작했습니다. 막바지에는 음악이 흐르는 가운데 불꽃이 올라갔고, 이어 불꽃놀이 팀이 줄을 선 모습과 감사 인사가 나옵니다. [PvP 라운드 승자 발표](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [마지막 보트 경주 결승선 통과](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [후쿠와라이 규칙 설명](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [불꽃놀이](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [불꽃놀이 뒤 정렬과 감사 인사](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
 2026년 4월 8일, 山田는 중심지에서 떨어진 곳에 마을을 만들어 입주자를 모집하자는 안을 냈습니다. shiina는 관심을 보이며 건축도 도울 수 있다고 밝혔습니다.
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
+sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1182,6 +1182,8 @@ En août 2025, &#12415;&#12389;&#12364;&#12397; a présenté une gare de la lign
 En août 2025, pendant les travaux à Ibaraki Coliseum, Take no Niwa a annoncé l’interruption entre A et Kashino. sh31415 a installé une boîte à dons pour les feux d’artifice et demandé de l’aide à la fabrication. Le numéro du 7 septembre d’AMN a présenté le prolongement vers Shinsoku Muscle et le poste de signalisation. En novembre, &#12405;&#12540;&#12420; a annoncé avoir construit une tour à monstres dans la saison alpha. [Interruption pendant les travaux](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [Dons de feux d’artifice](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [Prolongement à Shinsoku Muscle](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [Tour à monstres de la saison alpha](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 La chaîne officielle conserve l’enregistrement de la fête d’été 2025 d’Aceserver, organisée le 30 août. [Enregistrement de la fête d’été 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+Dans l’enregistrement, Inuneko (inuneko7777) est annoncé comme vainqueur d’une manche de PvP, et Ento (entosan) franchit la ligne d’arrivée en tête lors de la dernière course de bateaux. L’événement Hassan commence par une explication du Fukuwarai, un jeu qui consiste ici à assembler les éléments d’un visage dans Minecraft. Vers la fin, des feux d’artifice sont tirés pendant que la musique joue. On voit ensuite l’équipe chargée du feu d’artifice s’aligner et on entend les remerciements. [Annonce du vainqueur d’une manche de PvP](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Arrivée de la dernière course de bateaux](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Règles du Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Feu d’artifice](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Rassemblement et remerciements après le feu d’artifice](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
 Le 8 avril 2026, 山田 a proposé de construire une ville éloignée du centre et d’y chercher des habitants. shiina a exprimé son intérêt et indiqué pouvoir aider à construire.
 

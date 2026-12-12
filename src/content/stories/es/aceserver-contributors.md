@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
+sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1182,6 +1182,8 @@ En agosto de 2025, &#12415;&#12389;&#12364;&#12397; presentó una estación de l
 Durante las obras de Ibaraki Coliseum de agosto de 2025, Take no Niwa anunció el cierre entre A y Kashino. sh31415 instaló un buzón de donaciones de fuegos artificiales y pidió colaboración. AMN publicó el 7 de septiembre la ampliación de la línea 2 hasta Shinsoku Muscle y el nuevo puesto de señales. En noviembre, &#12405;&#12540;&#12420; anunció una torre de monstruos en la temporada alfa. [Cierre por obras](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [Donación de fuegos artificiales](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [Ampliación a Shinsoku Muscle](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [Torre de monstruos de la temporada alfa](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 El canal oficial conserva la emisión del festival de verano de Aceserver de 2025, celebrado el 30 de agosto. [Grabación del festival de verano de 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+En la grabación se anuncia a Inuneko (inuneko7777) como ganador de una ronda de PvP, y Ento (entosan) cruza primero la meta de la última carrera de botes. El evento Hassan comienza con las reglas de Fukuwarai, un juego que aquí consiste en colocar en Minecraft las piezas de una cara. Cerca del final se lanzan fuegos artificiales mientras suena la música. Después se ve al equipo de los fuegos en fila y se oyen palabras de agradecimiento. [Anuncio del ganador de una ronda de PvP](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Llegada de la última carrera de botes](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Reglas de Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Espectáculo de fuegos artificiales](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Formación y agradecimientos tras los fuegos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
 El 8 de abril de 2026, 山田 propuso construir una ciudad alejada del centro y buscar residentes. shiina mostró interés y dijo que podía ayudar a construir.
 

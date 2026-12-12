@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
+sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1182,6 +1182,8 @@ Merutak 在 2026 年 3 月的进度报告中还提到，在地下安装了信标
 2025 年 8 月，Take no Niwa 公告茨城斗兽场站改修期间 A 站至樫本站停运。sh31415 设置烟花捐赠箱，招募玩家制作烟花。9 月 7 日，AMN 第七期介绍 2 号线延伸至神速马索站及新增信号所。11 月，&#12405;&#12540;&#12420; 报告在赛季 Alpha 建成刷怪塔。 [改修期间停运](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [烟花捐赠与制作](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [二号线延伸及新站](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [赛季 Alpha 刷怪塔](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 8 月 30 日举行的 2025 年 Aceserver 夏日祭在官方频道留有现场录像。 [2025 年 Aceserver 夏日祭录像](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+录像中，Inuneko（inuneko7777）被宣布为一轮对战的获胜者，Ento（entosan）在最后一场划船比赛中率先抵达终点。哈桑活动开场时介绍了福笑的规则，玩家在 Minecraft 中排列五官来拼出一张脸。临近尾声，烟花在音乐声中升空。随后，录像拍到了烟花团队列队和现场致谢的场面。 [一轮对战的获胜者公布](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [最后一场划船比赛的终点](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [福笑规则说明](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [烟花表演](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [烟花表演后的列队与致谢](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
 2026年4月8日，山田提出在远离中心的地方建一座城镇并招募居民。shiina表示有兴趣，也说可以帮忙建造。
 

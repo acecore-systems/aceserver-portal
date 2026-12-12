@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:9645a60bac511e8ba37c4c6452a5d1458370105653426cf2696713eae7f00e54
+sourceHash: sha256:a0fb7f778536f26f5f30226044c1a68b482a535302d466c68ea602b603d4c0f4
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1182,6 +1182,8 @@ Im August 2025 stellte &#12415;&#12389;&#12364;&#12397; einen Bahnhof der Shiwas
 Beim Umbau von Ibaraki Coliseum im August 2025 kündigte Take no Niwa die Sperrung zwischen A und Kashino an. sh31415 stellte eine Spendenkiste für Feuerwerk auf und bat um Mithilfe. AMN stellte am 7. September die Verlängerung der Linie 2 bis Shinsoku Muscle und die neue Signalstelle vor. Im November berichtete &#12405;&#12540;&#12420; über einen Monsterturm in Saison Alpha. [Sperrung während des Umbaus](https://discord.com/channels/737538781024092170/779569416438415421/1402332952867639447) [Spenden für das Feuerwerk](https://discord.com/channels/737538781024092170/779569416438415421/1409859125437005896) [Verlängerung bis Shinsoku Muscle](https://discord.com/channels/737538781024092170/779569416438415421/1414082766680883383) [Monsterturm in Saison Alpha](https://discord.com/channels/737538781024092170/779569416438415421/1436003631903281203)
 
 Der offizielle Kanal bietet eine Aufzeichnung des Aceserver-Sommerfests 2025 vom 30. August. [Aufzeichnung des Sommerfests 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
+
+In der Aufzeichnung wird Inuneko (inuneko7777) als Sieger einer PvP-Runde genannt. Ento (entosan) erreicht beim letzten Bootsrennen als Erster das Ziel. Das Hassan-Event beginnt mit den Regeln für Fukuwarai, ein Spiel, bei dem hier in Minecraft Teile zu einem Gesicht zusammengesetzt werden. Gegen Ende steigt bei laufender Musik das Feuerwerk auf. Anschließend stellt sich das Feuerwerksteam in einer Reihe auf und es folgen Dankesworte. [Bekanntgabe des Siegers einer PvP-Runde](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Zieleinlauf beim letzten Bootsrennen](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Regeln für Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Aufstellung und Dankesworte nach dem Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
 Am 8. April 2026 schlug 山田 vor, abseits des Zentrums eine Stadt zu bauen und Bewohner dafür zu suchen. shiina zeigte Interesse und erklärte, beim Bauen helfen zu können.
 
