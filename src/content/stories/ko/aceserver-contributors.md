@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
+sourceHash: sha256:1364fed52761cac36e683bd3b0806155b39ca43ced1be1bd3816df0fb3d8030f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -451,9 +451,13 @@ Take no Niwa는 2022년 8월 6일 서버 중앙역에서 콜로세움 앞역까�
 
 2023년 11월 16일, asutarisucu는 마인크래프트 플러그인 Aceguessr 1.0.0을 GitHub에 공개했습니다. 릴리스 노트에는 폭죽 로켓을 사용해도 소모되지 않도록 했다고 적혀 있습니다. [Aceguessr 1.0.0 릴리스](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
+11월 22일, 아스탄은 ACEGUESSR의 진행 방식을 알렸습니다. 메인 서버의 건물을 재현한 월드의 분수에서 출발해 게시된 사진과 같은 장소를 찾는 행사였습니다. 12월 9일에는 참가자들에게 시청으로 모이라고 안내했습니다. [ACEGUESSR 진행 방식](https://discord.com/channels/737538781024092170/774152638450237460/1176740570769670214) [당일 집결 안내](https://discord.com/channels/737538781024092170/774152638450237460/1182843862700535920)
+
 12월 9일에는 겨울 이벤트의 PvP 대회로 AcrobatSniper를 게임 안에서 공지하고 시작 직전까지 참가 신청을 받았습니다. [대회 공지](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [참가 신청 안내](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 2023년 12월 9일, Asutan은 겨울 행사의 AcrobatSniper 대회와 사진을 단서로 장소를 찾는 2부의 방송을 각각 안내했습니다. 두 방송 모두 에이스 서버 공식 채널에서 다시 볼 수 있습니다. [AcrobatSniper 방송 안내](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [AcrobatSniper 공식 영상](https://www.youtube.com/watch?v=YzC75SLrPwM) [2부 방송 안내](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [2부 공식 영상](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+12월 9일 공식 방송의 집계표에서 마로는 10문제를 모두 맞혔습니다. 하루피는 9문제, 키츠네코는 8문제, 이누네코·세키세이·타이야키는 각 7문제, 후야는 5문제, 신진과 아스킹은 각 4문제, 모미지는 2문제를 맞혔습니다. [ACEGUESSR 결과 발표](https://www.youtube.com/watch?v=eggz_aqDGmU&t=5406s)
 
 2부 방송에서는 소모되지 않는 폭죽 로켓을 언급하고 행사에 사용한 플러그인을 소개했습니다. [2부의 플러그인 소개](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) AcrobatSniper 방송 초반에 Master\_Yinfe는 카메라와 진행을 맡았다고 소개하고, 참가자들에게 경기장으로 가는 방법과 활을 사용하는 대전 규칙을 안내했습니다. [Master_Yinfe의 대회 진행과 규칙 설명](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 

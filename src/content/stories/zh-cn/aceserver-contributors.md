@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
+sourceHash: sha256:1364fed52761cac36e683bd3b0806155b39ca43ced1be1bd3816df0fb3d8030f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -451,9 +451,13 @@ Ace 单轨二周年庆典前，sekisei 在官方公告中转发了 Take 的通�
 
 2023年11月16日，asutarisucu 在 GitHub 上发布了 Minecraft 插件 Aceguessr 的 1.0.0 版本。发布说明提到，使用烟花火箭时不再消耗它们。 [Aceguessr 1.0.0 发布页](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
+11月22日，Asutan 公布了 ACEGUESSR 的玩法。玩家从复刻主服务器建筑的世界中的喷泉出发，寻找张贴的照片所拍摄的地点。12月9日，Asutan 通知参赛者当天到市政厅集合。 [ACEGUESSR 玩法](https://discord.com/channels/737538781024092170/774152638450237460/1176740570769670214) [当天的集合通知](https://discord.com/channels/737538781024092170/774152638450237460/1182843862700535920)
+
 12月9日，冬季活动的 PvP 比赛 AcrobatSniper 在游戏内发布公告，报名一直开放到开赛前不久。 [比赛公告](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [报名通知](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 2023年12月9日，Asutan 分别分享了冬季活动 AcrobatSniper 赛事和第二部分的直播。第二部分让玩家根据照片寻找地点，两场直播的录像都保留在 Ace Server 官方频道。 [AcrobatSniper 直播公告](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [AcrobatSniper 官方录像](https://www.youtube.com/watch?v=YzC75SLrPwM) [第二部分直播公告](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [第二部分官方录像](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+12月9日的官方直播展示了正答数统计表。Maro 答对全部10题，Harupi 答对9题，Kitsuneko 答对8题，Inuneko、Sekisei 和 Taiyaki 各答对7题，Fūya 答对5题，Shinjin 和 Asukingu 各答对4题，Momiji 答对2题。 [ACEGUESSR 结果公布](https://www.youtube.com/watch?v=eggz_aqDGmU&t=5406s)
 
 第二部分的直播提到不会消耗的烟花火箭，也介绍了活动使用的插件。 [第二部分的插件介绍](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) AcrobatSniper 直播开头，Master\_Yinfe 介绍自己负责镜头和流程，并引导玩家前往会场，说明只使用弓的对战规则。 [Master_Yinfe 主持并讲解比赛](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 

@@ -449,9 +449,13 @@ Yukkeは、市役所のゲートを通って観戦会場へ行く手順も案内
 
 2023年11月16日、asutarisucuがGitHubでMinecraft用プラグイン「Aceguessr」の1.0.0を公開しました。リリースノートには、ロケット花火を消費しないようにしたと記されています。 [Aceguessr 1.0.0のリリース](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
+11月22日、あすたんはACEGUESSRの遊び方を告知しました。メインサーバーの建物を再現したワールドの噴水から出発し、掲示された写真と同じ場所を探す企画です。12月9日には、市役所での当日の集合を案内しました。 [ACEGUESSRの遊び方](https://discord.com/channels/737538781024092170/774152638450237460/1176740570769670214) [当日の集合案内](https://discord.com/channels/737538781024092170/774152638450237460/1182843862700535920)
+
 12月9日には「AcrobatSniper」が冬イベントのPvP大会としてゲーム内で告知され、開始直前まで参加を受け付けました。 [大会の告知](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [参加受付の案内](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 2023年12月9日、あすたんは冬イベントの「AcrobatSniper」と、写真を手掛かりに場所を探す第2部の配信をそれぞれ案内しました。どちらもエースサーバーの公式チャンネルに録画が残っています。 [AcrobatSniperの配信案内](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [AcrobatSniperの公式録画](https://www.youtube.com/watch?v=YzC75SLrPwM) [第2部の配信案内](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [第2部の公式録画](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+12月9日の公式配信で表示された集計表では、まろが10問すべてに正解しました。はるぴは9問、きつねこは8問、いぬねこ・せきせい・たいやきは各7問、ふうやは5問、新人とあすきんぐは各4問、もみじは2問正解でした。 [ACEGUESSRの結果発表](https://www.youtube.com/watch?v=eggz_aqDGmU&t=5406s)
 
 第2部の配信では、プレイヤーが消費されないロケット花火について話し、企画用のプラグインも紹介しました。 [第2部でのプラグイン紹介](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) AcrobatSniperの配信冒頭では、Master\_Yinfeがカメラ役と進行を担当すると名乗り、会場への移動や弓を使う対戦ルールを案内しました。 [Master_Yinfeの進行と大会の説明](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 

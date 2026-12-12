@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
+sourceHash: sha256:1364fed52761cac36e683bd3b0806155b39ca43ced1be1bd3816df0fb3d8030f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -451,9 +451,13 @@ A 7 de novembro de 2023, &#12405;&#12359;&#12427;&#12398; apresentou a proposta 
 
 Em 16 de novembro de 2023, asutarisucu publicou no GitHub a versão 1.0.0 do plugin Aceguessr para Minecraft. As notas da versão informam que os foguetes de fogos de artifício deixaram de ser consumidos ao serem usados. [Versão 1.0.0 do Aceguessr](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
+Em 22 de novembro, Asutan explicou como funcionaria o ACEGUESSR. Os jogadores partiriam de uma fonte em um mundo que recriava os edifícios do servidor principal e procurariam os locais mostrados nas fotos expostas. Em 9 de dezembro, Asutan orientou os participantes a se reunir na prefeitura. [Como jogar ACEGUESSR](https://discord.com/channels/737538781024092170/774152638450237460/1176740570769670214) [Ponto de encontro no dia](https://discord.com/channels/737538781024092170/774152638450237460/1182843862700535920)
+
 A 9 de dezembro, AcrobatSniper foi anunciado no jogo como torneio PvP do evento de inverno. As inscrições ficaram abertas até pouco antes do início. [Anúncio do torneio](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Aviso de inscrições](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 Em 9 de dezembro de 2023, Asutan divulgou as transmissões de AcrobatSniper e da segunda parte do evento de inverno, em que os jogadores procuravam locais com pistas fotográficas. As duas gravações estão no canal oficial do Ace Server. [Anúncio da transmissão de AcrobatSniper](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [Gravação oficial de AcrobatSniper](https://www.youtube.com/watch?v=YzC75SLrPwM) [Anúncio da segunda transmissão](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [Gravação oficial da segunda parte](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+A tabela mostrada na transmissão oficial de 9 de dezembro registra que Maro acertou todas as 10 perguntas. Harupi acertou 9, Kitsuneko 8, Inuneko, Sekisei e Taiyaki 7 cada, Fūya 5, Shinjin e Asukingu 4 cada, e Momiji 2. [Anúncio dos resultados do ACEGUESSR](https://www.youtube.com/watch?v=eggz_aqDGmU&t=5406s)
 
 Na segunda transmissão, os jogadores falaram dos foguetes de fogos de artifício que não se consumiam, e o plugin do evento foi apresentado. [Apresentação do plugin na segunda transmissão](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) No início da transmissão de AcrobatSniper, Master\_Yinfe apresentou-se como responsável pela câmera e pela condução do torneio. Orientou os jogadores até o local e explicou as regras da disputa com arcos. [Condução e explicação do torneio por Master_Yinfe](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 

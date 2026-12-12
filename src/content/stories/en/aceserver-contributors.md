@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
+sourceHash: sha256:1364fed52761cac36e683bd3b0806155b39ca43ced1be1bd3816df0fb3d8030f
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -451,9 +451,13 @@ On November 7, 2023, &#12405;&#12359;&#12427;&#12398; outlined AcrobatSniper, a 
 
 On November 16, 2023, asutarisucu published version 1.0.0 of the Minecraft plugin Aceguessr on GitHub. The release notes say that using firework rockets no longer consumed them. [Aceguessr 1.0.0 release](https://github.com/acecore-systems/Aceguessr/releases/tag/1.0.0)
 
+On November 22, Asutan explained how ACEGUESSR would work. Players would start at a fountain in a world recreating the main server’s buildings and look for the locations shown in posted photos. On December 9, Asutan directed participants to meet at City Hall. [How to play ACEGUESSR](https://discord.com/channels/737538781024092170/774152638450237460/1176740570769670214) [Where to meet on the day](https://discord.com/channels/737538781024092170/774152638450237460/1182843862700535920)
+
 On December 9, AcrobatSniper was announced in-game as a winter PvP tournament, with registration open until just before the start. [Tournament announcement](https://discord.com/channels/737538781024092170/737538781024092173/1182979253525033000) [Registration notice](https://discord.com/channels/737538781024092170/737538781024092173/1182938039228584066)
 
 On December 9, 2023, Asutan shared streams for the winter event’s AcrobatSniper tournament and the second part, in which players looked for places from photo clues. Both recordings are available on the official Ace Server channel. [AcrobatSniper broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1182979587521654884) [Official AcrobatSniper recording](https://www.youtube.com/watch?v=YzC75SLrPwM) [Part two broadcast announcement](https://discord.com/channels/737538781024092170/774152638450237460/1183020298203824138) [Official part two recording](https://www.youtube.com/watch?v=eggz_aqDGmU)
+
+The scoreboard shown on the December 9 official stream records Maro with all 10 answers correct. Harupi got 9, Kitsuneko 8, Inuneko, Sekisei, and Taiyaki 7 each, Fūya 5, Shinjin and Asukingu 4 each, and Momiji 2. [ACEGUESSR results announcement](https://www.youtube.com/watch?v=eggz_aqDGmU&t=5406s)
 
 In the second broadcast, players discussed the firework rockets that were not consumed, and the event plugin was introduced. [Plugin introduction in the second broadcast](https://www.youtube.com/watch?v=eggz_aqDGmU&t=1351s) At the start of the AcrobatSniper broadcast, Master\_Yinfe introduced himself as the camera operator and host, directed players to the venue, and explained the bow-only rules. [Master_Yinfe hosts and explains the tournament](https://www.youtube.com/watch?v=YzC75SLrPwM&t=162s)
 
