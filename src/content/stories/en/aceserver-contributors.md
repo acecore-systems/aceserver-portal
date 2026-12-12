@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:1b2b2df804ce83aa128a7d560567bff9e5f47295a73ff34a7026f5a603dba151
+sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -54,6 +54,8 @@ In January 2021, Gui introduced two groups. The Aceserver Tourism Association, l
 On January 24, 2021, KOTA-SAN reported building a crane in the Underground Empire and shared a screenshot of it with timber supports and stone blocks. [Underground Empire crane screenshot](https://discord.com/channels/737538781024092170/773171457487929344/802836379482456074)
 
 In Between Tower’s old Discord reports, PillowKebap announced the completion of the first pixel artwork, “Beekeeper,” in January 2021 and a second work of about 65,000 blocks in August. PillowKebap thanked the people who gathered and placed materials. dont_stop reported on the third project on the group’s behalf. In 2022, izaiza contributed clay blocks, and in March naop5 and Ivalaidea became official members in recognition of their contributions. In April, PillowKebap announced the opening of a map art display at the museum.
+
+On August 10, 2021, Master\_Yinfe announced in game chat that Between Tower’s second activity report was available and invited interested players to read it. On April 11, 2022, \_BE\_taibon0727 asked “&#12510;&#12473;&#12479;&#12540;” in game chat for the ground artwork “Beekeeper.” Master\_Yinfe offered to bring the artwork, and \_BE\_taibon0727 thanked them. [Announcement of the second activity report](https://discord.com/channels/737538781024092170/737538781024092173/874556006087159819) [Request for the Beekeeper artwork](https://discord.com/channels/737538781024092170/737538781024092173/963047385917952070) [Offer to bring the artwork](https://discord.com/channels/737538781024092170/737538781024092173/963047494172966912) [Thanks for the offer](https://discord.com/channels/737538781024092170/737538781024092173/963047548736659526)
 
 In August 2021, Gui said the server began so anyone could visit はっ and play in their world. Gui also announced that コタ would take over operational decisions for the time being. コタ confirmed accepting the role. [Gui’s announcement](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [コタ’s announcement](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 

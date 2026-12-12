@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:1b2b2df804ce83aa128a7d560567bff9e5f47295a73ff34a7026f5a603dba151
+sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -54,6 +54,8 @@ Im Januar 2021 stellte Gui zwei Gruppen vor. Der Tourismusverein von Aceserver u
 Am 24. Januar 2021 meldete KOTA-SAN den Bau eines Krans im Unterirdischen Reich und teilte einen Screenshot des Krans mit Holzstützen und Steinblöcken. [Screenshot des Krans im Unterirdischen Reich](https://discord.com/channels/737538781024092170/773171457487929344/802836379482456074)
 
 Laut den Berichten aus dem früheren Discord-Kanal von Between Tower meldete PillowKebap im Januar 2021 die Fertigstellung des ersten Pixelkunstwerks „Imker“ und im August die des zweiten Werks aus rund 65 000 Blöcken. PillowKebap dankte den Helfern, die Material gesammelt und platziert hatten. dont_stop berichtete stellvertretend für die Gruppe über das dritte Projekt. 2022 steuerte izaiza Tonblöcke bei. Im März wurden naop5 und Ivalaidea in Anerkennung ihrer Beiträge offizielle Mitglieder. Im April meldete PillowKebap den Beginn einer Ausstellung von Kartenkunst im Museum.
+
+Am 10. August 2021 kündigte Master\_Yinfe im Spielchat den zweiten Tätigkeitsbericht von Between Tower an und lud Interessierte ein, ihn zu lesen. Am 11. April 2022 bat \_BE\_taibon0727 im Spielchat „&#12510;&#12473;&#12479;&#12540;“ um das Bodenbild „Imker“. Master\_Yinfe bot an, das Bodenbild mitzubringen, und \_BE\_taibon0727 bedankte sich. [Ankündigung des zweiten Tätigkeitsberichts](https://discord.com/channels/737538781024092170/737538781024092173/874556006087159819) [Bitte um das Bodenbild „Imker“](https://discord.com/channels/737538781024092170/737538781024092173/963047385917952070) [Angebot, das Bodenbild mitzubringen](https://discord.com/channels/737538781024092170/737538781024092173/963047494172966912) [Dank für das Angebot](https://discord.com/channels/737538781024092170/737538781024092173/963047548736659526)
 
 Im August 2021 erklärte Gui, dass der Server begann, damit alle die Welt von はっ besuchen und darin spielen konnten. Gui kündigte auch an, dass コタ vorerst die Entscheidungen zum Betrieb übernehmen würde. コタ bestätigte die Übernahme. [Guis Ankündigung](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [コタs Ankündigung](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 

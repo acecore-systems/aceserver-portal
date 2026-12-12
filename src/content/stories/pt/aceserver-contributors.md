@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1b2b2df804ce83aa128a7d560567bff9e5f47295a73ff34a7026f5a603dba151
+sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -54,6 +54,8 @@ Em janeiro de 2021, Gui apresentou dois grupos. A Associação de Turismo do Ace
 Em 24 de janeiro de 2021, KOTA-SAN contou que construiu um guindaste no Império Subterrâneo e compartilhou uma captura em que aparecem os suportes de madeira e os blocos de pedra. [Captura do guindaste do Império Subterrâneo](https://discord.com/channels/737538781024092170/773171457487929344/802836379482456074)
 
 Nos registros do antigo canal do Between Tower no Discord, PillowKebap anunciou em janeiro de 2021 a conclusão da primeira obra em pixels, “Apicultor”, e, em agosto, a segunda, com cerca de 65 mil blocos. Agradeceu a ajuda de quem reuniu e colocou os materiais. dont_stop relatou o terceiro projeto em nome do grupo. Em 2022, izaiza forneceu blocos de argila, e em março naop5 e Ivalaidea se tornaram membros oficiais em reconhecimento a suas contribuições. Em abril, PillowKebap anunciou a abertura de uma exposição de arte em mapas no museu.
+
+Em 10 de agosto de 2021, Master\_Yinfe anunciou no chat do jogo que o segundo relatório de atividades do Between Tower estava disponível e convidou os interessados a lê-lo. Em 11 de abril de 2022, \_BE\_taibon0727 pediu a “&#12510;&#12473;&#12479;&#12540;”, no chat do jogo, a arte feita no chão intitulada “Apicultor”. Master\_Yinfe se ofereceu para levar a obra, e \_BE\_taibon0727 agradeceu. [Anúncio do segundo relatório de atividades](https://discord.com/channels/737538781024092170/737538781024092173/874556006087159819) [Pedido da obra “Apicultor”](https://discord.com/channels/737538781024092170/737538781024092173/963047385917952070) [Oferta de levar a obra](https://discord.com/channels/737538781024092170/737538781024092173/963047494172966912) [Agradecimento pela oferta](https://discord.com/channels/737538781024092170/737538781024092173/963047548736659526)
 
 Em agosto de 2021, Gui contou que o servidor começou para que qualquer pessoa pudesse visitar e jogar no mundo de はっ. Gui também anunciou que コタ assumiria as decisões de operação por enquanto. コタ confirmou que aceitou. [Anúncio de Gui](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [Anúncio de コタ](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 

@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:1b2b2df804ce83aa128a7d560567bff9e5f47295a73ff34a7026f5a603dba151
+sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -54,6 +54,8 @@ En janvier 2021, Gui a présenté deux groupes. L’association touristique d’
 Le 24 janvier 2021, KOTA-SAN a annoncé avoir construit une grue dans l’Empire souterrain et a partagé une capture montrant ses supports en bois et ses blocs de pierre. [Capture de la grue de l’Empire souterrain](https://discord.com/channels/737538781024092170/773171457487929344/802836379482456074)
 
 Dans les comptes rendus de l’ancien salon Discord de Between Tower, PillowKebap a annoncé en janvier 2021 l’achèvement de la première création en pixel art, « L’Apiculteur », puis en août celui de la deuxième, composée d’environ 65 000 blocs. PillowKebap a remercié les personnes qui avaient collecté et placé les matériaux. dont_stop a présenté le troisième projet au nom du groupe. En 2022, izaiza a fourni des blocs d’argile. En mars, naop5 et Ivalaidea sont devenus membres à part entière en reconnaissance de leurs contributions. En avril, PillowKebap a annoncé le début d’une exposition de créations sur cartes au musée.
+
+Le 10 août 2021, Master\_Yinfe a annoncé dans le chat du jeu que le deuxième compte rendu d’activité de Between Tower était disponible et a invité les personnes intéressées à le lire. Le 11 avril 2022, \_BE\_taibon0727 a demandé à « &#12510;&#12473;&#12479;&#12540; » dans le chat du jeu la création au sol « L’Apiculteur ». Master\_Yinfe a proposé d’apporter la création, et \_BE\_taibon0727 l’a remercié. [Annonce du deuxième compte rendu d’activité](https://discord.com/channels/737538781024092170/737538781024092173/874556006087159819) [Demande de la création « L’Apiculteur »](https://discord.com/channels/737538781024092170/737538781024092173/963047385917952070) [Proposition d’apporter la création](https://discord.com/channels/737538781024092170/737538781024092173/963047494172966912) [Remerciements pour la proposition](https://discord.com/channels/737538781024092170/737538781024092173/963047548736659526)
 
 En août 2021, Gui a expliqué que le serveur avait été lancé pour que tout le monde puisse visiter le monde de はっ et y jouer. Gui a aussi annoncé que コタ prendrait provisoirement les décisions de gestion. コタ a confirmé accepter cette responsabilité. [Annonce de Gui](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [Annonce de コタ](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 

@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:1b2b2df804ce83aa128a7d560567bff9e5f47295a73ff34a7026f5a603dba151
+sourceHash: sha256:768ce73ed5b1529841dd3ff8c9263ed3b4d9a7cfe83c7a2891d1c41635b96204
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -54,6 +54,8 @@ En enero de 2021, Gui presentó a dos grupos. La Asociación de Turismo de Acese
 El 24 de enero de 2021, KOTA-SAN anunció que había construido una grúa en el Imperio Subterráneo y compartió una captura en la que se ven sus soportes de madera y bloques de piedra. [Captura de la grúa del Imperio Subterráneo](https://discord.com/channels/737538781024092170/773171457487929344/802836379482456074)
 
 En los informes de Between Tower del antiguo canal de Discord, PillowKebap anunció en enero de 2021 la finalización de la primera obra de arte de píxeles, «Apicultor». En agosto anunció la segunda, de unos 65 000 bloques, y agradeció la ayuda para reunir y colocar materiales. dont_stop informó en nombre del grupo sobre el tercer proyecto. En 2022, izaiza aportó bloques de arcilla y, en marzo, naop5 e Ivalaidea pasaron a ser miembros oficiales en reconocimiento a sus contribuciones. En abril, PillowKebap anunció que el museo había empezado a exponer arte en mapas.
+
+El 10 de agosto de 2021, Master\_Yinfe anunció en el chat del juego que ya estaba disponible el segundo informe de actividades de Between Tower e invitó a leerlo a quienes tuvieran interés. El 11 de abril de 2022, \_BE\_taibon0727 le pidió a «&#12510;&#12473;&#12479;&#12540;» en el chat del juego la obra hecha sobre el terreno «Apicultor». Master\_Yinfe se ofreció a llevar la obra y \_BE\_taibon0727 le dio las gracias. [Anuncio del segundo informe de actividades](https://discord.com/channels/737538781024092170/737538781024092173/874556006087159819) [Petición de la obra «Apicultor»](https://discord.com/channels/737538781024092170/737538781024092173/963047385917952070) [Ofrecimiento de llevar la obra](https://discord.com/channels/737538781024092170/737538781024092173/963047494172966912) [Agradecimiento por el ofrecimiento](https://discord.com/channels/737538781024092170/737538781024092173/963047548736659526)
 
 En agosto de 2021, Gui explicó que el servidor comenzó para que cualquiera pudiera visitar y jugar en el mundo de はっ. También anunció que コタ asumiría las decisiones de gestión por el momento. コタ confirmó que aceptaba. [Anuncio de Gui](https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080) [Anuncio de コタ](https://discord.com/channels/737538781024092170/774152638450237460/880760188351705178)
 
