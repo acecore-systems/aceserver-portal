@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
+sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1195,7 +1195,9 @@ Beim Umbau von Ibaraki Coliseum im August 2025 kündigte Take no Niwa die Sperru
 
 Der offizielle Kanal bietet eine Aufzeichnung des Aceserver-Sommerfests 2025 vom 30. August. [Aufzeichnung des Sommerfests 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
-In der Aufzeichnung wird Inuneko (inuneko7777) als Sieger einer PvP-Runde genannt. Ento (entosan) erreicht beim letzten Bootsrennen als Erster das Ziel. Das Hassan-Event beginnt mit den Regeln für Fukuwarai, ein Spiel, bei dem hier in Minecraft Teile zu einem Gesicht zusammengesetzt werden. Gegen Ende steigt bei laufender Musik das Feuerwerk auf. Anschließend stellt sich das Feuerwerksteam in einer Reihe auf und es folgen Dankesworte. [Bekanntgabe des Siegers einer PvP-Runde](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Zieleinlauf beim letzten Bootsrennen](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Regeln für Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Aufstellung und Dankesworte nach dem Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+In der Aufzeichnung wird Inuneko (inuneko7777) als Sieger einer PvP-Runde genannt. Ento (NocolorMercury80) erreicht beim letzten Bootsrennen als Erster das Ziel. Das Hassan-Event beginnt mit den Regeln für Fukuwarai, ein Spiel, bei dem hier in Minecraft Teile zu einem Gesicht zusammengesetzt werden. Gegen Ende steigt bei laufender Musik das Feuerwerk auf. Anschließend stellt sich das Feuerwerksteam in einer Reihe auf und es folgen Dankesworte. [Bekanntgabe des Siegers einer PvP-Runde](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Name beim Rennen im Bild](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Zieleinlauf beim letzten Bootsrennen](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Regeln für Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Aufstellung und Dankesworte nach dem Feuerwerk](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+In den Ergebnissen, die cokk am 31. August am Schwarzen Brett veröffentlichte, belegte &#12356;&#12396;&#12397;&#12371; den ersten Platz im Survival-PvP. Beim Rundkurs belegten エント, ハルビィ und &#12405;&#12421;&#12358;&#12420; die Plätze eins bis drei. Nach dem Rennen meldete NocolorMercury80 im Spielchat, zwei in der letzten Kurve zurückgelassene Boote eingesammelt zu haben. [Ergebnisse des Sommerfests](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [Bericht über das Einsammeln der Boote nach dem Rennen](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 
 Am 8. April 2026 schlug 山田 vor, abseits des Zentrums eine Stadt zu bauen und Bewohner dafür zu suchen. shiina zeigte Interesse und erklärte, beim Bauen helfen zu können.
 

@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
+sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1195,7 +1195,9 @@ During the August 2025 Ibaraki Coliseum rebuild, Take no Niwa announced the clos
 
 An official recording is available for the August 30 Aceserver Summer Festival 2025. [Aceserver Summer Festival 2025 recording](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
-In the recording, Inuneko (inuneko7777) is announced as the winner of one PvP round, and Ento (entosan) finishes first in the final boat race. The Hassan event opens with the rules for Fukuwarai, a game played here in Minecraft by arranging pieces to make a face. Toward the end, fireworks go up as music plays, then the fireworks team lines up and words of thanks are shared. [PvP round winner announcement](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Finish of the final boat race](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Fukuwarai rules](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Fireworks display](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Lineup and remarks after the fireworks](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+In the recording, Inuneko (inuneko7777) is announced as the winner of one PvP round, and Ento (NocolorMercury80) finishes first in the final boat race. The Hassan event opens with the rules for Fukuwarai, a game played here in Minecraft by arranging pieces to make a face. Toward the end, fireworks go up as music plays, then the fireworks team lines up and words of thanks are shared. [PvP round winner announcement](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Racer name shown on screen](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Finish of the final boat race](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Fukuwarai rules](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Fireworks display](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Lineup and remarks after the fireworks](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+In the results cokk posted on the bulletin board on August 31, &#12356;&#12396;&#12397;&#12371; took first place in survival PvP, and エント, ハルビィ, and &#12405;&#12421;&#12358;&#12420; placed first, second, and third in the circuit race. After the race, NocolorMercury80 reported in game chat that they had collected two boats left at the last corner. [Summer festival results](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [Report on boat collection after the race](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 
 On April 8, 2026, 山田 proposed building a town away from the center and looking for residents. shiina expressed interest and said they could help with building.
 

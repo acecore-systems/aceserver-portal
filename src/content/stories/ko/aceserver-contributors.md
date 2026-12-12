@@ -2,7 +2,7 @@
 title: 에이스서버를 함께 만들어 온 사람들
 description: Minecraft 스킨 얼굴과 함께 에이스서버를 도운 사람들을 만나고, 활동 기록과 이벤트 및 플레이어 제안 로드맵을 확인하세요.
 translationOf: aceserver-contributors
-sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
+sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1195,7 +1195,9 @@ Merutak은 2026년 3월 진행 보고에서 지하에 신호기를 설치하고,
 
 8월 30일 열린 2025년 에이스서버 여름 축제의 방송은 공식 채널에 남아 있습니다. [2025년 에이스서버 여름 축제 녹화](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
-녹화에서는 이누네코(inuneko7777)가 PvP 한 라운드의 승자로 소개됐고, 엔토(entosan)는 마지막 보트 경주에서 가장 먼저 결승선을 통과했습니다. 핫산 이벤트는 Minecraft에서 얼굴의 각 부분을 배치하는 후쿠와라이의 규칙 설명으로 시작했습니다. 막바지에는 음악이 흐르는 가운데 불꽃이 올라갔고, 이어 불꽃놀이 팀이 줄을 선 모습과 감사 인사가 나옵니다. [PvP 라운드 승자 발표](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [마지막 보트 경주 결승선 통과](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [후쿠와라이 규칙 설명](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [불꽃놀이](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [불꽃놀이 뒤 정렬과 감사 인사](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+녹화에서는 이누네코(inuneko7777)가 PvP 한 라운드의 승자로 소개됐고, 엔토(NocolorMercury80)는 마지막 보트 경주에서 가장 먼저 결승선을 통과했습니다. 핫산 이벤트는 Minecraft에서 얼굴의 각 부분을 배치하는 후쿠와라이의 규칙 설명으로 시작했습니다. 막바지에는 음악이 흐르는 가운데 불꽃이 올라갔고, 이어 불꽃놀이 팀이 줄을 선 모습과 감사 인사가 나옵니다. [PvP 라운드 승자 발표](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [화면에 표시된 선수 이름](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [마지막 보트 경주 결승선 통과](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [후쿠와라이 규칙 설명](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [불꽃놀이](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [불꽃놀이 뒤 정렬과 감사 인사](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+8월 31일 cokk가 게시판에 올린 결과에 따르면 서바이벌 PvP에서는 &#12356;&#12396;&#12397;&#12371;가 1위에 올랐고, 서킷에서는 エント가 1위, ハルビィ가 2위, &#12405;&#12421;&#12358;&#12420;가 3위를 차지했습니다. 경주가 끝난 뒤 NocolorMercury80은 마지막 코너에 남아 있던 보트 두 척을 회수했다고 게임 채팅에 알렸습니다. [여름 축제 결과 발표](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [경주 후 보트 회수 보고](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 
 2026년 4월 8일, 山田는 중심지에서 떨어진 곳에 마을을 만들어 입주자를 모집하자는 안을 냈습니다. shiina는 관심을 보이며 건축도 도울 수 있다고 밝혔습니다.
 

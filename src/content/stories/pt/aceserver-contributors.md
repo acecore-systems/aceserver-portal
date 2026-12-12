@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:504b936391a0eac501b8cf1e119c8a05a836976379c57d0b653248d17bf95886
+sourceHash: sha256:4f648a0ae12c246bcd26b305c455e2e6dbcfabe8914ab6434c64a15885bc3802
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1195,7 +1195,9 @@ Durante as obras em Ibaraki Coliseum em agosto de 2025, Take no Niwa anunciou a 
 
 O canal oficial guarda a gravação do Festival de Verão do Aceserver de 2025, realizado em 30 de agosto. [Gravação do Festival de Verão de 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
-Na gravação, Inuneko (inuneko7777) é anunciado como vencedor de uma rodada de PvP, e Ento (entosan) cruza primeiro a linha de chegada da última corrida de barcos. O evento Hassan começa com a explicação das regras do Fukuwarai, jogo em que os participantes montam um rosto com peças no Minecraft. Perto do fim, os fogos são lançados enquanto toca música. Depois, a gravação mostra a equipe dos fogos em fila e registra os agradecimentos. [Anúncio do vencedor da rodada de PvP](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Chegada da última corrida de barcos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Regras do Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Espetáculo de fogos de artifício](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Formação e agradecimentos após os fogos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+Na gravação, Inuneko (inuneko7777) é anunciado como vencedor de uma rodada de PvP, e Ento (NocolorMercury80) cruza primeiro a linha de chegada da última corrida de barcos. O evento Hassan começa com a explicação das regras do Fukuwarai, jogo em que os participantes montam um rosto com peças no Minecraft. Perto do fim, os fogos são lançados enquanto toca música. Depois, a gravação mostra a equipe dos fogos em fila e registra os agradecimentos. [Anúncio do vencedor da rodada de PvP](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Nome do competidor na tela](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Chegada da última corrida de barcos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Regras do Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Espetáculo de fogos de artifício](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Formação e agradecimentos após os fogos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+Segundo os resultados que cokk publicou no mural em 31 de agosto, &#12356;&#12396;&#12397;&#12371; venceu o PvP de sobrevivência. Na corrida do circuito, エント, ハルビィ e &#12405;&#12421;&#12358;&#12420; ficaram nos três primeiros lugares, nessa ordem. Depois da corrida, NocolorMercury80 relatou no chat do jogo que recolheu dois barcos deixados na última curva. [Resultados do festival de verão](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [Relato do recolhimento dos barcos após a corrida](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 
 Em 8 de abril de 2026, 山田 propôs construir uma cidade afastada do centro e procurar moradores. shiina demonstrou interesse e disse que poderia ajudar a construir.
 
