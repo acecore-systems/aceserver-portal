@@ -638,6 +638,36 @@ export const contributorProfiles = [
     playerName: '_BE_coiny9860',
     image: '/uploads/contributors/be-coiny9860.png',
   },
+  {
+    id: 'timeTrialRulesOisiisyouyu',
+    name: 'oisiisyouyu',
+    month: '2023-05',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1102592429271556226',
+    // Java profile base and outer face, 2026-12-12.
+    playerName: 'oisiisyouyu',
+    image: '/uploads/contributors/oisiisyouyu.png',
+  },
+  {
+    id: 'endExpeditionHelpLua',
+    name: 'luaegvuabbva',
+    month: '2026-11',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/1576590331699396810',
+    // Java profile and official main map face matched, 2026-12-12.
+    playerName: 'luaegvuabbva',
+    image: '/uploads/contributors/luaegvuabbva.png',
+  },
+  {
+    id: 'mazeMaterialsMaikel',
+    name: 'まいける',
+    month: '2022-02',
+    source:
+      'https://discord.com/channels/737538781024092170/737538781024092173/945285793075839016',
+    // https://mc-map-main.acecore.net/tiles/faces/8x8/_BE_Maikeltanaka.png
+    playerName: '_BE_Maikeltanaka',
+    image: '/uploads/contributors/be-maikeltanaka.png',
+  },
 ] as const satisfies readonly ContributorProfile[]
 
 type ProfileId = (typeof contributorProfiles)[number]['id']
@@ -750,6 +780,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: '公式録画',
     discordNote: 'Discordの投稿を見るには公式サーバーへの参加が必要です。',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        'ゲーム内で、タイムアタックのルールを一緒に作る提案に賛同しました。',
+      endExpeditionHelpLua:
+        'エンド攻略の写真が共有される前のゲーム内チャットで、手伝いが必要か尋ねました。',
+      mazeMaterialsMaikel:
+        'アカシア材の迷路を計画し、原木集めへの協力を呼びかけました。',
       winterSnowballYMDa3: '年末イベントの雪合戦に赤チームで出場しました。',
       winterSnowballCoiny: '年末イベントの雪合戦に赤チームで出場しました。',
       summerEventDecidingMatch:
@@ -924,6 +960,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: 'Official recording',
     discordNote: 'Join the official Discord server to read its posts.',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        'Agreed to help draw up time trial rules in the in-game chat.',
+      endExpeditionHelpLua:
+        'Asked in the in-game chat if help was needed before the End expedition photos were shared.',
+      mazeMaterialsMaikel:
+        'Planned an acacia maze and asked players to help gather logs.',
       winterSnowballYMDa3:
         'Played on the red team in the year-end event’s snowball match.',
       winterSnowballCoiny:
@@ -1114,6 +1156,10 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: '官方录像',
     discordNote: '加入官方 Discord 服务器即可查看帖子。',
     profileDetails: {
+      timeTrialRulesOisiisyouyu: '在游戏聊天中同意一起制定计时挑战的规则。',
+      endExpeditionHelpLua:
+        '在末地攻略照片分享之前，曾在游戏聊天中询问是否需要帮忙。',
+      mazeMaterialsMaikel: '计划建造金合欢木迷宫，并号召大家帮忙收集原木。',
       winterSnowballYMDa3: '在年末活动的雪球对战中代表红队参赛。',
       winterSnowballCoiny: '在年末活动的雪球对战中代表红队参赛。',
       summerEventDecidingMatch:
@@ -1262,6 +1308,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Para leer las publicaciones, únete al servidor oficial de Discord.',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        'Aceptó en el chat del juego ayudar a redactar las reglas de una contrarreloj.',
+      endExpeditionHelpLua:
+        'Preguntó en el chat del juego si hacía falta ayuda antes de que se compartieran las fotos de la incursión en el End.',
+      mazeMaterialsMaikel:
+        'Planeó un laberinto de acacia y pidió ayuda para reunir troncos.',
       winterSnowballYMDa3:
         'Jugó en el equipo rojo en la batalla de bolas de nieve del evento de fin de año.',
       winterSnowballCoiny:
@@ -1457,6 +1509,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Entre no servidor oficial do Discord para ler as publicações.',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        'Concordou no chat do jogo em ajudar a elaborar as regras de uma prova contra o relógio.',
+      endExpeditionHelpLua:
+        'Perguntou no chat do jogo se precisavam de ajuda antes de serem compartilhadas as fotos da incursão no End.',
+      mazeMaterialsMaikel:
+        'Planejou um labirinto de acácia e pediu ajuda para reunir troncos.',
       winterSnowballYMDa3:
         'Jogou pela equipe vermelha na batalha de bolas de neve do evento de fim de ano.',
       winterSnowballCoiny:
@@ -1653,6 +1711,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Rejoignez le serveur Discord officiel pour lire les publications.',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        'A accepté dans le chat du jeu de participer à la rédaction des règles du contre-la-montre.',
+      endExpeditionHelpLua:
+        'A demandé dans le chat du jeu si quelqu’un avait besoin d’aide avant le partage des photos de l’expédition dans l’End.',
+      mazeMaterialsMaikel:
+        'A prévu un labyrinthe en acacia et a demandé de l’aide pour réunir des bûches.',
       winterSnowballYMDa3:
         'A joué dans l’équipe rouge lors de la bataille de boules de neige de l’événement de fin d’année.',
       winterSnowballCoiny:
@@ -1849,6 +1913,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     recordingLink: '공식 녹화',
     discordNote: '공식 Discord 서버에 가입하면 게시물을 읽을 수 있습니다.',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        '게임 내 채팅에서 타임 어택 규칙을 함께 만들자는 제안에 동의했습니다.',
+      endExpeditionHelpLua:
+        '엔드 공략 사진이 공유되기 전에 게임 내 채팅에서 도움이 필요한지 물었습니다.',
+      mazeMaterialsMaikel:
+        '아카시아 미로를 계획하고 원목을 모으는 데 도움을 요청했습니다.',
       winterSnowballYMDa3: '연말 행사 눈싸움에 빨간 팀 선수로 참가했습니다.',
       winterSnowballCoiny: '연말 행사 눈싸움에 빨간 팀 선수로 참가했습니다.',
       summerEventDecidingMatch:
@@ -2029,6 +2099,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Tritt dem offiziellen Discord-Server bei, um die Beiträge zu lesen.',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        'Stimmte im Spielchat dem Vorschlag zu, gemeinsam Regeln für ein Zeitfahren zu erstellen.',
+      endExpeditionHelpLua:
+        'Fragte im Spielchat, ob Hilfe gebraucht werde, bevor die Fotos von der Expedition ins Ende geteilt wurden.',
+      mazeMaterialsMaikel:
+        'Plante ein Labyrinth aus Akazienholz und bat um Hilfe beim Sammeln von Stämmen.',
       winterSnowballYMDa3:
         'Trat bei der Schneeballschlacht zum Jahresende für das rote Team an.',
       winterSnowballCoiny:
@@ -2224,6 +2300,12 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
     discordNote:
       'Чтобы прочитать публикации, присоединяйтесь к официальному серверу Discord.',
     profileDetails: {
+      timeTrialRulesOisiisyouyu:
+        'В игровом чате поддержал предложение вместе составить правила заездов на время.',
+      endExpeditionHelpLua:
+        'В игровом чате спросил, нужна ли помощь, до публикации фотографий вылазки в Край.',
+      mazeMaterialsMaikel:
+        'Запланировал лабиринт из акации и попросил помочь собрать брёвна.',
       winterSnowballYMDa3:
         'Играл за красную команду в битве снежками на мероприятии в конце года.',
       winterSnowballCoiny:
