@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:4098950a67613f0cb6f020cec4d07913361d7ab84ca80d1ebd3431c0a515d62a
+sourceHash: sha256:1e811bae977422729ebeb6aae2754eef95d62f9da45424299225addac2ff355e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -917,6 +917,8 @@ Yukke shared ten screenshots, including buildings and in-game selfies. The image
 
 &#12384;&#12426; posted pictures of the Ace Town area, the old lobby, the Eirin Team’s area, and a group Wither fight, grouping them by place or activity. [Around Ace Town](https://discord.com/channels/737538781024092170/981561783707906118/982174866646106124) [The old lobby](https://discord.com/channels/737538781024092170/981561783707906118/982176359059181629) [Eirin Team screenshots](https://discord.com/channels/737538781024092170/981561783707906118/982178105919701012) [Group Wither fight](https://discord.com/channels/737538781024092170/981561783707906118/982176954478366780)
 
+&#12384;&#12426; shared another set of five screenshots in a post about fighting the Wither together. In another post, they shared an image and described an experiment to check how fire behaved and whether there was a delay. [Another set of five Wither fight screenshots](https://discord.com/channels/737538781024092170/981561783707906118/982177062355865660) [Fire behavior experiment](https://discord.com/channels/737538781024092170/981561783707906118/982179853489041409)
+
 On March 5, 2022, Dari reported in general chat that a group of six had defeated 11 Withers. On April 4, Dari added more anvils at the trading hall and invited players to use them. [Wither fight report](https://discord.com/channels/737538781024092170/773171457487929344/949573439746879508) [Trading hall anvil notice](https://discord.com/channels/737538781024092170/773171457487929344/960433986591658035)
 
 On June 4, 2022, &#12414;&#12356;&#12369;&#12427; shared a view from their house after making the FYG section of the shared housing area safe from mob spawns. The same day, they shared a picture of the trading hall’s second floor. In October 2024, &#12479;&#12465; contributed screenshots of streets, a fountain, and tall buildings to the thread. [FYG after spawn-proofing](https://discord.com/channels/737538781024092170/981561783707906118/982617540125675540) [Second floor of the trading hall](https://discord.com/channels/737538781024092170/981561783707906118/982617100961067059) [Town screenshots shared by Take](https://discord.com/channels/737538781024092170/981561783707906118/1291056986695401537)
@@ -942,6 +944,8 @@ taiyaki5190 also shared a screenshot from bringing back mooshrooms with &#12399;
 &#12384;&#12426; also shared exterior and interior views of the Eirin-tai trading hall in Creative mode and a screenshot of a hoe displayed on stone as an offering to the Kuwa Kingdom. [Trading hall in Creative mode](https://discord.com/channels/737538781024092170/981561783707906118/982180365861003324) [Offering to the Kuwa Kingdom](https://discord.com/channels/737538781024092170/981561783707906118/982181587208769547)
 
 &#12384;&#12426; also shared a picture of a convenience-store build in the &#31481;&#26360;&#25151; building. In a separate post titled “FamilyMart,” an indoor sign bears Hako_Otoko’s signature. &#12414;&#12356;&#12369;&#12427; shared a view after land reclamation, and Moon\_666 shared map screenshots of the Overworld, the End, and the Nether after the griefing. [Shop in the building](https://discord.com/channels/737538781024092170/981561783707906118/982180642286616626) [Sign inside the shop](https://discord.com/channels/737538781024092170/981561783707906118/982175162705252382) [Land reclamation picture](https://discord.com/channels/737538781024092170/981561783707906118/982616635158442045) [Overworld map](https://discord.com/channels/737538781024092170/981561783707906118/982170908720496690) [End and Nether maps](https://discord.com/channels/737538781024092170/981561783707906118/982183198253527120)
+
+The in-game pictures &#12384;&#12426; shared include a view of a street. &#12414;&#12356;&#12369;&#12427; shared an image showing part of Dynmap, and &#12383;&#12356;&#12420;&#12365; wrote in a post that they placed third in PvP. [Post with an in-game street view](https://discord.com/channels/737538781024092170/981561783707906118/981563638278156348) [Image of part of Dynmap](https://discord.com/channels/737538781024092170/981561783707906118/982617281676849212) [Post reporting third place in PvP](https://discord.com/channels/737538781024092170/981561783707906118/981684284228239470)
 
 On April 20, 2022, Dari also shared an image of the shop in the Takeshobo building in general chat, pointing out that a sound played when players entered. On June 4, Moon\_666 shared the Overworld map there and reported damage near the northern ground mural. [Shop image and entrance sound](https://discord.com/channels/737538781024092170/773171457487929344/966244398117560340) [Overworld map and damage report](https://discord.com/channels/737538781024092170/773171457487929344/982547160568586280)
 
