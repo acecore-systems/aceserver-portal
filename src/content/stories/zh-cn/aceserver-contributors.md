@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
+sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -764,6 +764,8 @@ Merutak 告知玩家也可以在游戏内通过锦标赛模式观战。活动结
 2026年11月18日，Take no Niwa 在 Aceserver 的公开 Discord 艺术频道分享了题为《飞镖 sekisei》的绘画过程视频。 [Take no Niwa 分享的绘画过程视频](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 2026年11月30日，Golden Cocker Sub 报告说已安装一座大型建筑的核心，并前往末地攻略。他们在同一公告板分享了7张图片，Yukke 回复并建议了切换蓝图显示的方法。 [核心安装报告](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [7张作业图片](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [关于蓝图显示的回复](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+图片记录了玩家在末地传送门前集合，以及与末影龙交战的场景。传送门附近的一张截图显示了 luaegvuabbva 和 Weirddownpour 的游戏名。前一晚，luaegvuabbva 曾在公开的游戏聊天中询问是否需要帮忙。 [主动询问是否需要帮忙](https://discord.com/channels/737538781024092170/737538781024092173/1576590331699396810)
 
 2026 年 12 月 6 日，cokk 分享了末地中正在施工的建筑照片。照片中可以看到空中的圆形结构，cokk 表示外围部分仍有待建造。 [末地建筑的施工照片](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [外围施工进度](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 

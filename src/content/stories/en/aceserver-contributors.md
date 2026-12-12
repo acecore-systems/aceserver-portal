@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
+sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -764,6 +764,8 @@ On November 8, Golden Cocker Sub shared six screenshots showing item trades and 
 On November 18, 2026, Take no Niwa shared a video showing the drawing process for an illustration titled “Darts sekisei” in Aceserver’s public Discord art channel. [Drawing video shared by Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 On November 30, 2026, Golden Cocker Sub reported installing the core of a large build and carrying out an expedition in the End. They shared seven images on the same board, and Yukke replied with a suggestion for toggling the schematic overlay. [Core installation report](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Post with seven images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Reply about the schematic overlay](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+The images show players gathered at the End portal and scenes from the Ender Dragon fight. The in-game names luaegvuabbva and Weirddownpour are visible in a screenshot near the portal. In the public in-game chat the previous evening, luaegvuabbva asked if help was needed. [Offer to help](https://discord.com/channels/737538781024092170/737538781024092173/1576590331699396810)
 
 On December 6, 2026, cokk shared a photo of a build in progress in the End. The photo shows a circular structure overhead, and cokk said the outer perimeter still needed to be built. [Photo of the build in the End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Update on the outer perimeter](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 

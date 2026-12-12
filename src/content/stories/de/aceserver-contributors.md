@@ -2,7 +2,7 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
+sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -764,6 +764,8 @@ Am 8. November teilte Golden Cocker Sub im öffentlichen Materialthread zum Even
 Am 18. November 2026 teilte Take no Niwa im öffentlichen Kunstkanal von Aceserver auf Discord ein Video zur Entstehung der Zeichnung „Darts sekisei“. [Von Take no Niwa geteiltes Zeichenvideo](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 Am 30. November 2026 berichtete Golden Cocker Sub, den Kern eines großen Bauwerks eingesetzt und eine Expedition ins Ende unternommen zu haben. Im selben Kanal wurden sieben Bilder geteilt. Yukke schlug in einer Antwort vor, wie sich die Bauplan-Einblendung umschalten lässt. [Bericht zum Einsetzen des Kerns](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Beitrag mit sieben Bilder](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Antwort zur Bauplan-Einblendung](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+Die Bilder zeigen Spieler am Endportal und Szenen aus dem Kampf gegen den Enderdrachen. Auf einer Aufnahme am Portal sind die Spielernamen luaegvuabbva und Weirddownpour zu sehen. Am Vorabend hatte luaegvuabbva im öffentlichen Spielchat gefragt, ob Hilfe gebraucht werde. [Hilfsangebot](https://discord.com/channels/737538781024092170/737538781024092173/1576590331699396810)
 
 Am 6. Dezember 2026 teilte cokk ein Foto eines laufenden Bauprojekts im End. Darauf ist eine kreisförmige Struktur in der Luft zu sehen. cokk schrieb, dass der äußere Rand noch gebaut werden musste. [Foto vom Bauprojekt im End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Meldung zum äußeren Rand](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 

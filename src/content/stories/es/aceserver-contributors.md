@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
+sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -764,6 +764,8 @@ El 8 de noviembre, Golden Cocker Sub compartió seis capturas con los intercambi
 El 18 de noviembre de 2026, Take no Niwa compartió en el canal público de arte de Aceserver en Discord un vídeo del proceso de dibujo de una ilustración titulada «Dardos sekisei». [Vídeo del proceso de dibujo de Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 El 30 de noviembre de 2026, Golden Cocker Sub informó que instaló el núcleo de una gran construcción y realizó una incursión en el End. Compartió siete imágenes en el mismo tablón, y Yukke respondió con una sugerencia para activar o desactivar la superposición del plano. [Informe de instalación del núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicación con siete imágenes](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Respuesta sobre la superposición del plano](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+Las imágenes muestran a jugadores reunidos en el portal del End y escenas del combate contra el dragón del End. En una captura cerca del portal se ven los nombres de juego luaegvuabbva y Weirddownpour. La noche anterior, luaegvuabbva había preguntado en el chat público del juego si hacía falta ayuda. [Ofrecimiento de ayuda](https://discord.com/channels/737538781024092170/737538781024092173/1576590331699396810)
 
 El 6 de diciembre de 2026, cokk compartió una foto de una construcción en curso en el End. La imagen muestra una estructura circular en altura y cokk indicó que aún quedaba por construir el perímetro exterior. [Foto de la construcción en el End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Actualización sobre el perímetro exterior](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 

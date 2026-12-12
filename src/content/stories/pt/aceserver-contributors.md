@@ -2,7 +2,7 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
+sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -764,6 +764,8 @@ Em 8 de novembro, Golden Cocker Sub compartilhou seis imagens com as trocas de i
 Em 18 de novembro de 2026, Take no Niwa compartilhou no canal público de arte do Aceserver no Discord um vídeo da criação da ilustração “Dardos sekisei”. [Vídeo do processo de desenho de Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 Em 30 de novembro de 2026, Golden Cocker Sub informou que instalou o núcleo de uma construção de grande porte e fez uma incursão no End. Compartilhou sete imagens no mesmo mural, e Yukke sugeriu em resposta como alternar a exibição do esquema. [Relatório da instalação do núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicação com sete imagens](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Resposta sobre a exibição do esquema](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+As imagens mostram jogadores reunidos no portal do End e cenas do combate contra o Dragão do End. Os nomes luaegvuabbva e Weirddownpour aparecem em uma captura perto do portal. Na noite anterior, luaegvuabbva perguntou no chat público do jogo se precisavam de ajuda. [Oferta de ajuda](https://discord.com/channels/737538781024092170/737538781024092173/1576590331699396810)
 
 Em 6 de dezembro de 2026, cokk compartilhou uma foto de uma construção em andamento no End. A imagem mostra uma estrutura circular suspensa, e cokk informou que o perímetro externo ainda precisava ser construído. [Foto da construção no End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Atualização sobre o perímetro externo](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 

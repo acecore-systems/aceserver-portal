@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:913a9b000b64b2e466cba0de618384192ba80caa5bff7fc0f3e5bb411eec0922
+sourceHash: sha256:1ac9913adb9e8dc13806a01321ee3cd9943e0c0b2c81b5a2ccb577a172107199
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -764,6 +764,8 @@ Le 8 novembre, Golden Cocker Sub a publié six captures d’écran montrant les 
 Le 18 novembre 2026, Take no Niwa a partagé sur le salon public d’art du Discord d’Aceserver une vidéo montrant la réalisation d’une illustration intitulée « Darts sekisei ». [Vidéo de dessin partagée par Take no Niwa](https://discord.com/channels/737538781024092170/882218927055331369/1572274062959312911)
 
 Le 30 novembre 2026, Golden Cocker Sub a annoncé la pose du noyau d’une grande construction et une expédition dans l’End. Sept images ont été publiées sur le même tableau, et Yukke a suggéré en réponse une commande pour afficher ou masquer le plan. [Rapport sur la pose du noyau](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publication de sept images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Réponse sur l’affichage du plan](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
+
+Les images montrent les joueurs réunis devant le portail de l’End et des scènes du combat contre l’Ender Dragon. Les noms en jeu luaegvuabbva et Weirddownpour sont visibles sur une capture prise près du portail. La veille au soir, luaegvuabbva avait demandé dans le chat public du jeu si quelqu’un avait besoin d’aide. [Proposition d’aide](https://discord.com/channels/737538781024092170/737538781024092173/1576590331699396810)
 
 Le 6 décembre 2026, cokk a partagé une photo d’un chantier dans l’End. On y voit une structure circulaire en hauteur, et cokk a indiqué que le périmètre extérieur restait à construire. [Photo du chantier dans l’End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [État du périmètre extérieur](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
 
