@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:2c9c9998debe699091ba0648ad25246dbe1193f2e4908b71704da9ba318854e8
+sourceHash: sha256:e9de1d63b95b779981d0f1ad513293c3994dcc3e32561b7b2356c40fb9db8dd8
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-13T00:00:00+09:00
 tags:
@@ -283,13 +283,13 @@ edamameRex_java（Edamame）介绍了自己的摊位，Moon_666 也公布了摊�
 
 2022年12月，&#12383;&#12356;&#12420;&#12365;（taiyaki5190）在旧 Discord 的来信室开设了两个投稿帖子，邀请玩家分享初次加入时感到意外的事情等。
 
-2022 年 12 月的圣诞 Ace Fest 上，ゆり公布了包括开幕式和直播在内的日程，并介绍了第三届 Ace 杯的报名方法。在 12 月 24 日的公告中，ゆり 指出主会场为枝豆体育场和运营团队管理的交易所周边，Ace 杯预选联赛的场地则是 LuMiSIA 穹顶。 [当天的场地公告](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872) 尤里也在公告板上宣布，首日安排交换礼物，冠军将获得枝豆体育场的命名权。 [公告板上的活动日程](https://discord.com/channels/737538781024092170/779569416438415421/1056125005865435137) [体育场命名权奖励](https://discord.com/channels/737538781024092170/779569416438415421/1056171073139384320)
+2022 年 12 月的圣诞 Ace Fest 上，ゆり公布了包括开幕式和直播在内的日程，并介绍了第三届 Ace 杯的报名方法。在 12 月 24 日的公告中，ゆり 指出主会场为枝豆体育场和运营团队管理的交易所周边，Ace 杯预选联赛的场地则是 LuMiSIA 穹顶。 [当天的场地公告](https://discord.com/channels/737538781024092170/773171457487929344/1056124142275018872) 尤里也在公告板上宣布，首日安排交换礼物，冠军将获得枝豆体育场的命名权。 [公告板上的活动日程](https://discord.com/channels/737538781024092170/779569416438415421/1056125005865435137) [体育场命名权奖励](https://discord.com/channels/737538781024092170/779569416438415421/1056171073139384320) 首日直播中，参与者被告知每人领取一份礼物。游戏聊天中也留下了他们收到礼物后的反应。 [直播中的礼物交换](https://www.youtube.com/watch?v=3q-s5AvluUY&t=933s)
 
 12 月 25 日的直播开头介绍 Yuri 为活动主办人。 [12 月 24 日录像](https://www.youtube.com/watch?v=3q-s5AvluUY) [12 月 25 日直播中的主办人介绍](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
 Yuri 分享了第三届 Ace 杯的比赛顺序和规则，还发布了在游戏截图上标注的决赛对阵图。12 月 25 日，第二天的活动开始前，Yuri 也召集玩家到 LuMiSIA 巨蛋集合。次年 1 月，Mugi 宣布将前三届比赛分别设置的冠军和亚军 Discord 身份组，各合并为一个通用身份组。 [比赛顺序和规则](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [决赛对阵图](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [第二天的集合通知](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [赛事身份组合并公告](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356) 首日官方直播在画面中展示了对阵顺序和赛事规则。预选赛每场对决最多进行三局，先赢两局者获胜。 [直播中展示的对阵顺序和规则](https://www.youtube.com/watch?v=3q-s5AvluUY&t=2409s)
 
-2022 年 12 月 25 日，Master\_Yinfe 在第三届 Ace 杯决赛中击败 Taiyaki（taiyaki5190），获得冠军。Taiyaki 在颁奖环节领取了亚军奖品。颁奖结束时，主办方宣布将由冠军为枝豆体育场命名，名称会在之后公布。 [决赛结果](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [冠亚军颁奖](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [体育场命名权的说明](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
+2022 年 12 月 25 日，Master\_Yinfe 在第三届 Ace 杯决赛中击败 Taiyaki（taiyaki5190），获得冠军。Taiyaki 在颁奖环节领取了亚军奖品。颁奖结束时，主办方宣布将由冠军为枝豆体育场命名，名称会在之后公布。 [决赛结果](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [冠亚军颁奖](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [体育场命名权的说明](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s) 颁奖时，直播中介绍了尤里负责当时的直播镜头。 [颁奖时对尤里职责的介绍](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1109s)
 
 2022 至 2023 年跨年期间，タケ发布了桃源乡跨年企划。公告介绍，タケ、コッカー等人所属的猎人协会负责主办，Taibon 提供协助。
 
