@@ -1213,6 +1213,8 @@ Merutakは2026年3月の進捗投稿で、作業の途中で地下にビーコ�
 
 録画では、対戦の1ラウンドでいぬねこ（inuneko7777）が勝者として紹介され、最終ボートレースではエント（NocolorMercury80）が最初にゴールしました。「ハッサンイベント」では、Minecraftで顔のパーツを並べる福笑いのルールが説明されました。終盤には音楽が流れる中で花火が打ち上がり、その後、花火チームが整列し、謝辞が述べられる場面も残っています。 [対戦ラウンドの勝者発表](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [選手名が映る場面](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [最終ボートレースのゴール](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [福笑いのルール説明](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [花火の打ち上げ](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [花火後の整列と謝辞](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
 
+「ハッサンイベント」は、開催後の謝辞でハッサンとshが担当として紹介されました。録画には、参加者が石の仕切りで区切られた区画に分かれ、「郵便局」をお題に建てたあと、仕切りを壊して互いの建築を見る場面も残っています。 [「郵便局」のお題と建て方](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11024s) [建築のお披露目](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11444s)
+
 8月31日、cokkが掲示板に掲載した結果では、サバイバルPvPの1位はいぬねこ、サーキットの1位はエント、2位はハルビィ、3位はふゅうやでした。レース後、NocolorMercury80は、最後のコーナーに残っていたボート2隻を回収したとゲーム内で報告しました。 [夏祭りの結果発表](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [レース後のボート回収報告](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 
 2026年4月8日、山田は中心地から離れた場所に街を作り、入居者を募る案を出しました。shiinaは関心を寄せ、建築もできると伝えました。

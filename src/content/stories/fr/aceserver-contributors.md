@@ -2,7 +2,7 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:b87fa0e1a634991477ec98a054ac55f622416fb75fdf8283ce1cb3beb999d983
+sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1214,6 +1214,8 @@ En août 2025, pendant les travaux à Ibaraki Coliseum, Take no Niwa a annoncé 
 La chaîne officielle conserve l’enregistrement de la fête d’été 2025 d’Aceserver, organisée le 30 août. [Enregistrement de la fête d’été 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
 Dans l’enregistrement, Inuneko (inuneko7777) est annoncé comme vainqueur d’une manche de PvP, et Ento (NocolorMercury80) franchit la ligne d’arrivée en tête lors de la dernière course de bateaux. L’événement Hassan commence par une explication du Fukuwarai, un jeu qui consiste ici à assembler les éléments d’un visage dans Minecraft. Vers la fin, des feux d’artifice sont tirés pendant que la musique joue. On voit ensuite l’équipe chargée du feu d’artifice s’aligner et on entend les remerciements. [Annonce du vainqueur d’une manche de PvP](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Nom du joueur à l’écran](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Arrivée de la dernière course de bateaux](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Règles du Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Feu d’artifice](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Rassemblement et remerciements après le feu d’artifice](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+Dans les remerciements publiés après le festival, Hassan et sh sont cités comme responsables de l’événement Hassan. L’enregistrement montre aussi les participants en train de construire dans des zones séparées par des murs de pierre, sur le thème du bureau de poste. Ils ont ensuite abattu les cloisons pour découvrir les constructions des autres. [Thème du bureau de poste et règles de construction](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11024s) [Découverte des constructions](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11444s)
 
 D’après les résultats publiés par cokk sur le tableau d’affichage le 31 août, &#12356;&#12396;&#12397;&#12371; a remporté le PvP de survie. Dans la course sur circuit, エント, ハルビィ et &#12405;&#12421;&#12358;&#12420; ont terminé aux trois premières places, dans cet ordre. Après la course, NocolorMercury80 a signalé dans le chat du jeu avoir récupéré deux bateaux laissés au dernier virage. [Résultats du festival d’été](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [Message sur la récupération des bateaux après la course](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 

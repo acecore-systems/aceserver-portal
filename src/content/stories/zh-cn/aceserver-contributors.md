@@ -2,7 +2,7 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:b87fa0e1a634991477ec98a054ac55f622416fb75fdf8283ce1cb3beb999d983
+sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1214,6 +1214,8 @@ Merutak 在 2026 年 3 月的进度报告中还提到，在地下安装了信标
 8 月 30 日举行的 2025 年 Aceserver 夏日祭在官方频道留有现场录像。 [2025 年 Aceserver 夏日祭录像](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
 录像中，Inuneko（inuneko7777）被宣布为一轮对战的获胜者，Ento（NocolorMercury80）在最后一场划船比赛中率先抵达终点。哈桑活动开场时介绍了福笑的规则，玩家在 Minecraft 中排列五官来拼出一张脸。临近尾声，烟花在音乐声中升空。随后，录像拍到了烟花团队列队和现场致谢的场面。 [一轮对战的获胜者公布](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [画面中的参赛选手名](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [最后一场划船比赛的终点](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [福笑规则说明](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [烟花表演](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [烟花表演后的列队与致谢](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+节后的致谢将哈桑与 sh 列为哈桑活动的负责人。录像中，参与者在石墙隔开的区域里以“邮局”为主题搭建，随后拆掉隔墙，看看其他人建了什么。 [邮局主题与搭建规则](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11024s) [展示搭建成果](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11444s)
 
 cokk 于 8 月 31 日在公告板公布了比赛结果。生存 PvP 的第一名是 &#12356;&#12396;&#12397;&#12371;，赛道竞速的第一、第二和第三名分别是 エント、ハルビィ 和 &#12405;&#12421;&#12358;&#12420;。比赛结束后，NocolorMercury80 在游戏聊天中说，自己收走了留在最后一个弯道的两艘船。 [夏日祭比赛结果](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [赛后收船的游戏聊天记录](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 

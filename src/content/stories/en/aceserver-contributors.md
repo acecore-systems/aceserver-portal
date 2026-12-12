@@ -2,7 +2,7 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:b87fa0e1a634991477ec98a054ac55f622416fb75fdf8283ce1cb3beb999d983
+sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1214,6 +1214,8 @@ During the August 2025 Ibaraki Coliseum rebuild, Take no Niwa announced the clos
 An official recording is available for the August 30 Aceserver Summer Festival 2025. [Aceserver Summer Festival 2025 recording](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
 In the recording, Inuneko (inuneko7777) is announced as the winner of one PvP round, and Ento (NocolorMercury80) finishes first in the final boat race. The Hassan event opens with the rules for Fukuwarai, a game played here in Minecraft by arranging pieces to make a face. Toward the end, fireworks go up as music plays, then the fireworks team lines up and words of thanks are shared. [PvP round winner announcement](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Racer name shown on screen](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Finish of the final boat race](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Fukuwarai rules](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Fireworks display](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Lineup and remarks after the fireworks](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+The post-event acknowledgments credit Hassan and sh for the Hassan event. The recording also shows participants building in separate areas divided by stone walls. The theme was a post office, and participants removed the walls afterward to see what the others had built. [Post office theme and building rules](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11024s) [The builds are revealed](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11444s)
 
 In the results cokk posted on the bulletin board on August 31, &#12356;&#12396;&#12397;&#12371; took first place in survival PvP, and エント, ハルビィ, and &#12405;&#12421;&#12358;&#12420; placed first, second, and third in the circuit race. After the race, NocolorMercury80 reported in game chat that they had collected two boats left at the last corner. [Summer festival results](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [Report on boat collection after the race](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 

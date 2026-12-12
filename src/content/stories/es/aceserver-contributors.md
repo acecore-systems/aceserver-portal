@@ -2,7 +2,7 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:b87fa0e1a634991477ec98a054ac55f622416fb75fdf8283ce1cb3beb999d983
+sourceHash: sha256:1c6b29df327f7ec433564c653c6df50df2908560bc52570e54b2823a64646c6e
 date: 2026-11-14T00:00:00+09:00
 lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
@@ -1214,6 +1214,8 @@ Durante las obras de Ibaraki Coliseum de agosto de 2025, Take no Niwa anunció e
 El canal oficial conserva la emisión del festival de verano de Aceserver de 2025, celebrado el 30 de agosto. [Grabación del festival de verano de 2025](https://www.youtube.com/watch?v=jQzpb3h4dMA)
 
 En la grabación se anuncia a Inuneko (inuneko7777) como ganador de una ronda de PvP, y Ento (NocolorMercury80) cruza primero la meta de la última carrera de botes. El evento Hassan comienza con las reglas de Fukuwarai, un juego que aquí consiste en colocar en Minecraft las piezas de una cara. Cerca del final se lanzan fuegos artificiales mientras suena la música. Después se ve al equipo de los fuegos en fila y se oyen palabras de agradecimiento. [Anuncio del ganador de una ronda de PvP](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=2066s) [Nombre del corredor en pantalla](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5827s) [Llegada de la última carrera de botes](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=5838s) [Reglas de Fukuwarai](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=10528s) [Espectáculo de fuegos artificiales](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13376s) [Formación y agradecimientos tras los fuegos](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=13690s)
+
+En los agradecimientos posteriores al festival se reconoce a Hassan y sh como responsables del evento Hassan. La grabación también muestra a los participantes construyendo en zonas separadas por muros de piedra. El tema era una oficina de correos. Después derribaron los muros para ver lo que habían construido los demás. [Tema de la oficina de correos y reglas de construcción](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11024s) [Presentación de las construcciones](https://www.youtube.com/watch?v=jQzpb3h4dMA&t=11444s)
 
 Según los resultados que cokk publicó en el tablón el 31 de agosto, &#12356;&#12396;&#12397;&#12371; quedó en primer lugar en el PvP de supervivencia. En la carrera del circuito, エント, ハルビィ y &#12405;&#12421;&#12358;&#12420; ocuparon el primer, segundo y tercer puesto, respectivamente. Después de la carrera, NocolorMercury80 contó en el chat del juego que había recogido dos botes que habían quedado en la última curva. [Resultados del festival de verano](https://discord.com/channels/737538781024092170/779569416438415421/1411399242278244475) [Aviso sobre la recogida de botes después de la carrera](https://discord.com/channels/737538781024092170/737538781024092173/1411342645841891404)
 
