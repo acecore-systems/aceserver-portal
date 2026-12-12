@@ -2,13 +2,523 @@
   "version": 1,
   "samples": [
     {
-      "observedAt": "2026-10-15T07:32:22.130Z",
+      "observedAt": "2026-11-12T03:20:24.499Z",
       "discord": {
-        "members": 1465,
-        "online": 91
+        "members": 1482,
+        "online": 89
+      },
+      "worlds": {
+        "main": 1,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-13T03:20:21.159Z",
+      "discord": {
+        "members": 1482,
+        "online": 93
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-14T03:19:05.872Z",
+      "discord": {
+        "members": 1486,
+        "online": 119
+      },
+      "worlds": {
+        "main": 2,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-15T03:20:44.191Z",
+      "discord": {
+        "members": 1487,
+        "online": 117
+      },
+      "worlds": {
+        "main": 2,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 1,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-16T03:23:42.790Z",
+      "discord": {
+        "members": 1488,
+        "online": 81
       },
       "worlds": {
         "main": 3,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-17T03:20:52.067Z",
+      "discord": {
+        "members": 1490,
+        "online": 84
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-18T03:20:58.573Z",
+      "discord": {
+        "members": 1489,
+        "online": 90
+      },
+      "worlds": {
+        "main": 2,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-19T03:20:54.410Z",
+      "discord": {
+        "members": 1487,
+        "online": 89
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-20T03:20:58.414Z",
+      "discord": {
+        "members": 1486,
+        "online": 100
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-21T03:19:51.344Z",
+      "discord": {
+        "members": 1488,
+        "online": 115
+      },
+      "worlds": {
+        "main": 1,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-22T03:20:56.355Z",
+      "discord": {
+        "members": 1490,
+        "online": 114
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-23T03:23:13.757Z",
+      "discord": {
+        "members": 1491,
+        "online": 116
+      },
+      "worlds": {
+        "main": null,
+        "resource": null,
+        "rpg": null,
+        "lobby": null,
+        "rpg-sub": null,
+        "season-a": null,
+        "season-a-c": null,
+        "event": null
+      }
+    },
+    {
+      "observedAt": "2026-11-24T03:21:53.795Z",
+      "discord": {
+        "members": 1492,
+        "online": 77
+      },
+      "worlds": {
+        "main": null,
+        "resource": null,
+        "rpg": null,
+        "lobby": null,
+        "rpg-sub": null,
+        "season-a": null,
+        "season-a-c": null,
+        "event": null
+      }
+    },
+    {
+      "observedAt": "2026-11-25T03:21:43.405Z",
+      "discord": {
+        "members": 1492,
+        "online": 81
+      },
+      "worlds": {
+        "main": null,
+        "resource": null,
+        "rpg": null,
+        "lobby": null,
+        "rpg-sub": null,
+        "season-a": null,
+        "season-a-c": null,
+        "event": null
+      }
+    },
+    {
+      "observedAt": "2026-11-26T03:21:18.211Z",
+      "discord": {
+        "members": 1493,
+        "online": 94
+      },
+      "worlds": {
+        "main": null,
+        "resource": null,
+        "rpg": null,
+        "lobby": null,
+        "rpg-sub": null,
+        "season-a": null,
+        "season-a-c": null,
+        "event": null
+      }
+    },
+    {
+      "observedAt": "2026-11-27T03:21:19.038Z",
+      "discord": {
+        "members": 1495,
+        "online": 94
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-28T03:20:27.790Z",
+      "discord": {
+        "members": 1495,
+        "online": 110
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-29T03:21:25.561Z",
+      "discord": {
+        "members": 1497,
+        "online": 123
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 1,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-11-30T03:23:51.700Z",
+      "discord": {
+        "members": 1497,
+        "online": 85
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-01T03:29:06.107Z",
+      "discord": {
+        "members": 1498,
+        "online": 100
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02T03:28:10.759Z",
+      "discord": {
+        "members": 1498,
+        "online": 97
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-03T03:28:46.955Z",
+      "discord": {
+        "members": 1497,
+        "online": 96
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-04T03:22:07.251Z",
+      "discord": {
+        "members": 1497,
+        "online": 92
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-05T03:20:31.014Z",
+      "discord": {
+        "members": 1498,
+        "online": 114
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-06T03:21:10.695Z",
+      "discord": {
+        "members": 1500,
+        "online": 126
+      },
+      "worlds": {
+        "main": 2,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-07T03:23:25.193Z",
+      "discord": {
+        "members": 1498,
+        "online": 108
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-08T03:20:45.544Z",
+      "discord": {
+        "members": 1501,
+        "online": 94
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-09T03:25:22.424Z",
+      "discord": {
+        "members": 1500,
+        "online": 94
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-10T03:26:02.024Z",
+      "discord": {
+        "members": 1500,
+        "online": 102
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-11T03:25:59.790Z",
+      "discord": {
+        "members": 1499,
+        "online": 104
+      },
+      "worlds": {
+        "main": 0,
+        "resource": 0,
+        "rpg": 0,
+        "lobby": 0,
+        "rpg-sub": 0,
+        "season-a": 0,
+        "season-a-c": 0,
+        "event": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-12T03:24:25.407Z",
+      "discord": {
+        "members": 1495,
+        "online": 120
+      },
+      "worlds": {
+        "main": 1,
         "resource": 0,
         "rpg": 0,
         "lobby": 0,
