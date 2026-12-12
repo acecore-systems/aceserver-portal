@@ -2,9 +2,9 @@
 title: People who have supported Aceserver
 description: Meet Aceserver contributors through their Minecraft skin portraits, explore the activity record, and see the roadmap for events and player proposals.
 translationOf: aceserver-contributors
-sourceHash: sha256:61958f0e77f376539593498912d9d2a13bcdaafd18f452e166d7bdac34b31e41
+sourceHash: sha256:2c9c9998debe699091ba0648ad25246dbe1193f2e4908b71704da9ba318854e8
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-12T00:00:00+09:00
+lastUpdated: 2026-12-13T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -287,7 +287,7 @@ For Ace Fest in Christmas Life in December 2022, ゆり shared the schedule, inc
 
 At the start of the December 25 broadcast, Yuri was introduced as the organizer. [December 24 recording](https://www.youtube.com/watch?v=3q-s5AvluUY) [Organizer introduction on December 25](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
-Yuri shared the third Ace Cup’s match order and rules, then posted an annotated in-game picture showing the final bracket. On December 25, Yuri also called players to LuMiSIA Dome before the second day began. In January, Mugi announced that separate Discord roles for the winners and runners-up of the first three cups had been consolidated into one role for each placement. [Match order and rules](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Final bracket diagram](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Day-two gathering notice](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Cup role consolidation](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+Yuri shared the third Ace Cup’s match order and rules, then posted an annotated in-game picture showing the final bracket. On December 25, Yuri also called players to LuMiSIA Dome before the second day began. In January, Mugi announced that separate Discord roles for the winners and runners-up of the first three cups had been consolidated into one role for each placement. [Match order and rules](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Final bracket diagram](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Day-two gathering notice](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Cup role consolidation](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356) The official day-one broadcast showed the match order and tournament rules. Each qualifying match was best-of-three, with the first player to win two games taking the match. [Match order and rules shown on stream](https://www.youtube.com/watch?v=3q-s5AvluUY&t=2409s)
 
 On December 25, 2022, Master\_Yinfe defeated Taiyaki (taiyaki5190) in the final to win the third Ace Cup. Taiyaki received a runner-up prize at the awards ceremony. The closing announcement said the winner would choose the name of Edamame Stadium and the name would be announced later. [Final result](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [Winner and runner-up awards](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [Announcement about the stadium naming rights](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 

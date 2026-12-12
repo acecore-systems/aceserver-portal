@@ -2,9 +2,9 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:61958f0e77f376539593498912d9d2a13bcdaafd18f452e166d7bdac34b31e41
+sourceHash: sha256:2c9c9998debe699091ba0648ad25246dbe1193f2e4908b71704da9ba318854e8
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-12T00:00:00+09:00
+lastUpdated: 2026-12-13T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -287,7 +287,7 @@ Für das Ace Fest in Christmas Life im Dezember 2022 stellte ゆり den Ablauf m
 
 Zu Beginn der Übertragung vom 25. Dezember wurde Yuri als Organisator vorgestellt. [Aufzeichnung vom 24. Dezember](https://www.youtube.com/watch?v=3q-s5AvluUY) [Vorstellung des Organisators am 25. Dezember](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
-Yuri veröffentlichte die Spielreihenfolge und Regeln des dritten Ace Cup sowie ein beschriftetes Spielbild mit dem Turnierbaum der Finalrunde. Am 25. Dezember bat Yuri die Spieler vor Beginn des zweiten Tags erneut, sich im LuMiSIA-Dom zu versammeln. Im Januar meldete Mugi, dass die Discord-Rollen für die Erst- und Zweitplatzierten der ersten drei Cups zu je einer Rolle pro Platzierung zusammengelegt worden waren. [Spielreihenfolge und Regeln](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Turnierbaum der Finalrunde](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Treffpunkt am zweiten Tag](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Zusammenlegung der Turnierrollen](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+Yuri veröffentlichte die Spielreihenfolge und Regeln des dritten Ace Cup sowie ein beschriftetes Spielbild mit dem Turnierbaum der Finalrunde. Am 25. Dezember bat Yuri die Spieler vor Beginn des zweiten Tags erneut, sich im LuMiSIA-Dom zu versammeln. Im Januar meldete Mugi, dass die Discord-Rollen für die Erst- und Zweitplatzierten der ersten drei Cups zu je einer Rolle pro Platzierung zusammengelegt worden waren. [Spielreihenfolge und Regeln](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Turnierbaum der Finalrunde](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Treffpunkt am zweiten Tag](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Zusammenlegung der Turnierrollen](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356) Der offizielle Livestream vom ersten Tag zeigte die Reihenfolge der Begegnungen und die Turnierregeln. In der Vorrunde gewann, wer zuerst zwei von maximal drei Spielen für sich entschied. [Spielreihenfolge und Regeln im Livestream](https://www.youtube.com/watch?v=3q-s5AvluUY&t=2409s)
 
 Am 25. Dezember 2022 gewann Master\_Yinfe den dritten Ace Cup mit einem Sieg über Taiyaki (taiyaki5190) im Finale. Bei der Siegerehrung erhielt Taiyaki den Preis für den zweiten Platz. Zum Abschluss wurde angekündigt, dass der Sieger den Namen des Edamame-Stadions festlegen und der Name später bekannt gegeben werde. [Ergebnis des Finales](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [Ehrung für den ersten und zweiten Platz](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [Ankündigung zum Namensrecht am Stadion](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 

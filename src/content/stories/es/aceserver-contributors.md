@@ -2,9 +2,9 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:61958f0e77f376539593498912d9d2a13bcdaafd18f452e166d7bdac34b31e41
+sourceHash: sha256:2c9c9998debe699091ba0648ad25246dbe1193f2e4908b71704da9ba318854e8
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-12T00:00:00+09:00
+lastUpdated: 2026-12-13T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -287,7 +287,7 @@ Para el Ace Fest in Christmas Life de diciembre de 2022, ゆり publicó el prog
 
 Al comienzo de la emisión del 25 de diciembre, se presentó a Yuri como responsable de organizar el evento. [Grabación del 24 de diciembre](https://www.youtube.com/watch?v=3q-s5AvluUY) [Presentación del organizador el 25 de diciembre](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=77s)
 
-Yuri compartió el orden y las reglas de los enfrentamientos de la tercera Copa Ace, además de una imagen del juego anotada con el cuadro final. El 25 de diciembre volvió a convocar a los jugadores en la cúpula LuMiSIA antes de la segunda jornada. En enero, Mugi anunció que los roles de Discord de los campeones y subcampeones de las tres primeras copas se habían reunido en un rol por puesto. [Orden y reglas de los enfrentamientos](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Cuadro de la fase final](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Convocatoria de la segunda jornada](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Unificación de roles de la copa](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356)
+Yuri compartió el orden y las reglas de los enfrentamientos de la tercera Copa Ace, además de una imagen del juego anotada con el cuadro final. El 25 de diciembre volvió a convocar a los jugadores en la cúpula LuMiSIA antes de la segunda jornada. En enero, Mugi anunció que los roles de Discord de los campeones y subcampeones de las tres primeras copas se habían reunido en un rol por puesto. [Orden y reglas de los enfrentamientos](https://discord.com/channels/737538781024092170/779569416438415421/1056037997251928094) [Cuadro de la fase final](https://discord.com/channels/737538781024092170/779569416438415421/1056206549871239269) [Convocatoria de la segunda jornada](https://discord.com/channels/737538781024092170/737538781024092173/1056529497383518208) [Unificación de roles de la copa](https://discord.com/channels/737538781024092170/774152638450237460/1059049722238734356) La retransmisión oficial del primer día mostró el orden de los enfrentamientos y las reglas del torneo. Cada enfrentamiento de la fase clasificatoria se disputaba al mejor de tres partidas. [Orden de los enfrentamientos y reglas en la retransmisión](https://www.youtube.com/watch?v=3q-s5AvluUY&t=2409s)
 
 El 25 de diciembre de 2022, Master\_Yinfe ganó la tercera Copa Ace al derrotar a Taiyaki (taiyaki5190) en la final. Taiyaki recibió el premio de subcampeón en la ceremonia. Al cerrar la entrega, se anunció que el ganador elegiría el nombre del estadio Edamame y que el nombre se comunicaría más adelante. [Resultado de la final](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=965s) [Premios al campeón y al subcampeón](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1128s) [Anuncio sobre el derecho a dar nombre al estadio](https://www.youtube.com/watch?v=LCMEB9DmaC8&t=1186s)
 
