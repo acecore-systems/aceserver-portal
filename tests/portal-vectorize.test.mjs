@@ -11,6 +11,8 @@ import {
   extractPortalSearchDocument,
   PORTAL_EMBEDDING_DIMENSIONS,
   PORTAL_EMBEDDING_MODEL,
+  PORTAL_MAX_CORPUS_BYTES,
+  preparePortalCorpusOutput,
 } from '../scripts/build-portal-vector-corpus.mjs'
 import {
   extractEmbeddingData,
@@ -294,6 +296,100 @@ test('adds the Japanese Aceserver alias only to embedding text', () => {
 
   assert.match(chunk.text, /Aceserver エースサーバー guide/u)
   assert.equal(chunk.metadata.title, 'Aceserver guide')
+})
+
+test('fits large portal corpora by shortening display excerpts only', () => {
+  const text = '公開された協力記録。'.repeat(76)
+  const excerpt = text.slice(0, 220)
+  const chunk = {
+    id: 'v1-' + '0'.repeat(48),
+    text,
+    metadata: {
+      title: '協力者の記録',
+      url: '/stories/aceserver-contributors/',
+      excerpt,
+    },
+  }
+  const small = { version: 'unchanged', chunks: [chunk] }
+  assert.equal(preparePortalCorpusOutput(small).corpus, small)
+
+  const chunkSize = Buffer.byteLength(JSON.stringify(chunk), 'utf8') + 1
+  const corpus = {
+    version: small.version,
+    chunks: Array.from(
+      { length: Math.ceil(PORTAL_MAX_CORPUS_BYTES / chunkSize) },
+      (_, index) => ({
+        ...chunk,
+        id: `v1-${index.toString(16).padStart(48, '0')}`,
+      }),
+    ),
+  }
+  const { corpus: output, serializedCorpus } = preparePortalCorpusOutput(corpus)
+  assert.ok(
+    Buffer.byteLength(serializedCorpus, 'utf8') <= PORTAL_MAX_CORPUS_BYTES,
+  )
+  assert.deepEqual(JSON.parse(serializedCorpus), output)
+  assert.deepEqual(
+    output.chunks.map(({ id, text }) => ({ id, text })),
+    corpus.chunks.map(({ id, text }) => ({ id, text })),
+  )
+  assert.equal(output.version, corpus.version)
+  assert.equal(corpus.chunks[0].metadata.excerpt, excerpt)
+  assert.deepEqual(output.chunks[0].metadata, {
+    ...chunk.metadata,
+    excerpt: `${excerpt.slice(0, 159)}…`,
+  })
+})
+
+test('keeps the complete search text when 160-character excerpts still exceed the byte limit', () => {
+  const text = 'エースサーバーの活動と協力の記録。'.repeat(50)
+  const excerpt = text.slice(0, 220)
+  const chunk = {
+    id: 'v1-' + '0'.repeat(48),
+    text,
+    metadata: {
+      title: '協力者の記録',
+      url: '/stories/aceserver-contributors/',
+      excerpt,
+    },
+  }
+  const compactChunk = {
+    ...chunk,
+    metadata: { ...chunk.metadata, excerpt: `${excerpt.slice(0, 159)}…` },
+  }
+  const compactChunkBytes =
+    Buffer.byteLength(JSON.stringify(compactChunk), 'utf8') + 1
+  const corpus = {
+    version: 'unchanged',
+    chunks: Array.from(
+      { length: Math.floor(PORTAL_MAX_CORPUS_BYTES / compactChunkBytes) + 1 },
+      (_, index) => ({
+        ...chunk,
+        id: `v1-${index.toString(16).padStart(48, '0')}`,
+      }),
+    ),
+  }
+  const { corpus: output, serializedCorpus } = preparePortalCorpusOutput(corpus)
+
+  assert.ok(
+    Buffer.byteLength(serializedCorpus, 'utf8') <= PORTAL_MAX_CORPUS_BYTES,
+  )
+  assert.deepEqual(JSON.parse(serializedCorpus), output)
+  assert.equal(output.version, corpus.version)
+  assert.deepEqual(
+    output.chunks.map((entry) => ({
+      ...entry,
+      metadata: { ...entry.metadata, excerpt },
+    })),
+    corpus.chunks,
+  )
+  const compactExcerpt = output.chunks[0].metadata.excerpt
+  assert.ok(compactExcerpt.length < 160)
+  assert.ok(compactExcerpt.length > 1)
+  assert.equal(
+    compactExcerpt,
+    `${excerpt.slice(0, compactExcerpt.length - 1)}…`,
+  )
 })
 
 test('excludes ignored and hidden descendants from portal content blocks', () => {
