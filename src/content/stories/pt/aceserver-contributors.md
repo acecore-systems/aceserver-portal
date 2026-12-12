@@ -2,9 +2,9 @@
 title: As pessoas que apoiaram o Aceserver
 description: Conheça quem ajudou o Aceserver pelos retratos de skins do Minecraft, relembre as atividades e confira o roteiro de eventos e propostas.
 translationOf: aceserver-contributors
-sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
+sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-06T00:00:00+09:00
+lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -742,6 +742,8 @@ Em 18 de novembro de 2026, Take no Niwa compartilhou no canal público de arte d
 Em 30 de novembro de 2026, Golden Cocker Sub informou que instalou o núcleo de uma construção de grande porte e fez uma incursão no End. Compartilhou sete imagens no mesmo mural, e Yukke sugeriu em resposta como alternar a exibição do esquema. [Relatório da instalação do núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicação com sete imagens](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Resposta sobre a exibição do esquema](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 Em 6 de dezembro de 2026, cokk compartilhou uma foto de uma construção em andamento no End. A imagem mostra uma estrutura circular suspensa, e cokk informou que o perímetro externo ainda precisava ser construído. [Foto da construção no End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Atualização sobre o perímetro externo](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
+
+Em 9 de dezembro de 2026, Take no Niwa publicou a primeira edição do Ace Server News (ASN) para divulgar as decisões tomadas nas reuniões da equipe do servidor e convidou os leitores a enviar suas opiniões. [Anúncio da primeira edição do Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Construção e projetos em equipe
 

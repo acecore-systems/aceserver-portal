@@ -2,9 +2,9 @@
 title: Les personnes qui ont soutenu Aceserver
 description: Découvrez les contributeurs d’Aceserver à travers leurs skins Minecraft, l’historique des activités et la feuille de route des événements et propositions.
 translationOf: aceserver-contributors
-sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
+sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-06T00:00:00+09:00
+lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -742,6 +742,8 @@ Le 18 novembre 2026, Take no Niwa a partagé sur le salon public d’art du Disc
 Le 30 novembre 2026, Golden Cocker Sub a annoncé la pose du noyau d’une grande construction et une expédition dans l’End. Sept images ont été publiées sur le même tableau, et Yukke a suggéré en réponse une commande pour afficher ou masquer le plan. [Rapport sur la pose du noyau](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publication de sept images](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Réponse sur l’affichage du plan](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 Le 6 décembre 2026, cokk a partagé une photo d’un chantier dans l’End. On y voit une structure circulaire en hauteur, et cokk a indiqué que le périmètre extérieur restait à construire. [Photo du chantier dans l’End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [État du périmètre extérieur](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
+
+Le 9 décembre 2026, Take no Niwa a publié le premier numéro d’Ace Server News (ASN) pour faire connaître les décisions prises lors des réunions de l’équipe du serveur et a invité le lectorat à donner son avis. [Annonce du premier numéro d’Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Construction et projets collectifs
 

@@ -2,9 +2,9 @@
 title: 支持Aceserver的人们
 description: 通过 Minecraft 皮肤头像认识 Aceserver 的贡献者，回顾社区活动记录，并查看活动与玩家提案路线图。
 translationOf: aceserver-contributors
-sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
+sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-06T00:00:00+09:00
+lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -742,6 +742,8 @@ Merutak 告知玩家也可以在游戏内通过锦标赛模式观战。活动结
 2026年11月30日，Golden Cocker Sub 报告说已安装一座大型建筑的核心，并前往末地攻略。他们在同一公告板分享了7张图片，Yukke 回复并建议了切换蓝图显示的方法。 [核心安装报告](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [7张作业图片](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [关于蓝图显示的回复](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 2026 年 12 月 6 日，cokk 分享了末地中正在施工的建筑照片。照片中可以看到空中的圆形结构，cokk 表示外围部分仍有待建造。 [末地建筑的施工照片](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [外围施工进度](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
+
+2026 年 12 月 9 日，Take no Niwa 发布了《Ace Server News》（ASN）创刊号，向读者介绍运营会议的决定，并邀请读者提出意见和反馈。 [《Ace Server News》创刊号公告](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## 建筑与共同项目
 

@@ -2,9 +2,9 @@
 title: Las personas que han apoyado Aceserver
 description: Conoce a los colaboradores de Aceserver por sus skins de Minecraft, revisa el historial y consulta la hoja de ruta de eventos y propuestas.
 translationOf: aceserver-contributors
-sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
+sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-06T00:00:00+09:00
+lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -742,6 +742,8 @@ El 18 de noviembre de 2026, Take no Niwa compartió en el canal público de arte
 El 30 de noviembre de 2026, Golden Cocker Sub informó que instaló el núcleo de una gran construcción y realizó una incursión en el End. Compartió siete imágenes en el mismo tablón, y Yukke respondió con una sugerencia para activar o desactivar la superposición del plano. [Informe de instalación del núcleo](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Publicación con siete imágenes](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Respuesta sobre la superposición del plano](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 El 6 de diciembre de 2026, cokk compartió una foto de una construcción en curso en el End. La imagen muestra una estructura circular en altura y cokk indicó que aún quedaba por construir el perímetro exterior. [Foto de la construcción en el End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Actualización sobre el perímetro exterior](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
+
+El 9 de diciembre de 2026, Take no Niwa publicó el primer número de Ace Server News (ASN) para informar de las decisiones tomadas en las reuniones del equipo del servidor e invitó a los lectores a compartir sus opiniones. [Anuncio del primer número de Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Construcción y proyectos en equipo
 

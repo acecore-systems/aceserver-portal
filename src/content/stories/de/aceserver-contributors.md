@@ -2,9 +2,9 @@
 title: Die Menschen hinter Aceserver
 description: Lerne Mitwirkende von Aceserver anhand ihrer Minecraft-Skins kennen und entdecke die Chronik und die Roadmap für Events und Spielervorschläge.
 translationOf: aceserver-contributors
-sourceHash: sha256:6f7c572f0e702d540ccbf59c7cce2ba165a570a5cdaed04619f3d896be0f4a6b
+sourceHash: sha256:05cb288544f0159972e54dd2aab6dc19077ede51465511c10fd6d9143e9bebb2
 date: 2026-11-14T00:00:00+09:00
-lastUpdated: 2026-12-06T00:00:00+09:00
+lastUpdated: 2026-12-12T00:00:00+09:00
 tags:
   - Aceserver
   - Minecraft
@@ -742,6 +742,8 @@ Am 18. November 2026 teilte Take no Niwa im öffentlichen Kunstkanal von Aceserv
 Am 30. November 2026 berichtete Golden Cocker Sub, den Kern eines großen Bauwerks eingesetzt und eine Expedition ins Ende unternommen zu haben. Im selben Kanal wurden sieben Bilder geteilt. Yukke schlug in einer Antwort vor, wie sich die Bauplan-Einblendung umschalten lässt. [Bericht zum Einsetzen des Kerns](https://discord.com/channels/737538781024092170/779569416438415421/1576623361348337676) [Beitrag mit sieben Bilder](https://discord.com/channels/737538781024092170/779569416438415421/1576623264833216563) [Antwort zur Bauplan-Einblendung](https://discord.com/channels/737538781024092170/779569416438415421/1576765165796593887)
 
 Am 6. Dezember 2026 teilte cokk ein Foto eines laufenden Bauprojekts im End. Darauf ist eine kreisförmige Struktur in der Luft zu sehen. cokk schrieb, dass der äußere Rand noch gebaut werden musste. [Foto vom Bauprojekt im End](https://discord.com/channels/737538781024092170/779569416438415421/1579046790777405452) [Meldung zum äußeren Rand](https://discord.com/channels/737538781024092170/779569416438415421/1579046959614795999)
+
+Am 9. Dezember 2026 veröffentlichte Take no Niwa die erste Ausgabe der Ace Server News (ASN), um über die Beschlüsse aus den Sitzungen des Serverteams zu informieren. Die Leserschaft wurde um Rückmeldungen gebeten. [Ankündigung der ersten Ausgabe der Ace Server News](https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362)
 
 ## Bau und gemeinsame Projekte
 
