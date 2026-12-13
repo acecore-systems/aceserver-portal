@@ -212,6 +212,9 @@ const isCurrentNavigationItem = (href: string) =>
 
   if (!(window as any).__asvHeaderKeyboardBound) {
     ;(window as any).__asvHeaderKeyboardBound = true
+    window.matchMedia('(width < 768px)').addEventListener('change', () => {
+      setMenuState(false)
+    })
     document.addEventListener('keydown', (event) => {
       if (event.key !== 'Escape') return
 
