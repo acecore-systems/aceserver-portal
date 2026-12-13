@@ -1,3 +1,4 @@
+@import './ace-ui.generated.css';
 @import 'tailwindcss';
 
 @theme {
@@ -22,9 +23,7 @@
   --color-ink-700: #332a1f;
   --color-parchment: #fff5dc;
   --color-wood: #2b2118;
-  --font-sans:
-    'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic UI', 'Yu Gothic', Meiryo,
-    system-ui, sans-serif;
+  --font-sans: var(--ace-sans);
   --font-display:
     'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic UI', 'Yu Gothic', Meiryo,
     system-ui, sans-serif;
