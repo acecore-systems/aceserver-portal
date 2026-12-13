@@ -10,7 +10,7 @@
     "predev": "node scripts/write-cms-runtime-config.mjs",
     "dev": "astro dev",
     "prebuild": "node scripts/write-cms-runtime-config.mjs && npm run validate:content",
-    "build": "astro build",
+    "build": "astro build && node scripts/ace-fonts.generated.mjs",
     "postbuild": "node scripts/enrich-sitemap-i18n.mjs && npm run build:pagefind && npm run build:portal-corpus && npm run build:portal-meta && npm run validate:image-alts && npm run validate:story-output && npm run validate:i18n-output && node scripts/validate-discord-cta-output.mjs && npm run validate:page-heroes",
     "build:pagefind": "pagefind --site dist",
     "build:portal-corpus": "node scripts/build-portal-vector-corpus.mjs",
