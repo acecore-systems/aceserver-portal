@@ -60,7 +60,7 @@ const statusIcons = {
             </div>
             <strong>{profile.name}</strong>
           </summary>
-          <div class="profile-copy">
+          <div class="profile-copy" id={`profile-${profile.id}`}>
             <p class="minecraft-id">
               {copy.playerName}
               <span>{profile.playerName}</span>
@@ -227,7 +227,11 @@ const statusIcons = {
   summary:focus-visible {
     outline-offset: -4px;
   }
+  details[open]:has(.profile-copy:target) {
+    outline: 3px solid #287657;
+  }
   .profile-copy {
+    scroll-margin-top: 18rem;
     padding: 0 10px 12px;
     font-size: 0.82rem;
     line-height: 1.6;
@@ -248,11 +252,11 @@ const statusIcons = {
     height: auto;
     image-rendering: pixelated;
   }
-  .player-name {
+  .minecraft-id {
     color: #41576b;
     margin: 0 0 6px;
   }
-  .player-name span {
+  .minecraft-id span {
     display: block;
     font-weight: 700;
   }

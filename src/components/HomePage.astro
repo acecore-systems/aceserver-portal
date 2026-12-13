@@ -6,6 +6,11 @@ import {
   contributorsPageCopy,
   contributorsPath,
 } from '../data/contributors-page'
+import {
+  contributorProfiles,
+  contributorStoryCopy,
+  roadmapEntries,
+} from '../data/contributor-story'
 import ContributorMosaic from './ContributorMosaic.astro'
 import { localizePath, type Locale } from '../i18n/config'
 import { getUi } from '../i18n/translations'
@@ -110,6 +115,7 @@ const heroImage = overview.image ?? '/uploads/current-world-city-20261015.jpg'
 const heroJoinButton = joinCta.ctaButton ?? fallbackJoinButton
 const heroWikiButton = wikiCta.ctaButton ?? fallbackWikiButton
 const contributorPath = localizePath(locale, contributorsPath)
+const panelCopy = contributorStoryCopy[locale]
 const contributorCopy = contributorsPageCopy[locale]
 const alphaLogo = '/uploads/alpha-kun.png'
 const multiplayerGuidePath = localizePath(
@@ -186,14 +192,29 @@ const multiplayerGuidePath = localizePath(
       </a>
     </div>
   </div>
-  <a class="contributors-teaser" href={contributorPath}>
-    <ContributorMosaic compact />
+  <div class="contributors-teaser">
+    <ContributorMosaic directory={contributorPath} />
     <div>
-      <h2>{contributorCopy.title}</h2>
-      <p>{contributorCopy.lead}</p>
+      <h2>
+        <a href={contributorPath}>
+          {contributorCopy.title}
+          <Icon name="chevron-right" />
+        </a>
+      </h2>
+      <div class="panel-links">
+        <a href={`${contributorPath}#contributors`}>
+          <Icon name="users-round" />
+          {panelCopy.contributors}
+          <b>{contributorProfiles.length}</b>
+        </a>
+        <a href={`${contributorPath}#roadmap`}>
+          <Icon name="map" />
+          {panelCopy.roadmap}
+          <b>{roadmapEntries.length}</b>
+        </a>
+      </div>
     </div>
-    <Icon name="chevron-right" />
-  </a>
+  </div>
 </section>
 
 {page.community && (
@@ -359,29 +380,59 @@ const multiplayerGuidePath = localizePath(
     box-shadow: 0 4px 0 #1e17103d;
   }
 
-  .contributors-teaser:hover {
-    background: #eaf4e5;
-  }
-
-  .contributors-teaser div {
-    flex: 1;
+  .contributors-teaser > div {
     min-width: 0;
   }
   .contributors-teaser h2 {
-    margin: 0;
+    margin: 0 0 6px;
     font-size: clamp(1rem, 2.3vw, 1.5rem);
     font-weight: 900;
+  }
+  .contributors-teaser a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: inherit;
+    text-decoration: none;
     overflow-wrap: anywhere;
   }
-  .contributors-teaser p {
-    margin: 5px 0 0;
-    font-size: 0.85rem;
-    line-height: 1.5;
+  .contributors-teaser a:hover {
+    text-decoration: underline;
   }
-  .contributors-teaser > :global(svg) {
+  .contributors-teaser :global(svg) {
+    width: 1.2em;
     flex-shrink: 0;
-    width: 1.25rem;
-    color: #24717a;
+  }
+  .panel-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .panel-links a {
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    background: #d9efda;
+    color: #195138;
+  }
+  .panel-links a:last-child {
+    background: #dcedff;
+    color: #174e81;
+  }
+  .panel-links b {
+    background: white;
+    border-radius: 6px;
+    padding-inline: 5px;
+  }
+  @media (max-width: 32rem) {
+    .contributors-teaser {
+      flex-direction: column;
+      text-align: center;
+    }
+    .panel-links {
+      justify-content: center;
+    }
   }
 
   .cta-grid {

@@ -2,16 +2,24 @@
 import { contributorProfiles } from '../data/contributor-story'
 
 interface Props {
-  compact?: boolean
+  directory?: string
 }
 
-const { compact = false } = Astro.props
+const { directory } = Astro.props
+const compact = Boolean(directory)
+const Tile = directory ? 'a' : 'span'
 const faces = contributorProfiles.slice(0, compact ? 6 : 12)
 ---
 
-<div class:list={['mosaic', { compact }]} aria-hidden="true">
+<div
+  class:list={['mosaic', { compact }]}
+  aria-hidden={directory ? undefined : true}
+>
   {faces.map((profile) => (
-    <span>
+    <Tile
+      href={directory ? `${directory}#profile-${profile.id}` : undefined}
+      title={directory ? profile.name : undefined}
+    >
       <img
         src={profile.image}
         width="64"
@@ -19,7 +27,7 @@ const faces = contributorProfiles.slice(0, compact ? 6 : 12)
         alt={profile.name}
         decoding="async"
       />
-    </span>
+    </Tile>
   ))}
 </div>
 
@@ -38,7 +46,7 @@ const faces = contributorProfiles.slice(0, compact ? 6 : 12)
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  span {
+  :is(span, a) {
     display: grid;
     place-items: center;
     aspect-ratio: 1;
@@ -46,22 +54,32 @@ const faces = contributorProfiles.slice(0, compact ? 6 : 12)
     background: var(--tile, #cceeea);
   }
 
-  span:nth-child(4n + 2) {
+  :is(span, a):nth-child(4n + 2) {
     --tile: #ffe2a7;
   }
-  span:nth-child(4n + 3) {
+  :is(span, a):nth-child(4n + 3) {
     --tile: #d8e5ff;
   }
-  span:nth-child(4n + 4) {
+  :is(span, a):nth-child(4n + 4) {
     --tile: #e5d8fa;
   }
-  span:nth-child(5n) {
+  :is(span, a):nth-child(5n) {
     --tile: #f5dbe5;
   }
-  span:nth-child(7n) {
+  :is(span, a):nth-child(7n) {
     --tile: #dcf0c1;
   }
 
+  a:is(:hover, :focus-visible) {
+    outline: 3px solid #24717a;
+    outline-offset: 1px;
+  }
+  @media (max-width: 32rem) {
+    .compact {
+      width: min(100%, 19rem);
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+  }
   img {
     width: 76%;
     height: auto;
