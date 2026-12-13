@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { execFileSync } from 'node:child_process'
+import { readFile } from 'node:fs/promises'
 import {
   isPagesSuccess,
   maxReceiptAgeMs,
@@ -22,6 +23,17 @@ const options = {
   toolingVersion: receipt.toolingVersion,
   now,
 }
+
+test('どちらの索引も無効な場合は定期同期ジョブを起動しない', async () => {
+  const workflow = await readFile(
+    new URL('../.github/workflows/sync-portal-vectorize.yml', import.meta.url),
+    'utf8',
+  )
+  assert.match(
+    workflow,
+    /sync-production:\s+name:[^\n]*\n\s+if: >-\s+vars\.ACESERVER_PORTAL_VECTORIZE_SYNC_ENABLED == 'true' &&\s+\(vars\.PORTAL_BGE_SYNC_ENABLED != 'false' \|\| vars\.PORTAL_VOYAGE_SYNC_ENABLED == 'true'\) &&/u,
+  )
+})
 test('only an unchanged recently verified index skips reconciliation', () => {
   assert.equal(shouldReconcile(options), false)
   for (const patch of [
