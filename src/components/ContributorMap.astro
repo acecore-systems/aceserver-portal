@@ -1,0 +1,429 @@
+---
+import {
+  contributorProfiles,
+  contributorStoryCopy,
+} from '../data/contributor-story'
+import { mapCopy, stops } from '../data/contributor-map'
+import type { Locale } from '../i18n/config'
+import Icon from './Icon.astro'
+interface Props {
+  locale: Locale
+}
+const { locale } = Astro.props
+const copy = mapCopy[locale]
+const labels = contributorStoryCopy[locale]
+const profiles = [...contributorProfiles].sort((a, b) =>
+  a.month.localeCompare(b.month),
+)
+const years = [...new Set(profiles.map((p) => p.month.slice(0, 4)))]
+const events = stops.map(([icon, ...ids], i) => {
+  const people = ids.map((id) => profiles.find((p) => p.id === id)!)
+  const month = people[0].month
+  if (!copy.events[i] || people.some((p) => p.month !== month))
+    throw new Error('Invalid history stop: ' + icon)
+  return { icon, people, month, title: copy.events[i] }
+})
+const colors = [
+  '#12695c',
+  '#7a4c98',
+  '#a84a22',
+  '#23589a',
+  '#9c375b',
+  '#275f79',
+  '#43651d',
+]
+---
+
+<section id="history" aria-labelledby="map-heading">
+  <h2 id="map-heading">
+    <Icon name="map" />
+    {copy.map}
+  </h2>
+  <nav aria-label={copy.map}>
+    {years.map((year) => (
+      <a href={`#year-${year}`}>{year}</a>
+    ))}
+  </nav>
+  <div class="terrain">
+    <div class="origin">
+      <Icon name="flag" />
+      <span>{copy.start}</span>
+      <a
+        href="https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080"
+        aria-label={labels.discordPostLink}
+      >
+        <Icon name="arrow-up-right" />
+      </a>
+    </div>
+    <ol role="list">
+      {years.map((year, i) => {
+        const group = profiles.filter((p) => p.month.startsWith(year))
+        return (
+          <li
+            style={`--station:${colors[i % colors.length]}`}
+            id={`year-${year}`}
+          >
+            <svg
+              class="track"
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path d="M50 0 Q50 12 27 18 T4 36 V64 Q4 76 27 82 T50 100" />
+              <path d="M50 0 Q50 12 27 18 T4 36 V64 Q4 76 27 82 T50 100" />
+            </svg>
+            <article>
+              <h3>{year}</h3>
+              {events
+                .filter((e) => e.month.startsWith(year))
+                .map((e) => (
+                  <div class="stop">
+                    <span class="symbol">
+                      <Icon name={e.icon} />
+                    </span>
+                    <div>
+                      <time datetime={e.month}>
+                        {e.month.replace('-', ' / ')}
+                      </time>
+                      <h4>{e.title}</h4>
+                      <div class="faces">
+                        {e.people.map((p) => (
+                          <a
+                            href={`#profile-${p.id}`}
+                            title={labels.profileDetails[p.id]}
+                          >
+                            <img
+                              src={p.image}
+                              width="40"
+                              height="40"
+                              alt={labels.skinAlt.replace('{name}', p.name)}
+                              aria-hidden="true"
+                            />
+                            {p.name}
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              <details>
+                <summary>
+                  {labels.history} <b>{group.length}</b>
+                </summary>
+                {group.map((p) => (
+                  <a class="row" href={`#profile-${p.id}`}>
+                    <img
+                      src={p.image}
+                      alt={labels.skinAlt.replace('{name}', p.name)}
+                      aria-hidden="true"
+                      width="32"
+                      height="32"
+                      loading="lazy"
+                    />
+                    <span>
+                      <strong>
+                        {p.month} · {p.name}
+                      </strong>
+                      {labels.profileDetails[p.id]}
+                    </span>
+                  </a>
+                ))}
+              </details>
+            </article>
+          </li>
+        )
+      })}
+    </ol>
+    <a class="next" href="#roadmap">
+      <Icon name="signpost" />
+      {labels.roadmap}
+      <Icon name="arrow-down" />
+    </a>
+  </div>
+</section>
+<style>
+  section,
+  li {
+    scroll-margin-top: 9rem;
+  }
+  section {
+    margin-block: 2rem;
+  }
+  h2,
+  nav,
+  .origin,
+  .next,
+  .faces,
+  .faces a,
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+  h2 {
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    font-weight: 900;
+  }
+  nav {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 1rem 0;
+  }
+  nav a,
+  .next {
+    background: #164d45;
+    color: white;
+    padding: 0.5rem 0.9rem;
+    border-radius: 8px;
+    font-weight: 800;
+  }
+  a {
+    text-decoration: none;
+  }
+  a:hover,
+  summary:hover {
+    text-decoration: underline;
+  }
+  :global(#history svg:not(.track)) {
+    width: 1.4em;
+    height: 1.4em;
+    flex: none;
+  }
+  .terrain {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #d5e8c7;
+    border: 2px solid #304a40;
+    border-radius: 22px;
+    padding: clamp(12px, 3vw, 36px);
+  }
+  .terrain:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('/uploads/world-map-main-20261025.webp') center top / auto
+      850px repeat;
+    opacity: 0.66;
+    z-index: -2;
+  }
+  .origin,
+  .next {
+    width: fit-content;
+    max-width: min(100%, 46rem);
+    margin: auto;
+    padding: 1rem;
+    border: 2px solid #1c3931;
+    box-shadow: 0 4px #1c3931;
+    border-radius: 12px;
+    font-weight: 800;
+  }
+  .origin {
+    background: #fff5cd;
+  }
+  .origin a {
+    color: #174c48;
+    padding: 0.25rem;
+  }
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    position: relative;
+    display: flex;
+    padding: 1.8rem 0;
+  }
+  li:nth-child(even) {
+    justify-content: end;
+  }
+  .track {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    fill: none;
+    stroke: #313d32;
+    stroke-width: 14;
+    overflow: visible;
+  }
+  .track path {
+    vector-effect: non-scaling-stroke;
+  }
+  .track path + path {
+    stroke: #ffedac;
+    stroke-width: 7;
+    stroke-dasharray: 11 6;
+  }
+  li:nth-child(odd) .track {
+    transform: scaleX(-1);
+  }
+  article {
+    position: relative;
+    background: #fffef7;
+    border: 2px solid #203a39;
+    box-shadow: 0 5px #203a39;
+    border-radius: 16px;
+    width: 55%;
+    padding: 1.35rem clamp(12px, 2vw, 26px) 0.6rem;
+  }
+  h3 {
+    position: absolute;
+    top: -1.25rem;
+    right: 1rem;
+    background: var(--station);
+    color: #fff;
+    border: 3px solid #fff;
+    border-radius: 10px;
+    padding: 0.1em 0.65em;
+    font-size: 1.6rem;
+    font-weight: 900;
+    box-shadow: 0 2px 0 #203a39;
+  }
+  .stop,
+  .row {
+    border-bottom: 1px dashed #bbc8b8;
+    padding: 0.65rem 0;
+  }
+  .stop {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+  .symbol {
+    display: grid;
+    place-items: center;
+    background: var(--station);
+    color: #fff;
+    width: 2.3em;
+    height: 2.3em;
+    border-radius: 12px;
+    font-size: 1.35rem;
+  }
+  time,
+  summary,
+  strong {
+    color: var(--station);
+    font-weight: 800;
+  }
+  time {
+    font-size: 0.8rem;
+  }
+  h4 {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    font-weight: 900;
+    overflow-wrap: anywhere;
+  }
+  .faces {
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.5rem;
+  }
+  .faces a {
+    padding: 4px 9px 4px 4px;
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--station) 10%, white);
+    font-weight: 700;
+    font-size: 0.85rem;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+  }
+  .faces a:hover {
+    outline: 2px solid var(--station);
+  }
+  img {
+    width: 2.35rem;
+    image-rendering: pixelated;
+    border-radius: 5px;
+    flex: none;
+  }
+  summary {
+    cursor: pointer;
+    padding: 0.7rem 0;
+  }
+  b {
+    background: var(--station);
+    color: white;
+    border-radius: 6px;
+    padding: 0.1rem 0.45rem;
+  }
+  strong {
+    display: block;
+  }
+  .row {
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+  @media (min-width: 701px) {
+    li::after {
+      content: '';
+      position: absolute;
+      left: 4%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 2.3rem;
+      aspect-ratio: 1;
+      border: 5px solid white;
+      border-radius: 50%;
+      background: var(--station);
+      box-shadow: 0 0 0 4px #203a39;
+    }
+    li:nth-child(odd)::after {
+      left: 96%;
+    }
+    li::before {
+      content: '';
+      position: absolute;
+      left: 4%;
+      right: 4%;
+      top: 50%;
+      height: 5px;
+      background: #203a39;
+      z-index: -1;
+    }
+  }
+  @media (max-width: 700px) {
+    article {
+      width: 94%;
+    }
+    .symbol {
+      font-size: 1rem;
+    }
+    .stop {
+      gap: 0.5rem;
+    }
+    .track {
+      stroke-width: 10;
+    }
+    .track path + path {
+      stroke-width: 5;
+    }
+    nav a {
+      padding: 0.5rem;
+    }
+    .faces a {
+      font-size: 0.8rem;
+    }
+    img {
+      width: 2rem;
+    }
+  }
+  @media (max-width: 550px) {
+    nav {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 3px;
+    }
+    nav a {
+      padding: 0.6rem 0;
+      text-align: center;
+      font-size: clamp(0.69rem, 3.2vw, 0.9rem);
+    }
+    section,
+    li {
+      scroll-margin-top: 6rem;
+    }
+  }
+</style>

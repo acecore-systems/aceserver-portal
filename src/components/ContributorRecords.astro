@@ -1,0 +1,123 @@
+---
+import type { MarkdownInstance } from 'astro'
+import type { Locale } from '../i18n/config'
+import { contributorStoryCopy } from '../data/contributor-story'
+import { mapCopy } from '../data/contributor-map'
+interface Props {
+  locale: Locale
+}
+const { locale } = Astro.props
+const files = import.meta.glob<MarkdownInstance<Record<string, unknown>>>(
+  '../data/contributor-history/*.md',
+)
+const doc = await files[`../data/contributor-history/${locale}.md`]()
+const html = await doc.compiledContent()
+const [intro, ...sections] = html.split(/(?=<h2[ >])/)
+if (!sections.length) throw new Error('Missing contributor history headings')
+const label = mapCopy[locale].search
+---
+
+<section id="records">
+  <h2>{contributorStoryCopy[locale].history}</h2>
+  <div set:html={intro} />
+  <div class="finder" hidden>
+    <input type="search" aria-label={label} placeholder={label} />
+    <output aria-live="polite"></output>
+  </div>
+  {sections.map((section) => {
+    const [heading, body] = section.split('</h2>')
+    return (
+      <details>
+        <summary set:html={heading.replace(/^<h2[^>]*>/, '')} />
+        <div set:html={body} />
+      </details>
+    )
+  })}
+</section>
+<script>
+  const records = document.querySelector('#records')
+  if (records) {
+    const finder = records.querySelector<HTMLElement>('.finder')!
+    finder.hidden = false
+    const output = finder.querySelector('output')!
+    const groups = Array.from(records.querySelectorAll('details'), (panel) => ({
+      panel,
+      rows: Array.from(panel.querySelectorAll('p'), (row) => ({
+        row,
+        text: row.textContent.normalize('NFKC').toLowerCase(),
+      })),
+    }))
+    finder.querySelector('input')!.addEventListener('input', (event) => {
+      const term = (event.target as HTMLInputElement).value
+        .trim()
+        .normalize('NFKC')
+        .toLowerCase()
+      let count = 0
+      for (const { panel, rows } of groups) {
+        let hits = 0
+        for (const { row, text } of rows) {
+          row.hidden = !text.includes(term)
+          if (!row.hidden) hits++
+        }
+        panel.hidden = !hits
+        panel.open = Boolean(term && hits)
+        panel.querySelectorAll('h3').forEach((h) => (h.hidden = Boolean(term)))
+        count += hits
+      }
+      output.value = term ? String(count) : ''
+    })
+  }
+</script>
+<style>
+  section {
+    scroll-margin-top: 9rem;
+    margin-top: 2rem;
+    overflow-wrap: anywhere;
+  }
+  h2 {
+    font-size: 1.75rem;
+    font-weight: 900;
+  }
+  .finder:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-block: 1rem;
+  }
+  input {
+    border: 1px solid #7d988c;
+    background: #fff;
+    border-radius: 10px;
+    padding: 0.8rem;
+    width: min(85%, 34rem);
+  }
+  output {
+    font-weight: 800;
+  }
+  details {
+    margin-block: 0.6rem;
+    border: 1px solid #cedbcf;
+    background: white;
+    border-radius: 12px;
+    padding: 0 1rem;
+  }
+  summary {
+    padding: 1rem 0;
+    font-weight: 800;
+    color: #194e43;
+    cursor: pointer;
+  }
+  section :global(p) {
+    margin: 0.75rem 0;
+    line-height: 1.85;
+  }
+  section :global(h3) {
+    margin-top: 1.5rem;
+    font-weight: 900;
+  }
+  section :global(a) {
+    color: #18666d;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>

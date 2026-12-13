@@ -11,6 +11,7 @@ import {
   contributorStoryCopy,
   roadmapEntries,
 } from '../data/contributor-story'
+import { mapCopy } from '../data/contributor-map'
 import ContributorMosaic from './ContributorMosaic.astro'
 import { localizePath, type Locale } from '../i18n/config'
 import { getUi } from '../i18n/translations'
@@ -202,6 +203,10 @@ const multiplayerGuidePath = localizePath(
         </a>
       </h2>
       <div class="panel-links">
+        <a href={`${contributorPath}#history`}>
+          <Icon name="route" />
+          {mapCopy[locale].map}
+        </a>
         <a href={`${contributorPath}#contributors`}>
           <Icon name="users-round" />
           {panelCopy.contributors}

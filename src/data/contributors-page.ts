@@ -1,7 +1,6 @@
 import type { Locale } from '../i18n/config'
 
 export const contributorsPath = '/contributors/'
-export const activityArchivePath = '/stories/aceserver-contributors/'
 
 export const contributorsPageCopy: Record<
   Locale,
