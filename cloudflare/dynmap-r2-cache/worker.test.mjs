@@ -321,3 +321,263 @@ test('a missing peripheral quadrant is allowed only with a healthy center and en
     assert.deepEqual(missing.zooms, [])
   }
 })
+
+const sigenMap = 'https://mc-map-sigen.acecore.net'
+const bundleGeneration = 'sigen-test-01'
+const bundleKey = `standalone/_dynmap-world-bundle/${bundleGeneration}.json`
+
+function bundleFixture() {
+  const capturedAt = Date.now()
+  const update = {
+    timestamp: capturedAt,
+    servertime: 23199,
+    hasStorm: true,
+    isThundering: false,
+    players: [{ name: 'テスト', world: 'world', x: 9.25 }],
+    updates: [{ type: 'chat', timestamp: capturedAt - 12, message: '"例"' }],
+  }
+  return {
+    version: 1,
+    capturedAt,
+    intervalMs: 60000,
+    worlds: {
+      world: JSON.stringify(update, null, 1),
+      nether: JSON.stringify({ ...update, servertime: 77, hasStorm: false }),
+    },
+  }
+}
+
+function testBundleEnv(
+  makeObject,
+  generations = `mc-map-sigen.acecore.net=${bundleGeneration}`,
+) {
+  const requests = []
+  const bucket = {
+    async get(key, options) {
+      requests.push({ key, options })
+      if (key === bundleKey) return makeObject()
+      return { body: 'legacy', httpEtag: '"old"' }
+    },
+    async head(key) {
+      requests.push({ key, head: true })
+      return { httpEtag: '"old"' }
+    },
+  }
+  return {
+    requests,
+    env: {
+      SIGEN_BUCKET: bucket,
+      RPG_BUCKET: bucket,
+      DYNMAP_WORLD_BUNDLE_GENERATIONS: generations,
+    },
+  }
+}
+
+function bundleObject(bundle) {
+  const body = new TextEncoder().encode(JSON.stringify(bundle))
+  return {
+    size: body.length,
+    async arrayBuffer() {
+      return body.buffer
+    },
+  }
+}
+
+test('bundled GET uses the existing URL and preserves exact JSON fields and bytes', async () => {
+  const bundle = bundleFixture()
+  const { env, requests } = testBundleEnv(() => bundleObject(bundle))
+  for (const world of ['world', 'nether']) {
+    const response = await worker.fetch(
+      new Request(
+        `${sigenMap}/standalone/dynmap_${world}.json?_=${Date.now()}`,
+      ),
+      env,
+    )
+    assert.equal(response.status, 200)
+    assert.equal(await response.text(), bundle.worlds[world])
+    assert.equal(response.headers.get('cache-control'), 'no-store')
+    assert.equal(response.headers.get('x-robots-tag'), 'noindex, follow')
+  }
+  assert.deepEqual(
+    requests,
+    Array(2).fill({
+      key: bundleKey,
+      options: { range: { offset: 0, length: 524289 } },
+    }),
+  )
+})
+
+test('legacy remains the default and unrelated paths and hosts never read the bundle', async () => {
+  const { env, requests } = testBundleEnv(() =>
+    assert.fail('unexpected bundle read'),
+  )
+  for (const url of [
+    `${sigenMap}/standalone/dynmap_config.json`,
+    `${sigenMap}/standalone/dynmap_webchat.json`,
+    `${sigenMap}/tiles/_markers_/marker_world.json`,
+    'https://mc-map-rpg.acecore.net/standalone/dynmap_world.json',
+  ]) {
+    assert.equal(
+      await (await worker.fetch(new Request(url), env)).text(),
+      'legacy',
+    )
+  }
+  delete env.DYNMAP_WORLD_BUNDLE_GENERATIONS
+  assert.equal(
+    await (
+      await worker.fetch(
+        new Request(`${sigenMap}/standalone/dynmap_world.json`),
+        env,
+      )
+    ).text(),
+    'legacy',
+  )
+  assert.equal(requests.length, 5)
+})
+
+test('the bundle namespace is inaccessible with mode off or on, including encoded keys', async () => {
+  const { env, requests } = testBundleEnv(() =>
+    assert.fail('unexpected bundle read'),
+  )
+  for (const generators of [env.DYNMAP_WORLD_BUNDLE_GENERATIONS, undefined]) {
+    env.DYNMAP_WORLD_BUNDLE_GENERATIONS = generators
+    for (const path of [
+      bundleKey,
+      bundleKey.replace('/', '%2F'),
+      bundleKey.split('/').slice(0, -1).join('/'),
+    ]) {
+      for (const method of ['HEAD', 'GET']) {
+        const response = await worker.fetch(
+          new Request(`${sigenMap}/${path}`, { method }),
+          env,
+        )
+        assert.equal(response.status, 404)
+        assert.equal(response.headers.get('cache-control'), 'no-store')
+      }
+    }
+  }
+  assert.deepEqual(requests, [])
+})
+
+test('HEAD, conditional GET, old ETag and the next publication preserve cache semantics', async () => {
+  let bundle = bundleFixture()
+  const { env, requests } = testBundleEnv(() => bundleObject(bundle))
+  const url = `${sigenMap}/standalone/dynmap_world.json`
+  const head = await worker.fetch(new Request(url, { method: 'HEAD' }), env)
+  assert.equal(head.status, 200)
+  assert.equal(await head.text(), '')
+  const etag = head.headers.get('etag')
+  assert.match(etag, /^"[a-f0-9]{64}"$/u)
+  for (const [headers, expected] of [
+    [{ 'if-none-match': `W/${etag}` }, 304],
+    [{ 'if-modified-since': new Date().toUTCString() }, 200],
+    [
+      {
+        'if-none-match': '"legacy"',
+        'if-modified-since': new Date().toUTCString(),
+      },
+      200,
+    ],
+  ]) {
+    const response = await worker.fetch(new Request(url, { headers }), env)
+    assert.equal(response.status, expected)
+    assert.equal(response.headers.get('cache-control'), 'no-store')
+  }
+  const next = JSON.parse(bundle.worlds.world)
+  next.servertime++
+  bundle = { ...bundle, worlds: { world: JSON.stringify(next) } }
+  const response = await worker.fetch(
+    new Request(url, { headers: { 'if-none-match': etag } }),
+    env,
+  )
+  assert.equal(response.status, 200)
+  assert.equal(await response.text(), bundle.worlds.world)
+  assert.equal(requests.length, 5)
+  assert.ok(requests.every(({ key }) => key === bundleKey))
+})
+
+test('no valid bundle or present world fails closed without reading stale individual JSON', async () => {
+  const valid = bundleFixture()
+  const protectedWorld = JSON.stringify({
+    ...JSON.parse(valid.worlds.world),
+    protected: true,
+  })
+  const wrongTimestamp = JSON.stringify({
+    ...JSON.parse(valid.worlds.world),
+    timestamp: valid.capturedAt - 60000,
+  })
+  const worlds = Object.fromEntries(
+    Array.from({ length: 65 }, (_, i) => [`world${i}`, valid.worlds.world]),
+  )
+  let oversizedRead = false
+  const cases = [
+    [null, 503],
+    [new Error('temporary R2 transport failure'), 503],
+    [bundleObject({ ...valid, capturedAt: Date.now() - 136000 }), 503],
+    [bundleObject({ ...valid, capturedAt: Date.now() + 16000 }), 503],
+    [bundleObject({ ...valid, intervalMs: 61000 }), 503],
+    [bundleObject({ ...valid, version: 2 }), 503],
+    [bundleObject({ version: 1, unavailable: true }), 503],
+    [bundleObject({ ...valid, worlds: { world: '{bad' } }), 503],
+    [bundleObject({ ...valid, worlds: { world: protectedWorld } }), 503],
+    [bundleObject({ ...valid, worlds: { world: wrongTimestamp } }), 503],
+    [bundleObject({ ...valid, worlds }), 503],
+    [
+      {
+        size: 524289,
+        async arrayBuffer() {
+          oversizedRead = true
+          return new ArrayBuffer(0)
+        },
+      },
+      503,
+    ],
+    [{ ...bundleObject(valid), size: 1 }, 503],
+    [bundleObject({ ...valid, worlds: {} }), 404],
+  ]
+  for (const [object, status] of cases) {
+    const { env, requests } = testBundleEnv(() => {
+      if (object instanceof Error) throw object
+      return object
+    })
+    const response = await worker.fetch(
+      new Request(`${sigenMap}/standalone/dynmap_world.json`),
+      env,
+    )
+    assert.equal(response.status, status)
+    assert.equal(response.headers.get('cache-control'), 'no-store')
+    assert.equal(await response.text(), '')
+    assert.deepEqual(
+      requests.map(({ key }) => key),
+      [bundleKey],
+    )
+  }
+  assert.equal(oversizedRead, false)
+})
+
+test('a previous generation and invalid targeted configuration cannot return an old snapshot', async () => {
+  for (const [config, attempts] of [
+    ['mc-map-sigen.acecore.net=new-generation', 1],
+    ['mc-map-sigen.acecore.net=short', 0],
+    [
+      `mc-map-sigen.acecore.net=${bundleGeneration},mc-map-sigen.acecore.net=new-generation`,
+      0,
+    ],
+  ]) {
+    const { env, requests } = testBundleEnv(
+      () => assert.fail('wrong generation'),
+      config,
+    )
+    env.SIGEN_BUCKET.get = async (key) => {
+      requests.push({ key })
+      return null
+    }
+    const response = await worker.fetch(
+      new Request(`${sigenMap}/standalone/dynmap_world.json`),
+      env,
+    )
+    assert.equal(response.status, 503)
+    assert.equal(requests.length, attempts)
+    assert.ok(requests.every(({ key }) => key.endsWith('/new-generation.json')))
+  }
+})
