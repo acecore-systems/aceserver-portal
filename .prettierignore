@@ -10,3 +10,5 @@ output/
 functions/worker-configuration.d.ts
 cloudflare/dynmap-r2-cache/worker-configuration.d.ts
 cloudflare/cms-token-issuer/worker-configuration.d.ts
+**/ace-ui.generated.css
+**/ace-interactions.generated.js
