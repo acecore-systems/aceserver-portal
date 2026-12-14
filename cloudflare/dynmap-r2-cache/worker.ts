@@ -1,4 +1,13 @@
 import { INITIAL_VIEW_PATH, INITIAL_VIEW_SCRIPT } from './initial-view.ts'
+import {
+  bundleGeneration,
+  isBundleNamespace,
+  serveBundledWorld,
+  unavailable,
+  worldNameForKey,
+} from './world-bundle.ts'
+
+type WorkerEnv = Env & { DYNMAP_WORLD_BUNDLE_GENERATIONS?: string }
 
 type BucketBinding =
   | 'MAIN_BUCKET'
@@ -235,7 +244,10 @@ function withSearchRobotsDirective(response: Response): Response {
   })
 }
 
-async function handleRequest(request: Request, env: Env): Promise<Response> {
+async function handleRequest(
+  request: Request,
+  env: WorkerEnv,
+): Promise<Response> {
   const target = targetForRequest(request, env)
 
   if (!target || !target.bucket) {
@@ -255,6 +267,14 @@ async function handleRequest(request: Request, env: Env): Promise<Response> {
     })
   }
 
+  const key = objectKeyForRequest(request)
+  if (isBundleNamespace(key)) {
+    return new Response(null, {
+      status: 404,
+      headers: { 'cache-control': 'no-store' },
+    })
+  }
+
   const robots = robotsResponse(request)
 
   if (robots) {
@@ -267,7 +287,17 @@ async function handleRequest(request: Request, env: Env): Promise<Response> {
     return redirect
   }
 
-  const key = objectKeyForRequest(request)
+  const world = worldNameForKey(key)
+  if (world) {
+    const generation = bundleGeneration(
+      env.DYNMAP_WORLD_BUNDLE_GENERATIONS,
+      new URL(request.url).hostname.toLowerCase(),
+    )
+    if (generation === null) return unavailable()
+    if (generation !== undefined)
+      return serveBundledWorld(request, target.bucket, generation, world)
+  }
+
   const fitInitialView =
     key === 'index.html' && target.bucket !== env.MAIN_BUCKET
 
@@ -333,7 +363,7 @@ async function handleRequest(request: Request, env: Env): Promise<Response> {
   return new Response(object.body, { status: 200, headers })
 }
 
-const worker: ExportedHandler<Env> = {
+const worker: ExportedHandler<WorkerEnv> = {
   async fetch(request, env): Promise<Response> {
     const response = await handleRequest(request, env)
     return withSearchRobotsDirective(response)
