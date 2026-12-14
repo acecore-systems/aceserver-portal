@@ -1,8 +1,18 @@
 # スキンストア
 
+種類: 仕様
+状態: 有効
+確認日: 未確認
+
+スキンストアでの公開・検索・複製・取り消しと、データ保存およびAPIの契約を示します。
+
+## 対象
+
 `/skin-maker/store/` と8翻訳localeに、利用者が公開に同意した生成スキンを新着順で表示する無料のストアを追加する。購入・課金・会員登録は不要。生成画面とストアは共通のナビゲーションで行き来できる。
 
-## 利用の流れ
+## 定義
+
+### 利用の流れ
 
 1. スキンメーカーで生成する。生成だけではスキンを保存・公開しない。
 2. スキンの名前（40文字以内）を入力し、誰でも無料でダウンロード・使用できることに同意して公開する。
@@ -15,7 +25,7 @@
 
 過去の生成物は保存していなかったため、過去に作ったスキンは一覧へ復元できない。公開された実作品がない場合は空の状態と作成へのリンクを表示する。架空の作品を本番に混ぜない。
 
-## データとAPI
+### データとAPI
 
 - 保存先は既存の `SEARCH_RATE_LIMIT_DB` に追加する独立テーブル `skin_store`。新しいR2 bucketやsecretは不要。PNGをbase64で保存し、入力文・参考画像・IPを作品テーブルへ保存しない。
 - `SKIN_STORE_ENABLED` は生成とは独立したフラグ。root／Previewは `false`、productionは `true`。生成機能を一時停止しても公開済みのストアは利用可能。
@@ -36,65 +46,16 @@
 
 POST／DELETEは同一originだけを許可し、実ストリームを28,000 bytesで制限する。名前の表示はtextContentで行う。公開一覧・詳細・PNGは `no-store` とし、公開の取り消しや運営非公開化が新しい取得に反映される。APIは未設定・migration未適用・DB障害時に503。例外本文やticketをログに出さない。
 
-## 通報と運営対応
+## 制約
+
+### 通報と運営対応
 
 通報理由は「不適切な内容」「権利に関する問題」「その他」の固定値。自由文や連絡先を収集しない。IPを用途別のHMACへ変換し、1作品への通報は1回/UTC日、利用者合計5回/UTC日、サイト全体500回/UTC日に単一SQLで制限する。通報による自動非公開化は行わない。運営が内容を確認して判断する。
 
-運営は公開後の通報を確認し、問題のある作品を非公開化する担当と頻度をリリース前に決める。専用の管理UIや自動分類器は今回含まない。
+## 実装と検証の参照先
 
-```sql
-SELECT s.id, s.name, s.model, count(*) AS reports
-FROM skin_store_reports r JOIN skin_store s ON s.id = r.skin_id
-WHERE s.state = 'published'
-GROUP BY s.id ORDER BY reports DESC;
+- [スキンメーカー・ストア運用](04_運用設計/09_スキンメーカー・ストア運用.md)
 
--- 対象UUIDを確認してから実施する。blockedは一覧・詳細・PNGから即時除外される。
-UPDATE skin_store SET state = 'blocked' WHERE id = '対象UUID' AND state = 'published';
--- 誤判定の復旧は運営が対象を再確認して行う。
-UPDATE skin_store SET state = 'published' WHERE id = '対象UUID' AND state = 'blocked';
+## 参照
 
-DELETE FROM skin_store_reports WHERE created < unixepoch() - 604800;
-```
-
-通報記録は成功した通報時に7日超を削除する。厳密なTTLではないので、既存の予約・診断データの定期メンテナンスにも上記DELETEを追加する。
-
-## リリース
-
-本番DB変更・マージ・本番反映は実装PR作成とは別の承認対象。GitHub連携Pagesを使用する。
-
-1. ローカルSQLiteと隔離したPreview DBへ `0003_store.sql` を適用して確認する。現行のPreview bindingは本番検索DBなので、そのまま有効化・書き込み確認しない。
-   複製編集のリリースでは、すでに適用済みの0003を再実行せず、追加の `0004_store_remixes.sql` を先に適用する。新しいsecret・bindingは不要。
-2. CI・画面確認・差分レビュー後に、本番DBへの追加テーブル適用とmainへのマージについて承認を得る。
-3. 本番DBを確認・バックアップし、先にmigrationを適用する。既存の検索・予約・診断テーブルは変更しない。
-
-   ```powershell
-   npx wrangler d1 execute SEARCH_RATE_LIMIT_DB --env production --remote --file migrations/skin-maker/0003_store.sql
-   ```
-
-   複製編集の追加時は以下を使う（本番承認・DBバックアップ後）。
-
-   ```powershell
-   npx wrangler d1 execute SEARCH_RATE_LIMIT_DB --env production --remote --file migrations/skin-maker/0004_store_remixes.sql
-   ```
-
-4. PRをmainへマージし、Git Provider: Yes、source repo、production branch main、github:push由来deploy成功、custom domain activeを確認する。
-5. 公開build metadataと対象commit、9言語のストアを確認する。利用者が明示して行う実生成→公開→一覧→PNG保存→取り消しを受入確認する。
-6. 緊急停止は `SKIN_STORE_ENABLED=false`。生成APIは引き続き既存の機能フラグで制御する。
-
-## 開発検証
-
-```powershell
-npm ci
-npm run test:skin-maker
-npm run typecheck:skin-maker
-npm run typecheck:functions
-npm run types:functions:check
-npm run format:check
-npm run validate:content
-npm run build
-git diff --check
-```
-
-テストは実際のSQLiteにmigrationを適用し、生成ticketの改変・期限・型・origin、公開同意、任意入力拒否、PNG一致、重複再送、取り消し後の再公開拒否、検索、同一時刻ページング、運営非公開、通報のquotaを検証する。画面確認には隔離したローカルDBとfixtureを使用し、実AI呼び出しや本番への試験投稿はしない。
-
-複製編集はClassic／SlimのRGBA一致、編集コピーの新規登録、元作品不変、取り消しの分離、改変再送拒否、元作品の非公開境界、独立quota、旧DBへの追加migration、手編集→範囲限定AI→別作品公開も検証する。
+該当なし
