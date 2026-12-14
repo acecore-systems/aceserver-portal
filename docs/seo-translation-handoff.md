@@ -1,8 +1,22 @@
 # SEO改訂と自動翻訳の分担
 
+種類: 手順書
+状態: 有効
+確認日: 未確認
+
+日本語のSEO改訂を既存の自動翻訳へ引き継ぐ条件と、翻訳待ちの検証手順をまとめます。
+
+## 目的
+
 2026年10月24日の利用者決定。SEO処理は日本語正本の調査・改訂・AI校閲・Draft PRで終了する。日本語PRの統合後、既存の翻訳処理が8言語へ反映する。
 
-## 翻訳待ち
+## 前提
+
+該当なし
+
+## 手順
+
+### 翻訳待ち
 
 SEO runnerは整形済み日本語に対し `node scripts/stage-seo-translation.mjs --source <日本語path> --base-sha <改訂元commit>` を実行する。`src/i18n/pending-seo-revisions.json` に新正本hash、元正本とhash、既存8訳のhashを記録する。翻訳本文・翻訳済みhashを偽更新しない。
 
@@ -10,6 +24,18 @@ SEO runnerは整形済み日本語に対し `node scripts/stage-seo-translation.
 
 完了後の宣言は通常検査を免除しない。次回SEO stagingで全訳更新済みの宣言を除去する。翻訳待ちの同一記事を再度stagingしない。通常の翻訳と同様に、検証・PR・統合・公開の各状態を区別する。
 
-## 既存翻訳taskへの接続
+### 既存翻訳taskへの接続
 
 mainへの日本語Stories更新は、CMS commitでなくても、commit範囲の元正本・新正本・8訳不変が翻訳待ち宣言と一致するときに既存Copilot翻訳taskへ渡す。通常の日本語編集は別の引継ぎ記録を生成する。既存の署名付きsource契約・重複PR検査・翻訳PRの検証とマージ条件は維持する。Draft branchでは翻訳taskを起動しない。
+
+## 検証
+
+該当なし
+
+## 切り戻し
+
+該当なし
+
+## 参照
+
+該当なし
