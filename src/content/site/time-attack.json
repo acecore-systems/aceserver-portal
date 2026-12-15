@@ -1,3 +1,22 @@
 {
-  "courses": []
+  "courses": [
+    {
+      "id": "Lumisia_athletic",
+      "name": "Lumisiaアスレチック",
+      "description": "Lumisiaに設置されたアスレチック。基本的なアクションの精度が求められる基礎アスレチックとなっています。",
+      "screenshots": []
+    },
+    {
+      "id": "kkr_race_track",
+      "name": "ココラヘンノサーキット",
+      "description": "KKRサーキットはKTC帝国の素晴らしきサーキットである。2023年初代諸島長のエントとその仲間達(計3人)でサーキットを作った。2026年の今、国民や外からやってきた旅人などからもすごく愛されている。",
+      "screenshots": []
+    },
+    {
+      "id": "teikoku_race_track",
+      "name": "帝国競走場",
+      "description": "某帝国時代に着工したレース場。計3セクションからなるコーナリングが重要となるレース場。",
+      "screenshots": []
+    }
+  ]
 }
