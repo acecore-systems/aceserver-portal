@@ -1,37 +1,87 @@
 ---
+import type { MarkdownInstance } from 'astro'
 import {
+  boatCourseCredit,
+  festivalCredits,
   contributorProfiles,
   contributorStoryCopy,
 } from '../data/contributor-story'
 import { mapCopy, stops } from '../data/contributor-map'
+import { historyIndex } from '../data/history-index'
 import type { Locale } from '../i18n/config'
 import Icon from './Icon.astro'
+import ContributorRoadmap from './ContributorRoadmap.astro'
+import ContributorRecords from './ContributorRecords.astro'
+
 interface Props {
   locale: Locale
 }
 const { locale } = Astro.props
 const copy = mapCopy[locale]
 const labels = contributorStoryCopy[locale]
-const profiles = [...contributorProfiles].sort((a, b) =>
-  a.month.localeCompare(b.month),
+const files = import.meta.glob<MarkdownInstance<Record<string, unknown>>>(
+  '../data/contributor-history/*.md',
 )
-const years = [...new Set(profiles.map((p) => p.month.slice(0, 4)))]
-const events = stops.map(([icon, ...ids], i) => {
-  const people = ids.map((id) => profiles.find((p) => p.id === id)!)
+const load = async (lang: Locale) =>
+  (await files[`../data/contributor-history/${lang}.md`]()).compiledContent()
+const ja = await load('ja')
+const records = historyIndex(ja, locale === 'ja' ? ja : await load(locale))
+const events = stops.map(({ icon, people: ids, titles }) => {
+  const people = ids.map((id) => contributorProfiles.find((p) => p.id === id)!)
   const month = people[0].month
-  if (!copy.events[i] || people.some((p) => p.month !== month))
-    throw new Error('Invalid history stop: ' + icon)
-  return { icon, people, month, title: copy.events[i] }
+  if (people.some((p) => p.month !== month))
+    throw new Error('Mismatched activity dates: ' + ids)
+  return {
+    icon,
+    month,
+    people,
+    title: titles[locale],
+    rows: records.event(
+      ids[0],
+      people.map((p) => p.source),
+    ),
+    boat: ids.includes('raceAnnounce'),
+    festival: false,
+  }
 })
-const colors = [
-  '#12695c',
-  '#7a4c98',
-  '#a84a22',
-  '#23589a',
-  '#9c375b',
-  '#275f79',
-  '#43651d',
-]
+if (
+  new Set(events.flatMap((e) => e.people)).size !==
+    contributorProfiles.length ||
+  events.flatMap((e) => e.people).length !== contributorProfiles.length
+)
+  throw new Error('Each profile needs one event')
+events.push({
+  icon: 'party-popper',
+  month: festivalCredits.year + '-08',
+  people: [],
+  title: labels.festival.title,
+  rows: records.event('festival', [festivalCredits.source]),
+  boat: false,
+  festival: true,
+})
+events.sort((a, b) => a.month.localeCompare(b.month))
+const years = [...new Set(events.map((e) => e.month.slice(0, 4)))]
+const stations = years.flatMap((year, i) => {
+  const group = events.filter((e) => e.month.startsWith(year))
+  const count = Math.ceil(group.length / 3)
+  return Array.from({ length: count }, (_, n) => ({
+    year,
+    color: [
+      '#12695c',
+      '#7a4c98',
+      '#a84a22',
+      '#23589a',
+      '#9c375b',
+      '#275f79',
+      '#43651d',
+    ][i % 7],
+    id: n === 0 ? 'year-' + year : undefined,
+    stops: group.slice(n * 3, n * 3 + 3),
+    archive: n === count - 1 ? records.remaining(year) : [],
+  }))
+})
+const context = records.remaining('')
+records.check()
 ---
 
 <section id="history" aria-labelledby="map-heading">
@@ -39,13 +89,26 @@ const colors = [
     <Icon name="map" />
     {copy.map}
   </h2>
-  <nav aria-label={copy.map}>
-    {years.map((year) => (
-      <a href={`#year-${year}`}>{year}</a>
-    ))}
-  </nav>
+  <div id="contributors">
+    <div id="records" hidden>
+      <label>
+        <Icon name="search" />
+        <input
+          type="search"
+          aria-label={copy.search}
+          placeholder={copy.search}
+        />
+      </label>
+      <output aria-live="polite"></output>
+    </div>
+    <nav aria-label={copy.map}>
+      {years.map((year) => (
+        <a href={`#year-${year}`}>{year}</a>
+      ))}
+    </nav>
+  </div>
   <div class="terrain">
-    <div class="origin">
+    <div class="origin" data-search>
       <Icon name="flag" />
       <span>{copy.start}</span>
       <a
@@ -55,95 +118,203 @@ const colors = [
         <Icon name="arrow-up-right" />
       </a>
     </div>
-    <ol role="list">
-      {years.map((year, i) => {
-        const group = profiles.filter((p) => p.month.startsWith(year))
-        return (
-          <li
-            style={`--station:${colors[i % colors.length]}`}
-            id={`year-${year}`}
+    <div role="list">
+      {stations.map((station) => (
+        <div
+          role="listitem"
+          style={`--station:${station.color}`}
+          id={station.id}
+          data-station
+        >
+          <svg
+            class="track"
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+            aria-hidden="true"
           >
-            <svg
-              class="track"
-              viewBox="0 0 100 100"
-              preserveAspectRatio="none"
-              aria-hidden="true"
-            >
-              <path d="M50 0 Q50 12 27 18 T4 36 V64 Q4 76 27 82 T50 100" />
-              <path d="M50 0 Q50 12 27 18 T4 36 V64 Q4 76 27 82 T50 100" />
-            </svg>
-            <article>
-              <h3>{year}</h3>
-              {events
-                .filter((e) => e.month.startsWith(year))
-                .map((e) => (
-                  <div class="stop">
-                    <span class="symbol">
-                      <Icon name={e.icon} />
-                    </span>
-                    <div>
-                      <time datetime={e.month}>
-                        {e.month.replace('-', ' / ')}
-                      </time>
-                      <h4>{e.title}</h4>
-                      <div class="faces">
-                        {e.people.map((p) => (
-                          <a
-                            href={`#profile-${p.id}`}
-                            title={labels.profileDetails[p.id]}
-                          >
-                            <img
-                              src={p.image}
-                              width="40"
-                              height="40"
-                              alt={labels.skinAlt.replace('{name}', p.name)}
-                              aria-hidden="true"
-                            />
-                            {p.name}
+            <path d="M50 0 Q50 12 27 18 T4 36 V64 Q4 76 27 82 T50 100" />
+            <path d="M50 0 Q50 12 27 18 T4 36 V64 Q4 76 27 82 T50 100" />
+          </svg>
+          <article>
+            <h3>{station.year}</h3>
+            {station.stops.map((e) => (
+              <div class="stop" data-search>
+                <span class="symbol">
+                  <Icon name={e.icon} />
+                </span>
+                <div>
+                  <time datetime={e.month}>{e.month.replace('-', ' / ')}</time>
+                  <h4>{e.title}</h4>
+                  <div class="faces">
+                    {e.people.map((p) => (
+                      <details>
+                        <summary>
+                          <img
+                            src={p.image}
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            alt={labels.skinAlt.replace('{name}', p.name)}
+                            aria-hidden="true"
+                          />
+                          {p.name}
+                          <Icon name="chevron-down" />
+                        </summary>
+                        <div class="role" id={`profile-${p.id}`}>
+                          <strong>
+                            {labels.playerName} · {p.playerName}
+                          </strong>
+                          <p>{labels.profileDetails[p.id]}</p>
+                          <a href={p.source}>
+                            {'sourceKind' in p && p.sourceKind === 'recording'
+                              ? labels.recordingLink
+                              : labels.discordPostLink}{' '}
+                            <Icon name="arrow-up-right" />
                           </a>
-                        ))}
-                      </div>
-                    </div>
+                        </div>
+                      </details>
+                    ))}
+                    {e.boat && (
+                      <details>
+                        <summary>
+                          <Icon name="pickaxe" />
+                          {boatCourseCredit.name}
+                          <Icon name="chevron-down" />
+                        </summary>
+                        <div class="role">
+                          <p>{labels.boatCourse}</p>
+                          <a href={boatCourseCredit.source}>
+                            {labels.discordPostLink}{' '}
+                            <Icon name="arrow-up-right" />
+                          </a>
+                        </div>
+                      </details>
+                    )}
                   </div>
+                  {e.festival && (
+                    <div class="role">
+                      <p>{labels.festival.description}</p>
+                      <a href={festivalCredits.source}>
+                        {labels.festival.link} <Icon name="arrow-up-right" />
+                      </a>
+                    </div>
+                  )}
+                </div>
+                {e.rows.length > 0 && (
+                  <ContributorRecords title={labels.history} rows={e.rows} />
+                )}
+              </div>
+            ))}
+            {station.archive.length > 0 && (
+              <div class="archive">
+                <h4>
+                  <Icon name="scroll-text" />
+                  {station.year} · {labels.history}
+                </h4>
+                {station.archive.map((g) => (
+                  <ContributorRecords {...g} />
                 ))}
-              <details>
-                <summary>
-                  {labels.history} <b>{group.length}</b>
-                </summary>
-                {group.map((p) => (
-                  <a class="row" href={`#profile-${p.id}`}>
-                    <img
-                      src={p.image}
-                      alt={labels.skinAlt.replace('{name}', p.name)}
-                      aria-hidden="true"
-                      width="32"
-                      height="32"
-                      loading="lazy"
-                    />
-                    <span>
-                      <strong>
-                        {p.month} · {p.name}
-                      </strong>
-                      {labels.profileDetails[p.id]}
-                    </span>
-                  </a>
-                ))}
-              </details>
-            </article>
-          </li>
-        )
-      })}
-    </ol>
-    <a class="next" href="#roadmap">
-      <Icon name="signpost" />
-      {labels.roadmap}
-      <Icon name="arrow-down" />
-    </a>
+              </div>
+            )}
+          </article>
+        </div>
+      ))}
+    </div>
+    <div class="context">
+      {context.map((g) => (
+        <ContributorRecords {...g} />
+      ))}
+    </div>
+    <ContributorRoadmap {locale} copy={labels} />
   </div>
 </section>
+<script>
+  const map = document.querySelector('#history')
+  if (map) {
+    const finder = map.querySelector<HTMLElement>('#records')!
+    const input = finder.querySelector('input')!
+    const output = finder.querySelector('output')!
+    finder.hidden = false
+    const normalize = (text: string) => text.normalize('NFKC').toLowerCase()
+    const items = Array.from(
+      map.querySelectorAll<HTMLElement>('[data-search]'),
+      (node) => ({
+        node,
+        text: normalize(node.textContent ?? ''),
+      }),
+    )
+    const groups = Array.from(
+      map.querySelectorAll<HTMLElement>(
+        '[data-station],.archive,.context,#roadmap',
+      ),
+    )
+    const panels = Array.from(
+      map.querySelectorAll<HTMLDetailsElement>('details'),
+    )
+    const archives = panels.filter((panel) =>
+      panel.hasAttribute('data-records'),
+    )
+    let previous: Set<HTMLDetailsElement> | undefined
+    function filter() {
+      const term = normalize(input.value.trim())
+      if (term && !previous) previous = new Set(panels.filter((p) => p.open))
+      let hits = 0
+      for (const { node, text } of items) {
+        node.hidden = !text.includes(term)
+        if (!node.hidden && !node.parentElement?.closest('[data-search]'))
+          hits++
+      }
+      for (const archive of archives) {
+        const count = archive.querySelectorAll(
+          '[data-search]:not([hidden])',
+        ).length
+        archive.hidden = count === 0
+        archive.querySelector('summary b')!.textContent = String(count)
+      }
+      for (const container of groups)
+        container.hidden = !container.querySelector(
+          '[data-search]:not([hidden])',
+        )
+      for (const panel of panels) {
+        if (!term) {
+          if (previous) panel.open = previous.has(panel)
+          continue
+        }
+        panel.open =
+          !!panel.querySelector('[data-search]:not([hidden])') ||
+          normalize(panel.textContent ?? '').includes(term)
+      }
+      if (!term) previous = undefined
+      output.value = term ? String(hits) : ''
+    }
+    input.addEventListener('input', filter)
+    function reveal() {
+      const target = document.getElementById(location.hash.slice(1))
+      if (!target || !map?.contains(target)) return
+      if (input.value) {
+        input.value = ''
+        filter()
+      }
+      const panel = target.closest('details')
+      if (panel) panel.open = true
+      if (target.id === 'contributors' || target.id === 'records')
+        input.focus({ preventScroll: true })
+      target.scrollIntoView({ block: 'start' })
+    }
+    window.addEventListener('hashchange', reveal)
+    map.querySelectorAll('nav a').forEach((a) =>
+      a.addEventListener('click', () => {
+        input.value = ''
+        filter()
+      }),
+    )
+    if (input.value) filter()
+    if (location.hash) reveal()
+  }
+</script>
 <style>
   section,
-  li {
+  [data-station] {
     scroll-margin-top: 9rem;
   }
   section {
@@ -152,10 +323,7 @@ const colors = [
   h2,
   nav,
   .origin,
-  .next,
-  .faces,
-  .faces a,
-  .row {
+  .faces {
     display: flex;
     align-items: center;
     gap: 0.65rem;
@@ -169,8 +337,7 @@ const colors = [
     gap: 0.4rem;
     margin: 1rem 0;
   }
-  nav a,
-  .next {
+  nav a {
     background: #164d45;
     color: white;
     padding: 0.5rem 0.9rem;
@@ -207,8 +374,7 @@ const colors = [
     opacity: 0.66;
     z-index: -2;
   }
-  .origin,
-  .next {
+  .origin {
     width: fit-content;
     max-width: min(100%, 46rem);
     margin: auto;
@@ -225,17 +391,17 @@ const colors = [
     color: #174c48;
     padding: 0.25rem;
   }
-  ol {
+  [role='list'] {
     list-style: none;
     margin: 0;
     padding: 0;
   }
-  li {
+  [data-station] {
     position: relative;
     display: flex;
     padding: 1.8rem 0;
   }
-  li:nth-child(even) {
+  [data-station]:nth-child(even) {
     justify-content: end;
   }
   .track {
@@ -257,7 +423,7 @@ const colors = [
     stroke-width: 7;
     stroke-dasharray: 11 6;
   }
-  li:nth-child(odd) .track {
+  [data-station]:nth-child(odd) .track {
     transform: scaleX(-1);
   }
   article {
@@ -266,7 +432,7 @@ const colors = [
     border: 2px solid #203a39;
     box-shadow: 0 5px #203a39;
     border-radius: 16px;
-    width: 55%;
+    width: 64%;
     padding: 1.35rem clamp(12px, 2vw, 26px) 0.6rem;
   }
   h3 {
@@ -282,12 +448,9 @@ const colors = [
     font-weight: 900;
     box-shadow: 0 2px 0 #203a39;
   }
-  .stop,
-  .row {
-    border-bottom: 1px dashed #bbc8b8;
-    padding: 0.65rem 0;
-  }
   .stop {
+    border-bottom: 1px dashed #bbc8b8;
+    padding: 0.9rem 0;
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     gap: 0.75rem;
@@ -321,7 +484,7 @@ const colors = [
     gap: 0.45rem;
     margin-top: 0.5rem;
   }
-  .faces a {
+  .faces summary {
     padding: 4px 9px 4px 4px;
     border-radius: 8px;
     background: color-mix(in srgb, var(--station) 10%, white);
@@ -330,7 +493,7 @@ const colors = [
     overflow-wrap: anywhere;
     max-width: 100%;
   }
-  .faces a:hover {
+  .faces summary:hover {
     outline: 2px solid var(--station);
   }
   img {
@@ -339,25 +502,8 @@ const colors = [
     border-radius: 5px;
     flex: none;
   }
-  summary {
-    cursor: pointer;
-    padding: 0.7rem 0;
-  }
-  b {
-    background: var(--station);
-    color: white;
-    border-radius: 6px;
-    padding: 0.1rem 0.45rem;
-  }
-  strong {
-    display: block;
-  }
-  .row {
-    font-size: 0.9rem;
-    overflow-wrap: anywhere;
-  }
   @media (min-width: 701px) {
-    li::after {
+    [data-station]::after {
       content: '';
       position: absolute;
       left: 4%;
@@ -370,10 +516,10 @@ const colors = [
       background: var(--station);
       box-shadow: 0 0 0 4px #203a39;
     }
-    li:nth-child(odd)::after {
+    [data-station]:nth-child(odd)::after {
       left: 96%;
     }
-    li::before {
+    [data-station]::before {
       content: '';
       position: absolute;
       left: 4%;
@@ -403,7 +549,7 @@ const colors = [
     nav a {
       padding: 0.5rem;
     }
-    .faces a {
+    .faces summary {
       font-size: 0.8rem;
     }
     img {
@@ -422,7 +568,146 @@ const colors = [
       font-size: clamp(0.69rem, 3.2vw, 0.9rem);
     }
     section,
-    li {
+    [data-station] {
+      scroll-margin-top: 6rem;
+    }
+  }
+
+  #records:not([hidden]),
+  label,
+  .archive h4,
+  .faces summary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  #records:not([hidden]) {
+    margin-top: 1rem;
+  }
+  label {
+    width: min(90%, 34rem);
+    background: white;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    border: 1px solid #7d988c;
+    color: #195138;
+  }
+  input {
+    width: 100%;
+    min-width: 0;
+    color: #172a3b;
+  }
+  #contributors,
+  #records {
+    scroll-margin-top: 10rem;
+  }
+
+  .role:target {
+    outline: 2px solid var(--station);
+    outline-offset: 2px;
+  }
+  .role {
+    scroll-margin-top: min(23rem, 50vh);
+    padding: 0.7rem;
+    background: white;
+    border-radius: 8px;
+    margin-top: 0.45rem;
+    font-size: 0.94rem;
+    overflow-wrap: anywhere;
+  }
+  .role a {
+    display: inline-flex;
+    align-items: center;
+    color: #125e66;
+    font-weight: 700;
+  }
+  .role strong {
+    font-size: 0.8rem;
+  }
+  .faces details {
+    max-width: 100%;
+  }
+  .faces details[open] {
+    width: 100%;
+  }
+  .faces summary {
+    cursor: pointer;
+    min-height: 44px;
+    font-weight: 800;
+  }
+  .faces summary::-webkit-details-marker {
+    display: none;
+  }
+  .faces details[open] summary :global(svg:last-child) {
+    transform: rotate(180deg);
+  }
+
+  .stop > :global(details) {
+    grid-column: 1/-1;
+  }
+  .archive {
+    padding: 0.8rem 0;
+  }
+  .archive h4 {
+    font-size: 1rem;
+    color: var(--station);
+  }
+  .context {
+    max-width: 48rem;
+    margin: auto;
+    padding: 1rem;
+    background: #fffef7;
+    border: 2px solid #203a39;
+    border-radius: 14px;
+  }
+  [data-station] {
+    scroll-margin-top: 13rem;
+  }
+  #contributors {
+    position: sticky;
+    top: 7.5rem;
+    z-index: 2;
+    background: #fff5df;
+    padding: 0.3rem 0;
+    margin-block: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+  #records:not([hidden]),
+  nav {
+    margin: 0;
+  }
+  #records:not([hidden]) {
+    flex: 1 1 16rem;
+  }
+  label {
+    padding: 0.58rem 0.75rem;
+  }
+  @media (max-width: 990px) {
+    #contributors {
+      position: static;
+    }
+    [data-station] {
+      scroll-margin-top: 9rem;
+    }
+  }
+  @media (max-width: 550px) {
+    nav {
+      width: 100%;
+    }
+    [data-station] {
+      scroll-margin-top: 6rem;
+    }
+  }
+  #history :global([hidden]) {
+    display: none !important;
+  }
+  @media (max-width: 550px) {
+    #contributors,
+    #records {
       scroll-margin-top: 6rem;
     }
   }

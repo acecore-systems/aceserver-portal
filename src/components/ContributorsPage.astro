@@ -5,10 +5,8 @@ import { localizePath, type Locale } from '../i18n/config'
 import { getUi } from '../i18n/translations'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import ContributorMap from './ContributorMap.astro'
-import ContributorRecords from './ContributorRecords.astro'
 import { mapCopy } from '../data/contributor-map'
 import ContributorMosaic from './ContributorMosaic.astro'
-import StoryContributorPanels from './StoryContributorPanels.astro'
 import Icon from './Icon.astro'
 import PageHero from './PageHero.astro'
 
@@ -32,25 +30,19 @@ const ui = getUi(locale)
           <Icon name="route" />
           {mapCopy[locale].map}
         </a>
-        <a class="asv-btn-green" href="#contributors">
-          <Icon name="users-round" />
-          {copy.contributors}
-        </a>
         <a class="asv-btn-blue" href="#roadmap">
           <Icon name="map" />
           {copy.roadmap}
         </a>
         <a class="asv-btn-blue" href="#records">
-          <Icon name="scroll-text" />
-          {copy.history}
+          <Icon name="search" />
+          {mapCopy[locale].search}
         </a>
       </Fragment>
     </PageHero>
   </div>
   <div class="directory">
     <ContributorMap {locale} />
-    <StoryContributorPanels {locale} {copy} />
-    <ContributorRecords {locale} />
     <div class="directory-links">
       <a href={localizePath(locale, '/')}>
         {ui.homeTitleParts.join('')}
