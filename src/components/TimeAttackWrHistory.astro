@@ -1,0 +1,170 @@
+---
+// 総合 WR の推移。コース詳細以外（将来のタイムアタックのトップページ）にも置ける独立部品。
+// 記録は閲覧時に読み取り API から取得する（courseId を data 属性で渡し、クライアントで取得して描画）。
+interface Props {
+  courseId: string
+  heading?: string
+  headingLevel?: 2 | 3 | 4
+  headingId?: string
+}
+
+const {
+  courseId,
+  heading = 'WR の推移',
+  headingLevel = 2,
+  headingId = `ta-wr-${courseId}`,
+} = Astro.props
+const listId = `${headingId}-table`
+const Heading = `h${headingLevel}` as const
+---
+
+<section
+  class="ta-wr"
+  data-ta-wr-history
+  data-course-id={courseId}
+  aria-labelledby={headingId}
+>
+  <Heading id={headingId} class="ta-wr-title">
+    {heading}
+  </Heading>
+  <p class="ta-wr-status" data-wr-status role="status" aria-live="polite">
+    記録を読み込んでいます…
+  </p>
+  <div
+    class="ta-wr-wrap"
+    data-wr-wrap
+    role="region"
+    tabindex="0"
+    aria-labelledby={headingId}
+    hidden
+  >
+    <table class="ta-wr-table" id={listId} aria-labelledby={headingId}>
+      <thead>
+        <tr>
+          <th scope="col">達成日</th>
+          <th scope="col">タイム</th>
+          <th scope="col">記録者</th>
+          <th scope="col">前 WR との差</th>
+        </tr>
+      </thead>
+      <tbody data-wr-body></tbody>
+    </table>
+  </div>
+  <button
+    type="button"
+    class="ta-wr-toggle"
+    data-wr-toggle
+    aria-expanded="false"
+    aria-controls={listId}
+    hidden
+  >
+    すべて表示
+  </button>
+  <noscript>
+    <p class="ta-wr-note">WR の推移の表示には JavaScript が必要です。</p>
+  </noscript>
+</section>
+
+<script>
+  import { initTimeAttackWrHistory } from '../scripts/time-attack-wr-history'
+  document
+    .querySelectorAll<HTMLElement>('[data-ta-wr-history]')
+    .forEach((root) => initTimeAttackWrHistory(root))
+</script>
+
+<style>
+  .ta-wr {
+    margin: 0 0 44px;
+    color: #302619;
+  }
+  .ta-wr-title {
+    margin: 0 0 16px;
+    padding-left: 12px;
+    border-left: 6px solid #ffd84d;
+    font-size: 1.25rem;
+    font-weight: 900;
+    line-height: 1.4;
+  }
+  .ta-wr-status {
+    margin: 0 0 12px;
+    color: #5b4a33;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+  .ta-wr-note {
+    margin: 0 0 12px;
+    color: #5b4a33;
+    font-size: 0.82rem;
+  }
+  .ta-wr-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+  }
+  .ta-wr-wrap:focus-visible {
+    outline: 3px solid #257f89;
+    outline-offset: 3px;
+  }
+  .ta-wr-table {
+    min-width: 34rem;
+    margin: 0;
+  }
+  .ta-wr-table :global(td) {
+    padding: 12px 14px;
+    vertical-align: middle;
+  }
+  .ta-wr-table :global(.ta-wr-date) {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .ta-wr-table :global(.ta-wr-time),
+  .ta-wr-table :global(.ta-wr-diff) {
+    font-weight: 800;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .ta-wr-table :global(.ta-wr-player) {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .ta-wr-table :global(.ta-head) {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+  }
+  .ta-wr-table :global(.ta-wr-name) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-weight: 800;
+  }
+  .ta-wr-toggle {
+    min-height: 44px;
+    margin-top: 12px;
+    padding: 10px 18px;
+    border: 1px solid #c6b28b;
+    border-radius: 9px;
+    background: #fff9e9;
+    color: #302619;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .ta-wr-toggle:hover {
+    background: #fbe6a8;
+  }
+  .ta-wr-toggle:focus-visible {
+    outline: 3px solid #257f89;
+    outline-offset: 3px;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  @media (max-width: 650px) {
+    .ta-wr {
+      margin-bottom: 36px;
+    }
+  }
+</style>

@@ -431,6 +431,47 @@ collections:
                   required: false,
                 }
               - { name: icon, label: アイコン, widget: string }
+      - name: time-attack
+        label: タイムアタック
+        file: src/content/site/time-attack.json
+        format: json
+        fields:
+          - name: courses
+            label: コース
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - name: id
+                label: 管理ID
+                widget: string
+                hint: プラグインのコース名と一致させてください。英数字、_、-、ひらがな、カタカナ、漢字、々、ー（32文字まで）。ページURLは /time-attack/管理ID/ になります。
+              - { name: name, label: コース名, widget: string }
+              - name: description
+                label: 説明
+                widget: text
+                hint: 空行で段落を分けます。
+              - name: map
+                label: マップ
+                widget: object
+                required: false
+                fields:
+                  - name: src
+                    label: マップ画像
+                    widget: image
+                    media_folder: /public/uploads/time-attack
+                    public_folder: /uploads/time-attack
+                  - { name: alt, label: 代替テキスト, widget: string }
+              - name: screenshots
+                label: スクリーンショット
+                widget: list
+                required: false
+                fields:
+                  - name: src
+                    label: 画像
+                    widget: image
+                    media_folder: /public/uploads/time-attack
+                    public_folder: /uploads/time-attack
+                  - { name: alt, label: 代替テキスト, widget: string }
 
   - name: announcements
     label: 告知

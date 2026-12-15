@@ -1,0 +1,199 @@
+---
+import { timeAttackCourses } from '../data/content'
+import PageHero from './PageHero.astro'
+---
+
+<PageHero
+  title="タイムアタック"
+  eyebrow="タイムアタック"
+  lead="コースごとの総合記録と参加者数を見られます。"
+/>
+
+<section class="ta-list" data-time-attack-list aria-label="コース一覧">
+  {timeAttackCourses.length === 0 ? (
+    <p class="ta-empty">公開中のコースはまだありません</p>
+  ) : (
+    <ul class="ta-grid">
+      {timeAttackCourses.map((course) => {
+        const thumbnail = course.screenshots?.[0] ?? course.map
+        const href = `/time-attack/${encodeURIComponent(course.id)}/`
+        return (
+          <li class="ta-card" data-ta-course data-course-id={course.id}>
+            <a class="ta-thumb" href={href} tabindex="-1" aria-hidden="true">
+              {thumbnail ? (
+                <img
+                  src={thumbnail.src}
+                  alt={thumbnail.alt}
+                  loading="lazy"
+                  decoding="async"
+                />
+              ) : (
+                <span class="ta-thumb-placeholder" />
+              )}
+            </a>
+            <div class="ta-card-body">
+              <h2 class="ta-card-title">
+                <a href={href}>{course.name}</a>
+              </h2>
+              <div class="ta-record" data-ta-record>
+                <p class="ta-empty-text">記録を読み込んでいます…</p>
+              </div>
+              <p class="ta-entrants" data-ta-entrants />
+            </div>
+          </li>
+        )
+      })}
+    </ul>
+  )}
+  <noscript>
+    <p class="ta-note">記録の表示には JavaScript が必要です。</p>
+  </noscript>
+</section>
+
+<script>
+  import { initTimeAttackList } from '../scripts/time-attack'
+  document
+    .querySelectorAll<HTMLElement>('[data-time-attack-list]')
+    .forEach((root) => initTimeAttackList(root))
+</script>
+
+<style>
+  .ta-list {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 44px 22px 64px;
+    color: #302619;
+  }
+  .ta-empty {
+    margin: 0;
+    padding: 56px 20px;
+    border: 1px dashed #c9b994;
+    border-radius: 16px;
+    background: #fffdf5;
+    color: #5b4a33;
+    font-weight: 800;
+    text-align: center;
+  }
+  .ta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ta-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #dbcdb1;
+    border-radius: 16px;
+    background: #fffdf5;
+    box-shadow: 0 4px 0 #e4d7b9;
+  }
+  .ta-thumb {
+    display: block;
+    aspect-ratio: 16 / 9;
+    background: #e9dec2;
+  }
+  .ta-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .ta-thumb-placeholder {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+      45deg,
+      #e6d8b5 0 12px,
+      #efe4c8 12px 24px
+    );
+  }
+  .ta-card-body {
+    display: grid;
+    gap: 12px;
+    padding: 16px;
+  }
+  .ta-card-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 900;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .ta-card-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .ta-card-title a:hover {
+    text-decoration: underline;
+  }
+  .ta-card-title a:focus-visible {
+    outline: 3px solid #257f89;
+    outline-offset: 3px;
+  }
+  .ta-record {
+    display: grid;
+    gap: 6px;
+    min-height: 96px;
+    padding: 12px;
+    border: 1px solid #ead9a6;
+    border-radius: 12px;
+    background: #fff6d6;
+  }
+  .ta-record :global(.ta-record-player) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .ta-record :global(.ta-head) {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+  }
+  .ta-record :global(.ta-record-label) {
+    margin: 0;
+    color: #5b4a33;
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+  }
+  .ta-record :global(.ta-record-name) {
+    font-weight: 900;
+    overflow-wrap: anywhere;
+  }
+  .ta-record :global(.ta-record-time) {
+    margin: 0;
+    color: #302619;
+    font-size: 1.35rem;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+  }
+  .ta-record :global(.ta-empty-text) {
+    margin: 0;
+    color: #5b4a33;
+    font-size: 0.85rem;
+    font-weight: 800;
+  }
+  .ta-entrants {
+    margin: 0;
+    color: #5b4a33;
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
+  .ta-note {
+    margin: 16px 0 0;
+    color: #5b4a33;
+    font-size: 0.85rem;
+  }
+  @media (max-width: 650px) {
+    .ta-list {
+      padding: 26px 14px 40px;
+    }
+  }
+</style>

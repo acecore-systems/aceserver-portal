@@ -26,6 +26,7 @@ const CONTENT_FILES = new Set([
   'src/content/site/settings.json',
   'src/content/site/navigation.json',
   'src/content/site/announcements.json',
+  'src/content/site/time-attack.json',
 ])
 
 const MEDIA_PREFIX = 'public/uploads/'
