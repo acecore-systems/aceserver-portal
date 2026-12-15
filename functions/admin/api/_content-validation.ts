@@ -1,7 +1,6 @@
 import announcements from '../../../src/content/site/announcements.json'
 import navigation from '../../../src/content/site/navigation.json'
 import settings from '../../../src/content/site/settings.json'
-import timeAttack from '../../../src/content/site/time-attack.json'
 import top from '../../../src/content/pages/top.json'
 import worldMap from '../../../src/content/pages/world-map.json'
 import worldMapEvent from '../../../src/content/pages/world-map-event.json'
@@ -41,6 +40,19 @@ const ENUM_VALUES = new Map<string, ReadonlySet<string>>([
   ],
 ])
 
+// タイムアタックの構造は登録済みコースに依存させず、任意項目（map・screenshots）を含む固定の型で検査する。
+const TIME_ATTACK_TEMPLATE = {
+  courses: [
+    {
+      id: '',
+      name: '',
+      description: '',
+      map: { src: '', alt: '' },
+      screenshots: [{ src: '', alt: '' }],
+    },
+  ],
+}
+
 const BASELINES = new Map<string, unknown>([
   ['src/content/pages/top.json', top],
   ['src/content/pages/world-map.json', worldMap],
@@ -56,7 +68,7 @@ const BASELINES = new Map<string, unknown>([
   ['src/content/site/settings.json', settings],
   ['src/content/site/navigation.json', navigation],
   ['src/content/site/announcements.json', announcements],
-  ['src/content/site/time-attack.json', timeAttack],
+  ['src/content/site/time-attack.json', TIME_ATTACK_TEMPLATE],
 ])
 
 export type ValidatedCmsAddition = {
@@ -289,6 +301,11 @@ function getOptionalKeys(value: Record<string, unknown>) {
     Object.keys(value).length <= 3
   ) {
     keys.add('ogImage')
+  }
+
+  if (value === TIME_ATTACK_TEMPLATE.courses[0]) {
+    keys.add('map')
+    keys.add('screenshots')
   }
 
   if (typeof value.type === 'string') {
