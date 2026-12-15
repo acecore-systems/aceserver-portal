@@ -7,6 +7,7 @@ import {
   portalNavigationSchema,
   portalPageSchema,
   portalSettingsSchema,
+  portalTimeAttackSchema,
 } from './data/content-schemas'
 
 const pages = defineCollection({
@@ -39,6 +40,14 @@ const announcements = defineCollection({
     pattern: 'announcements.json',
   }),
   schema: portalAnnouncementsSchema,
+})
+
+const timeAttack = defineCollection({
+  loader: glob({
+    base: './src/content/site',
+    pattern: 'time-attack.json',
+  }),
+  schema: portalTimeAttackSchema,
 })
 
 const storySchema = z
@@ -78,4 +87,5 @@ export const collections = {
   pages,
   settings,
   stories,
+  timeAttack,
 }

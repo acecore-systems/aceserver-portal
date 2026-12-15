@@ -82,6 +82,9 @@ jobs:
       - name: Test skin maker
         run: npm run test:skin-maker
 
+      - name: Test time attack
+        run: npm run test:time-attack
+
       - name: Type-check skin maker client
         run: npm run typecheck:skin-maker
 

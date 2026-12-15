@@ -1,6 +1,7 @@
 import announcements from '../../../src/content/site/announcements.json'
 import navigation from '../../../src/content/site/navigation.json'
 import settings from '../../../src/content/site/settings.json'
+import timeAttack from '../../../src/content/site/time-attack.json'
 import top from '../../../src/content/pages/top.json'
 import worldMap from '../../../src/content/pages/world-map.json'
 import worldMapEvent from '../../../src/content/pages/world-map-event.json'
@@ -55,6 +56,7 @@ const BASELINES = new Map<string, unknown>([
   ['src/content/site/settings.json', settings],
   ['src/content/site/navigation.json', navigation],
   ['src/content/site/announcements.json', announcements],
+  ['src/content/site/time-attack.json', timeAttack],
 ])
 
 export type ValidatedCmsAddition = {

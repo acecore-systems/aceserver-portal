@@ -26,6 +26,7 @@
     "test:discord-cta": "node --experimental-strip-types --test tests/discord-cta-metrics.test.mjs",
     "test:content": "node --test tests/content-validation.test.mjs tests/story-source-metadata.test.mjs",
     "test:skin-maker": "node --experimental-strip-types --test tests/skin-maker.test.mjs tests/skin-editor.test.mjs tests/skin-store.test.mjs",
+    "test:time-attack": "node --experimental-strip-types --test tests/time-attack.test.mjs",
     "typecheck:skin-maker": "tsc --project tsconfig.skin-maker.json",
     "typecheck:skin-openai": "tsc --project cloudflare/skin-openai/tsconfig.json",
     "deploy:skin-openai": "wrangler deploy --config cloudflare/skin-openai/wrangler.jsonc",
