@@ -283,6 +283,32 @@ test('extracts a public story from built portal HTML', () => {
   assert.ok(chunks[0].text.length <= 1200)
 })
 
+test('keeps inline contributor names and activity details in corpus prose', () => {
+  const html = `<!doctype html>
+<html lang="ja">
+  <main>
+    <h1>協力者とロードマップ</h1>
+    <p>新ロビーの公開会議で、<button data-person="枝豆"><span aria-hidden="true">枝</span><span class="history-person-label">edamameRex_java</span></button>が浮島を提案した。<button data-person="taiyaki5190"><span aria-hidden="true">T</span><span class="history-person-label">taiyaki5190</span><span>人物詳細を開く</span></button>が移動の難しさを指摘した。<button><span class="history-person-label">閉じる</span></button></p>
+    <div hidden data-person-detail="example">
+      <p>協力者の公開プロフィールには、当時の企画で果たした役割が記されています。</p>
+    </div>
+  </main>
+</html>`
+  const document = extractPortalSearchDocument(
+    html,
+    'C:/site/dist/contributors/index.html',
+    'C:/site/dist',
+  )
+
+  assert.deepEqual(
+    document.blocks.map(({ text }) => text),
+    [
+      '新ロビーの公開会議で、edamameRex_javaが浮島を提案した。taiyaki5190が移動の難しさを指摘した。',
+      '協力者の公開プロフィールには、当時の企画で果たした役割が記されています。',
+    ],
+  )
+})
+
 test('adds the Japanese Aceserver alias only to embedding text', () => {
   const [chunk] = chunkPortalSearchDocument({
     url: '/about/',
