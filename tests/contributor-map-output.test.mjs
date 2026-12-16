@@ -38,7 +38,7 @@ for (const locale of [
     const entries = nodes.filter(
       (el) => hasClass(el, 'stop') || hasClass(el, 'chapter'),
     )
-    assert.equal(entries.length, 84)
+    assert.equal(entries.length, 90)
     for (const node of entries) {
       assert.ok(
         [...elements(node)].some(
@@ -64,12 +64,31 @@ for (const locale of [
         if (has(el, 'data-search')) count++
       }
     }
-    assert.equal(count, 794)
-    assert.equal(nodes.filter((el) => has(el, 'data-photo')).length, 10)
+    assert.equal(count, 788)
+    assert.equal(nodes.filter((el) => has(el, 'data-photo')).length, 46)
+    const future = nodes.filter((el) => has(el, 'data-future'))
+    assert.equal(future.length, 5)
+    assert.equal(attr(future[0], 'id'), 'roadmap')
+    assert.ok(
+      future.every(
+        (el) =>
+          has(el, 'data-station') &&
+          ![...elements(el)].some((x) => x.tagName === 'time'),
+      ),
+    )
+    assert.equal(
+      nodes.filter((el) => attr(el, 'data-kind') === 'hatt').length,
+      4,
+    )
+    assert.equal(
+      nodes.filter((el) => attr(el, 'data-kind') === 'past').length,
+      2,
+    )
     const films = nodes
       .filter((el) => has(el, 'data-film'))
       .map((el) => attr(el, 'data-film'))
-    assert.equal(new Set(films).size, 19)
+    assert.equal(new Set(films).size, 36)
+    assert.ok(!films.includes('HGi8P4laYTA'))
     for (const id of films) assert.match(id, /^[A-Za-z0-9_-]{11}$/)
     for (const url of new Set(
       nodes.filter((el) => el.tagName === 'img').map((el) => attr(el, 'src')),
@@ -79,7 +98,7 @@ for (const locale of [
       else
         assert.match(
           url,
-          /^https:\/\/i\.ytimg\.com\/vi\/[A-Za-z0-9_-]{11}\/hqdefault\.jpg$/,
+          /^https:\/\/i\.ytimg\.com\/vi\/[A-Za-z0-9_-]{11}\/hq(?:default|[123])\.jpg$/,
         )
     }
   })

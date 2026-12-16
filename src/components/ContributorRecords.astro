@@ -15,7 +15,7 @@ const { title, rows, locale } = Astro.props
   {title && <h5>{title}</h5>}
   {rows.map(({ html, videos, people }) => (
     <div data-search>
-      {title && people.length > 0 && (
+      {title !== undefined && people.length > 0 && (
         <header>
           <HistoryPeople names={people} />
         </header>

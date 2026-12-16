@@ -694,7 +694,7 @@ interface RoadmapEntry {
 const aceServerNewsFirstIssue =
   'https://discord.com/channels/737538781024092170/774152638450237460/1580177218284298362'
 
-export const roadmapEntries = [
+const milestones = [
   {
     id: 'contentServerBeta',
     state: 'ended',
@@ -743,8 +743,10 @@ export const roadmapEntries = [
   },
 ] as const satisfies readonly RoadmapEntry[]
 
-type RoadmapId = (typeof roadmapEntries)[number]['id']
-export const roadmapCheckedDate = '2026-12-12'
+type RoadmapId = (typeof milestones)[number]['id']
+export const roadmapEntries = milestones.filter(
+  (item) => item.state !== 'held' && item.state !== 'ended',
+)
 
 export interface ContributorStoryCopy {
   navigation: string
@@ -920,13 +922,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       },
       witherFestival: {
         title: 'ウィザー祭り',
-        description: '11月9日のTrick-or-run開催報告で延期が発表されました。',
+        description: 'ウィザー祭りは延期され、次の日程は未定です。',
         link: '延期のお知らせ',
       },
       winterEvent: {
         title: '冬のイベント企画',
         description:
-          '11月の開催結果の報告で、冬の大型企画に向けて、参加しやすい日程を調査する方針が示されました。',
+          '次の大型企画に向け、より多くの人が参加できる日程を調べる方針です。',
         link: '冬の企画に触れた報告',
       },
       conceptServer: {
@@ -1116,13 +1118,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       witherFestival: {
         title: 'Wither Festival',
         description:
-          'The November 9 Trick-or-run results post announced the postponement.',
+          'The Wither Festival has been postponed. A new date has yet to be announced.',
         link: 'Postponement notice',
       },
       winterEvent: {
         title: 'Winter event',
         description:
-          'The November results post mentioned a possible major winter event and plans to survey players about dates.',
+          'The organisers plan to survey players to find a time when more people can join the next big event.',
         link: 'Report mentioning the winter event',
       },
       conceptServer: {
@@ -1268,13 +1270,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       },
       witherFestival: {
         title: '凋灵祭',
-        description: '11月9日的 Trick-or-run 活动结果帖公布了延期消息。',
+        description: '凋灵祭已延期，新日期未定。',
         link: '延期公告',
       },
       winterEvent: {
         title: '冬季活动',
         description:
-          '11 月发布的活动结果提到可能举办大型冬季活动，并计划征询玩家方便参加的日期。',
+          '团队计划调查大家方便参与的时间，让更多玩家能参加下一次大型活动。',
         link: '提及冬季活动的公告',
       },
       conceptServer: {
@@ -1468,13 +1470,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       witherFestival: {
         title: 'Festival del Wither',
         description:
-          'El informe de resultados de Trick-or-run del 9 de noviembre anunció el aplazamiento.',
+          'El festival del Wither se ha aplazado y está pendiente de nueva fecha.',
         link: 'Aviso de aplazamiento',
       },
       winterEvent: {
         title: 'Evento de invierno',
         description:
-          'El informe de noviembre mencionó un posible gran evento de invierno y la intención de consultar a los jugadores sobre las fechas.',
+          'Se prevé consultar la disponibilidad de los jugadores para que más personas puedan sumarse al próximo gran evento.',
         link: 'Informe que menciona el evento de invierno',
       },
       conceptServer: {
@@ -1670,13 +1672,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       witherFestival: {
         title: 'Festival do Wither',
         description:
-          'O relatório de resultados do Trick-or-run de 9 de novembro anunciou o adiamento.',
+          'O festival do Wither foi adiado. A nova data ainda não foi anunciada.',
         link: 'Aviso de adiamento',
       },
       winterEvent: {
         title: 'Evento de inverno',
         description:
-          'A publicação de novembro mencionou um possível grande evento de inverno e a intenção de consultar os jogadores sobre as datas.',
+          'A equipe pretende consultar os horários dos jogadores para ampliar a participação no próximo grande evento.',
         link: 'Publicação que menciona o evento de inverno',
       },
       conceptServer: {
@@ -1873,13 +1875,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       witherFestival: {
         title: 'Festival du Wither',
         description:
-          'Le compte rendu du Trick-or-run du 9 novembre a annoncé le report.',
+          'Le festival du Wither est reporté. La nouvelle date reste à annoncer.',
         link: 'Annonce du report',
       },
       winterEvent: {
         title: 'Événement d’hiver',
         description:
-          'Le compte rendu de novembre a évoqué la possibilité d’un grand événement d’hiver et prévu de consulter les joueurs sur les dates.',
+          'L’équipe prévoit un sondage pour trouver un créneau qui réunira davantage de joueurs lors du prochain grand événement.',
         link: 'Compte rendu évoquant l’événement d’hiver',
       },
       conceptServer: {
@@ -2058,13 +2060,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       },
       witherFestival: {
         title: '위더 축제',
-        description: '11월 9일 Trick-or-run 결과 보고에서 연기가 공지됐습니다.',
+        description: '위더 축제는 연기되었으며 새 일정은 아직 발표되지 않았다.',
         link: '연기 공지',
       },
       winterEvent: {
         title: '겨울 이벤트',
         description:
-          '11월 결과 보고에서 대규모 겨울 이벤트의 가능성을 언급하고, 참가하기 좋은 날짜를 조사할 계획을 밝혔습니다.',
+          '다음 대형 행사에 더 많은 사람이 참여할 수 있도록 가능한 시간을 조사할 계획이다.',
         link: '겨울 이벤트가 언급된 보고',
       },
       conceptServer: {
@@ -2259,13 +2261,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       witherFestival: {
         title: 'Wither-Fest',
         description:
-          'Die Verschiebung wurde im Ergebnisbericht zu Trick-or-run vom 9. November bekannt gegeben.',
+          'Das Wither-Fest wurde verschoben. Ein neuer Termin steht noch aus.',
         link: 'Mitteilung zur Verschiebung',
       },
       winterEvent: {
         title: 'Winterevent',
         description:
-          'Der Ergebnisbericht vom November erwähnte ein mögliches großes Winterevent und kündigte an, die Spielenden nach passenden Terminen zu fragen.',
+          'Für das nächste große Event soll eine Umfrage zeigen, wann möglichst viele mitmachen können.',
         link: 'Bericht mit dem Hinweis auf das Winterevent',
       },
       conceptServer: {
@@ -2455,14 +2457,13 @@ export const contributorStoryCopy: Record<Locale, ContributorStoryCopy> = {
       },
       witherFestival: {
         title: 'Фестиваль визера',
-        description:
-          'О переносе сообщили 9 ноября в публикации с итогами Trick-or-run.',
+        description: 'Фестиваль Визера отложен. Новая дата пока не объявлена.',
         link: 'Сообщение о переносе',
       },
       winterEvent: {
         title: 'Зимнее событие',
         description:
-          'В ноябрьской публикации об итогах сообщили о возможном крупном зимнем событии и о планах опросить игроков об удобных датах.',
+          'Организаторы планируют опросить игроков и выбрать время, удобное для большего числа участников следующего крупного события.',
         link: 'Публикация с упоминанием зимнего события',
       },
       conceptServer: {

@@ -128,7 +128,39 @@ const gallery: Record<string, [string, number, string?][]> = {
   ],
 }
 const photos = scene ? (gallery[scene] ?? []) : []
-const recording = contributorStoryCopy[locale].recordingLink
+// Public preview frames served by the player, not copies of recordings.
+const frames: Record<string, number[]> = {
+  odlH97QpxRQ: [1, 2],
+  TAVYXXB6_TU: [1, 3],
+  eTLAjE9yMdw: [1, 2],
+  GSPs0_nNrus: [2, 3],
+  'bTA-8EgoPiA': [1, 3],
+  '3q-s5AvluUY': [2, 3],
+  LCMEB9DmaC8: [1, 2, 3],
+  '03XvopRIHCc': [1, 2],
+  oCuCHHE1wf8: [3],
+  '6qTAqXaM9l8': [2, 3],
+  U1YbIpRy9Xk: [2, 3],
+  HFN7eY1vd1s: [1, 2, 3],
+  S0mcxOZsTsg: [3],
+  jQzpb3h4dMA: [1, 3],
+  YzC75SLrPwM: [2, 3],
+  NqAzJ4gpALI: [2, 3],
+  nylh_mzyxsw: [3],
+  yxiBkBJzX50: [2, 3],
+  VVY_CEImZRU: [3],
+}
+const community = {
+  ja: '参加者の動画',
+  en: 'Community video',
+  'zh-cn': '玩家视频',
+  ko: '참가자 영상',
+  de: 'Community-Video',
+  fr: 'Vidéo de la communauté',
+  pt: 'Vídeo da comunidade',
+  es: 'Vídeo de la comunidad',
+  ru: 'Видео участника',
+}[locale]
 ---
 
 {photos.length + videos.length > 0 && (
@@ -153,22 +185,54 @@ const recording = contributorStoryCopy[locale].recordingLink
         </a>
       )
     })}
-    {videos.map((id) => (
-      <a href={'https://www.youtube.com/watch?v=' + id} data-film={id}>
-        <img
-          loading="lazy"
-          referrerpolicy="no-referrer"
-          width="480"
-          height="360"
-          src={'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'}
-          alt={recording + ' · YouTube'}
-        />
-        <span>
-          <Icon name="play" />
-          {recording}
-        </span>
-      </a>
-    ))}
+    {videos.map((id) => {
+      const recording =
+        id === 'NqAzJ4gpALI'
+          ? community
+          : contributorStoryCopy[locale].recordingLink
+      return (
+        <div class="film">
+          <a href={'https://www.youtube.com/watch?v=' + id} data-film={id}>
+            <img
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              width="480"
+              height="360"
+              src={'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'}
+              alt={recording + ' · YouTube'}
+            />
+            <span>
+              <Icon name="play" />
+              {recording}
+            </span>
+          </a>
+          {frames[id] && (
+            <div class="strip">
+              {frames[id].map((n) => {
+                const still =
+                  'https://i.ytimg.com/vi/' + id + '/hq' + n + '.jpg'
+                return (
+                  <a
+                    href={'https://www.youtube.com/watch?v=' + id}
+                    data-photo
+                    data-still={still}
+                  >
+                    <img
+                      loading="lazy"
+                      width="480"
+                      height="360"
+                      src={still}
+                      referrerpolicy="no-referrer"
+                      alt={recording + ' · YouTube · ' + n}
+                    />
+                  </a>
+                )
+              })}
+            </div>
+          )}
+        </div>
+      )
+    })}
   </div>
 )}
 <style>
@@ -216,5 +280,22 @@ const recording = contributorStoryCopy[locale].recordingLink
   }
   span :global(svg) {
     flex: none;
+  }
+  .film {
+    min-width: 0;
+  }
+  .strip {
+    display: flex;
+    gap: 0.35rem;
+    margin-top: 0.4rem;
+  }
+  .strip a {
+    flex: 1;
+    min-width: 0;
+    border-radius: 0.42rem;
+  }
+  .strip img {
+    object-fit: cover;
+    aspect-ratio: 16/9;
   }
 </style>

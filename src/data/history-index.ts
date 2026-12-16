@@ -6,7 +6,7 @@ export type HistoryRow = {
   date: string
 }
 const films = new Set(
-  'odlH97QpxRQ TAVYXXB6_TU eTLAjE9yMdw GSPs0_nNrus bTA-8EgoPiA 3q-s5AvluUY LCMEB9DmaC8 03XvopRIHCc rMmc6GhfNfE oCuCHHE1wf8 6qTAqXaM9l8 eggz_aqDGmU U1YbIpRy9Xk Fy27JdYPero V_EH0cc5wvM HFN7eY1vd1s S0mcxOZsTsg jQzpb3h4dMA jW3rnFezgX4'.split(
+  'odlH97QpxRQ TAVYXXB6_TU eTLAjE9yMdw GSPs0_nNrus bTA-8EgoPiA 3q-s5AvluUY LCMEB9DmaC8 03XvopRIHCc rMmc6GhfNfE oCuCHHE1wf8 6qTAqXaM9l8 eggz_aqDGmU U1YbIpRy9Xk Fy27JdYPero V_EH0cc5wvM HFN7eY1vd1s S0mcxOZsTsg jQzpb3h4dMA jW3rnFezgX4 v39e-uacOOU 9ni2F4Wlhx4 vNqeb3PJyAQ a4vgJnywy6o AyDoNaEpXKA NnNBoKdGoOQ JQMP62SQrA0 u0HOfz3xaUw YzC75SLrPwM NqAzJ4gpALI wBTnGGmUQG4 nylh_mzyxsw PaSuid2P5oY yxiBkBJzX50 QMjySvHdpWw VVY_CEImZRU YCqrWXvfca8'.split(
     ' ',
   ),
 )
@@ -29,7 +29,14 @@ const context: Record<string, number[]> = {
 }
 
 const topics = [2, 30, 69, 380, 607]
-const undated = new Set([0, 1, 36, 37, 38, 811])
+const undated = new Set([0, 1, 811])
+// Place joint accounts at the first dated public report in the paragraph.
+const datedReports: Record<number, string> = {
+  36: '2022-02', // 938438678164934656
+  37: '2022-09', // 1015876977795809351
+  38: '2022-10', // A悠
+  246: '2023-05',
+}
 const yearOverrides: Record<number, string> = {
   32: '2021',
   151: '2023',
@@ -72,8 +79,8 @@ export function historyIndex(japanese: string, translated: string) {
     if (previous !== year) month = ''
     const m = row.match(/^<p[^>]*>(?:20\d\d年)?(1[0-2]|[1-9])月/)
     if (m) month = '-' + m[1].padStart(2, '0')
-    dates[i] = year + (month || '-12')
-    const key = undated.has(i) ? '' : year
+    dates[i] = datedReports[i] ?? year + (month || '-12')
+    const key = undated.has(i) ? '' : dates[i].slice(0, 4)
     if (!key && !undated.has(i))
       throw new Error('Missing year for history block ' + i)
     if (!byYear.has(key)) byYear.set(key, new Map())
@@ -130,7 +137,8 @@ export function historyIndex(japanese: string, translated: string) {
     remaining(year: string) {
       return [...(byYear.get(year) ?? [])]
         .map(([heading, ids]) => ({
-          title: blocks[heading].replace(/<[^>]+>/g, '').trim(),
+          title:
+            heading === 2 ? '' : blocks[heading].replace(/<[^>]+>/g, '').trim(),
           rows: claim(ids),
         }))
         .filter((group) => group.rows.length)

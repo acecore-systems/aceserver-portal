@@ -1,11 +1,13 @@
 ---
 import type { MarkdownInstance } from 'astro'
 import {
+  roadmapEntries,
   boatCourseCredit,
   festivalCredits,
   contributorProfiles,
   contributorStoryCopy,
 } from '../data/contributor-story'
+import { collageCopy } from '../data/history-collages'
 import { mapCopy, stops } from '../data/contributor-map'
 import { chapters, legend, memories } from '../data/history-chapters'
 import { historyIndex } from '../data/history-index'
@@ -67,7 +69,9 @@ events.push({
 })
 events.sort((a, b) => a.month.localeCompare(b.month))
 const years = [...new Set(events.map((e) => e.month.slice(0, 4)))]
+const collage = collageCopy[locale]
 const key = {
+  hatt: collage.title,
   ...legend[locale],
   gallery: {
     ja: '写真・地図・映像',
@@ -111,8 +115,63 @@ const snapshots = memories.map(([date, block, icon]) => ({
   sources: [] as string[],
   html: records.memory(block),
 }))
-const features = [...milestones, ...snapshots].sort((a, b) =>
-  a.date.localeCompare(b.date),
+const hattEvents = [
+  {
+    date: '2021-08-05',
+    cast: ['KOTA-SAN'],
+    body: collage.archive,
+    sources: ['872509332284129330'],
+  },
+  {
+    date: '2022-04-29',
+    cast: ['mugishino'],
+    body: collage.contest,
+    sources: ['969511065819938847'],
+  },
+  {
+    date: '2023-04-03',
+    cast: ['Gui', '·', 'Hatt'],
+    body: collage.osaka,
+    sources: ['1092392407229804544'],
+  },
+  {
+    date: '2024-05-16',
+    cast: ['mugishino', '·', 'はっ'],
+    body: collage.show,
+    sources: [],
+  },
+].map((event) => ({
+  ...event,
+  heading: collage.title,
+  icon: 'clapperboard',
+  type: 'hatt' as const,
+  teamChange: false,
+  html: event.date === '2024-05-16' ? records.memory(239) : '',
+}))
+const finished = [
+  {
+    date: '2026-10-03',
+    heading: labels.roadmapDetails.contentServerBeta.title,
+    icon: 'gamepad-2',
+    cast: ['あすたん'],
+    html: records.memory(604),
+  },
+  {
+    date: '2026-11-08',
+    heading: labels.roadmapDetails.trickOrRun.title,
+    icon: 'trophy',
+    cast: ['End・コッカー', '·', 'nanashi'],
+    html: records.memory(372),
+  },
+].map((entry) => ({
+  ...entry,
+  type: 'past' as const,
+  teamChange: false,
+  body: '',
+  sources: [] as string[],
+}))
+const features = [...milestones, ...snapshots, ...hattEvents, ...finished].sort(
+  (a, b) => a.date.localeCompare(b.date),
 )
 const palette = [
   '#12695c',
@@ -130,6 +189,7 @@ type Station = {
   stops: typeof events
   archive: ReturnType<typeof records.remaining>
   feature?: (typeof features)[number]
+  future?: (typeof roadmapEntries)[number]
   scene?: string
 }
 const stations: Station[] = []
@@ -196,15 +256,27 @@ for (const [i, year] of years.entries()) {
   if (batch.length) add()
   stations[start].id = 'year-' + year
 }
-const context = records.remaining('')
+const intro = records.memory(0)
+const roles = records.memory(1)
+const closing = records.memory(811)
+for (const [i, future] of roadmapEntries.entries()) {
+  stations.push({
+    year: '',
+    id: i === 0 ? 'roadmap' : 'plan-' + future.id,
+    color: '#145968',
+    stops: [],
+    archive: [],
+    future,
+  })
+}
 records.check()
 // The rail meets the date badge at the card edge. Each bend starts and
 // ends at the centre, so any two visible stations can be neighbours.
 const bends = [
   'M50 0 C50 21 16 3 16 30 L16 66 C16 94 50 76 50 100',
-  'M50 0 C50 18 30 8 30 30 V65 C30 86 61 77 50 100',
-  'M50 0 C50 16 22 13 22 30 C22 60 8 65 20 80 S50 84 50 100',
-  'M50 0 C50 16 11 10 11 30 V73 Q11 86 34 90 T50 100',
+  'M50 0 C50 18 30 8 30 30 V65 C30 86 50 77 50 100',
+  'M50 0 C50 16 22 13 22 30 C22 60 8 65 20 80 C21 90 50 87 50 100',
+  'M50 0 C50 16 11 10 11 30 V73 C11 90 50 85 50 100',
   'M50 0 C50 11 25 15 25 30 V72 Q25 84 39 85 Q50 86 50 100',
 ]
 const layout = [0, 2, 1, 3, 4, 0, 3, 1, 2, 4, 3]
@@ -225,7 +297,7 @@ const routes = stations.map((_, i) => {
     {copy.map}
   </h2>
   <div class="lanes" hidden>
-    {(['all', 'team', 'rebuild', 'memory', 'gallery'] as const).map(
+    {(['all', 'team', 'rebuild', 'memory', 'hatt', 'gallery'] as const).map(
       (lane, i) => (
         <button
           type="button"
@@ -234,7 +306,16 @@ const routes = stations.map((_, i) => {
           aria-pressed={i === 0}
         >
           <Icon
-            name={['route', 'users-round', 'sprout', 'camera', 'images'][i]}
+            name={
+              [
+                'route',
+                'users-round',
+                'sprout',
+                'camera',
+                'clapperboard',
+                'images',
+              ][i]
+            }
           />
           {key[lane]}
         </button>
@@ -317,6 +398,7 @@ const routes = stations.map((_, i) => {
         <Icon name="arrow-up-right" />
       </a>
     </div>
+    <div class="prologue" data-search set:html={intro} />
     <div class="atlas" data-search>
       <HistoryMedia {locale} scene="origin" />
     </div>
@@ -327,7 +409,8 @@ const routes = stations.map((_, i) => {
           style={`--pin:${routes[index].pin}%;${station.feature ? '' : '--station:' + station.color}`}
           data-right={routes[index].right ? 'true' : undefined}
           data-feature={station.feature?.type}
-          data-era={station.year}
+          data-era={station.year || undefined}
+          data-future={station.future?.id}
           data-change={
             station.feature?.type === 'team' &&
             station.feature.cast.includes('→')
@@ -365,7 +448,19 @@ const routes = stations.map((_, i) => {
           </svg>
           <span class="pin" aria-hidden="true"></span>
           <article>
-            <h3>{station.year}</h3>
+            <h3>
+              {station.future ? (
+                <>
+                  <Icon name="route" />
+                  {labels.roadmap}
+                </>
+              ) : (
+                station.year
+              )}
+            </h3>
+            {station.future && (
+              <ContributorRoadmap item={station.future} copy={labels} />
+            )}
             {station.feature && (
               <div
                 class="chapter"
@@ -385,10 +480,28 @@ const routes = stations.map((_, i) => {
                     <HistoryPeople names={station.feature.cast} large />
                   </h4>
                 )}
+                {station.feature.type === 'hatt' &&
+                  station.feature.date === '2024-05-16' && (
+                    <p class="showtime">{station.feature.body} JST</p>
+                  )}
                 {station.feature.html ? (
                   <div class="memory" set:html={station.feature.html} />
                 ) : (
                   <p>{station.feature.body}</p>
+                )}
+                {station.feature.type === 'hatt' &&
+                  station.feature.date === '2022-04-29' && (
+                    <div class="scores">
+                      {collage.criteria.map((name, i) => (
+                        <div>
+                          <b>{[40, 40, 20][i]}</b>
+                          {name}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                {station.feature.date === '2025-09-22' && (
+                  <div class="memory" set:html={roles} />
                 )}
                 {station.feature.type === 'rebuild' && (
                   <HistoryMedia {locale} scene={station.feature.date} />
@@ -509,12 +622,10 @@ const routes = stations.map((_, i) => {
         </div>
       ))}
     </div>
-    <div class="context">
-      {context.map((g) => (
-        <ContributorRecords {locale} {...g} />
-      ))}
-    </div>
-    <ContributorRoadmap {locale} copy={labels} />
+    <footer class="context" data-search>
+      <div set:html={closing} />
+      <p>{labels.discordNote}</p>
+    </footer>
   </div>
   <dialog aria-labelledby="history-dialog-title">
     <div class="sheet">
@@ -531,6 +642,7 @@ const routes = stations.map((_, i) => {
   </dialog>
 </section>
 <script>
+  import { connectRails } from '../scripts/history-rail'
   const map = document.querySelector<HTMLElement>('#history')
   if (map) {
     const finder = map.querySelector<HTMLElement>('#records')!
@@ -539,6 +651,7 @@ const routes = stations.map((_, i) => {
     const dialog = map.querySelector('dialog')!
     const title = dialog.querySelector('h2')!
     const content = dialog.querySelector<HTMLElement>('.reading')!
+    const redraw = connectRails(map)
     finder.hidden = false
     map.querySelector<HTMLElement>('.lanes')!.hidden = false
     const normalize = (s: string) => s.normalize('NFKC').toLowerCase()
@@ -549,15 +662,17 @@ const routes = stations.map((_, i) => {
       (node) => ({
         node,
         media: !!node.querySelector('[data-photo],[data-film]'),
-        text: normalize(node.textContent ?? ''),
+        text: normalize(
+          (node.dataset.kind === 'hatt'
+            ? 'ハットコラ はっとコラ Hattコラ Hatt Collage '
+            : '') + (node.textContent ?? ''),
+        ),
       }),
     )
-    const groups = map.querySelectorAll<HTMLElement>(
-      '[data-station],.archive,.context,#roadmap',
-    )
+    const groups = map.querySelectorAll<HTMLElement>('[data-station],.archive')
     const filters = map.querySelectorAll<HTMLButtonElement>('[data-lane]')
     const archives = map.querySelectorAll<HTMLElement>(
-      '.archive [data-records],.context [data-records]',
+      '.archive [data-records]',
     )
     let lane = 'all'
     function filter() {
@@ -591,6 +706,7 @@ const routes = stations.map((_, i) => {
           String(button.dataset.lane === lane),
         ),
       )
+      redraw()
       output.value = term || lane !== 'all' ? String(hits) : ''
     }
     function reset() {
@@ -638,13 +754,13 @@ const routes = stations.map((_, i) => {
           content.replaceChildren(player)
         } else {
           const picture = new Image()
-          picture.src = media.href
+          picture.src = media.dataset.still || media.href
           picture.alt = img.alt
           content.replaceChildren(picture)
         }
         const link = document.createElement('a')
         link.href = media.href
-        link.textContent = media.textContent
+        link.textContent = media.textContent?.trim() || img.alt
         content.append(link)
         dialog.classList.add('viewer')
         dialog.showModal()
@@ -1320,13 +1436,21 @@ const routes = stations.map((_, i) => {
     max-width: 54rem;
     margin: 1rem auto 0;
   }
-  [data-station] {
-    isolation: isolate;
-  }
+
   [data-station]:before {
     content: '';
     position: absolute;
-    inset: 0 calc(0px - var(--gutter));
+    --blend: clamp(48px, 8vw, 96px);
+    inset: calc(-1 * var(--blend)) calc(0px - var(--gutter));
+    mask-image:
+      linear-gradient(transparent, #000 calc(var(--blend) * 2)),
+      radial-gradient(
+        ellipse 80% calc(2 * var(--blend)) at 30% 0%,
+        transparent 18%,
+        #000 100%
+      );
+    mask-composite: intersect;
+    pointer-events: none;
     z-index: -2;
     background:
       var(--wash, linear-gradient(#f3e8b948, #f3e8b948)),
@@ -1362,13 +1486,7 @@ const routes = stations.map((_, i) => {
     --wash: linear-gradient(165deg, #16030930, #c7271240 50%, #260609bb);
     --station: #a82814;
   }
-  [data-feature='crisis']:before {
-    box-shadow:
-      inset 0 8px #43111deb,
-      inset 0 14px #da401eab,
-      inset 0 -8px #541516,
-      inset 0 -15px #ff8821bf;
-  }
+
   [data-feature='crisis'] article {
     background: linear-gradient(125deg, #fff3da, #ffd6bb);
     border: 3px solid #4f160c;
@@ -1382,7 +1500,6 @@ const routes = stations.map((_, i) => {
   }
   [data-feature='crisis'] .track path + path {
     stroke: #ffbb3b;
-    stroke-dasharray: 13 7;
   }
   [data-feature='crisis'] .pin {
     box-shadow:
@@ -1623,5 +1740,96 @@ const routes = stations.map((_, i) => {
     [data-station] {
       scroll-margin-top: 11.5rem;
     }
+  }
+
+  .prologue {
+    max-width: 52rem;
+    margin: 0.75rem auto;
+    background: #fff7dfee;
+    padding: 0.8rem 1rem;
+    border-radius: 0.85rem;
+    line-height: 1.7;
+  }
+  .context {
+    margin-top: 3rem;
+    line-height: 1.8;
+    font-size: 0.92rem;
+  }
+  .context :global(a) {
+    color: #145569;
+    text-decoration: underline;
+  }
+  [data-feature='hatt'] {
+    --station: #703480;
+    --landscape: url('/uploads/history/main-HUB.jpg');
+    --wash: linear-gradient(125deg, #311958aa, #b9438355, #1d275cbb);
+  }
+  [data-feature='hatt'] article {
+    background: #fff3fe;
+    border-color: #582756;
+  }
+  .scores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.4rem;
+    margin: 1rem 0;
+  }
+  .scores div {
+    padding: 0.7rem 0.2rem;
+    text-align: center;
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    background: #672c80;
+    border-radius: 0.65rem;
+  }
+  .scores div:nth-child(2) {
+    background: #943461;
+  }
+  .scores div:nth-child(3) {
+    background: #2b548b;
+  }
+  .scores b {
+    display: block;
+    font-size: 1.6rem;
+    line-height: 1.2;
+  }
+  .showtime {
+    color: #702771;
+    font-weight: 800 !important;
+  }
+  [data-future] {
+    --landscape: url('/uploads/history/season-a-world.jpg');
+    --wash: linear-gradient(#06234bb0, #044c6599);
+    padding-block: 3.2rem;
+  }
+  [data-future] article {
+    background: #edfcff;
+    border-color: #154964;
+  }
+  [data-future] h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 1rem;
+    padding: 0.25rem 0.65rem;
+    max-width: 90%;
+  }
+  [data-future] .pin {
+    background: #e7fcff;
+    border-color: #12645d;
+    box-shadow: 0 0 0 3px white;
+  }
+  [data-future] .track path + path {
+    stroke: #96f8ed;
+  }
+  [data-connected] .track.wide-track {
+    display: block;
+    transform: none;
+    left: 0;
+    width: 100%;
+  }
+  [data-connected] .small-track {
+    display: none;
   }
 </style>
