@@ -1,50 +1,61 @@
 ---
+import HistoryMedia from './HistoryMedia.astro'
+import HistoryPeople from './HistoryPeople.astro'
+import type { Locale } from '../i18n/config'
+import type { HistoryRow } from '../data/history-index'
 interface Props {
-  title: string
-  rows: string[]
+  title?: string
+  rows: HistoryRow[]
+  locale: Locale
 }
-const { title, rows } = Astro.props
+const { title, rows, locale } = Astro.props
 ---
 
-<details data-records>
-  <summary>
-    {title} <b>{rows.length}</b>
-  </summary>
-  {rows.map((row) => (
-    <div data-search set:html={row} />
+<section data-records>
+  {title && <h5>{title}</h5>}
+  {rows.map(({ html, videos, people }) => (
+    <div data-search>
+      {title && people.length > 0 && (
+        <header>
+          <HistoryPeople names={people} />
+        </header>
+      )}
+      <HistoryMedia {locale} {videos} />
+      <div set:html={html} />
+    </div>
   ))}
-</details>
+</section>
 <style>
-  details {
-    border-top: 1px solid #e3e8dc;
+  section {
+    grid-column: 1/-1;
     overflow-wrap: anywhere;
+    min-width: 0;
   }
-  summary {
-    padding: 0.55rem 0.15rem;
-    cursor: pointer;
-    font-weight: 750;
+  h5 {
+    font-size: 1.06rem;
     color: var(--station, #194e43);
-    font-size: 0.9rem;
+    font-weight: 850;
   }
-  summary:hover {
-    text-decoration: underline;
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.32rem;
+    margin: 0.45rem 0;
   }
-  b {
-    font-size: 0.8rem;
-    padding: 2px 6px;
-    color: white;
-    background: var(--station, #194e43);
-    border-radius: 6px;
+  [data-search] {
+    font-size: 0.96rem;
+    line-height: 1.82;
+    padding: 0.65rem 0;
   }
-  div {
-    font-size: 0.93rem;
-    margin: 0.6rem 0;
-    line-height: 1.8;
+  [data-search] + [data-search] {
+    border-top: 1px dashed #b4c9c2;
   }
-  div :global(a) {
+  div > div:not([class]) :global(a) {
     color: #12606c;
     text-decoration: underline;
     text-underline-offset: 3px;
+    font-size: 0.89em;
   }
   div :global(ul) {
     list-style: disc;

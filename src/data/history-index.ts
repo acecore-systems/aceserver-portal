@@ -1,3 +1,15 @@
+import { mentions } from './history-crew'
+export type HistoryRow = {
+  html: string
+  people: string[]
+  videos: string[]
+  date: string
+}
+const films = new Set(
+  'odlH97QpxRQ TAVYXXB6_TU eTLAjE9yMdw GSPs0_nNrus bTA-8EgoPiA 3q-s5AvluUY LCMEB9DmaC8 03XvopRIHCc rMmc6GhfNfE oCuCHHE1wf8 6qTAqXaM9l8 eggz_aqDGmU U1YbIpRy9Xk Fy27JdYPero V_EH0cc5wvM HFN7eY1vd1s S0mcxOZsTsg jQzpb3h4dMA jW3rnFezgX4'.split(
+    ' ',
+  ),
+)
 // Blocks correspond to top-level Markdown elements, including headings.
 // Keep the original order for continuations and lists. A source shared by
 // several profiles is published once, with the first matching event.
@@ -43,16 +55,24 @@ export function historyIndex(japanese: string, translated: string) {
     )
   const bySource = new Map<string, number>()
   const byYear = new Map<string, Map<number, number[]>>()
+  const dates: string[] = []
+  let month = ''
   let year = ''
   let topic = 2
   for (const [i, row] of original.entries()) {
     if (topics.includes(i)) {
       topic = i
+      month = ''
       year = ''
       continue
     }
     if (row.startsWith('<h3')) continue
+    const previous = year
     year = yearOverrides[i] ?? row.match(/^<p[^>]*>(20\d\d)年/)?.[1] ?? year
+    if (previous !== year) month = ''
+    const m = row.match(/^<p[^>]*>(?:20\d\d年)?(1[0-2]|[1-9])月/)
+    if (m) month = '-' + m[1].padStart(2, '0')
+    dates[i] = year + (month || '-12')
     const key = undated.has(i) ? '' : year
     if (!key && !undated.has(i))
       throw new Error('Missing year for history block ' + i)
@@ -65,6 +85,7 @@ export function historyIndex(japanese: string, translated: string) {
       throw new Error('History source mismatch in block ' + i)
     for (const url of sources) bySource.set(url, i)
   }
+  const shown = new Set<string>()
   const used = new Set<number>()
   const claim = (ids: number[]) =>
     ids
@@ -73,13 +94,30 @@ export function historyIndex(japanese: string, translated: string) {
         used.add(i)
         return true
       })
-      .map((i) => blocks[i])
+      .map((i): HistoryRow => {
+        const videos: string[] = []
+        for (const url of links(original[i])) {
+          const id = url.match(
+            /^https:\/\/www\.youtube\.com\/(?:watch\?v=|live\/|shorts\/)([\w-]{11})/,
+          )?.[1]
+          if (id && films.has(id) && !shown.has(id)) {
+            videos.push(id)
+            shown.add(id)
+          }
+        }
+        return {
+          html: blocks[i],
+          people: mentions(original[i]),
+          date: dates[i],
+          videos,
+        }
+      })
   return {
     memory(block: number) {
-      const [html] = claim([block])
-      if (!html || !html.startsWith('<p'))
+      const [row] = claim([block])
+      if (!row || !row.html.startsWith('<p'))
         throw new Error('Invalid memory block ' + block)
-      return html
+      return row.html
     },
     event(id: string, sources: string[]) {
       const ids = [...(context[id] ?? [])]
@@ -97,7 +135,21 @@ export function historyIndex(japanese: string, translated: string) {
         }))
         .filter((group) => group.rows.length)
     },
+    slices(year: string) {
+      return this.remaining(year).flatMap(({ title, rows }) => {
+        const parts: { date: string; title: string; rows: HistoryRow[] }[] = []
+        for (const row of rows) {
+          const last = parts.at(-1)
+          if (!last || last.date !== row.date || last.rows.length >= 5)
+            parts.push({ date: row.date, title, rows: [row] })
+          else last.rows.push(row)
+        }
+        return parts
+      })
+    },
     check() {
+      if (shown.size !== films.size)
+        throw new Error('Missing recording in history gallery')
       if (used.size !== 804)
         throw new Error(
           'Missing contributor history records: ' + (804 - used.size),

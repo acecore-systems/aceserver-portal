@@ -12,6 +12,9 @@ import { historyIndex } from '../data/history-index'
 import type { Locale } from '../i18n/config'
 import Icon from './Icon.astro'
 import ContributorRoadmap from './ContributorRoadmap.astro'
+import HistoryPeople from './HistoryPeople.astro'
+import HistoryMedia from './HistoryMedia.astro'
+import { guests } from '../data/history-crew'
 import ContributorRecords from './ContributorRecords.astro'
 
 interface Props {
@@ -36,6 +39,7 @@ const events = stops.map(({ icon, people: ids, titles }) => {
     icon,
     month,
     people,
+    guests: guests(ids[0]),
     title: titles[locale],
     rows: records.event(
       ids[0],
@@ -55,6 +59,7 @@ events.push({
   icon: 'party-popper',
   month: festivalCredits.year + '-08',
   people: [],
+  guests: guests('festival'),
   title: labels.festival.title,
   rows: records.event('festival', [festivalCredits.source]),
   boat: false,
@@ -62,29 +67,33 @@ events.push({
 })
 events.sort((a, b) => a.month.localeCompare(b.month))
 const years = [...new Set(events.map((e) => e.month.slice(0, 4)))]
-const key = legend[locale]
-// Only reuse portraits with an established match to the historical name.
-const portraits: Record<string, (typeof contributorProfiles)[number]['id']> = {
-  Gui: 'guiEarlyCommandHelp',
-  'KOTA-SAN': 'kotaNightGuide',
-  ハット: 'hattRecreationContest',
-  はっ: 'hattRecreationContest',
-  taka8621: 'lobbyHistoryProposal',
-  KITUNEKO: 'raceAnnounce',
-  yanyan: 'floatingIslandRules',
-  あすたん: 'chatBridge',
-  sekisei: 'technicalLecture',
-  タケの庭: 'monorailLoop',
-  Merutak: 'discordRoles',
-  mugishino: 'animationEncoding',
+const key = {
+  ...legend[locale],
+  gallery: {
+    ja: '写真・地図・映像',
+    en: 'Photos, maps & video',
+    fr: 'Photos, cartes et vidéos',
+    es: 'Fotos, mapas y vídeos',
+    pt: 'Fotos, mapas e vídeos',
+    de: 'Fotos, Karten & Videos',
+    ru: 'Фото, карты и видео',
+    ko: '사진·지도·영상',
+    'zh-cn': '照片、地图与影像',
+  }[locale],
 }
 const milestones = chapters.map((c) => ({
   ...c,
   heading: c.headline?.[locale] ?? key[c.type],
-  cast: c.names.split(/ (→|·) /).map((name) => ({
-    name,
-    image: contributorProfiles.find((p) => p.id === portraits[name])?.image,
-  })),
+  cast: c.names.split(/ (→|·) /).concat(
+    (
+      {
+        '2021-10-13': ['·', 'そうすけ'],
+        '2024-05-05': ['·', 'はっ'],
+        '2025-01-06': ['·', 'Merutak'],
+        '2026-02-26': ['·', 'はっ'],
+      } as Record<string, string[]>
+    )[c.date] ?? [],
+  ),
   icon: { team: 'users-round', crisis: 'cloud-lightning', rebuild: 'sprout' }[
     c.type
   ],
@@ -98,7 +107,7 @@ const snapshots = memories.map(([date, block, icon]) => ({
   body: '',
   teamChange: false,
   heading: key.memory,
-  cast: [],
+  cast: guests(block),
   sources: [] as string[],
   html: records.memory(block),
 }))
@@ -121,41 +130,71 @@ type Station = {
   stops: typeof events
   archive: ReturnType<typeof records.remaining>
   feature?: (typeof features)[number]
+  scene?: string
 }
 const stations: Station[] = []
 for (const [i, year] of years.entries()) {
   const start = stations.length
   let batch: typeof events = []
-  function add(feature?: (typeof features)[number]) {
+  function add(
+    feature?: (typeof features)[number],
+    archive: Station['archive'] = [],
+    scene?: string,
+  ) {
     stations.push({
       year,
       color: palette[i % palette.length],
       stops: batch,
-      archive: [],
+      archive,
+      scene,
       feature,
     })
     batch = []
   }
   const timeline = [
+    ...records.slices(year).map((group) => ({ date: group.date, group })),
+    ...(year === '2026'
+      ? ['2026-10', '2026-12'].map((scene) => ({ date: scene, scene }))
+      : []),
     ...events
       .filter((e) => e.month.startsWith(year))
       .map((e) => ({ date: e.month, event: e })),
     ...features
       .filter((f) => f.date.startsWith(year))
       .map((feature) => ({ date: feature.date, feature })),
-  ].sort((a, b) => a.date.localeCompare(b.date))
+  ].sort(
+    (a, b) =>
+      a.date.slice(0, 7).localeCompare(b.date.slice(0, 7)) ||
+      Number('group' in a) - Number('group' in b) ||
+      a.date.localeCompare(b.date),
+  )
+  let previousMonth = ''
   for (const entry of timeline) {
     if ('event' in entry) {
       batch.push(entry.event)
       if (batch.length === 3) add()
     } else {
       if (batch.length) add()
-      add(entry.feature)
+      if ('feature' in entry) add(entry.feature)
+      else if ('group' in entry) {
+        const last = stations.at(-1)
+        if (
+          previousMonth === entry.date &&
+          last?.archive.length &&
+          last.archive.reduce((n, g) => n + g.rows.length, 0) +
+            entry.group.rows.length <=
+            5
+        ) {
+          const same = last.archive.find((g) => g.title === entry.group.title)
+          if (same) same.rows.push(...entry.group.rows)
+          else last.archive.push(entry.group)
+        } else add(undefined, [entry.group])
+      } else add(undefined, [], entry.scene)
     }
+    previousMonth = entry.date
   }
   if (batch.length) add()
   stations[start].id = 'year-' + year
-  stations[stations.length - 1].archive = records.remaining(year)
 }
 const context = records.remaining('')
 records.check()
@@ -186,17 +225,68 @@ const routes = stations.map((_, i) => {
     {copy.map}
   </h2>
   <div class="lanes" hidden>
-    {(['all', 'team', 'rebuild', 'memory'] as const).map((lane, i) => (
-      <button
-        type="button"
-        id={'history-' + lane}
-        data-lane={lane}
-        aria-pressed={i === 0}
-      >
-        <Icon name={['route', 'users-round', 'sprout', 'camera'][i]} />
-        {key[lane]}
-      </button>
-    ))}
+    {(['all', 'team', 'rebuild', 'memory', 'gallery'] as const).map(
+      (lane, i) => (
+        <button
+          type="button"
+          id={'history-' + lane}
+          data-lane={lane}
+          aria-pressed={i === 0}
+        >
+          <Icon
+            name={['route', 'users-round', 'sprout', 'camera', 'images'][i]}
+          />
+          {key[lane]}
+        </button>
+      ),
+    )}
+  </div>
+  <div class="express">
+    <a href="#chapter-2021-08-27-team">
+      <img
+        src="/uploads/history/main-HUB.jpg"
+        width="280"
+        height="120"
+        alt="HUB · Dynmap"
+        aria-hidden="true"
+      />
+      <span>2021 · Gui → KOTA-SAN</span>
+    </a>
+    <a href="#chapter-2022-05-30-crisis">
+      <img
+        src="/uploads/history/main-world_nether.jpg"
+        width="280"
+        height="120"
+        alt="Nether · Dynmap"
+        aria-hidden="true"
+      />
+      <span>2022 · {key.crisis}</span>
+    </a>
+    <a href="#event-filmingMap">
+      <img
+        src="https://i.ytimg.com/vi/03XvopRIHCc/hqdefault.jpg"
+        referrerpolicy="no-referrer"
+        width="280"
+        height="120"
+        alt={labels.recordingLink + ' · YouTube'}
+        aria-hidden="true"
+      />
+      <span>
+        2023 ·{' '}
+        {events.find((e) => e.people.some((p) => p.id === 'filmingMap'))!.title}
+      </span>
+    </a>
+    <a href="#event-festival">
+      <img
+        src="https://i.ytimg.com/vi/jQzpb3h4dMA/hqdefault.jpg"
+        referrerpolicy="no-referrer"
+        width="280"
+        height="120"
+        alt={labels.festival.title + ' · YouTube'}
+        aria-hidden="true"
+      />
+      <span>2025 · {labels.festival.title}</span>
+    </a>
   </div>
   <div id="contributors">
     <div id="records" hidden>
@@ -227,6 +317,9 @@ const routes = stations.map((_, i) => {
         <Icon name="arrow-up-right" />
       </a>
     </div>
+    <div class="atlas" data-search>
+      <HistoryMedia {locale} scene="origin" />
+    </div>
     <div role="list">
       {stations.map((station, index) => (
         <div
@@ -234,6 +327,16 @@ const routes = stations.map((_, i) => {
           style={`--pin:${routes[index].pin}%;${station.feature ? '' : '--station:' + station.color}`}
           data-right={routes[index].right ? 'true' : undefined}
           data-feature={station.feature?.type}
+          data-era={station.year}
+          data-change={
+            station.feature?.type === 'team' &&
+            station.feature.cast.includes('→')
+              ? 'handover'
+              : station.feature?.teamChange
+                ? 'reform'
+                : undefined
+          }
+
           id={
             station.id ??
             (station.feature
@@ -279,27 +382,16 @@ const routes = stations.map((_, i) => {
                 </time>
                 {station.feature.cast.length > 0 && (
                   <h4>
-                    {station.feature.cast.map(({ name, image }) => (
-                      <span>
-                        {image && (
-                          <img
-                            src={image}
-                            width="34"
-                            height="34"
-                            loading="lazy"
-                            alt={labels.skinAlt.replace('{name}', name)}
-                            aria-hidden="true"
-                          />
-                        )}
-                        {name}
-                      </span>
-                    ))}
+                    <HistoryPeople names={station.feature.cast} large />
                   </h4>
                 )}
                 {station.feature.html ? (
                   <div class="memory" set:html={station.feature.html} />
                 ) : (
                   <p>{station.feature.body}</p>
+                )}
+                {station.feature.type === 'rebuild' && (
+                  <HistoryMedia {locale} scene={station.feature.date} />
                 )}
                 {station.feature.sources.length > 0 && (
                   <div class="evidence">
@@ -318,8 +410,17 @@ const routes = stations.map((_, i) => {
                 )}
               </div>
             )}
+            {station.scene && (
+              <div data-search>
+                <HistoryMedia {locale} scene={station.scene} />
+              </div>
+            )}
             {station.stops.map((e) => (
-              <div class="stop" data-search>
+              <div
+                class="stop"
+                data-search
+                id={'event-' + (e.people[0]?.id ?? 'festival')}
+              >
                 <span class="symbol">
                   <Icon name={e.icon} />
                 </span>
@@ -358,8 +459,7 @@ const routes = stations.map((_, i) => {
                     {e.boat && (
                       <details>
                         <summary>
-                          <Icon name="pickaxe" />
-                          {boatCourseCredit.name}
+                          <HistoryPeople names={[boatCourseCredit.name]} />
                           <Icon name="chevron-down" />
                         </summary>
                         <div class="role">
@@ -371,6 +471,7 @@ const routes = stations.map((_, i) => {
                         </div>
                       </details>
                     )}
+                    <HistoryPeople names={e.guests} />
                   </div>
                   {e.festival && (
                     <div class="role">
@@ -381,8 +482,15 @@ const routes = stations.map((_, i) => {
                     </div>
                   )}
                 </div>
+                {!e.rows.length &&
+                  e.people.map((p) => (
+                    <p class="inline-note">
+                      {labels.profileDetails[p.id]}{' '}
+                      <a href={p.source}>{labels.discordPostLink}</a>
+                    </p>
+                  ))}
                 {e.rows.length > 0 && (
-                  <ContributorRecords title={labels.history} rows={e.rows} />
+                  <ContributorRecords {locale} rows={e.rows} />
                 )}
               </div>
             ))}
@@ -393,7 +501,7 @@ const routes = stations.map((_, i) => {
                   {station.year} · {labels.history}
                 </h4>
                 {station.archive.map((g) => (
-                  <ContributorRecords {...g} />
+                  <ContributorRecords {locale} {...g} />
                 ))}
               </div>
             )}
@@ -403,7 +511,7 @@ const routes = stations.map((_, i) => {
     </div>
     <div class="context">
       {context.map((g) => (
-        <ContributorRecords {...g} />
+        <ContributorRecords {locale} {...g} />
       ))}
     </div>
     <ContributorRoadmap {locale} copy={labels} />
@@ -435,39 +543,48 @@ const routes = stations.map((_, i) => {
     map.querySelector<HTMLElement>('.lanes')!.hidden = false
     const normalize = (s: string) => s.normalize('NFKC').toLowerCase()
     const items = Array.from(
-      map.querySelectorAll<HTMLElement>('[data-search]'),
-      (node) => ({ node, text: normalize(node.textContent ?? '') }),
+      map.querySelectorAll<HTMLElement>(
+        '[data-search]:not(.stop [data-search])',
+      ),
+      (node) => ({
+        node,
+        media: !!node.querySelector('[data-photo],[data-film]'),
+        text: normalize(node.textContent ?? ''),
+      }),
     )
     const groups = map.querySelectorAll<HTMLElement>(
       '[data-station],.archive,.context,#roadmap',
     )
     const filters = map.querySelectorAll<HTMLButtonElement>('[data-lane]')
-    const archives = map.querySelectorAll<HTMLElement>('[data-records]')
+    const archives = map.querySelectorAll<HTMLElement>(
+      '.archive [data-records],.context [data-records]',
+    )
     let lane = 'all'
     function filter() {
       const term = normalize(input.value.trim())
       let hits = 0
-      for (const { node, text } of items) {
+      for (const { node, text, media } of items) {
         const kind = node.dataset.kind
         node.hidden =
           !(
             lane === 'all' ||
             kind === lane ||
+            (lane === 'gallery' && media) ||
             (lane === 'team' && node.hasAttribute('data-team')) ||
             (lane === 'rebuild' && kind === 'crisis')
           ) || !text.includes(term)
-        if (!node.hidden && !node.parentElement?.closest('[data-search]'))
-          hits++
+        if (!node.hidden) hits++
       }
       for (const archive of archives) {
         const count = archive.querySelectorAll(
           '[data-search]:not([hidden])',
         ).length
         archive.hidden = !count
-        archive.querySelector('summary b')!.textContent = String(count)
       }
       for (const group of groups)
-        group.hidden = !group.querySelector('[data-search]:not([hidden])')
+        group.hidden = !group.querySelector(
+          '[data-search]:not([hidden]):not(.stop [data-search])',
+        )
       filters.forEach((button) =>
         button.setAttribute(
           'aria-pressed',
@@ -503,6 +620,37 @@ const routes = stations.map((_, i) => {
     }
     map.addEventListener('click', (event) => {
       if (!(event.target instanceof Element)) return
+      const media = event.target.closest<HTMLAnchorElement>(
+        'a[data-photo],a[data-film]',
+      )
+      if (media) {
+        event.preventDefault()
+        const id = media.dataset.film
+        const img = media.querySelector('img')!
+        title.textContent = img.alt
+        if (id) {
+          const player = document.createElement('iframe')
+          player.title = img.alt
+          player.src =
+            'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1'
+          player.allow = 'autoplay; encrypted-media; fullscreen'
+          player.allowFullscreen = true
+          content.replaceChildren(player)
+        } else {
+          const picture = new Image()
+          picture.src = media.href
+          picture.alt = img.alt
+          content.replaceChildren(picture)
+        }
+        const link = document.createElement('a')
+        link.href = media.href
+        link.textContent = media.textContent
+        content.append(link)
+        dialog.classList.add('viewer')
+        dialog.showModal()
+        content.scrollTop = 0
+        return
+      }
       const panel = event.target.closest('summary')?.parentElement
       if (panel instanceof HTMLDetailsElement) {
         event.preventDefault()
@@ -513,6 +661,7 @@ const routes = stations.map((_, i) => {
       if (e.target === dialog) dialog.close()
     })
     dialog.addEventListener('close', () => {
+      dialog.classList.remove('viewer')
       content.replaceChildren()
       if (location.hash.startsWith('#profile-'))
         history.replaceState(
@@ -555,7 +704,7 @@ const routes = stations.map((_, i) => {
     })
     window.addEventListener('hashchange', reveal)
     map
-      .querySelectorAll('nav a')
+      .querySelectorAll('nav a,.express a')
       .forEach((a) => a.addEventListener('click', reset))
     if (input.value) filter()
     if (location.hash) reveal()
@@ -609,18 +758,18 @@ const routes = stations.map((_, i) => {
     position: relative;
     isolation: isolate;
     overflow: hidden;
+    --gutter: clamp(12px, 3vw, 36px);
     background: #d5e8c7;
     border: 2px solid #304a40;
     border-radius: 22px;
-    padding: clamp(12px, 3vw, 36px);
+    padding: var(--gutter);
   }
   .terrain:before {
     content: '';
     position: absolute;
     inset: 0;
-    background: url('/uploads/world-map-main-20261025.webp') center top / auto
-      850px repeat;
-    opacity: 0.66;
+    background: url('/uploads/legacy-scc.png') center top/auto 900px repeat;
+    opacity: 0.53;
     z-index: -2;
   }
   .origin {
@@ -753,13 +902,13 @@ const routes = stations.map((_, i) => {
     padding: 0.6rem 0.2rem;
     overflow-wrap: anywhere;
   }
-  .chapter h4 span {
+  .chapter h4 :global([data-person]) {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
     max-width: 100%;
   }
-  .chapter h4 img {
+  .chapter h4 :global(img) {
     image-rendering: pixelated;
     border-radius: 0.35rem;
   }
@@ -1098,9 +1247,6 @@ const routes = stations.map((_, i) => {
     transform: rotate(180deg);
   }
 
-  .stop > :global(details) {
-    grid-column: 1/-1;
-  }
   .archive {
     padding: 0.8rem 0;
   }
@@ -1165,6 +1311,316 @@ const routes = stations.map((_, i) => {
     #contributors,
     #records {
       scroll-margin-top: 6rem;
+    }
+  }
+
+  /* Full-width landscape behind each stop, before the continuous rail. */
+
+  .atlas {
+    max-width: 54rem;
+    margin: 1rem auto 0;
+  }
+  [data-station] {
+    isolation: isolate;
+  }
+  [data-station]:before {
+    content: '';
+    position: absolute;
+    inset: 0 calc(0px - var(--gutter));
+    z-index: -2;
+    background:
+      var(--wash, linear-gradient(#f3e8b948, #f3e8b948)),
+      var(--landscape, url('/uploads/legacy-scc.png')) center
+        var(--position, 50%) / cover;
+  }
+  [data-era='2021'] {
+    --landscape: url('/uploads/legacy-world-main.png');
+  }
+  [data-era='2022'],
+  [data-era='2023'] {
+    --landscape: url('/uploads/history/main-world.jpg');
+    --wash: linear-gradient(#65a59745, #d5e79545);
+  }
+  [data-era='2024'],
+  [data-era='2025'] {
+    --landscape: url('/uploads/current-world-waterfront-20261015.jpg');
+  }
+  [data-era='2026'] {
+    --landscape: url('/uploads/world-map-main-20261025.webp');
+  }
+  [data-station]:nth-child(3n + 1) {
+    --position: 30%;
+  }
+  [data-station]:nth-child(3n + 2) {
+    --position: 70%;
+  }
+  [data-feature] {
+    padding-block: 3.9rem;
+  }
+  [data-feature='crisis'] {
+    --landscape: url('/uploads/history/main-world_nether.jpg');
+    --wash: linear-gradient(165deg, #16030930, #c7271240 50%, #260609bb);
+    --station: #a82814;
+  }
+  [data-feature='crisis']:before {
+    box-shadow:
+      inset 0 8px #43111deb,
+      inset 0 14px #da401eab,
+      inset 0 -8px #541516,
+      inset 0 -15px #ff8821bf;
+  }
+  [data-feature='crisis'] article {
+    background: linear-gradient(125deg, #fff3da, #ffd6bb);
+    border: 3px solid #4f160c;
+    box-shadow:
+      0 0 0 4px #fa762c,
+      0 8px #591520,
+      0 0 38px #ff5c0099;
+  }
+  [data-feature='crisis'] .track {
+    stroke: #4b0710;
+  }
+  [data-feature='crisis'] .track path + path {
+    stroke: #ffbb3b;
+    stroke-dasharray: 13 7;
+  }
+  [data-feature='crisis'] .pin {
+    box-shadow:
+      0 0 0 4px #5d0c00,
+      0 0 20px 8px #ffad23;
+  }
+  [data-feature='crisis'] .kicker {
+    color: #fff;
+    background: #a02814;
+    width: fit-content;
+    padding: 0.35em 0.85em;
+    margin-bottom: 0.7em;
+    border-radius: 0.35rem;
+  }
+  [data-feature='rebuild'] {
+    --landscape: url('/uploads/history/lobby-world.jpg');
+    --wash: linear-gradient(135deg, #05383898, #00634d33, #46bc7d55);
+  }
+  [data-feature='team'],
+  [data-change] {
+    --station: #143f7a;
+    --landscape: url('/uploads/history/main-HUB.jpg');
+    --wash: linear-gradient(
+      122deg,
+      #102852ee,
+      #173563a3 45%,
+      #42bbd98f 45%,
+      #42bbd98f 46%,
+      #16254d91 46%,
+      #292454c9
+    );
+  }
+  [data-feature='team'] article,
+  [data-change] article {
+    border-color: #122954;
+    box-shadow:
+      0 6px #13254a,
+      0 0 0 3px #99d0ef;
+  }
+  [data-change] article {
+    background: #f1f7ff;
+  }
+  [data-change] .chapter h4 {
+    margin: 0.65rem 0 1rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    background: linear-gradient(
+      113deg,
+      #163c72 49.7%,
+      #377082 50%,
+      #006361 50.3%
+    );
+    color: white;
+    padding: 1rem 0.35rem;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 1.16rem;
+  }
+  [data-change='reform'] .chapter h4 {
+    grid-template-columns: 1fr;
+  }
+  [data-change] .chapter h4 :global([data-person]) {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  [data-change] .chapter h4 :global(img) {
+    width: 3.2rem;
+    height: 3.2rem;
+    box-shadow:
+      0 0 0 3px #fff,
+      0 6px #0004;
+  }
+  [data-change] .chapter h4 :global(.separator) {
+    font-size: 1.8rem;
+    justify-content: center;
+    font-weight: 900;
+    border-radius: 50%;
+    width: 1.5em;
+    background: #ffda70;
+    color: #182e4e;
+  }
+  [data-change] .kicker {
+    font-size: 1.25rem;
+  }
+  [data-feature='memory'] {
+    --wash: linear-gradient(#9c672261, #dda75359);
+  }
+  dialog.viewer {
+    width: min(66rem, 95vw);
+  }
+  dialog.viewer .reading {
+    padding: 0.7rem;
+    background: #071c24;
+    color: white;
+  }
+  .viewer .reading :global(img),
+  .viewer .reading :global(iframe) {
+    width: 100%;
+    height: auto;
+    max-height: 64dvh;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0.5rem;
+  }
+  .viewer .reading :global(iframe) {
+    aspect-ratio: 16/9;
+  }
+  .viewer .reading :global(a) {
+    display: block;
+    padding: 0.4rem;
+    color: #eee;
+    font-size: 0.84rem;
+  }
+  .stop {
+    min-width: 0;
+  }
+  .faces {
+    align-items: center;
+  }
+  .faces :global([data-person]) {
+    min-height: 40px;
+  }
+  .archive h4 {
+    margin-bottom: 0.4rem;
+  }
+  @media (max-width: 700px) {
+    [data-feature] {
+      padding-block: 3.15rem;
+    }
+    [data-change] .chapter h4 {
+      font-size: 0.86rem;
+      gap: 2px;
+    }
+    [data-change] .chapter h4 :global(img) {
+      width: 2.6rem;
+      height: 2.6rem;
+    }
+    [data-change] .chapter h4 :global(.separator) {
+      font-size: 1.15rem;
+    }
+    [data-change] .kicker {
+      font-size: 1rem;
+    }
+    .stop > div:first-of-type {
+      display: contents;
+    }
+    .stop .symbol {
+      grid-row: span 2;
+    }
+    .stop .faces {
+      grid-column: 1/-1;
+      gap: 0.3rem;
+      margin: 0;
+    }
+    .stop .role {
+      grid-column: 1/-1;
+    }
+    .stop time,
+    .stop h4 {
+      grid-column: 2;
+    }
+    .stop {
+      row-gap: 0.25rem;
+    }
+  }
+
+  .inline-note {
+    grid-column: 1/-1;
+    line-height: 1.7;
+  }
+  .inline-note a {
+    text-decoration: underline;
+    color: #12606c;
+  }
+  .express {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .express a {
+    border-radius: 0.75rem;
+    background: #112f32;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    font-size: 0.85rem;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+  }
+  .express a:hover,
+  .express a:focus-visible {
+    outline: 3px solid #b47c19;
+  }
+  .express img {
+    width: 100%;
+    height: clamp(5rem, 10vw, 8.5rem);
+    border-radius: 0;
+    object-fit: cover;
+    image-rendering: auto;
+  }
+  .express span {
+    padding: 0.55rem 0.75rem;
+  }
+  .stop {
+    scroll-margin-top: 13rem;
+  }
+  #history:has([data-lane]:not([data-lane='all'])[aria-pressed='true'])
+    .express {
+    display: none;
+  }
+  @media (max-width: 720px) {
+    .express {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.4rem;
+    }
+    .express span {
+      font-size: 0.74rem;
+      padding: 0.35rem 0.5rem;
+    }
+  }
+  @media (max-width: 700px) and (min-height: 600px) {
+    #contributors {
+      position: sticky;
+      top: 4.45rem;
+      gap: 0.25rem;
+    }
+    #contributors nav {
+      width: 100%;
+      justify-content: space-between;
+    }
+    #contributors label {
+      padding: 0.32rem 0.6rem;
+    }
+    [data-station],
+    .stop {
+      scroll-margin-top: 11.5rem;
     }
   }
 </style>

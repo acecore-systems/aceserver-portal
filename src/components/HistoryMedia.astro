@@ -1,0 +1,220 @@
+---
+import Icon from './Icon.astro'
+import type { Locale } from '../i18n/config'
+import { contributorStoryCopy } from '../data/contributor-story'
+interface Props {
+  locale: Locale
+  scene?: string
+  videos?: string[]
+}
+const { locale, scene, videos = [] } = Astro.props
+const captions = {
+  ja: [
+    '旧サイトの地図（撮影時期不明）',
+    '公式マップ',
+    '飛行船と街並み',
+    '街の中心部',
+    'ロビー',
+    'メインワールド',
+    '水辺の街',
+    '野球場',
+    'シーズンα',
+  ],
+  en: [
+    'Map from the old site (date unknown)',
+    'Official map',
+    'Airship above the town',
+    'Town centre',
+    'Lobby',
+    'Main world',
+    'Waterfront',
+    'Baseball park',
+    'Season α',
+  ],
+  'zh-cn': [
+    '旧站地图（拍摄时间不详）',
+    '官方地图',
+    '飞艇与城镇',
+    '城镇中心',
+    '大厅',
+    '主世界',
+    '滨水区',
+    '棒球场',
+    '赛季 α',
+  ],
+  ko: [
+    '옛 사이트 지도 (촬영일 미상)',
+    '공식 지도',
+    '비행선과 마을',
+    '마을 중심부',
+    '로비',
+    '메인 월드',
+    '물가의 마을',
+    '야구장',
+    '시즌 α',
+  ],
+  de: [
+    'Karte der alten Website (Datum unbekannt)',
+    'Offizielle Karte',
+    'Luftschiff über der Stadt',
+    'Stadtzentrum',
+    'Lobby',
+    'Hauptwelt',
+    'Ufer',
+    'Baseballstadion',
+    'Saison α',
+  ],
+  es: [
+    'Mapa del sitio anterior (sin fecha)',
+    'Mapa oficial',
+    'Dirigible sobre la ciudad',
+    'Centro urbano',
+    'Vestíbulo',
+    'Mundo principal',
+    'Ribera',
+    'Estadio de béisbol',
+    'Temporada α',
+  ],
+  pt: [
+    'Mapa do site antigo (sem data)',
+    'Mapa oficial',
+    'Dirigível sobre a cidade',
+    'Centro da cidade',
+    'Lobby',
+    'Mundo principal',
+    'Orla',
+    'Estádio de beisebol',
+    'Temporada α',
+  ],
+  fr: [
+    'Carte de l’ancien site (date inconnue)',
+    'Carte officielle',
+    'Dirigeable au-dessus de la ville',
+    'Centre-ville',
+    'Accueil',
+    'Monde principal',
+    'Bord de l’eau',
+    'Stade de baseball',
+    'Saison α',
+  ],
+  ru: [
+    'Карта со старого сайта (дата неизвестна)',
+    'Официальная карта',
+    'Дирижабль над городом',
+    'Центр города',
+    'Лобби',
+    'Основной мир',
+    'Набережная',
+    'Бейсбольный стадион',
+    'Сезон α',
+  ],
+}[locale]
+const gallery: Record<string, [string, number, string?][]> = {
+  origin: [
+    ['legacy-scc.png', 2],
+    ['legacy-world-main.png', 3],
+  ],
+  '2022-06-16': [['history/lobby-world.jpg', 4, '2026.12.16']],
+  '2022-07-23': [['history/main-world.jpg', 5, '2026.12.16']],
+  '2026-10': [
+    ['current-world-city-20261015.jpg', 3, '2026.10.15'],
+    ['current-world-stadium-20261015.jpg', 7, '2026.10.15'],
+    ['current-world-waterfront-20261015.jpg', 6, '2026.10.15'],
+    ['world-map-main-20261025.webp', 5, '2026.10.25'],
+  ],
+  '2026-12': [
+    ['history/season-a-world.jpg', 8, '2026.12.16'],
+    ['world-map-season-a-20261025.webp', 8, '2026.10.25'],
+  ],
+}
+const photos = scene ? (gallery[scene] ?? []) : []
+const recording = contributorStoryCopy[locale].recordingLink
+---
+
+{photos.length + videos.length > 0 && (
+  <div class="pictures">
+    {photos.map(([file, label, date]) => {
+      const text = [captions[label], date ? captions[1] : captions[0], date]
+        .filter(Boolean)
+        .join(' · ')
+      return (
+        <a href={'/uploads/' + file} data-photo>
+          <img
+            loading="lazy"
+            width="560"
+            height="320"
+            src={'/uploads/' + file}
+            alt={text}
+          />
+          <span>
+            {text}
+            <Icon name="maximize-2" />
+          </span>
+        </a>
+      )
+    })}
+    {videos.map((id) => (
+      <a href={'https://www.youtube.com/watch?v=' + id} data-film={id}>
+        <img
+          loading="lazy"
+          referrerpolicy="no-referrer"
+          width="480"
+          height="360"
+          src={'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'}
+          alt={recording + ' · YouTube'}
+        />
+        <span>
+          <Icon name="play" />
+          {recording}
+        </span>
+      </a>
+    ))}
+  </div>
+)}
+<style>
+  .pictures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+    gap: 0.6rem;
+    margin: 0.8rem 0;
+    grid-column: 1/-1;
+    width: 100%;
+    min-width: 0;
+  }
+  a {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #122f30;
+    border-radius: 0.7rem;
+    cursor: zoom-in;
+    color: #fff;
+    text-decoration: none;
+  }
+  a[data-film] {
+    cursor: pointer;
+  }
+  a:hover,
+  a:focus-visible {
+    outline: 3px solid #eab936;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+  }
+  span {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    font-weight: 700;
+  }
+  span :global(svg) {
+    flex: none;
+  }
+</style>
