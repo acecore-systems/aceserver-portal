@@ -14,7 +14,15 @@ const { title, rows, locale } = Astro.props
 <section data-records>
   {title && <h5>{title}</h5>}
   {rows.map(({ html, videos, people, date }) => (
-    <div data-search data-period={date.slice(0, 4)}>
+    <div
+      data-search
+      data-period={date.slice(0, 4)}
+      data-record-people={
+        title === undefined && people.length
+          ? JSON.stringify(people)
+          : undefined
+      }
+    >
       {title !== undefined && people.length > 0 && (
         <header>
           <HistoryPeople names={people} />

@@ -87,6 +87,7 @@ const aliases: Record<string, string> = {
   ばもし: 'bamoshi4869',
   taibon0727: '_BE_taibon0727',
   taibon852: '_BE_taibon0727',
+  Master_Yinfe: 'PillowKebap',
 }
 // Only names already used in published credits belong here. Do not use a
 // shared face, case folding or a partial spelling as proof of identity.
