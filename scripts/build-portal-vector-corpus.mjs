@@ -35,6 +35,8 @@ const TARGET_CHUNK_LENGTH = 850
 const MAX_CHUNK_LENGTH = 1200
 const OVERLAP_LENGTH = 120
 const MIN_BLOCK_LENGTH = 12
+const DEFAULT_EXCERPT_LENGTH = 220
+const COMPACT_EXCERPT_LENGTH = 160
 
 const CONTENT_TAGS = new Set([
   'h1',
@@ -104,7 +106,7 @@ export async function buildPortalVectorCorpus({
       .sort()
       .join('\n'),
   ).slice(0, 20)
-  const corpus = {
+  const { corpus, serializedCorpus } = preparePortalCorpusOutput({
     schemaVersion: PORTAL_CORPUS_SCHEMA_VERSION,
     version,
     embedding: {
@@ -123,21 +125,64 @@ export async function buildPortalVectorCorpus({
       [PORTAL_SEARCH_NAMESPACE]: chunks.length,
     },
     chunks,
-  }
-
-  const serializedCorpus = `${JSON.stringify(corpus, null, 2)}\n`
-  const corpusBytes = Buffer.byteLength(serializedCorpus, 'utf8')
-  if (corpusBytes > PORTAL_MAX_CORPUS_BYTES) {
-    throw new Error(
-      `Portal corpus is ${corpusBytes} bytes; the runtime limit is ${PORTAL_MAX_CORPUS_BYTES}.`,
-    )
-  }
+  })
 
   if (write) {
     await writeFile(outputFile, serializedCorpus, 'utf8')
   }
 
   return corpus
+}
+
+export function preparePortalCorpusOutput(corpus) {
+  const serializedCorpus = `${JSON.stringify(corpus)}\n`
+  if (Buffer.byteLength(serializedCorpus, 'utf8') <= PORTAL_MAX_CORPUS_BYTES) {
+    return { corpus, serializedCorpus }
+  }
+
+  // Shorten the duplicated display snippets without changing searchable text or vector IDs.
+  function compact(maxLength) {
+    const compactCorpus = {
+      ...corpus,
+      chunks: corpus.chunks.map((chunk) => ({
+        ...chunk,
+        metadata: {
+          ...chunk.metadata,
+          excerpt: createExcerpt(chunk.metadata.excerpt, maxLength),
+        },
+      })),
+    }
+    const compactOutput = `${JSON.stringify(compactCorpus)}\n`
+    return {
+      corpus: compactCorpus,
+      serializedCorpus: compactOutput,
+      bytes: Buffer.byteLength(compactOutput, 'utf8'),
+    }
+  }
+
+  let best = compact(COMPACT_EXCERPT_LENGTH)
+  if (best.bytes > PORTAL_MAX_CORPUS_BYTES) {
+    best = compact(1)
+    if (best.bytes > PORTAL_MAX_CORPUS_BYTES) {
+      throw new Error(
+        `Portal corpus is ${best.bytes} bytes even with minimal display excerpts; the runtime limit is ${PORTAL_MAX_CORPUS_BYTES}.`,
+      )
+    }
+
+    let lower = 2
+    let upper = COMPACT_EXCERPT_LENGTH - 1
+    while (lower <= upper) {
+      const length = Math.floor((lower + upper) / 2)
+      const candidate = compact(length)
+      if (candidate.bytes <= PORTAL_MAX_CORPUS_BYTES) {
+        best = candidate
+        lower = length + 1
+      } else {
+        upper = length - 1
+      }
+    }
+  }
+  return { corpus: best.corpus, serializedCorpus: best.serializedCorpus }
 }
 
 export function extractPortalSearchDocument(html, htmlFile, distDir) {
@@ -402,10 +447,10 @@ function buildOverlap(blocks) {
   return overlap
 }
 
-function createExcerpt(text) {
+function createExcerpt(text, maxLength = DEFAULT_EXCERPT_LENGTH) {
   const normalized = normalizeText(text)
-  if (normalized.length <= 220) return normalized
-  return `${normalized.slice(0, 219).trimEnd()}…`
+  if (normalized.length <= maxLength) return normalized
+  return `${normalized.slice(0, maxLength - 1).trimEnd()}…`
 }
 
 function getCanonicalPath(htmlDocument, fallbackPath) {

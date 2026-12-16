@@ -1,0 +1,79 @@
+---
+import { badge } from '../data/history-crew'
+interface Props {
+  names: string[]
+  large?: boolean
+}
+const { names, large } = Astro.props
+---
+
+{names.map((name) => {
+  if (name === '→' || name === '·' || name === '21:00')
+    return <span class:list={['separator', { large }]}>{name}</span>
+  const { image, initial, hue } = badge(name)
+  return (
+    <span class:list={['person', { large }]} data-person={name}>
+      {image ? (
+        <img
+          width="32"
+          height="32"
+          loading="lazy"
+          src={image}
+          alt={name}
+          aria-hidden="true"
+        />
+      ) : (
+        <span class="initial" aria-hidden="true" style={`--hue:${hue}`}>
+          {initial}
+        </span>
+      )}
+      {name}
+    </span>
+  )
+})}
+<style>
+  .person,
+  .separator {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.36em;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    font-weight: 800;
+  }
+  .person {
+    color: #183b39;
+    font-size: 0.82rem;
+    padding: 3px 7px 3px 3px;
+    background: #ecf2eb;
+    border-radius: 8px;
+  }
+  .person.large {
+    font-size: inherit;
+    padding: 0;
+    background: transparent;
+    color: inherit;
+  }
+  img,
+  .initial {
+    width: 2em;
+    height: 2em;
+    border-radius: 5px;
+    flex: none;
+    image-rendering: pixelated;
+  }
+  .initial {
+    display: grid;
+    place-items: center;
+    line-height: 1;
+    color: white;
+    background: hsl(var(--hue) 44% 32%);
+    box-shadow:
+      inset 0 3px #ffffff36,
+      inset 0 -3px #0003;
+  }
+  .separator.large {
+    color: inherit;
+    font-size: 1.2em;
+  }
+</style>

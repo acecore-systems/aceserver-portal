@@ -1,0 +1,88 @@
+---
+import { contributorProfiles } from '../data/contributor-story'
+
+interface Props {
+  directory?: string
+}
+
+const { directory } = Astro.props
+const compact = Boolean(directory)
+const Tile = directory ? 'a' : 'span'
+const faces = contributorProfiles.slice(0, compact ? 6 : 12)
+---
+
+<div
+  class:list={['mosaic', { compact }]}
+  aria-hidden={directory ? undefined : true}
+>
+  {faces.map((profile) => (
+    <Tile
+      href={directory ? `${directory}#profile-${profile.id}` : undefined}
+      title={directory ? profile.name : undefined}
+    >
+      <img
+        src={profile.image}
+        width="64"
+        height="64"
+        alt={profile.name}
+        decoding="async"
+      />
+    </Tile>
+  ))}
+</div>
+
+<style>
+  .mosaic {
+    display: grid;
+    width: min(100%, 25rem);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(4px, 1.1vw, 10px);
+    flex-shrink: 0;
+  }
+
+  .compact {
+    width: clamp(4.25rem, 18vw, 8rem);
+    gap: 4px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  :is(span, a) {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    border-radius: 12%;
+    background: var(--tile, #cceeea);
+  }
+
+  :is(span, a):nth-child(4n + 2) {
+    --tile: #ffe2a7;
+  }
+  :is(span, a):nth-child(4n + 3) {
+    --tile: #d8e5ff;
+  }
+  :is(span, a):nth-child(4n + 4) {
+    --tile: #e5d8fa;
+  }
+  :is(span, a):nth-child(5n) {
+    --tile: #f5dbe5;
+  }
+  :is(span, a):nth-child(7n) {
+    --tile: #dcf0c1;
+  }
+
+  a:is(:hover, :focus-visible) {
+    outline: 3px solid #24717a;
+    outline-offset: 1px;
+  }
+  @media (max-width: 32rem) {
+    .compact {
+      width: min(100%, 19rem);
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+  }
+  img {
+    width: 76%;
+    height: auto;
+    image-rendering: pixelated;
+  }
+</style>

@@ -442,8 +442,14 @@ async function validateStories() {
   })
   const japaneseStories = new Map()
 
-  for (const slug of expectedStorySlugs) {
-    const relativePath = `src/content/stories/${slug}.md`
+  // The standalone history keeps the same source hash and link parity checks.
+  const historySlug = 'aceserver-contributors'
+  const sourcePath = (slug, locale) =>
+    slug === historySlug
+      ? `src/data/contributor-history/${locale}.md`
+      : `src/content/stories/${locale === 'ja' ? '' : locale + '/'}${slug}.md`
+  for (const slug of [...expectedStorySlugs, historySlug]) {
+    const relativePath = sourcePath(slug, 'ja')
     const source = normalizeLf(
       await readFile(path.join(root, relativePath), 'utf8'),
     )
@@ -462,7 +468,7 @@ async function validateStories() {
       const pathName = 'src/content/stories/' + slug + '.md'
       return normalStoryBaseline(root, pending, pathName, locale, null) !== null
     })
-    const extra = slugs.filter((slug) => !japaneseStories.has(slug))
+    const extra = slugs.filter((slug) => !expectedStorySlugs.includes(slug))
     if (missing.length || extra.length) {
       fail(
         'src/content/stories/' + locale,
@@ -473,9 +479,12 @@ async function validateStories() {
           ')',
       )
     }
-    for (const slug of slugs.filter((slug) => japaneseStories.has(slug))) {
-      const relativePath = 'src/content/stories/' + locale + '/' + slug + '.md'
-      const originalPath = 'src/content/stories/' + slug + '.md'
+    for (const slug of [
+      ...slugs.filter((slug) => expectedStorySlugs.includes(slug)),
+      historySlug,
+    ]) {
+      const relativePath = sourcePath(slug, locale)
+      const originalPath = sourcePath(slug, 'ja')
       const source = normalizeLf(
         await readFile(path.join(root, relativePath), 'utf8'),
       )
@@ -555,7 +564,7 @@ async function validateStories() {
       }
       // Preserve original Discord handles and event names in this historical record.
       const bodyForLanguageCheck =
-        slug === 'aceserver-contributors'
+        slug === historySlug
           ? body.replaceAll(
               /エント|リンゴポン|ジェスター|ホステッチ|イザイザ|コッカー|あまぎ|新人|セガ|てぃあ|はっくん|ハット卿|はっ|コタ|キツネコ|ゆり|つなぐASF|タケ|センチュリーズ|ハルビィ|セキセイ|山田|ふーや|あすたん/gu,
               '',

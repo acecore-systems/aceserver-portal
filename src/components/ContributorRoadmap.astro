@@ -1,0 +1,73 @@
+---
+import type {
+  roadmapEntries,
+  ContributorStoryCopy,
+} from '../data/contributor-story'
+import Icon from './Icon.astro'
+interface Props {
+  item: (typeof roadmapEntries)[number]
+  copy: ContributorStoryCopy
+}
+const {
+  item: { id, state, source },
+  copy,
+} = Astro.props
+const entry = copy.roadmapDetails[id]
+const icons = {
+  postponed: 'pause',
+  mentioned: 'messages-square',
+  proposals: 'lightbulb',
+  planned: 'signpost',
+}
+---
+
+<div class="roadmap-item" data-search data-state={state}>
+  <div class="stage">
+    <Icon name={icons[state]} />
+    {copy.status[state]}
+  </div>
+  <h4>{entry.title}</h4>
+  <p>{entry.description}</p>
+  <a href={source}>
+    {entry.link} <Icon name="arrow-up-right" />
+  </a>
+</div>
+<style>
+  .roadmap-item {
+    padding: 0.65rem 0.15rem;
+    overflow-wrap: anywhere;
+  }
+  .stage,
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+  .stage {
+    background: #d2ece6;
+    color: #124f45;
+    padding: 0.28rem 0.68rem;
+    border-radius: 1rem;
+  }
+  [data-state='postponed'] .stage {
+    background: #ffdfa0;
+    color: #76400a;
+  }
+  h4 {
+    font-weight: 900;
+    font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+    margin: 0.45rem 0;
+    color: #143d4e;
+  }
+  p {
+    line-height: 1.8;
+    margin: 0.55rem 0;
+  }
+  a {
+    color: #12606c;
+    text-decoration: underline;
+    text-underline-offset: 0.16rem;
+  }
+</style>

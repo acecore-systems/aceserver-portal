@@ -2,6 +2,13 @@
 import type { LinkItem, PortalPage, PortalSection } from '../types'
 import { getSkinMakerUi } from '../data/skin-maker-ui'
 import { PORTAL_DISCORD_INVITE } from '../data/discord'
+import {
+  contributorsPageCopy,
+  contributorsPath,
+} from '../data/contributors-page'
+import { contributorStoryCopy, roadmapEntries } from '../data/contributor-story'
+import { mapCopy } from '../data/contributor-map'
+import ContributorMosaic from './ContributorMosaic.astro'
 import { localizePath, type Locale } from '../i18n/config'
 import { getUi } from '../i18n/translations'
 import { externalLinkAttrs } from '../utils/links'
@@ -104,17 +111,9 @@ const wikiCta = getSection('hero') ?? fallbackWikiCta
 const heroImage = overview.image ?? '/uploads/current-world-city-20261015.jpg'
 const heroJoinButton = joinCta.ctaButton ?? fallbackJoinButton
 const heroWikiButton = wikiCta.ctaButton ?? fallbackWikiButton
-const contributorLabels: Record<Locale, string> = {
-  ja: '支えてきた人たちを見る',
-  en: 'Meet the people who supported Aceserver',
-  'zh-cn': '认识支持Aceserver的人们',
-  es: 'Conoce a quienes han apoyado Aceserver',
-  pt: 'Conheça quem apoiou o Aceserver',
-  fr: 'Découvrir les personnes qui ont soutenu Aceserver',
-  ko: '함께 만들어 온 사람들 보기',
-  de: 'Die Menschen hinter Aceserver kennenlernen',
-  ru: 'Узнать о людях, поддержавших Aceserver',
-}
+const contributorPath = localizePath(locale, contributorsPath)
+const panelCopy = contributorStoryCopy[locale]
+const contributorCopy = contributorsPageCopy[locale]
 const alphaLogo = '/uploads/alpha-kun.png'
 const multiplayerGuidePath = localizePath(
   locale,
@@ -188,13 +187,28 @@ const multiplayerGuidePath = localizePath(
         {ui.homeMultiplayerGuide}
         <Icon name="chevron-right" />
       </a>
-      <a
-        class="crossplay-guide"
-        href={localizePath(locale, '/stories/aceserver-contributors/')}
-      >
-        {contributorLabels[locale]}
-        <Icon name="chevron-right" />
-      </a>
+    </div>
+  </div>
+  <div class="contributors-teaser">
+    <ContributorMosaic directory={contributorPath} />
+    <div>
+      <h2>
+        <a href={contributorPath}>
+          {contributorCopy.title}
+          <Icon name="chevron-right" />
+        </a>
+      </h2>
+      <div class="panel-links">
+        <a href={`${contributorPath}#history`}>
+          <Icon name="route" />
+          {mapCopy[locale].map}
+        </a>
+        <a href={`${contributorPath}#roadmap`}>
+          <Icon name="map" />
+          {panelCopy.roadmap}
+          <b>{roadmapEntries.length}</b>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -345,6 +359,76 @@ const multiplayerGuidePath = localizePath(
   .crossplay-guide:focus-visible {
     outline: 4px solid #0862c4;
     outline-offset: 3px;
+  }
+
+  .contributors-teaser {
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 2.3vw, 24px);
+    width: min(100%, 38rem);
+    margin-top: 24px;
+    padding: clamp(10px, 2.5vw, 22px);
+    border: 2px solid #1e1710;
+    border-radius: 12px;
+    background: #f7faf2;
+    color: #15283c;
+    text-decoration: none;
+    box-shadow: 0 4px 0 #1e17103d;
+  }
+
+  .contributors-teaser > div {
+    min-width: 0;
+  }
+  .contributors-teaser h2 {
+    margin: 0 0 6px;
+    font-size: clamp(1rem, 2.3vw, 1.5rem);
+    font-weight: 900;
+  }
+  .contributors-teaser a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: inherit;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  .contributors-teaser a:hover {
+    text-decoration: underline;
+  }
+  .contributors-teaser :global(svg) {
+    width: 1.2em;
+    flex-shrink: 0;
+  }
+  .panel-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .panel-links a {
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    background: #d9efda;
+    color: #195138;
+  }
+  .panel-links a:last-child {
+    background: #dcedff;
+    color: #174e81;
+  }
+  .panel-links b {
+    background: white;
+    border-radius: 6px;
+    padding-inline: 5px;
+  }
+  @media (max-width: 32rem) {
+    .contributors-teaser {
+      flex-direction: column;
+      text-align: center;
+    }
+    .panel-links {
+      justify-content: center;
+    }
   }
 
   .cta-grid {
