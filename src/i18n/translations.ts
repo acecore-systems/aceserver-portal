@@ -274,7 +274,7 @@ export const JA_UI: UiCopy = {
 
 const en: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix: 'Official portal for the free public Minecraft server',
     homeTitleParts: ['Ace', 'server'],
@@ -428,6 +428,7 @@ const en: LocaleTranslation = {
     '/youtube-search-aceserver/': 'Videos',
     '/world-map/': 'Map',
     '/stories/': 'Articles',
+    '/contributors/': 'History',
     '/alpha-diary/': 'Picture diary',
     '/skin-maker/': 'Skin Maker',
     'https://acecore.net': 'Acecore',
@@ -550,7 +551,7 @@ const en: LocaleTranslation = {
 
 const zhCn: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix: '免费公开 Minecraft 服务器官方门户',
     homeTitleParts: ['Ace', 'server'],
@@ -696,6 +697,7 @@ const zhCn: LocaleTranslation = {
     '/youtube-search-aceserver/': '视频',
     '/world-map/': '地图',
     '/stories/': '文章',
+    '/contributors/': '历程',
     '/alpha-diary/': '图画日记',
     '/skin-maker/': '皮肤制作器',
     'https://acecore.net': 'Acecore',
@@ -812,7 +814,7 @@ const zhCn: LocaleTranslation = {
 
 const es: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix:
       'Portal oficial del servidor público gratuito de Minecraft',
@@ -963,6 +965,7 @@ const es: LocaleTranslation = {
     '/youtube-search-aceserver/': 'Vídeos',
     '/world-map/': 'Mapa',
     '/stories/': 'Artículos',
+    '/contributors/': 'Historia',
     '/alpha-diary/': 'Diario ilustrado',
     '/skin-maker/': 'Creador de skins',
     'https://acecore.net': 'Acecore',
@@ -1085,7 +1088,7 @@ const es: LocaleTranslation = {
 
 const pt: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix: 'Portal oficial do servidor público gratuito de Minecraft',
     homeTitleParts: ['Ace', 'server'],
@@ -1236,6 +1239,7 @@ const pt: LocaleTranslation = {
     '/youtube-search-aceserver/': 'Vídeos',
     '/world-map/': 'Mapa',
     '/stories/': 'Artigos',
+    '/contributors/': 'História',
     '/alpha-diary/': 'Diário ilustrado',
     '/skin-maker/': 'Criador de skins',
     'https://acecore.net': 'Acecore',
@@ -1358,7 +1362,7 @@ const pt: LocaleTranslation = {
 
 const fr: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix: 'Portail officiel du serveur Minecraft public et gratuit',
     homeTitleParts: ['Ace', 'server'],
@@ -1508,6 +1512,7 @@ const fr: LocaleTranslation = {
     '/youtube-search-aceserver/': 'Vidéos',
     '/world-map/': 'Carte',
     '/stories/': 'Articles',
+    '/contributors/': 'Historique',
     '/alpha-diary/': 'Journal illustré',
     '/skin-maker/': 'Créateur de skins',
     'https://acecore.net': 'Acecore',
@@ -1630,7 +1635,7 @@ const fr: LocaleTranslation = {
 
 const ko: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix: '무료 공개 Minecraft 서버 공식 포털',
     homeTitleParts: ['Ace', 'server'],
@@ -1781,6 +1786,7 @@ const ko: LocaleTranslation = {
     '/youtube-search-aceserver/': '동영상',
     '/world-map/': '지도',
     '/stories/': '기사',
+    '/contributors/': '연혁',
     '/alpha-diary/': '그림일기',
     '/skin-maker/': '스킨 메이커',
     'https://acecore.net': 'Acecore',
@@ -1903,7 +1909,7 @@ const ko: LocaleTranslation = {
 
 const de: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix:
       'Offizielles Portal des kostenlosen öffentlichen Minecraft-Servers',
@@ -2058,6 +2064,7 @@ const de: LocaleTranslation = {
     '/youtube-search-aceserver/': 'Videos',
     '/world-map/': 'Karte',
     '/stories/': 'Artikel',
+    '/contributors/': 'Geschichte',
     '/alpha-diary/': 'Bildertagebuch',
     '/skin-maker/': 'Skin-Ersteller',
     'https://acecore.net': 'Acecore',
@@ -2180,7 +2187,7 @@ const de: LocaleTranslation = {
 
 const ru: LocaleTranslation = {
   sourceHash:
-    'sha256:e9df2ee965e7708cbd83ba5d3f8db942ccc1cada8e002c1d17b029cc0e32cdd0',
+    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
   ui: {
     siteTitleSuffix:
       'Официальный портал бесплатного публичного сервера Minecraft',
@@ -2330,6 +2337,7 @@ const ru: LocaleTranslation = {
     '/youtube-search-aceserver/': 'Видео',
     '/world-map/': 'Карта',
     '/stories/': 'Статьи',
+    '/contributors/': 'История',
     '/alpha-diary/': 'Дневник',
     '/skin-maker/': 'Редактор скинов',
     'https://acecore.net': 'Acecore',

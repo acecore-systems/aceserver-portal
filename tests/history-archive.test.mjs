@@ -62,6 +62,25 @@ test('Japanese archive preserves roles and sources and consolidates public label
       )
     }
   }
+  assert.equal(byName.get('entoYamKalRZO64'), 'NocolorMercury80')
+  assert.equal(byName.get('エント'), 'NocolorMercury80')
+  assert.ok(!byName.has('entoYam') && !byName.has('nocolormercury80'))
+  assert.ok(
+    events.some(
+      (e) =>
+        e.kind === 'activity' &&
+        e.anchor === 'event-timeTrialRulesOisiisyouyu' &&
+        e.people.includes('entoYamKalRZO64') &&
+        e.summary.includes('entoYamKalRZO64'),
+    ),
+  )
+  assert.ok(
+    events.some(
+      (e) =>
+        e.anchor === 'event-circuitBuildingIdeas' &&
+        e.people.includes('NocolorMercury80'),
+    ),
+  )
   assert.equal(byName.get('Master_Yinfe'), 'PillowKebap')
   assert.ok(!byName.has('Master') && !byName.has('マスター'))
   const activities = events.filter(

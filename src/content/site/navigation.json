@@ -21,6 +21,11 @@
       "icon": "book-open"
     },
     {
+      "text": "沿革",
+      "href": "/contributors/",
+      "icon": "route"
+    },
+    {
       "text": "絵日記",
       "href": "/alpha-diary/",
       "icon": "notebook-pen"

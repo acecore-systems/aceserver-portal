@@ -477,6 +477,9 @@ const isCurrentNavigationItem = (href: string) =>
       right: 12px;
       left: 12px;
       display: grid;
+      max-block-size: calc(100dvh - 85px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
       gap: 8px;
       border: 2px solid rgba(255, 216, 77, 0.72);
       border-radius: 12px;
