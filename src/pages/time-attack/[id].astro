@@ -1,0 +1,31 @@
+---
+import TimeAttackCoursePage from '../../components/TimeAttackCoursePage.astro'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import { timeAttackCourses } from '../../data/content'
+
+export function getStaticPaths() {
+  return timeAttackCourses.map((course) => ({
+    params: { id: course.id },
+    props: { course },
+  }))
+}
+
+interface Props {
+  course: (typeof timeAttackCourses)[number]
+}
+
+const { course } = Astro.props
+const image = course.screenshots?.[0] ?? course.map
+---
+
+<BaseLayout
+  locale="ja"
+  title={`${course.name}のタイムアタック`}
+  description={course.description}
+  image={image?.src}
+  imageAlt={image?.alt}
+  plainBackground
+  availableLocales={['ja']}
+>
+  <TimeAttackCoursePage course={course} />
+</BaseLayout>

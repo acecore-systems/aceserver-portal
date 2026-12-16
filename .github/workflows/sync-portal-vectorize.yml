@@ -35,12 +35,15 @@ jobs:
     name: Reconcile production index with the public portal
     if: >-
       vars.ACESERVER_PORTAL_VECTORIZE_SYNC_ENABLED == 'true' &&
+      (vars.PORTAL_BGE_SYNC_ENABLED != 'false' || vars.PORTAL_VOYAGE_SYNC_ENABLED == 'true') &&
       github.ref == 'refs/heads/main' &&
       !(github.event_name == 'workflow_dispatch' && inputs.voyage_probe == true) &&
       (
         (github.event_name == 'check_run' &&
           github.event.check_run.name == 'Cloudflare Pages' &&
           github.event.check_run.app.id == 85455 &&
+          (!github.event.check_run.check_suite.head_branch ||
+            github.event.check_run.check_suite.head_branch == 'main') &&
           github.event.check_run.conclusion == 'success') ||
         github.event_name == 'schedule' ||
         github.event_name == 'workflow_dispatch'

@@ -413,6 +413,8 @@ for (const locale of LOCALES) {
     knownRoutes.add(localePath(locale, `/stories/${slug}/`))
   }
 }
+// タイムアタックは日本語のみ（validate-content.mjs と同じ扱い）。トップのレース記録から内部リンクされる。
+knownRoutes.add('/time-attack/')
 
 for (const locale of LOCALES) {
   const storySlugs = storySlugsByLocale.get(locale)

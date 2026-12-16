@@ -1,0 +1,14 @@
+---
+import TimeAttackCourseList from '../../components/TimeAttackCourseList.astro'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+---
+
+<BaseLayout
+  locale="ja"
+  title="タイムアタック"
+  description="エースサーバーのタイムアタックのコース一覧です。コースごとの総合 1 位の記録と参加者数を確認できます。"
+  plainBackground
+  availableLocales={['ja']}
+>
+  <TimeAttackCourseList />
+</BaseLayout>

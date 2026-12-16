@@ -28,9 +28,13 @@ function addXDefaultAlternates(xml, file) {
     const ownJapaneseStory = block.match(
       /<loc>(https:\/\/[^/<]+\/stories\/[a-z0-9_-]+\/)<\/loc>/u,
     )?.[1]
+    // タイムアタックは日本語のみのページで、sitemap に言語別 link が付かない。
+    const ownJapaneseTimeAttack = block.match(
+      /<loc>(https:\/\/[^/<]+\/time-attack\/(?:[^/<]+\/)?)<\/loc>/u,
+    )?.[1]
     const href = japaneseAlternate
       ? attributeValue(japaneseAlternate, 'href')
-      : ownJapaneseStory
+      : (ownJapaneseStory ?? ownJapaneseTimeAttack)
     if (!href) {
       throw new Error(`${file}: Japanese alternate is missing from a URL entry`)
     }

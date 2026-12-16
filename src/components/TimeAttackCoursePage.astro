@@ -1,0 +1,289 @@
+---
+import type { timeAttackCourses } from '../data/content'
+import { leadText, splitParagraphs } from '../scripts/time-attack-format'
+import PageHero from './PageHero.astro'
+import TimeAttackCarousel from './TimeAttackCarousel.astro'
+import TimeAttackWrHistory from './TimeAttackWrHistory.astro'
+
+interface Props {
+  course: (typeof timeAttackCourses)[number]
+}
+
+const { course } = Astro.props
+const paragraphs = splitParagraphs(course.description)
+const lead =
+  leadText(course.description) || 'タイムアタックのコース情報と記録です。'
+const screenshots = course.screenshots ?? []
+---
+
+<PageHero title={course.name} eyebrow="タイムアタック" lead={lead} />
+
+<section
+  class="ta-course"
+  data-time-attack-course
+  data-course-id={course.id}
+  aria-label="コースの詳細"
+>
+  {screenshots.length > 0 && (
+    <TimeAttackCarousel images={screenshots} label="スクリーンショット" />
+  )}
+
+  {course.map && (
+    <section class="ta-block" aria-labelledby="ta-map-title">
+      <h2 id="ta-map-title">マップ</h2>
+      <figure class="ta-map">
+        <img
+          src={course.map.src}
+          alt={course.map.alt}
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+    </section>
+  )}
+
+  <section class="ta-block" aria-labelledby="ta-description-title">
+    <h2 id="ta-description-title">コースの説明</h2>
+    <div class="ta-description">
+      {paragraphs.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+    </div>
+  </section>
+
+  <section class="ta-block" aria-labelledby="ta-ranking-title">
+    <h2 id="ta-ranking-title">総合ランキング</h2>
+    <p class="ta-status" data-ta-status role="status" aria-live="polite">
+      記録を読み込んでいます…
+    </p>
+    <div
+      class="ta-table-wrap"
+      data-ta-ranking-wrap
+      role="region"
+      tabindex="0"
+      aria-labelledby="ta-ranking-title"
+      hidden
+    >
+      <p class="ta-hint">
+        プレイヤーを選ぶと、区間ごとの自己ベストと区間最速との差を表示します。
+      </p>
+      <table class="ta-table" aria-labelledby="ta-ranking-title">
+        <thead>
+          <tr>
+            <th scope="col">順位</th>
+            <th scope="col">プレイヤー</th>
+            <th scope="col">タイム</th>
+            <th scope="col">記録日</th>
+          </tr>
+        </thead>
+        <tbody data-ta-ranking></tbody>
+      </table>
+    </div>
+    <noscript>
+      <p class="ta-hint">記録の表示には JavaScript が必要です。</p>
+    </noscript>
+  </section>
+
+  <TimeAttackWrHistory courseId={course.id} />
+
+  <section class="ta-block" aria-labelledby="ta-segments-title">
+    <h2 id="ta-segments-title">区間ごとの最速記録</h2>
+    <div
+      class="ta-table-wrap"
+      data-ta-segments-wrap
+      role="region"
+      tabindex="0"
+      aria-labelledby="ta-segments-title"
+      hidden
+    >
+      <table class="ta-table" aria-labelledby="ta-segments-title">
+        <thead>
+          <tr>
+            <th scope="col">区間</th>
+            <th scope="col">最速タイム</th>
+            <th scope="col">記録者</th>
+          </tr>
+        </thead>
+        <tbody data-ta-segments></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section
+    class="ta-block"
+    data-ta-player-panel
+    aria-labelledby="ta-player-title"
+    hidden
+  >
+    <h2 id="ta-player-title" data-ta-player-title>
+      プレイヤーの区間記録
+    </h2>
+    <p class="ta-player-summary" data-ta-player-summary></p>
+    <div
+      class="ta-table-wrap"
+      role="region"
+      tabindex="0"
+      aria-labelledby="ta-player-title"
+    >
+      <table class="ta-table" aria-labelledby="ta-player-title">
+        <thead>
+          <tr>
+            <th scope="col">区間</th>
+            <th scope="col">自己ベスト</th>
+            <th scope="col">区間最速との差</th>
+          </tr>
+        </thead>
+        <tbody data-ta-player></tbody>
+      </table>
+    </div>
+  </section>
+</section>
+
+<script>
+  import { initTimeAttackCourse } from '../scripts/time-attack'
+  document
+    .querySelectorAll<HTMLElement>('[data-time-attack-course]')
+    .forEach((root) => initTimeAttackCourse(root))
+</script>
+
+<style>
+  .ta-course {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 44px 22px 64px;
+    color: #302619;
+  }
+  .ta-block {
+    margin: 0 0 44px;
+  }
+  .ta-block h2 {
+    margin: 0 0 16px;
+    padding-left: 12px;
+    border-left: 6px solid #ffd84d;
+    font-size: 1.25rem;
+    font-weight: 900;
+    line-height: 1.4;
+  }
+  .ta-map {
+    margin: 0;
+    overflow: hidden;
+    border: 2px solid #1e1710;
+    border-radius: 14px;
+    background: #fffdf5;
+  }
+  .ta-map img {
+    width: 100%;
+    height: auto;
+  }
+  .ta-description p {
+    margin: 0 0 1em;
+    font-size: 0.95rem;
+    line-height: 1.9;
+    white-space: pre-line;
+  }
+  .ta-description p:last-child {
+    margin-bottom: 0;
+  }
+  .ta-status {
+    margin: 0 0 12px;
+    color: #5b4a33;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .ta-hint {
+    margin: 0 0 12px;
+    color: #5b4a33;
+    font-size: 0.82rem;
+    line-height: 1.7;
+  }
+  .ta-player-summary {
+    margin: 0 0 12px;
+    font-weight: 800;
+  }
+  .ta-table-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+  }
+  .ta-table-wrap:focus-visible {
+    outline: 3px solid #257f89;
+    outline-offset: 3px;
+  }
+  .ta-table {
+    min-width: 34rem;
+    margin: 0;
+  }
+  .ta-table :global(td) {
+    padding: 12px 14px;
+    vertical-align: middle;
+  }
+  .ta-table :global(tr.is-selected td) {
+    background: #fff6d6;
+  }
+  .ta-table :global(.ta-rank) {
+    font-weight: 900;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .ta-table :global(.ta-time),
+  .ta-table :global(.ta-diff) {
+    font-weight: 800;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .ta-table :global(.ta-date) {
+    white-space: nowrap;
+    font-size: 0.9em;
+  }
+  .ta-table :global(.ta-head) {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+  }
+  .ta-table :global(.ta-player-name) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-weight: 800;
+  }
+  .ta-table :global(.ta-player) {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 44px;
+    padding: 6px 10px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .ta-table :global(.ta-player:hover) {
+    background: #fff0b8;
+  }
+  .ta-table :global(.ta-player[aria-pressed='true']) {
+    border-color: #302619;
+    background: #302619;
+    color: #fffdf5;
+  }
+  .ta-table :global(.ta-player:focus-visible) {
+    outline: 3px solid #257f89;
+    outline-offset: 2px;
+  }
+  .ta-table :global(.ta-player-name) {
+    color: inherit;
+  }
+  @media (max-width: 650px) {
+    .ta-course {
+      padding: 26px 14px 40px;
+    }
+    .ta-block {
+      margin-bottom: 36px;
+    }
+  }
+</style>

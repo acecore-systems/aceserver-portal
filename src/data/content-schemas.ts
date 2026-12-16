@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import { isGalleryMapLocation } from '../lib/map-location.ts'
+import { TIME_ATTACK_COURSE_ID_PATTERN } from './time-attack-id.ts'
 
 const linkItemSchema = z
   .object({
@@ -246,6 +247,55 @@ export const portalAnnouncementsSchema = z
   })
   .strict()
 
+// CMS の他の JSON と同じく、NUL・DEL・孤立サロゲートを含む文字列を拒否する。
+const timeAttackText = z
+  .string()
+  .trim()
+  .refine(
+    (value) => !/[\u0000\u007f\ud800-\udfff]/u.test(value),
+    '不正な制御文字またはUnicodeが含まれています。',
+  )
+
+const timeAttackImageSchema = z
+  .object({
+    src: z
+      .string()
+      .regex(/^\/uploads\/time-attack\/[a-zA-Z0-9_./-]+$/u)
+      .refine((value) => !value.includes('..')),
+    alt: timeAttackText.min(1),
+  })
+  .strict()
+
+const timeAttackCourseSchema = z
+  .object({
+    id: z.string().regex(TIME_ATTACK_COURSE_ID_PATTERN),
+    name: timeAttackText.min(1).max(60),
+    description: timeAttackText.min(1).max(4000),
+    map: timeAttackImageSchema.optional(),
+    screenshots: z.array(timeAttackImageSchema).max(12).optional(),
+  })
+  .strict()
+
+export const portalTimeAttackSchema = z
+  .object({
+    courses: z.array(timeAttackCourseSchema).max(50),
+  })
+  .strict()
+  .superRefine((timeAttack, context) => {
+    if (
+      new Set(timeAttack.courses.map(({ id }) => id)).size !==
+      timeAttack.courses.length
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['courses'],
+        message: 'IDは重複できません。',
+      })
+    }
+  })
+
+export type PortalTimeAttackCourse = z.infer<typeof timeAttackCourseSchema>
+
 const PAGE_PATHS = new Set([
   'src/content/pages/top.json',
   'src/content/pages/world-map.json',
@@ -309,6 +359,11 @@ export function validatePortalContentFile(
     )
   }
 
+  // 画像パスとコース ID の制約は portalTimeAttackSchema で検証済み。
+  if (path === 'src/content/site/time-attack.json') {
+    return { ok: true }
+  }
+
   return validateAnnouncements(
     parsed.data as z.infer<typeof portalAnnouncementsSchema>,
   )
@@ -320,6 +375,8 @@ function getSchema(path: string): z.ZodType | null {
   if (path === 'src/content/site/navigation.json') return portalNavigationSchema
   if (path === 'src/content/site/announcements.json')
     return portalAnnouncementsSchema
+  if (path === 'src/content/site/time-attack.json')
+    return portalTimeAttackSchema
 
   return null
 }

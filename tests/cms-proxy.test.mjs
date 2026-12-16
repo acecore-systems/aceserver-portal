@@ -318,6 +318,75 @@ test('Astroと共有するschemaで必須配列・enum・未知key・section固�
   }
 })
 
+test('タイムアタックのCMS JSONは画像パスとコースIDの許可範囲だけを受理する', () => {
+  const timeAttackPath = 'src/content/site/time-attack.json'
+  const encode = (value) =>
+    Buffer.from(JSON.stringify(value)).toString('base64')
+  const course = {
+    id: 'spring-circuit',
+    name: '春のサーキット',
+    description: '1行目\n\n段落',
+    map: { src: '/uploads/time-attack/spring-map.png', alt: 'コース全体図' },
+    screenshots: [
+      { src: '/uploads/time-attack/spring-1.png', alt: 'スタート地点' },
+    ],
+  }
+
+  assert.equal(
+    validateCmsAddition(timeAttackPath, encode({ courses: [] })).ok,
+    true,
+  )
+  assert.equal(
+    validateCmsAddition(
+      timeAttackPath,
+      encode({
+        courses: [course, { id: '夏_コース-2', name: '夏', description: 'x' }],
+      }),
+    ).ok,
+    true,
+  )
+  assert.equal(
+    isAllowedCmsWritePath('public/uploads/time-attack/spring-map.png'),
+    true,
+  )
+
+  for (const value of [
+    { courses: [{ ...course, id: 'bad/id' }] },
+    { courses: [course, course] },
+    {
+      courses: [
+        { ...course, map: { src: '/uploads/stories/x.png', alt: 'x' } },
+      ],
+    },
+    {
+      courses: [
+        { ...course, map: { src: '/uploads/time-attack/../x.png', alt: 'x' } },
+      ],
+    },
+    {
+      courses: [
+        {
+          ...course,
+          screenshots: [{ src: 'https://example.com/x.png', alt: 'x' }],
+        },
+      ],
+    },
+    {
+      courses: [
+        { ...course, map: { src: '/uploads/time-attack/x.png', alt: ' ' } },
+      ],
+    },
+    { courses: [{ ...course, name: 'x\u0000y' }] },
+    { courses: [{ ...course, description: 'd\u007f' }] },
+  ]) {
+    assert.equal(
+      validateCmsAddition(timeAttackPath, encode(value)).ok,
+      false,
+      JSON.stringify(value),
+    )
+  }
+})
+
 test('CMS設定で公開したfolderとfileがproxyの許可範囲に収まる', async () => {
   const config = await readFile(
     new URL('../public/admin/config.yml', import.meta.url),

@@ -3,6 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import { validatePortalContentFile } from '../src/data/content-schemas.ts'
+import { TIME_ATTACK_COURSE_ID_PATTERN } from '../src/data/time-attack-id.ts'
 import { extractStoryMarkdownTargets } from './markdown-targets.mjs'
 
 const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)))
@@ -231,6 +232,8 @@ async function validatePages() {
     routes.add(localizedRoute(locale, '/skin-maker/'))
     routes.add(localizedRoute(locale, '/skin-maker/store/'))
   }
+  // タイムアタックは日本語のみ。
+  routes.add('/time-attack/')
   const slugs = new Set()
 
   for (const file of pageFiles) {
@@ -551,6 +554,57 @@ async function validateSiteConfig(routes) {
   }
 }
 
+async function validateTimeAttack() {
+  const scope = 'src/content/site/time-attack.json'
+  const timeAttack = await readJson(scope)
+  if (!isRecord(timeAttack) || !Array.isArray(timeAttack.courses)) {
+    fail(scope, 'courses must be an array')
+    return
+  }
+
+  const ids = new Set()
+  for (const [index, course] of timeAttack.courses.entries()) {
+    const courseScope = `${scope}.courses[${index}]`
+    if (!isRecord(course)) {
+      fail(courseScope, 'course must be an object')
+      continue
+    }
+
+    if (typeof course.id !== 'string') {
+      fail(courseScope, 'id must be a string')
+    } else {
+      if (!TIME_ATTACK_COURSE_ID_PATTERN.test(course.id)) {
+        fail(courseScope, `id does not match the course ID rule (${course.id})`)
+      }
+      if (ids.has(course.id)) {
+        fail(courseScope, `duplicate id "${course.id}"`)
+      }
+      ids.add(course.id)
+    }
+
+    if (course.map !== undefined) {
+      await validateTimeAttackImage(`${courseScope}.map`, course.map)
+    }
+    if (Array.isArray(course.screenshots)) {
+      for (const [imageIndex, image] of course.screenshots.entries()) {
+        await validateTimeAttackImage(
+          `${courseScope}.screenshots[${imageIndex}]`,
+          image,
+        )
+      }
+    }
+  }
+}
+
+async function validateTimeAttackImage(scope, image) {
+  if (!isRecord(image)) {
+    fail(scope, 'image must be an object')
+    return
+  }
+
+  await validateLocalImage(`${scope}.src`, image.src)
+}
+
 async function validateCmsConfig() {
   const scope = 'public/admin/config.yml'
   const config = await readFile(path.join(root, scope), 'utf8')
@@ -692,6 +746,7 @@ async function validateCmsConfig() {
 const routes = await validatePages()
 await validateStories(routes)
 await validateSiteConfig(routes)
+await validateTimeAttack()
 await validateCmsConfig()
 
 if (errors.length > 0) {

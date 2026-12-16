@@ -1,13 +1,20 @@
 import { getCollection } from 'astro:content'
 import type { PortalPage } from '../types'
+import type { PortalTimeAttackCourse } from './content-schemas.ts'
 
-const [settingsEntries, navigationEntries, announcementEntries, pageEntries] =
-  await Promise.all([
-    getCollection('settings'),
-    getCollection('navigation'),
-    getCollection('announcements'),
-    getCollection('pages'),
-  ])
+const [
+  settingsEntries,
+  navigationEntries,
+  announcementEntries,
+  pageEntries,
+  timeAttackEntries,
+] = await Promise.all([
+  getCollection('settings'),
+  getCollection('navigation'),
+  getCollection('announcements'),
+  getCollection('pages'),
+  getCollection('timeAttack'),
+])
 
 function getSingleEntry<T>(entries: T[], collectionName: string): T {
   if (entries.length !== 1) {
@@ -32,6 +39,11 @@ export const announcements = getSingleEntry(
 )
   .data.items.filter((announcement) => announcement.enabled !== false)
   .sort((a, b) => (a.order ?? 100) - (b.order ?? 100))
+
+export const timeAttackCourses: PortalTimeAttackCourse[] = getSingleEntry(
+  timeAttackEntries,
+  'timeAttack',
+).data.courses
 
 export function getPageBySlug(slug: string): PortalPage | undefined {
   return pages.find((page) => page.slug === slug)

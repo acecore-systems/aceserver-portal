@@ -429,7 +429,7 @@ test('AI edits use the exact current PNG with masked face data and fit the exist
       selection: { part: 'head', layer: 'outer' },
     })
     const body = {
-      model: 'muse-ember-1.0',
+      model: 'muse-ember-1.1',
       ...modelInput(request),
       reasoning_effort: effort,
     }
@@ -466,7 +466,7 @@ test('AI edits use the exact current PNG with masked face data and fit the exist
 })
 
 test('legacy OpenAI consent and invalid requests never reach Meta', async (t) => {
-  const body = { model: 'muse-ember-1.0', ...modelInput(input()) }
+  const body = { model: 'muse-ember-1.1', ...modelInput(input()) }
   let calls = 0
   t.mock.method(globalThis, 'fetch', async () => {
     calls++
@@ -501,7 +501,7 @@ test('previous worker rejects new Meta requests before its OpenAI fetch', async 
     new Request('https://skin-openai.internal/v1/chat', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ model: 'muse-ember-1.0', ...modelInput(input()) }),
+      body: JSON.stringify({ model: 'muse-ember-1.1', ...modelInput(input()) }),
     }),
     { OPENAI_API_KEY_STORE: { get: async () => 'synthetic-test-key' } },
   )

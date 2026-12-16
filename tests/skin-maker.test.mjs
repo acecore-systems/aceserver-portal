@@ -307,7 +307,7 @@ test('中央の設計モデルがPortalとブリッジを通り、明示モデ�
       },
     },
   }
-  const request = (method, override = {}) =>
+  const request = (method, override = {}, ip = '192.0.2.1') =>
     onRequest({
       env: { ...env, ...override },
       request: new Request('https://asv.acecore.net/api/skin-maker', {
@@ -315,7 +315,7 @@ test('中央の設計モデルがPortalとブリッジを通り、明示モデ�
         headers: {
           origin: 'https://asv.acecore.net',
           'content-type': 'application/json',
-          'cf-connecting-ip': '192.0.2.1',
+          'cf-connecting-ip': ip,
         },
         ...(method === 'POST' ? { body: JSON.stringify(create()) } : {}),
       }),
@@ -324,7 +324,15 @@ test('中央の設計モデルがPortalとブリッジを通り、明示モデ�
   const status = await request('GET')
   assert.equal((await status.json()).enabled, true)
   assert.equal((await request('POST')).status, 200)
-  assert.deepEqual(upstreamModels, ['fixture-meta-design-v2'])
+  assert.equal(
+    (await request('POST', { SKIN_AI_MODEL: 'muse-ember-1.0' }, '192.0.2.2'))
+      .status,
+    200,
+  )
+  assert.deepEqual(upstreamModels, [
+    'fixture-meta-design-v2',
+    'fixture-meta-design-v2',
+  ])
 
   const legacy = await service.fetch('https://skin-openai.internal/v1/chat', {
     method: 'POST',
@@ -332,6 +340,7 @@ test('中央の設計モデルがPortalとブリッジを通り、明示モデ�
     body: JSON.stringify({ model: 'muse-ember-1.0', ...modelInput(create()) }),
   })
   assert.equal(legacy.status, 200)
+  assert.deepEqual(upstreamModels, Array(3).fill('fixture-meta-design-v2'))
   const invalid = await service.fetch('https://skin-openai.internal/v1/chat', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
@@ -346,8 +355,8 @@ test('中央の設計モデルがPortalとブリッジを通り、明示モデ�
   const unavailable = await request('GET')
   assert.equal((await unavailable.json()).enabled, false)
   const pinned = await request('GET', { SKIN_AI_MODEL: 'muse-ember-1.0' })
-  assert.equal((await pinned.json()).enabled, true)
-  assert.deepEqual(upstreamModels, ['fixture-meta-design-v2', 'muse-ember-1.0'])
+  assert.equal((await pinned.json()).enabled, false)
+  assert.deepEqual(upstreamModels, Array(3).fill('fixture-meta-design-v2'))
 })
 
 test('API fails closed, verifies hostname/action and does not spend on invalid or over-quota requests', async () => {

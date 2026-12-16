@@ -172,7 +172,7 @@ const isCurrentNavigationItem = (href: string) =>
     )
 
     if (expanded && focusMenu) {
-      menu.querySelector<HTMLElement>('a')?.focus()
+      menu.querySelector<HTMLElement>('select:not(:disabled), a[href]')?.focus()
     }
   }
 
@@ -212,6 +212,9 @@ const isCurrentNavigationItem = (href: string) =>
 
   if (!(window as any).__asvHeaderKeyboardBound) {
     ;(window as any).__asvHeaderKeyboardBound = true
+    window.matchMedia('(width < 768px)').addEventListener('change', () => {
+      setMenuState(false)
+    })
     document.addEventListener('keydown', (event) => {
       if (event.key !== 'Escape') return
 
@@ -310,6 +313,7 @@ const isCurrentNavigationItem = (href: string) =>
   }
 
   .language-switcher select {
+    --ace-focus: #ffd84d;
     max-width: 112px;
     border: 0;
     background: transparent;
@@ -317,7 +321,6 @@ const isCurrentNavigationItem = (href: string) =>
     cursor: pointer;
     font-size: 0.82rem;
     font-weight: 900;
-    outline: 0;
   }
 
   .language-switcher option {

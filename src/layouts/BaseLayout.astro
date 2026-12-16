@@ -1,7 +1,4 @@
 ---
-import '@fontsource/noto-sans-jp/400.css'
-import '@fontsource/noto-sans-jp/700.css'
-import '@fontsource/noto-sans-jp/900.css'
 import '../styles/global.css'
 import AnnouncementBanner from '../components/AnnouncementBanner.astro'
 import Header from '../components/Header.astro'
@@ -262,6 +259,9 @@ const rssUrl = new URL(localizePath(locale, '/rss.xml'), siteBase)
     <script>
       import { initDiscordCtaMetrics } from '../scripts/discord-cta-metrics'
       initDiscordCtaMetrics()
+    </script>
+    <script>
+      import './ace-interactions.generated.js'
     </script>
   </body>
 </html>

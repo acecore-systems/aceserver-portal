@@ -87,6 +87,10 @@ test('keeps the sync workflow production-only with explicit safety gates', async
     workflow,
     /sync-preview|cloudflare-portal-search-preview|bge-m3-1024-preview/u,
   )
+  assert.match(
+    wrangler,
+    /"binding": "ACECORE_SEARCH_INDEX",\s+"index_name": "acecore-net-search-voyage-4-lite-1024-production-v2"/u,
+  )
   assert.match(workflow, /cloudflare-portal-search-production/u)
   assert.match(workflow, new RegExp(PRODUCTION_INDEX_NAME, 'u'))
   assert.match(workflow, /--confirm-production "\$index"/u)
