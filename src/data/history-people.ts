@@ -65,11 +65,19 @@ const groups = new Map(nameGroups.map((group) => [personKey(group[0]), group]))
 const localized: Record<string, string[]> = {
   [personKey('KOTA-SAN')]: ['Kota', 'Кота', '코타'],
   てぃあ: ['Tia'],
+  mugishino: ['무기'],
 }
 
 function explicitName(name: string, text: string, offset: number) {
   const before = text.slice(0, offset)
   const after = text.slice(offset + name.length)
+  if (name === 'こた') return !before.endsWith('に') && !after.startsWith('ま')
+  if (name === 'みか') return !before.endsWith('済')
+  if (name === '瀬賀') return after.startsWith('・')
+  if (name === 'あまつ') return after.startsWith('さん')
+  if (name === 'はっくん' || name === 'はっと') return true
+  if (name === '椛' || name === '柊')
+    return after.startsWith('が') || after.startsWith('は')
   // Avoid highlighting fragments of Japanese words as short display names.
   if (
     name.length <= 3 &&
@@ -144,6 +152,11 @@ export function historyPeople(names: string[], profiles: Profile[] = []) {
           let previousPerson = ''
           for (const match of node.value.matchAll(pattern)) {
             const [spelling] = match
+            if (
+              ['こた', 'みか', '瀬賀'].includes(spelling) &&
+              !explicitName(spelling, node.value, match.index)
+            )
+              continue
             const credit = spellings.get(spelling)!
             const person = personKey(credit)
             const between = node.value.slice(end, match.index)
