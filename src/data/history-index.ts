@@ -75,6 +75,12 @@ export function historyIndex(japanese: string, translated: string) {
       })
       .map((i) => blocks[i])
   return {
+    memory(block: number) {
+      const [html] = claim([block])
+      if (!html || !html.startsWith('<p'))
+        throw new Error('Invalid memory block ' + block)
+      return html
+    },
     event(id: string, sources: string[]) {
       const ids = [...(context[id] ?? [])]
       for (const source of sources) {
