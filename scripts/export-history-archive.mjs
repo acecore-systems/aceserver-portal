@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises'
+import { readFile, writeFile } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { parse } from 'parse5'
 
@@ -46,7 +46,13 @@ function collect(node, kind, date, anchor, heading, skip = () => false) {
   )
   const summary =
     unique(
-      scope.filter((el) => ['p', 'li'].includes(el.tagName)).map(text),
+      scope.flatMap((el) => {
+        if (cls(el, 'scores'))
+          return el.childNodes
+            .filter((x) => x.tagName === 'div')
+            .map((x) => text(x).replace(/^(\d+) (.+)$/, '$2 $1点'))
+        return ['p', 'li'].includes(el.tagName) ? [text(el)] : []
+      }),
     ).join(' ') || heading
   const id = createHash('sha256')
     .update(
@@ -127,10 +133,24 @@ if (
   events.some((e) => !e.heading || !e.summary)
 )
   throw new Error('Incomplete archive')
-process.stdout.write(
-  JSON.stringify({
-    schema: 1,
-    groups: JSON.parse(attr(root, 'data-name-groups')),
-    events,
-  }) + '\n',
-)
+const groups = JSON.parse(attr(root, 'data-name-groups'))
+if (process.argv.includes('--public')) {
+  // Alpha matches Vectorize IDs only against the current public page.
+  const entries = events.map(
+    ({ id, kind, date, anchor, heading, summary, people }) => ({
+      id,
+      kind,
+      date,
+      anchor,
+      heading,
+      summary,
+      people,
+    }),
+  )
+  await writeFile(
+    'dist/history-knowledge.json',
+    JSON.stringify({ schema: 1, groups, events: entries }) + '\n',
+  )
+} else {
+  process.stdout.write(JSON.stringify({ schema: 1, groups, events }) + '\n')
+}

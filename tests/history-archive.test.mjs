@@ -11,6 +11,20 @@ test('Japanese archive preserves roles and sources and consolidates public label
       encoding: 'utf8',
     }),
   )
+  const published = JSON.parse(
+    readFileSync('dist/history-knowledge.json', 'utf8'),
+  )
+  assert.equal(published.schema, 1)
+  assert.deepEqual(published.groups, groups)
+  assert.deepEqual(
+    published.events,
+    events.map(({ roles, sources, ...item }) => item),
+  )
+  assert.ok(
+    published.events.some(
+      (e) => e.date === '2022-04-29' && /40点.*40点.*20点/.test(e.summary),
+    ),
+  )
   const byName = new Map()
   for (const group of groups) {
     for (const name of group) {
