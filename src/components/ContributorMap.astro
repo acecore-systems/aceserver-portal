@@ -1588,8 +1588,10 @@ const routes = stations.map((_, i) => {
   .express span {
     padding: 0.55rem 0.75rem;
   }
+  /* Direct links to events land inside the card. Leave room for the
+     overhanging year badge as well as the sticky site and map headers. */
   .stop {
-    scroll-margin-top: 13rem;
+    scroll-margin-top: 15.5rem;
   }
   #history:has([data-lane]:not([data-lane='all'])[aria-pressed='true'])
     .express {
@@ -1618,8 +1620,7 @@ const routes = stations.map((_, i) => {
     #contributors label {
       padding: 0.32rem 0.6rem;
     }
-    [data-station],
-    .stop {
+    [data-station] {
       scroll-margin-top: 11.5rem;
     }
   }
