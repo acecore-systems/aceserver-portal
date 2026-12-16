@@ -2,10 +2,7 @@
 import Icon from './Icon.astro'
 import { mapCopy } from '../data/contributor-map'
 import { contributorsPath } from '../data/contributors-page'
-import {
-  contributorStoryCopy,
-  festivalCredits,
-} from '../data/contributor-story'
+import { contributorStoryCopy } from '../data/contributor-story'
 import { chapters } from '../data/history-chapters'
 import { badge } from '../data/history-crew'
 import { localizePath, type Locale } from '../i18n/config'
@@ -68,36 +65,82 @@ const { open, image, caption } = copy[locale]
 const stops = [
   {
     date: '2021-08-27',
+    type: 'team',
     icon: 'users-round',
     people: ['Gui', 'KOTA-SAN'],
+    title: {
+      ja: 'Guiがコタに運営の決定権を託す',
+      en: 'Gui hands decision-making to KOTA-SAN',
+      'zh-cn': 'Gui 将运营决策权交给 KOTA-SAN',
+      ko: 'Gui가 KOTA-SAN에게 운영 결정권을 맡기다',
+      es: 'Gui delega las decisiones en KOTA-SAN',
+      pt: 'Gui delega as decisões a KOTA-SAN',
+      fr: 'Gui confie les décisions à KOTA-SAN',
+      de: 'Gui überträgt KOTA-SAN die Entscheidungsbefugnis',
+      ru: 'Gui доверяет KOTA-SAN принятие решений',
+    },
   },
   {
-    date: '2022-06-02',
-    icon: 'camera',
-    people: ['株式会社帝王', 'moon'],
+    date: '2022-05-30',
+    type: 'crisis',
+    icon: 'server-off',
+    people: ['Hatt', 'taka8621'],
+    title: {
+      ja: '大規模な荒らしでサーバーを一時閉鎖',
+      en: 'Mass griefing forces a temporary shutdown',
+      'zh-cn': '大规模恶意破坏导致服务器暂时关闭',
+      ko: '대규모 테러로 서버 일시 폐쇄',
+      es: 'Cierre temporal por vandalismo masivo',
+      pt: 'Servidor fechado temporariamente após vandalismo em massa',
+      fr: 'Fermeture temporaire après des actes de vandalisme massifs',
+      de: 'Vorübergehende Schließung nach massivem Griefing',
+      ru: 'Сервер временно закрывается из-за массового гриферства',
+    },
   },
   {
-    date: '2024-02-11',
-    icon: 'video',
-    people: [],
+    date: '2022-07-23',
+    type: 'rebuild',
+    icon: 'pickaxe',
+    people: ['KOTA-SAN'],
+    title: {
+      ja: '新しいサバイバル鯖を一部公開',
+      en: 'Part of the new survival server opens',
+      'zh-cn': '新生存服部分开放',
+      ko: '새 서바이벌 서버 일부 개방',
+      es: 'Abre parte del nuevo servidor de supervivencia',
+      pt: 'Abertura parcial do novo servidor de sobrevivência',
+      fr: 'Ouverture partielle du nouveau serveur de survie',
+      de: 'Der neue Survival-Server öffnet teilweise',
+      ru: 'Открывается часть нового сервера выживания',
+    },
   },
-].map(({ date, icon, people }) => {
-  const chapter = chapters.find((entry) => entry.date === date)
-  if (!chapter?.headline) throw new Error('Missing timeline feature: ' + date)
+  {
+    date: '2025-09-22',
+    type: 'rebuild',
+    icon: 'network',
+    people: ['sekisei'],
+    title: {
+      ja: 'サーバー運営を5部門に再編',
+      en: 'Server management splits into five divisions',
+      'zh-cn': '服务器运营团队重组为五个部门',
+      ko: '서버 운영을 5개 부서로 개편',
+      es: 'La gestión se divide en cinco áreas',
+      pt: 'A administração se divide em cinco áreas',
+      fr: 'L’équipe se réorganise en cinq pôles',
+      de: 'Die Serverleitung teilt sich in fünf Bereiche auf',
+      ru: 'Управление сервером делят на пять направлений',
+    },
+  },
+].map(({ date, type, icon, people, title }) => {
+  if (!chapters.some((entry) => entry.date === date && entry.type === type))
+    throw new Error('Missing timeline feature: ' + date + '-' + type)
   return {
-    id: 'chapter-' + date + '-' + chapter.type,
-    year: date.slice(0, 4),
-    title: chapter.headline[locale],
+    id: 'chapter-' + date + '-' + type,
+    month: date.slice(0, 7),
+    title: title[locale],
     icon,
     people,
   }
-})
-stops.push({
-  id: 'event-festival',
-  year: festivalCredits.year,
-  title: story.festival.title,
-  icon: 'party-popper',
-  people: ['Hatt'],
 })
 ---
 
@@ -130,14 +173,16 @@ stops.push({
       <figcaption>{caption}</figcaption>
     </figure>
     <ol class="route">
-      {stops.map(({ id, year, title, icon, people }) => (
+      {stops.map(({ id, month, title, icon, people }) => (
         <li>
           <a href={path + '#' + id}>
             <span class="station" aria-hidden="true">
               <Icon name={icon} />
             </span>
             <div class="stop">
-              <span class="year">{year}</span>
+              <time class="year" datetime={month}>
+                {month}
+              </time>
               <span class="stop-title">{title}</span>
               {people.length > 0 && (
                 <span class="faces" aria-hidden="true">
