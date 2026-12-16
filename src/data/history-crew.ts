@@ -134,14 +134,14 @@ export function badge(name: string) {
 export function guests(key: string | number) {
   return distinctPeople(credits[key]?.split(' ') ?? [])
 }
-const names = new Set([
+export const historyNames = new Set([
   ...images.keys(),
   ...Object.keys(aliases),
   ...Object.values(credits).flatMap((x) => x.split(' ')),
 ])
 // Match names in the Japanese original so all locales show the same badges.
 // Suppress links and match complete usernames only.
-const readable = [...names]
+const readable = [...historyNames]
   .filter(
     (n) =>
       n.length >= 3 &&

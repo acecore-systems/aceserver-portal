@@ -9,7 +9,7 @@ function* elements(root) {
     yield* elements(child)
   }
 }
-const attr = (node, key) => node.attrs.find((a) => a.name === key)?.value
+const attr = (node, key) => node.attrs?.find((a) => a.name === key)?.value
 const has = (node, key) => attr(node, key) !== undefined
 const hasClass = (node, key) => attr(node, 'class')?.split(/\s+/).includes(key)
 for (const locale of [
@@ -23,7 +23,7 @@ for (const locale of [
   'de',
   'ru',
 ]) {
-  test(`contributors output (${locale}): records, faces, routes and media`, async () => {
+  test(`contributors output (${locale}): records, inline people, routes and media`, async () => {
     const prefix = locale === 'ja' ? '' : locale + '/'
     const doc = parse(
       await readFile(`dist/${prefix}contributors/index.html`, 'utf8'),
@@ -38,17 +38,48 @@ for (const locale of [
     const entries = nodes.filter(
       (el) => hasClass(el, 'stop') || hasClass(el, 'chapter'),
     )
-    assert.equal(entries.length, 90)
-    for (const node of entries) {
+    assert.equal(entries.length, 93)
+    const personButtons = nodes.filter((el) => has(el, 'data-person'))
+    assert.ok(personButtons.length > entries.length)
+    assert.ok(!nodes.some((el) => hasClass(el, 'faces')))
+    for (const button of personButtons) {
+      assert.equal(button.tagName, 'button')
+      assert.equal(attr(button, 'aria-haspopup'), 'dialog')
       assert.ok(
-        [...elements(node)].some(
-          (el) =>
-            has(el, 'data-person') ||
-            (hasClass(el, 'faces') &&
-              [...elements(el)].some((face) => face.tagName === 'img')),
+        [...elements(button)].some(
+          (el) => el.tagName === 'img' || hasClass(el, 'history-initial'),
         ),
-        attr(node, 'id') ?? attr(node, 'data-kind'),
       )
+      let copy = false
+      for (let parent = button.parentNode; parent; parent = parent.parentNode) {
+        assert.ok(!['a', 'h4', 'h5', 'header'].includes(parent.tagName))
+        if (
+          hasClass(parent, 'history-copy') ||
+          hasClass(parent, 'history-credits')
+        )
+          copy = true
+      }
+      assert.ok(copy, attr(button, 'data-person'))
+    }
+    for (const detail of nodes.filter((el) => has(el, 'data-profile-name'))) {
+      assert.ok(has(detail, 'hidden'))
+      const id = attr(detail, 'data-person-detail')
+      assert.ok(personButtons.some((el) => attr(el, 'id') === 'profile-' + id))
+      assert.ok([...elements(detail)].some((el) => el.tagName === 'p'))
+      assert.ok([...elements(detail)].some((el) => el.tagName === 'a'))
+    }
+    if (locale === 'ja') {
+      const namesInProse = new Set(
+        personButtons
+          .filter((button) =>
+            ['p', 'li', 'strong'].includes(button.parentNode.tagName),
+          )
+          .flatMap((button) => [...elements(button)])
+          .filter((el) => hasClass(el, 'history-person-label'))
+          .map((el) => el.childNodes[0].value),
+      )
+      for (const name of ['Moon', 'sh', 'YM', 'NCGpotechi', '山田', 'ゆり'])
+        assert.ok(namesInProse.has(name), name)
     }
     const nameGroups = JSON.parse(attr(root, 'data-name-groups'))
     assert.deepEqual(
@@ -61,16 +92,46 @@ for (const locale of [
     const faces = [...elements(tower)].filter((el) =>
       ['Master_Yinfe', 'PillowKebap'].includes(attr(el, 'data-person')),
     )
-    assert.equal(faces.length, 1)
-    assert.equal(attr(faces[0], 'data-person'), 'Master_Yinfe')
-    const skin = [...elements(faces[0])].find((el) => el.tagName === 'img')
-    assert.ok(skin)
-    assert.equal(attr(skin, 'src'), '/uploads/contributors/pillowkebap.png')
-    const festival = nodes.find((el) => attr(el, 'id') === 'event-festival')
-    assert.equal(
-      [...elements(festival)].filter((el) => has(el, 'data-person')).length,
-      18,
+    assert.ok(faces.length > 0)
+    assert.ok(faces.every((el) => attr(el, 'data-person') === 'Master_Yinfe'))
+    for (const face of faces) {
+      const skin = [...elements(face)].find((el) => el.tagName === 'img')
+      assert.ok(skin)
+      assert.equal(attr(skin, 'src'), '/uploads/contributors/pillowkebap.png')
+    }
+    const handover = nodes.find(
+      (el) => attr(el, 'id') === 'chapter-2021-08-27-team',
     )
+    const handoverNames = [...elements(handover)]
+      .filter((el) => has(el, 'data-person'))
+      .map((el) => attr(el, 'data-person'))
+    assert.ok(handoverNames.includes('Gui'))
+    assert.ok(handoverNames.includes('KOTA-SAN'))
+    assert.ok(
+      ![...elements(handover)].some((el) => hasClass(el, 'history-credits')),
+    )
+    const festival = nodes.find((el) => attr(el, 'id') === 'event-festival')
+    if (locale === 'ja') {
+      for (const [displayName, alias] of [
+        ['いぬねこ', 'inuneko7777'],
+        ['エント', 'NocolorMercury80'],
+      ]) {
+        const matchingName = [...elements(festival)].find(
+          (el) =>
+            attr(el, 'data-person') === displayName &&
+            el.parentNode.childNodes.some((child) =>
+              child.value?.includes(`（${alias}）`),
+            ),
+        )
+        assert.ok(matchingName, displayName)
+      }
+    }
+    const festivalCredits = JSON.parse(attr(festival, 'data-record-people'))
+    assert.equal(festivalCredits.length, 18)
+    const festivalNames = [...elements(festival)].map((el) =>
+      attr(el, 'data-person'),
+    )
+    assert.ok(festivalCredits.every((name) => festivalNames.includes(name)))
     const records = nodes.filter((el) => has(el, 'data-records'))
     let count = 0
     for (const node of records) {
@@ -81,7 +142,7 @@ for (const locale of [
       }
     }
     assert.equal(count, 788)
-    assert.equal(nodes.filter((el) => has(el, 'data-photo')).length, 46)
+    assert.equal(nodes.filter((el) => has(el, 'data-photo')).length, 72)
     const future = nodes.filter((el) => has(el, 'data-future'))
     assert.equal(future.length, 5)
     assert.equal(attr(future[0], 'id'), 'roadmap')
@@ -103,8 +164,50 @@ for (const locale of [
     const films = nodes
       .filter((el) => has(el, 'data-film'))
       .map((el) => attr(el, 'data-film'))
-    assert.equal(new Set(films).size, 36)
+    assert.equal(new Set(films).size, 39)
     assert.ok(!films.includes('HGi8P4laYTA'))
+    assert.ok(films.includes('kM4xFR0zjLM'))
+    const moments = nodes.filter((el) => has(el, 'data-start'))
+    assert.equal(moments.length, 48)
+    const posts = nodes.filter((el) => has(el, 'data-post-media'))
+    for (const post of posts)
+      assert.match(
+        attr(post, 'href'),
+        /^https:\/\/discord\.com\/channels\/737538781024092170\/\d+\/\d+$/,
+      )
+    for (const [kind, total] of [
+      ['photo', 82],
+      ['film', 18],
+    ]) {
+      const sources = new Set(
+        posts
+          .filter((el) => attr(el, 'data-post-media') === kind)
+          .map((el) => attr(el, 'href')),
+      )
+      assert.equal(sources.size, total)
+    }
+    for (const moment of moments) {
+      const url = new URL(attr(moment, 'href'))
+      assert.equal(url.searchParams.get('v'), attr(moment, 'data-film'))
+      assert.equal(url.searchParams.get('t'), attr(moment, 'data-start') + 's')
+    }
+    assert.ok(
+      moments.some(
+        (el) =>
+          attr(el, 'data-film') === 'jQzpb3h4dMA' &&
+          attr(el, 'data-start') === '13376',
+      ),
+    )
+    for (const id of [
+      'chapter-2022-06-02-rebuild',
+      'chapter-2022-06-04-rebuild',
+      'chapter-2024-02-11-memory',
+    ]) {
+      assert.ok(
+        nodes.some((el) => attr(el, 'id') === id),
+        id,
+      )
+    }
     for (const id of films) assert.match(id, /^[A-Za-z0-9_-]{11}$/)
     for (const url of new Set(
       nodes.filter((el) => el.tagName === 'img').map((el) => attr(el, 'src')),

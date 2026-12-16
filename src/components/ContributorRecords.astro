@@ -1,37 +1,36 @@
 ---
 import HistoryMedia from './HistoryMedia.astro'
-import HistoryPeople from './HistoryPeople.astro'
+import { historyPeople } from '../data/history-people'
 import type { Locale } from '../i18n/config'
 import type { HistoryRow } from '../data/history-index'
 interface Props {
   title?: string
   rows: HistoryRow[]
   locale: Locale
+  marked?: boolean
 }
-const { title, rows, locale } = Astro.props
+const { title, rows, locale, marked } = Astro.props
 ---
 
 <section data-records>
   {title && <h5>{title}</h5>}
-  {rows.map(({ html, videos, people, date }) => (
-    <div
-      data-search
-      data-period={date.slice(0, 4)}
-      data-record-people={
-        title === undefined && people.length
-          ? JSON.stringify(people)
-          : undefined
-      }
-    >
-      {title !== undefined && people.length > 0 && (
-        <header>
-          <HistoryPeople names={people} />
-        </header>
-      )}
-      <HistoryMedia {locale} {videos} />
-      <div set:html={html} />
-    </div>
-  ))}
+  {rows.map(({ html, original, videos, people, date, photos, clips }) => {
+    const renderer = historyPeople(people)
+    const body = marked ? html : renderer.html(html, [], original)
+    const remaining = marked ? '' : renderer.remaining()
+    return (
+      <div
+        data-search
+        data-period={date.slice(0, 4)}
+        data-record-people={JSON.stringify(people)}
+        data-record-videos={videos.length ? JSON.stringify(videos) : undefined}
+      >
+        <HistoryMedia {locale} {videos} {photos} {clips} />
+        <div class="history-copy" set:html={body} />
+        {remaining && <div class="history-credits" set:html={remaining} />}
+      </div>
+    )
+  })}
 </section>
 <style>
   section {
@@ -44,13 +43,6 @@ const { title, rows, locale } = Astro.props
     color: var(--station, #194e43);
     font-weight: 850;
   }
-  header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.32rem;
-    margin: 0.45rem 0;
-  }
   [data-search] {
     font-size: 0.96rem;
     line-height: 1.82;
@@ -59,7 +51,7 @@ const { title, rows, locale } = Astro.props
   [data-search] + [data-search] {
     border-top: 1px dashed #b4c9c2;
   }
-  div > div:not([class]) :global(a) {
+  .history-copy :global(a) {
     color: #12606c;
     text-decoration: underline;
     text-underline-offset: 3px;
