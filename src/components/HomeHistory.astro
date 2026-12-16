@@ -392,6 +392,8 @@ stops.push({
     font-weight: 900;
     line-height: 1.4;
     overflow-wrap: anywhere;
+    text-wrap: balance;
+    word-break: auto-phrase;
   }
 
   .faces {
@@ -414,6 +416,17 @@ stops.push({
     margin-top: 0.6rem;
     background: #17383b;
     color: var(--rail);
+  }
+
+  @media (width > 760px) {
+    .stop {
+      grid-area: 1 / 2 / 2 / -1;
+    }
+
+    .route :global(.stop-arrow) {
+      grid-area: 1 / 3;
+      justify-self: end;
+    }
   }
 
   @media (max-width: 760px) {
