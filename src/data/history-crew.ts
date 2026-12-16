@@ -76,6 +76,7 @@ const aliases: Record<string, string> = {
   だり: 'SPdari',
   たか: 'taka8621',
   エント: 'NocolorMercury80',
+  entoYamKalRZO64: 'NocolorMercury80',
   セキセイ: 'sekisei',
   ハルビィ: 'Harubie',
   新人: 'CPsinzin',

@@ -319,6 +319,7 @@ const KNOWN_ROUTES = new Set(
 )
 
 KNOWN_ROUTES.add('/stories/')
+KNOWN_ROUTES.add('/contributors/')
 KNOWN_ROUTES.add('/alpha-diary/')
 KNOWN_ROUTES.add('/skin-maker/')
 

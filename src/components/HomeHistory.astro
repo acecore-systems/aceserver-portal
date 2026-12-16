@@ -1,0 +1,455 @@
+---
+import Icon from './Icon.astro'
+import { mapCopy } from '../data/contributor-map'
+import { contributorsPath } from '../data/contributors-page'
+import {
+  contributorStoryCopy,
+  festivalCredits,
+} from '../data/contributor-story'
+import { chapters } from '../data/history-chapters'
+import { badge } from '../data/history-crew'
+import { localizePath, type Locale } from '../i18n/config'
+
+interface Props {
+  locale: Locale
+}
+const { locale } = Astro.props
+const path = localizePath(locale, contributorsPath)
+const heading = mapCopy[locale].map
+const story = contributorStoryCopy[locale]
+const copy = {
+  ja: {
+    open: '沿革をたどる',
+    image: '飛行船とその下に広がる街並み',
+    caption: '旧サイトに掲載された地図（撮影時期不明）',
+  },
+  en: {
+    open: 'Explore the timeline',
+    image: 'An airship overlooking the city',
+    caption: 'Map from the old site (date unknown)',
+  },
+  'zh-cn': {
+    open: '回顾服务器历程',
+    image: '飞艇下方展开的城市街景',
+    caption: '旧网站上的地图（拍摄日期不详）',
+  },
+  ko: {
+    open: '연혁 둘러보기',
+    image: '비행선 아래 펼쳐진 마을 풍경',
+    caption: '옛 사이트에 실린 지도 (촬영일 미상)',
+  },
+  es: {
+    open: 'Explorar la cronología',
+    image: 'Un dirigible sobre la ciudad',
+    caption: 'Mapa del sitio anterior (sin fecha)',
+  },
+  pt: {
+    open: 'Explorar a cronologia',
+    image: 'Um dirigível sobre a cidade',
+    caption: 'Mapa do site antigo (sem data)',
+  },
+  fr: {
+    open: 'Parcourir la chronologie',
+    image: 'Un dirigeable au-dessus de la ville',
+    caption: 'Carte de l’ancien site (date inconnue)',
+  },
+  de: {
+    open: 'Die Geschichte entdecken',
+    image: 'Ein Luftschiff über der Stadt',
+    caption: 'Karte der alten Website (Datum unbekannt)',
+  },
+  ru: {
+    open: 'Открыть хронологию',
+    image: 'Дирижабль над городом',
+    caption: 'Карта со старого сайта (дата неизвестна)',
+  },
+} satisfies Record<Locale, { open: string; image: string; caption: string }>
+const { open, image, caption } = copy[locale]
+const stops = [
+  {
+    date: '2021-08-27',
+    icon: 'users-round',
+    people: ['Gui', 'KOTA-SAN'],
+  },
+  {
+    date: '2022-06-02',
+    icon: 'camera',
+    people: ['株式会社帝王', 'moon'],
+  },
+  {
+    date: '2024-02-11',
+    icon: 'video',
+    people: [],
+  },
+].map(({ date, icon, people }) => {
+  const chapter = chapters.find((entry) => entry.date === date)
+  if (!chapter?.headline) throw new Error('Missing timeline feature: ' + date)
+  return {
+    id: 'chapter-' + date + '-' + chapter.type,
+    year: date.slice(0, 4),
+    title: chapter.headline[locale],
+    icon,
+    people,
+  }
+})
+stops.push({
+  id: 'event-festival',
+  year: festivalCredits.year,
+  title: story.festival.title,
+  icon: 'party-popper',
+  people: ['Hatt'],
+})
+---
+
+<section id="history-preview" aria-labelledby="history-preview-title">
+  <div class="atlas">
+    <div class="intro">
+      <h2 id="history-preview-title">{heading}</h2>
+      <p>{mapCopy[locale].start}</p>
+      <div class="actions">
+        <a class="primary" href={path + '#history'}>
+          <Icon name="route" />
+          {open}
+          <Icon name="arrow-right" />
+        </a>
+        <a class="roadmap" href={path + '#roadmap'}>
+          {story.roadmap}
+          <Icon name="arrow-right" />
+        </a>
+      </div>
+    </div>
+    <figure>
+      <img
+        src="/uploads/history/legacy-scc-preview.webp"
+        width="916"
+        height="466"
+        loading="lazy"
+        decoding="async"
+        alt={image}
+      />
+      <figcaption>{caption}</figcaption>
+    </figure>
+    <ol class="route">
+      {stops.map(({ id, year, title, icon, people }) => (
+        <li>
+          <a href={path + '#' + id}>
+            <span class="station" aria-hidden="true">
+              <Icon name={icon} />
+            </span>
+            <div class="stop">
+              <span class="year">{year}</span>
+              <span class="stop-title">{title}</span>
+              {people.length > 0 && (
+                <span class="faces" aria-hidden="true">
+                  {people.map((name) => {
+                    const { image } = badge(name)
+                    return (
+                      image && (
+                        <img
+                          src={image}
+                          width="28"
+                          height="28"
+                          loading="lazy"
+                          decoding="async"
+                          alt={name}
+                        />
+                      )
+                    )
+                  })}
+                </span>
+              )}
+            </div>
+            <Icon name="arrow-up-right" class="stop-arrow" />
+          </a>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<style>
+  section {
+    padding: clamp(1rem, 4vw, 3.75rem) clamp(1rem, 5vw, 5.375rem);
+    background: #fff5df;
+    scroll-margin-top: 9rem;
+  }
+
+  .atlas {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    max-width: 86rem;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 2px solid #122e2e;
+    border-radius: 1.125rem;
+    background: #102f32;
+    color: #fff9e6;
+    box-shadow:
+      0 6px #122e2e,
+      0 15px 34px #38452c35;
+  }
+
+  .intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.05rem;
+    padding: clamp(1.5rem, 4vw, 3.4rem);
+    background:
+      repeating-linear-gradient(0deg, #ffffff08 0 1px, transparent 1px 26px),
+      repeating-linear-gradient(90deg, #ffffff08 0 1px, transparent 1px 26px),
+      linear-gradient(135deg, #124344, #102f32 65%);
+  }
+
+  h2 {
+    font-size: clamp(2.1rem, 5vw, 4.5rem);
+    font-weight: 900;
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .intro p {
+    max-width: 39ch;
+    color: #e1f0e4;
+    font-size: clamp(0.95rem, 1.45vw, 1.12rem);
+    line-height: 1.65;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem 1rem;
+  }
+
+  .actions a {
+    display: inline-flex;
+    min-height: 44px;
+    max-width: 100%;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 0.8rem;
+    border: 2px solid transparent;
+    border-radius: 0.5rem;
+    color: inherit;
+    font-size: 0.95rem;
+    font-weight: 850;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+  }
+
+  .actions :global(svg),
+  .route :global(svg) {
+    inline-size: 1.15em;
+    block-size: 1.15em;
+    flex: none;
+  }
+
+  .actions .primary {
+    border-color: #281e12;
+    background: #ffd84d;
+    box-shadow: 0 3px #0e2425;
+    color: #281e12;
+  }
+
+  .actions .primary:hover {
+    background: #fff07d;
+  }
+
+  .actions .roadmap {
+    padding-inline: 0.28rem;
+    text-underline-offset: 0.3em;
+  }
+
+  .actions .roadmap:hover {
+    text-decoration: underline;
+  }
+
+  a:focus-visible {
+    outline: 3px solid #fff7d0;
+    outline-offset: 1px;
+  }
+
+  figure {
+    position: relative;
+    display: grid;
+    min-width: 0;
+    min-height: 18rem;
+    margin: 0;
+    overflow: hidden;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  }
+
+  figure img {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 48%;
+  }
+
+  figcaption {
+    grid-area: 1 / 1;
+    align-self: end;
+    justify-self: end;
+    max-width: calc(100% - 1.25rem);
+    margin: 0.625rem;
+    padding: 0.35rem 0.6rem;
+    border-radius: 0.3rem;
+    background: #102f32ec;
+    color: #fff9e6;
+    font-size: 0.77rem;
+  }
+
+  .route {
+    --rail: #fdcf65;
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    border-top: 2px solid #567477;
+    list-style-type: none;
+  }
+
+  .route li {
+    min-width: 0;
+    background: #17383b;
+  }
+
+  .route li:nth-child(even) {
+    background: #1b4042;
+  }
+
+  .route a {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    min-height: 100%;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-content: start;
+    align-items: start;
+    gap: 0.55rem;
+    padding: 1rem clamp(0.5rem, 1.5vw, 1.2rem);
+    color: #fff9e6;
+    text-decoration: none;
+  }
+
+  .route a:hover {
+    background: #285355;
+  }
+
+  .route a:hover .stop-title {
+    text-decoration: underline;
+    text-underline-offset: 0.26em;
+  }
+
+  .route a:focus-visible {
+    z-index: 1;
+    outline-offset: -4px;
+  }
+
+  .route a::before {
+    position: absolute;
+    z-index: -1;
+    inset: 2.1rem 0 auto;
+    border-top: 3px dashed var(--rail);
+    content: '';
+  }
+
+  .station {
+    display: grid;
+    width: 2.25rem;
+    aspect-ratio: 1;
+    place-items: center;
+    border: 2px solid var(--rail);
+    border-radius: 50%;
+    background: #124344;
+    color: var(--rail);
+  }
+
+  .stop {
+    display: grid;
+    justify-items: start;
+    gap: 0.25rem;
+    min-width: 0;
+  }
+
+  .year {
+    display: block;
+    margin-block: 0.2rem 0.25rem;
+    padding: 0.1rem 0.4rem;
+    border-radius: 0.3rem;
+    background: #feecd0;
+    color: #302016;
+    font-size: 0.83rem;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stop-title {
+    font-size: 0.96rem;
+    font-weight: 900;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .faces {
+    display: flex;
+    gap: 0.23rem;
+    margin-top: 0.12rem;
+  }
+
+  .faces img {
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid #f6e9ce;
+    border-radius: 0.22rem;
+    image-rendering: pixelated;
+  }
+
+  .route :global(.stop-arrow) {
+    width: 0.9rem;
+    height: 0.9rem;
+    margin-top: 0.6rem;
+    background: #17383b;
+    color: var(--rail);
+  }
+
+  @media (max-width: 760px) {
+    .atlas {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    figure {
+      min-height: 0;
+      aspect-ratio: 2;
+    }
+
+    .route {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .route a {
+      align-items: center;
+      gap: 0.7rem;
+      padding: 0.6rem 1rem;
+    }
+
+    .route a::before {
+      inset: 0 auto 0 calc(2.125rem - 1px);
+      border-top: 0;
+      border-left: 3px dashed var(--rail);
+    }
+
+    .stop {
+      grid-template-columns: auto minmax(0, 1fr);
+      align-items: center;
+      gap: 0.3rem 0.55rem;
+    }
+
+    .faces {
+      grid-column: 2;
+    }
+  }
+</style>

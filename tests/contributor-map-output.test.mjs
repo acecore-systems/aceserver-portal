@@ -28,6 +28,65 @@ for (const locale of [
     const doc = parse(
       await readFile(`dist/${prefix}contributors/index.html`, 'utf8'),
     )
+    const home = parse(await readFile(`dist/${prefix}index.html`, 'utf8'))
+    const path = `/${prefix}contributors/`
+    const homeNodes = [...elements(home)]
+    const contributorNodes = [...elements(doc)]
+    for (const menu of ['desktop-nav', 'mobile-nav']) {
+      const homeNav = homeNodes.find((el) => hasClass(el, menu))
+      const pageNav = contributorNodes.find((el) => hasClass(el, menu))
+      assert.equal(
+        [...elements(homeNav)].filter((el) => attr(el, 'href') === path).length,
+        1,
+      )
+      const current = [...elements(pageNav)].find(
+        (el) => attr(el, 'href') === path,
+      )
+      assert.equal(attr(current, 'aria-current'), 'page')
+    }
+    const hero = homeNodes.find(
+      (el) => attr(el, 'data-page-hero-variant') === 'home',
+    )
+    const preview = homeNodes.find((el) => attr(el, 'id') === 'history-preview')
+    assert.ok(preview)
+    assert.ok(
+      [...elements(hero)].some((el) => attr(el, 'href') === '#history-preview'),
+    )
+    assert.ok(
+      [...elements(hero)].some((el) => attr(el, 'data-discord-cta') === 'home'),
+    )
+    const homeSections = hero.parentNode.childNodes.filter((el) =>
+      ['header', 'section'].includes(el.tagName),
+    )
+    assert.equal(homeSections[homeSections.indexOf(hero) + 1], preview)
+    assert.ok(!homeNodes.some((el) => hasClass(el, 'contributors-teaser')))
+    const anchors = [
+      'history',
+      'roadmap',
+      'chapter-2021-08-27-team',
+      'chapter-2022-06-02-rebuild',
+      'chapter-2024-02-11-memory',
+      'event-festival',
+    ]
+    const previewLinks = [...elements(preview)].filter(
+      (el) => el.tagName === 'a',
+    )
+    assert.deepEqual(
+      previewLinks.map((el) => attr(el, 'href')),
+      anchors.map((id) => path + '#' + id),
+    )
+    assert.ok(
+      anchors.every((id) =>
+        contributorNodes.some((el) => attr(el, 'id') === id),
+      ),
+    )
+    const photo = [...elements(preview)].find((el) => el.tagName === 'figure')
+    const previewImage = [...elements(photo)].find((el) => el.tagName === 'img')
+    assert.ok(attr(previewImage, 'alt'))
+    assert.equal(attr(previewImage, 'loading'), 'lazy')
+    assert.ok(
+      (await stat('dist' + attr(previewImage, 'src'))).size < 100 * 1024,
+    )
     const root = [...elements(doc)].find((el) => attr(el, 'id') === 'history')
     assert.ok(root)
     const nodes = [...elements(root)]
@@ -86,6 +145,32 @@ for (const locale of [
       nameGroups.find((group) => group.includes('Master_Yinfe')),
       ['PillowKebap', 'Master_Yinfe'],
     )
+    assert.deepEqual(
+      nameGroups.find((group) => group.includes('entoYamKalRZO64')),
+      ['NocolorMercury80', 'エント', 'entoYamKalRZO64'],
+    )
+    for (const [id, name] of [
+      ['event-timeTrialRulesOisiisyouyu', 'entoYamKalRZO64'],
+      ['event-circuitBuildingIdeas', 'NocolorMercury80'],
+    ]) {
+      const activity = nodes.find((el) => attr(el, 'id') === id)
+      const displays = [...elements(activity)].filter(
+        (el) => attr(el, 'data-person') === name,
+      )
+      assert.ok(displays.length > 0, name)
+      for (const display of displays) {
+        const children = [...elements(display)]
+        const label = children.find((el) =>
+          hasClass(el, 'history-person-label'),
+        )
+        const image = children.find((el) => el.tagName === 'img')
+        assert.equal(label.childNodes[0].value, name)
+        assert.equal(
+          attr(image, 'src'),
+          '/uploads/contributors/nocolormercury80.png',
+        )
+      }
+    }
     const tower = nodes.find(
       (el) => attr(el, 'id') === 'event-betweenTowerNoneViolet',
     )
