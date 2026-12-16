@@ -1,0 +1,194 @@
+---
+import Icon from './Icon.astro'
+
+interface Props {
+  images: readonly { src: string; alt: string }[]
+  label: string
+}
+
+const { images, label } = Astro.props
+const total = images.length
+---
+
+{total > 0 && (
+  <section
+    class="ta-carousel"
+    data-time-attack-carousel
+    aria-roledescription="carousel"
+    aria-label={label}
+  >
+    <div
+      class="ta-viewport"
+      data-slides
+      role="group"
+      tabindex="0"
+      aria-label={`${label}（左右キーで切り替え）`}
+    >
+      {images.map((image, index) => (
+        <figure
+          class="ta-slide"
+          data-slide
+          role="group"
+          aria-roledescription="slide"
+          aria-label={`${index + 1} / ${total}`}
+          hidden={index > 0}
+        >
+          <img
+            src={image.src}
+            alt={image.alt}
+            loading={index === 0 ? 'eager' : 'lazy'}
+            decoding="async"
+          />
+        </figure>
+      ))}
+    </div>
+    {total > 1 && (
+      <div class="ta-controls" data-controls hidden>
+        <button
+          type="button"
+          class="ta-nav"
+          data-prev
+          aria-label="前のスクリーンショット"
+        >
+          <Icon name="chevron-left" />
+        </button>
+        <ol class="ta-dots">
+          {images.map((_, index) => (
+            <li>
+              <button
+                type="button"
+                class="ta-dot"
+                data-dot
+                aria-label={`${index + 1}枚目を表示`}
+                aria-current={index === 0 ? 'true' : undefined}
+              >
+                <span aria-hidden="true"></span>
+              </button>
+            </li>
+          ))}
+        </ol>
+        <p class="ta-count" data-status aria-live="polite">
+          1 / {total}
+        </p>
+        <button
+          type="button"
+          class="ta-nav"
+          data-next
+          aria-label="次のスクリーンショット"
+        >
+          <Icon name="chevron-right" />
+        </button>
+      </div>
+    )}
+  </section>
+)}
+
+<script>
+  import { initTimeAttackCarousel } from '../scripts/time-attack-carousel'
+  document
+    .querySelectorAll<HTMLElement>('[data-time-attack-carousel]')
+    .forEach((root) => initTimeAttackCarousel(root))
+</script>
+
+<style>
+  .ta-carousel {
+    margin: 0 0 40px;
+    color: #302619;
+  }
+  .ta-viewport {
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #1e1710;
+    border-radius: 14px;
+    background: #201c16;
+    box-shadow: 0 6px 0 rgb(21 19 15 / 18%);
+  }
+  .ta-viewport:focus-visible {
+    outline: 3px solid #257f89;
+    outline-offset: 3px;
+  }
+  .ta-slide {
+    margin: 0;
+  }
+  .ta-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #201c16;
+  }
+  .ta-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .ta-nav {
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #c6b28b;
+    border-radius: 10px;
+    background: #fff9e9;
+    color: #302619;
+    cursor: pointer;
+  }
+  .ta-nav:hover {
+    background: #fbe6a8;
+  }
+  .ta-dots {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ta-dot {
+    display: grid;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    place-items: center;
+  }
+  .ta-dot span {
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #b9a77f;
+  }
+  .ta-dot[aria-current='true'] span {
+    background: #302619;
+  }
+  .ta-count {
+    flex: none;
+    min-width: 4.5em;
+    margin: 0;
+    color: #5b4a33;
+    font-size: 0.85rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+  }
+  .ta-nav:focus-visible,
+  .ta-dot:focus-visible {
+    outline: 3px solid #257f89;
+    outline-offset: 3px;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  @media (max-width: 650px) {
+    .ta-count {
+      min-width: 3.5em;
+    }
+  }
+</style>

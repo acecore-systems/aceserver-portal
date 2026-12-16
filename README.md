@@ -55,6 +55,7 @@ CMS content の shape は `src/content.config.ts` の Astro Content Collections 
 | Season Aワールドマップ        | `/world-map-season-a/`       |
 | Season Creativeワールドマップ | `/world-map-season-a-c/`     |
 | イベントワールドマップ        | `/world-map-event/`          |
+| タイムアタック                | `/time-attack/`              |
 | Sveltia CMS                   | `/admin/`                    |
 
 エースサーバー固有の出来事やコミュニティ記事は
