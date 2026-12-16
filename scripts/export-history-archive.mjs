@@ -15,10 +15,28 @@ function* walk(root) {
     yield* walk(el)
   }
 }
+function personLabel(node) {
+  return node.tagName === 'button' && has(node, 'data-person')
+    ? text(node.childNodes.find((child) => cls(child, 'history-person-label')))
+    : undefined
+}
 function text(node) {
   if (!node || node.tagName === 'svg') return ''
   if (node.nodeName === '#text') return node.value
-  return (node.childNodes ?? []).map(text).join(' ').replace(/\s+/g, ' ').trim()
+  const parts = []
+  let inline = ''
+  for (const child of node.childNodes ?? []) {
+    const label = personLabel(child)
+    if (child.nodeName === '#text' || label !== undefined) {
+      inline += label ?? child.value
+    } else {
+      if (inline) parts.push(inline)
+      inline = ''
+      parts.push(text(child))
+    }
+  }
+  if (inline) parts.push(inline)
+  return parts.join(' ').replace(/\s+/g, ' ').trim()
 }
 const unique = (list) => [...new Set(list.filter(Boolean))]
 const events = []
@@ -26,8 +44,8 @@ const known = new Set()
 function collect(node, kind, date, anchor, heading, skip = () => false) {
   const scope = [...walk(node)].filter((el) => !skip(el))
   const profiles = scope.filter((el) => has(el, 'data-profile-name'))
-  // Nested activities share the event's visible badges. Keep each row's own
-  // credits when exporting without attributing the entire event to that row.
+  // Credits are supplied by the activity and chapter data. Inline display
+  // can show different spellings or repeated mentions of the same person.
   const people = has(node, 'data-record-people')
     ? JSON.parse(attr(node, 'data-record-people'))
     : scope
@@ -42,10 +60,23 @@ function collect(node, kind, date, anchor, heading, skip = () => false) {
       'href',
     ),
   }))
+  const recordings = new Set(
+    JSON.parse(attr(node, 'data-record-videos') ?? '[]'),
+  )
+  // Preserve each full recording URL. Extra playback shortcuts point into
+  // the same source and do not change its identity in the archive.
   const sources = unique(
     scope
       .filter((el) => el.tagName === 'a')
-      .map((el) => attr(el, 'href'))
+      .map((el) => {
+        const url = attr(el, 'href')
+        if (!has(el, 'data-start')) return url
+        if (
+          recordings.has(attr(el, 'data-film')) &&
+          el.childNodes.some((child) => child.tagName === 'img')
+        )
+          return url?.replace(/&t=\d+s$/, '')
+      })
       .filter((url) => url?.startsWith('https://')),
   )
   const summary =

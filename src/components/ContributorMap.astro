@@ -14,9 +14,14 @@ import { historyIndex } from '../data/history-index'
 import type { Locale } from '../i18n/config'
 import Icon from './Icon.astro'
 import ContributorRoadmap from './ContributorRoadmap.astro'
-import HistoryPeople from './HistoryPeople.astro'
+import { historyPeople } from '../data/history-people'
 import HistoryMedia from './HistoryMedia.astro'
-import { guests, distinctPeople, nameGroups } from '../data/history-crew'
+import {
+  guests,
+  distinctPeople,
+  nameGroups,
+  mentions,
+} from '../data/history-crew'
 import ContributorRecords from './ContributorRecords.astro'
 
 interface Props {
@@ -101,9 +106,12 @@ const milestones = chapters.map((c) => ({
       } as Record<string, string[]>
     )[c.date] ?? [],
   ),
-  icon: { team: 'users-round', crisis: 'cloud-lightning', rebuild: 'sprout' }[
-    c.type
-  ],
+  icon: {
+    team: 'users-round',
+    crisis: 'cloud-lightning',
+    rebuild: 'sprout',
+    memory: 'video',
+  }[c.type],
   body: c.text[locale],
   html: '',
 }))
@@ -173,9 +181,56 @@ const finished = [
   body: '',
   sources: [] as string[],
 }))
-const features = [...milestones, ...snapshots, ...hattEvents, ...finished].sort(
-  (a, b) => a.date.localeCompare(b.date),
+const features = [...milestones, ...snapshots, ...hattEvents, ...finished]
+  .map((feature) => {
+    const credits = feature.cast.filter(
+      (name) => name && !['→', '·', '21:00'].includes(name),
+    )
+    const renderer = historyPeople(credits)
+    const html = feature.html
+      ? renderer.html(
+          feature.html,
+          mentions(feature.html),
+          locale === 'ja' ? feature.html : '',
+        )
+      : `<p>${renderer.plain(feature.body)}</p>`
+    return { ...feature, html, credits, remaining: renderer.remaining() }
+  })
+  .sort((a, b) => a.date.localeCompare(b.date))
+const boatProfile = {
+  id: 'boat-course',
+  name: boatCourseCredit.name,
+}
+const eventCards = new Map(
+  events.map((event) => {
+    const credits = [
+      ...event.people.map((person) => person.name),
+      ...(event.boat ? [boatCourseCredit.name] : []),
+      ...event.guests,
+    ]
+    const renderer = historyPeople(credits, [
+      ...event.people,
+      ...(event.boat ? [boatProfile] : []),
+    ])
+    const rows = event.rows.map((row) => ({
+      ...row,
+      html: renderer.html(row.html, row.people, row.original),
+    }))
+    const notes = !rows.length
+      ? event.people.map((person) =>
+          renderer.plain(labels.profileDetails[person.id]),
+        )
+      : []
+    const festival = event.festival
+      ? renderer.plain(labels.festival.description)
+      : ''
+    return [
+      event,
+      { credits, rows, notes, festival, remaining: renderer.remaining() },
+    ]
+  }),
 )
+
 const palette = [
   '#12695c',
   '#7a4c98',
@@ -397,7 +452,10 @@ const routes = stations.map((_, i) => {
   <div class="terrain">
     <div class="origin" data-search>
       <Icon name="flag" />
-      <span>{copy.start}</span>
+      <span
+        class="history-copy"
+        set:html={historyPeople([]).plain(copy.start, mapCopy.ja.start)}
+      />
       <a
         href="https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080"
         aria-label={labels.discordPostLink}
@@ -473,6 +531,7 @@ const routes = stations.map((_, i) => {
                 class="chapter"
                 data-search
                 data-kind={station.feature.type}
+                data-record-people={JSON.stringify(station.feature.credits)}
                 data-team={station.feature.teamChange || undefined}
               >
                 <div class="kicker">
@@ -482,20 +541,14 @@ const routes = stations.map((_, i) => {
                 <time datetime={station.feature.date}>
                   {station.feature.date.replaceAll('-', ' / ')}
                 </time>
-                {station.feature.cast.length > 0 && (
-                  <h4>
-                    <HistoryPeople names={station.feature.cast} large />
-                  </h4>
-                )}
                 {station.feature.type === 'hatt' &&
                   station.feature.date === '2024-05-16' && (
                     <p class="showtime">{station.feature.body} JST</p>
                   )}
-                {station.feature.html ? (
-                  <div class="memory" set:html={station.feature.html} />
-                ) : (
-                  <p>{station.feature.body}</p>
-                )}
+                <div
+                  class="memory history-copy"
+                  set:html={station.feature.html}
+                />
                 {station.feature.type === 'hatt' &&
                   station.feature.date === '2022-04-29' && (
                     <div class="scores">
@@ -510,14 +563,15 @@ const routes = stations.map((_, i) => {
                 {station.feature.date === '2025-09-22' && (
                   <div class="memory" set:html={roles} />
                 )}
-                {station.feature.type === 'rebuild' && (
+                {(station.feature.type === 'rebuild' ||
+                  station.feature.type === 'memory') && (
                   <HistoryMedia {locale} scene={station.feature.date} />
                 )}
                 {station.feature.sources.length > 0 && (
                   <div class="evidence">
                     {station.feature.sources.map((mid, i) => (
                       <a
-                        href={`https://discord.com/channels/737538781024092170/774152638450237460/${mid}`}
+                        href={`https://discord.com/channels/737538781024092170/${mid.includes('/') ? mid : '774152638450237460/' + mid}`}
                       >
                         {labels.discordPostLink}
                         {station.feature!.sources.length > 1
@@ -528,6 +582,12 @@ const routes = stations.map((_, i) => {
                     ))}
                   </div>
                 )}
+                {station.feature.remaining && (
+                  <div
+                    class="history-credits"
+                    set:html={station.feature.remaining}
+                  />
+                )}
               </div>
             )}
             {station.scene && (
@@ -535,88 +595,89 @@ const routes = stations.map((_, i) => {
                 <HistoryMedia {locale} scene={station.scene} />
               </div>
             )}
-            {station.stops.map((e) => (
-              <div
-                class="stop"
-                data-search
-                id={'event-' + (e.people[0]?.id ?? 'festival')}
-              >
-                <span class="symbol">
-                  <Icon name={e.icon} />
-                </span>
-                <div>
-                  <time datetime={e.month}>{e.month.replace('-', ' / ')}</time>
-                  <h4>{e.title}</h4>
-                  <div class="faces">
+            {station.stops.map((e) => {
+              const card = eventCards.get(e)!
+              return (
+                <div
+                  class="stop"
+                  data-search
+                  data-record-people={JSON.stringify(
+                    card.credits.filter(
+                      (name) =>
+                        !e.people.some((person) => person.name === name),
+                    ),
+                  )}
+                  id={'event-' + (e.people[0]?.id ?? 'festival')}
+                >
+                  <span class="symbol">
+                    <Icon name={e.icon} />
+                  </span>
+                  <div>
+                    <time datetime={e.month}>
+                      {e.month.replace('-', ' / ')}
+                    </time>
+                    <h4>{e.title}</h4>
                     {e.people.map((p) => (
-                      <details
+                      <div
+                        class="role"
+                        hidden
+                        data-person-detail={p.id}
                         data-profile-name={p.name}
                         data-player={p.playerName}
                       >
-                        <summary>
-                          <img
-                            src={p.image}
-                            width="40"
-                            height="40"
-                            loading="lazy"
-                            alt={labels.skinAlt.replace('{name}', p.name)}
-                            aria-hidden="true"
-                          />
-                          {p.name}
-                          <Icon name="chevron-down" />
-                        </summary>
-                        <div class="role" id={`profile-${p.id}`}>
-                          <strong>
-                            {labels.playerName} · {p.playerName}
-                          </strong>
-                          <p>{labels.profileDetails[p.id]}</p>
-                          <a href={p.source}>
-                            {'sourceKind' in p && p.sourceKind === 'recording'
-                              ? labels.recordingLink
-                              : labels.discordPostLink}{' '}
-                            <Icon name="arrow-up-right" />
-                          </a>
-                        </div>
-                      </details>
+                        <strong>
+                          {labels.playerName} · {p.playerName}
+                        </strong>
+                        <p>{labels.profileDetails[p.id]}</p>
+                        <a href={p.source}>
+                          {'sourceKind' in p && p.sourceKind === 'recording'
+                            ? labels.recordingLink
+                            : labels.discordPostLink}{' '}
+                          <Icon name="arrow-up-right" />
+                        </a>
+                      </div>
                     ))}
                     {e.boat && (
-                      <details>
-                        <summary>
-                          <HistoryPeople names={[boatCourseCredit.name]} />
-                          <Icon name="chevron-down" />
-                        </summary>
-                        <div class="role">
-                          <p>{labels.boatCourse}</p>
-                          <a href={boatCourseCredit.source}>
-                            {labels.discordPostLink}{' '}
-                            <Icon name="arrow-up-right" />
-                          </a>
-                        </div>
-                      </details>
+                      <div
+                        class="role"
+                        hidden
+                        data-person-detail={boatProfile.id}
+                      >
+                        <p>{labels.boatCourse}</p>
+                        <a href={boatCourseCredit.source}>
+                          {labels.discordPostLink}{' '}
+                          <Icon name="arrow-up-right" />
+                        </a>
+                      </div>
                     )}
-                    <HistoryPeople names={e.guests} />
+                    {e.festival && (
+                      <div class="role history-copy">
+                        <p set:html={card.festival} />
+                        <a href={festivalCredits.source}>
+                          {labels.festival.link} <Icon name="arrow-up-right" />
+                        </a>
+                      </div>
+                    )}
                   </div>
-                  {e.festival && (
-                    <div class="role">
-                      <p>{labels.festival.description}</p>
-                      <a href={festivalCredits.source}>
-                        {labels.festival.link} <Icon name="arrow-up-right" />
-                      </a>
+                  {card.notes.map((note, i) => (
+                    <div class="inline-note history-copy">
+                      <p>
+                        <Fragment set:html={note} />{' '}
+                        <a href={e.people[i].source}>
+                          {labels.discordPostLink}
+                        </a>
+                      </p>
                     </div>
+                  ))}
+                  {card.rows.length > 0 && (
+                    <ContributorRecords {locale} rows={card.rows} marked />
+                  )}
+                  {card.remaining && (
+                    <div class="history-credits" set:html={card.remaining} />
                   )}
                 </div>
-                {!e.rows.length &&
-                  e.people.map((p) => (
-                    <p class="inline-note">
-                      {labels.profileDetails[p.id]}{' '}
-                      <a href={p.source}>{labels.discordPostLink}</a>
-                    </p>
-                  ))}
-                {e.rows.length > 0 && (
-                  <ContributorRecords {locale} rows={e.rows} />
-                )}
-              </div>
-            ))}
+              )
+            })}
             {station.archive.length > 0 && (
               <div class="archive">
                 <h4>
@@ -678,8 +739,11 @@ const routes = stations.map((_, i) => {
       ),
       (node) => ({
         node,
-        names: new Set(
-          Array.from(
+        names: new Set([
+          ...(JSON.parse(node.dataset.recordPeople ?? '[]') as string[]).map(
+            normalize,
+          ),
+          ...Array.from(
             node.querySelectorAll<HTMLElement>(
               '[data-person],[data-profile-name],[data-record-people]',
             ),
@@ -694,8 +758,10 @@ const routes = stations.map((_, i) => {
                     ),
                   ],
           ).flat(),
+        ]),
+        media: !!node.querySelector(
+          '[data-photo],[data-film],[data-post-media]',
         ),
-        media: !!node.querySelector('[data-photo],[data-film]'),
         text: normalize(
           (node.dataset.kind === 'hatt'
             ? 'ハットコラ はっとコラ Hattコラ Hatt Collage '
@@ -709,6 +775,7 @@ const routes = stations.map((_, i) => {
       '.archive [data-records]',
     )
     let lane = 'all'
+    let personSearch = false
     function filter() {
       const term = normalize(input.value.trim())
       let hits = 0
@@ -722,7 +789,12 @@ const routes = stations.map((_, i) => {
             (lane === 'gallery' && media) ||
             (lane === 'team' && node.hasAttribute('data-team')) ||
             (lane === 'rebuild' && kind === 'crisis')
-          ) || !(text.includes(term) || related.some((name) => names.has(name)))
+          ) ||
+          !(
+            names.has(term) ||
+            related.some((name) => names.has(name)) ||
+            (!personSearch && text.includes(term))
+          )
         if (!node.hidden) hits++
       }
       for (const archive of archives) {
@@ -747,25 +819,59 @@ const routes = stations.map((_, i) => {
     function reset() {
       input.value = ''
       lane = 'all'
+      personSearch = false
       filter()
     }
-    function show(panel: HTMLDetailsElement) {
-      const summary = panel.querySelector('summary')!
-      const stop = panel.closest('.stop')
+    function showPerson(person: HTMLButtonElement) {
+      const stop = person.closest('.stop')
+      const name = person.querySelector('.history-person-label')?.textContent
       const header = stop?.querySelector('h4')?.textContent
-      title.textContent = [header, summary.textContent?.trim()]
-        .filter(Boolean)
-        .join(' · ')
+      title.textContent = [header, name].filter(Boolean).join(' · ')
       content.replaceChildren()
-      for (const part of panel.children) {
-        if (part === summary || part.hasAttribute('hidden')) continue
-        const copy = part.cloneNode(true) as HTMLElement
-        copy.removeAttribute('id')
-        copy.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'))
+      const profile = person.dataset.personProfile
+      const detail = profile
+        ? stop?.querySelector<HTMLElement>(
+            `[data-person-detail="${CSS.escape(profile)}"]`,
+          )
+        : null
+      if (detail) {
+        const copy = detail.cloneNode(true) as HTMLElement
+        copy.hidden = false
         content.append(copy)
+      } else {
+        const context = person.closest('[data-search]')!
+        const body =
+          person.closest('p,li') ?? context.querySelector('.history-copy')
+        if (body) {
+          const copy = body.cloneNode(true) as HTMLElement
+          for (const button of copy.querySelectorAll('button[data-person]'))
+            button.replaceWith(
+              document.createTextNode(
+                button.querySelector('.history-person-label')?.textContent ??
+                  '',
+              ),
+            )
+          content.append(copy)
+        }
+        const sources = context.querySelector('.evidence, .origin > a')
+        if (sources) content.append(sources.cloneNode(true))
       }
-      panel.open = false
-      summary.focus({ preventScroll: true })
+      const search = document.createElement('button')
+      search.type = 'button'
+      search.className = 'person-search'
+      search.textContent = input.getAttribute('aria-label')
+      search.addEventListener('click', () => {
+        dialog.close()
+        input.value = person.dataset.person ?? ''
+        personSearch = true
+        lane = 'all'
+        history.replaceState(history.state, '', '#records')
+        filter()
+        map.scrollIntoView({ block: 'start' })
+        input.focus({ preventScroll: true })
+      })
+      content.append(search)
+      person.focus({ preventScroll: true })
       dialog.showModal()
       content.scrollTop = 0
     }
@@ -777,36 +883,40 @@ const routes = stations.map((_, i) => {
       if (media) {
         event.preventDefault()
         const id = media.dataset.film
-        const img = media.querySelector('img')!
-        title.textContent = img.alt
+        const caption =
+          media.querySelector('img')?.alt ?? media.textContent?.trim() ?? ''
+        title.textContent = caption
         if (id) {
           const player = document.createElement('iframe')
-          player.title = img.alt
+          player.title = caption
+          const start = media.dataset.start
           player.src =
-            'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1'
+            'https://www.youtube-nocookie.com/embed/' +
+            id +
+            '?autoplay=1' +
+            (start && /^\d+$/.test(start) ? '&start=' + start : '')
           player.allow = 'autoplay; encrypted-media; fullscreen'
           player.allowFullscreen = true
           content.replaceChildren(player)
         } else {
           const picture = new Image()
           picture.src = media.dataset.still || media.href
-          picture.alt = img.alt
+          picture.alt = caption
           content.replaceChildren(picture)
         }
         const link = document.createElement('a')
         link.href = media.href
-        link.textContent = media.textContent?.trim() || img.alt
+        link.textContent = media.textContent?.trim() || caption
         content.append(link)
         dialog.classList.add('viewer')
         dialog.showModal()
         content.scrollTop = 0
         return
       }
-      const panel = event.target.closest('summary')?.parentElement
-      if (panel instanceof HTMLDetailsElement) {
-        event.preventDefault()
-        show(panel)
-      }
+      const person = event.target.closest<HTMLButtonElement>(
+        'button[data-person]',
+      )
+      if (person) showPerson(person)
     })
     dialog.addEventListener('click', (e) => {
       if (e.target === dialog) dialog.close()
@@ -831,13 +941,11 @@ const routes = stations.map((_, i) => {
         map!.scrollIntoView({ block: 'start', behavior: 'instant' })
         return
       }
-      const panel = target.closest('details')
       if (target.id === 'contributors' || target.id === 'records')
         input.focus({ preventScroll: true })
-      if (panel) {
-        panel.open = false
-        panel.scrollIntoView({ block: 'center', behavior: 'instant' })
-        show(panel)
+      if (target instanceof HTMLButtonElement && target.dataset.personProfile) {
+        target.scrollIntoView({ block: 'center', behavior: 'instant' })
+        showPerson(target)
       } else target.scrollIntoView({ block: 'start' })
     }
     filters.forEach((button) =>
@@ -849,6 +957,7 @@ const routes = stations.map((_, i) => {
       }),
     )
     input.addEventListener('input', () => {
+      personSearch = false
       filter()
       if (map.getBoundingClientRect().top < 0)
         map.scrollIntoView({ block: 'start', behavior: 'instant' })
@@ -872,11 +981,6 @@ const routes = stations.map((_, i) => {
   h2,
   nav,
   .origin,
-  .faces {
-    display: flex;
-    align-items: center;
-    gap: 0.65rem;
-  }
   h2 {
     font-size: clamp(1.5rem, 3vw, 2.1rem);
     font-weight: 900;
@@ -1053,25 +1157,6 @@ const routes = stations.map((_, i) => {
     padding: 0.6rem 0.2rem;
     overflow-wrap: anywhere;
   }
-  .chapter h4 :global([data-person]) {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    max-width: 100%;
-  }
-  .chapter h4 :global(img) {
-    image-rendering: pixelated;
-    border-radius: 0.35rem;
-  }
-  .chapter h4 {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.35rem;
-
-    color: var(--station);
-    font-size: clamp(1.1rem, 2.1vw, 1.6rem);
-  }
   .chapter p,
   .memory {
     margin: 0.55rem 0;
@@ -1177,6 +1262,16 @@ const routes = stations.map((_, i) => {
     overscroll-behavior: contain;
     line-height: 1.8;
   }
+  .reading :global(.person-search) {
+    margin-top: 0.85rem;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid #799689;
+    border-radius: 0.45rem;
+    background: #ecf2eb;
+    color: #174d48;
+    cursor: pointer;
+    font-weight: 700;
+  }
   .reading :global(a) {
     text-decoration: underline;
     color: #135b67;
@@ -1259,7 +1354,6 @@ const routes = stations.map((_, i) => {
     font-size: 1.35rem;
   }
   time,
-  summary,
   strong {
     color: var(--station);
     font-weight: 800;
@@ -1271,23 +1365,6 @@ const routes = stations.map((_, i) => {
     font-size: clamp(1rem, 2vw, 1.25rem);
     font-weight: 900;
     overflow-wrap: anywhere;
-  }
-  .faces {
-    flex-wrap: wrap;
-    gap: 0.45rem;
-    margin-top: 0.5rem;
-  }
-  .faces summary {
-    padding: 4px 9px 4px 4px;
-    border-radius: 8px;
-    background: color-mix(in srgb, var(--station) 10%, white);
-    font-weight: 700;
-    font-size: 0.85rem;
-    overflow-wrap: anywhere;
-    max-width: 100%;
-  }
-  .faces summary:hover {
-    outline: 2px solid var(--station);
   }
   img {
     width: 2.35rem;
@@ -1308,9 +1385,6 @@ const routes = stations.map((_, i) => {
     }
     nav a {
       padding: 0.5rem;
-    }
-    .faces summary {
-      font-size: 0.8rem;
     }
     img {
       width: 2rem;
@@ -1334,27 +1408,28 @@ const routes = stations.map((_, i) => {
   }
 
   #records:not([hidden]),
-  label,
-  .archive h4,
-  .faces summary {
+  #contributors label,
+  .archive h4 {
     display: flex;
     align-items: center;
     gap: 0.6rem;
   }
-  #records:not([hidden]) {
-    margin-top: 1rem;
-  }
-  label {
+  #contributors label {
     width: min(90%, 34rem);
+    min-width: 0;
     background: white;
     padding: 0.75rem 1rem;
     border-radius: 12px;
     border: 1px solid #7d988c;
     color: #195138;
   }
-  input {
-    width: 100%;
+  #contributors label :global(svg) {
+    flex: none;
+  }
+  #contributors input {
+    flex: 1;
     min-width: 0;
+    margin: 0;
     color: #172a3b;
   }
   #contributors,
@@ -1379,23 +1454,6 @@ const routes = stations.map((_, i) => {
   }
   .role strong {
     font-size: 0.8rem;
-  }
-  .faces details {
-    max-width: 100%;
-  }
-  .faces details[open] {
-    width: 100%;
-  }
-  .faces summary {
-    cursor: pointer;
-    min-height: 44px;
-    font-weight: 800;
-  }
-  .faces summary::-webkit-details-marker {
-    display: none;
-  }
-  .faces details[open] summary :global(svg:last-child) {
-    transform: rotate(180deg);
   }
 
   .archive {
@@ -1577,46 +1635,6 @@ const routes = stations.map((_, i) => {
   [data-change] article {
     background: #f1f7ff;
   }
-  [data-change] .chapter h4 {
-    margin: 0.65rem 0 1rem;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-    background: linear-gradient(
-      113deg,
-      #163c72 49.7%,
-      #377082 50%,
-      #006361 50.3%
-    );
-    color: white;
-    padding: 1rem 0.35rem;
-    border-radius: 12px;
-    text-align: center;
-    font-size: 1.16rem;
-  }
-  [data-change='reform'] .chapter h4 {
-    grid-template-columns: 1fr;
-  }
-  [data-change] .chapter h4 :global([data-person]) {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-  [data-change] .chapter h4 :global(img) {
-    width: 3.2rem;
-    height: 3.2rem;
-    box-shadow:
-      0 0 0 3px #fff,
-      0 6px #0004;
-  }
-  [data-change] .chapter h4 :global(.separator) {
-    font-size: 1.8rem;
-    justify-content: center;
-    font-weight: 900;
-    border-radius: 50%;
-    width: 1.5em;
-    background: #ffda70;
-    color: #182e4e;
-  }
   [data-change] .kicker {
     font-size: 1.25rem;
   }
@@ -1652,29 +1670,12 @@ const routes = stations.map((_, i) => {
   .stop {
     min-width: 0;
   }
-  .faces {
-    align-items: center;
-  }
-  .faces :global([data-person]) {
-    min-height: 40px;
-  }
   .archive h4 {
     margin-bottom: 0.4rem;
   }
   @media (max-width: 700px) {
     [data-feature] {
       padding-block: 3.15rem;
-    }
-    [data-change] .chapter h4 {
-      font-size: 0.86rem;
-      gap: 2px;
-    }
-    [data-change] .chapter h4 :global(img) {
-      width: 2.6rem;
-      height: 2.6rem;
-    }
-    [data-change] .chapter h4 :global(.separator) {
-      font-size: 1.15rem;
     }
     [data-change] .kicker {
       font-size: 1rem;
@@ -1684,11 +1685,6 @@ const routes = stations.map((_, i) => {
     }
     .stop .symbol {
       grid-row: span 2;
-    }
-    .stop .faces {
-      grid-column: 1/-1;
-      gap: 0.3rem;
-      margin: 0;
     }
     .stop .role {
       grid-column: 1/-1;
@@ -1700,6 +1696,55 @@ const routes = stations.map((_, i) => {
     .stop {
       row-gap: 0.25rem;
     }
+  }
+
+  section :global(button[data-person]) {
+    display: inline-flex;
+    vertical-align: baseline;
+    align-items: center;
+    gap: 0.25em;
+    max-width: 100%;
+    padding-inline: 0.22em;
+    border-radius: 0.3em;
+    background: color-mix(in srgb, var(--station, #175b51) 10%, white);
+    color: #174d48;
+    cursor: pointer;
+    text-align: start;
+    font-weight: 700;
+    line-height: 1.35;
+    box-decoration-break: clone;
+  }
+  section :global(button[data-person]:hover),
+  section :global(button[data-person]:focus-visible) {
+    outline: 2px solid #28685c;
+    outline-offset: 2px;
+  }
+  section :global(button[data-person] img),
+  section :global(.history-initial) {
+    inline-size: 1.2em;
+    block-size: 1.2em;
+    flex: none;
+    border-radius: 0.2em;
+    image-rendering: pixelated;
+  }
+  section :global(.history-person-label) {
+    overflow-wrap: anywhere;
+  }
+  section :global(.history-initial) {
+    display: inline-grid;
+    place-items: center;
+    background: hsl(var(--hue) 44% 32%);
+    color: white;
+    font-size: 0.9em;
+  }
+  section :global(.history-credits) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.24rem 0.4rem;
+    grid-column: 1/-1;
+    margin-top: 0.5rem;
+    font-size: 0.88rem;
   }
 
   .inline-note {

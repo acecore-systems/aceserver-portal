@@ -1,7 +1,7 @@
 import type { Locale } from '../i18n/config'
 export type Chapter = {
   date: string
-  type: 'team' | 'crisis' | 'rebuild'
+  type: 'team' | 'crisis' | 'rebuild' | 'memory'
   teamChange?: boolean
   headline?: Record<Locale, string>
   names: string
@@ -125,6 +125,72 @@ export const chapters: Chapter[] = [
       es: 'Hacia la una de la madrugada, los destrozos masivos obligaron a cerrar el servidor sin fecha de reapertura. El relato que publicó はっ menciona al grupo ゴーストハックス.',
       pt: 'Por volta de 1h, uma onda de vandalismo forçou o fechamento do servidor sem previsão de retorno. O relato de はっ na época menciona o grupo ゴーストハックス.',
       ru: 'Около часа ночи из-за масштабных разрушений сервер закрыли на неопределённый срок. В опубликованной тогда хронике はっ упоминается группа ゴーストハックス.',
+    },
+  },
+  {
+    date: '2022-06-02',
+    type: 'rebuild',
+    names: '株式会社帝王 · Moon',
+    sources: [
+      '882222021617012756/981710489690210364',
+      '779569416438415421/981928730240884816',
+      '779569416438415421/981931192905498694',
+    ],
+    headline: {
+      ja: '街を戻す手がかりは、みんなの写真',
+      en: 'Rebuilding from snapshots',
+      'zh-cn': '从照片里找回街景',
+      ko: '사진 속에서 찾은 복구의 단서',
+      fr: 'Retrouver la ville en photos',
+      es: 'Reconstruir la ciudad con fotos',
+      pt: 'Reconstruir a cidade com fotos',
+      de: 'Die Stadt auf alten Fotos',
+      ru: 'Восстановить город по снимкам',
+    },
+    text: {
+      ja: '朝、株式会社帝王が旧ワールドの動画を公開した。空中に浮いたままのトロッコも映っている。その夜、Moonが復興のために写真を持ち寄ろうと提案。市役所を丸ごと写した一枚が、当時のホームページに残っていた。',
+      en: 'That morning, 株式会社帝王 shared clips of the old world, right down to a minecart suspended in midair. That night Moon suggested pooling photos to help rebuild. The old website still had a shot of the entire city hall.',
+      'zh-cn':
+        '早上，株式会社帝王分享了旧世界的视频，连悬在半空的矿车都拍了下来。当晚，Moon 提议收集大家的照片帮助重建。当时的官网上还留着一张市政厅全景照。',
+      ko: '아침에 株式会社帝王가 옛 월드 영상을 올렸다. 공중에 멈춘 광산 수레도 보였다. 그날 밤 Moon이 복구에 쓸 사진을 모으자고 제안했다. 당시 홈페이지에는 시청 전경 사진이 남아 있었다.',
+      fr: 'Le matin, 株式会社帝王 a partagé des vidéos de l’ancien monde. On y voit même un wagonnet suspendu dans le vide. Le soir, Moon a proposé de réunir des photos pour la reconstruction. Le site de l’époque montrait encore la mairie en entier.',
+      es: 'Por la mañana, 株式会社帝王 compartió vídeos del mundo anterior. Se veía incluso una vagoneta suspendida en el aire. Esa noche, Moon propuso reunir fotos para reconstruir la ciudad. En la web aún quedaba una vista completa del ayuntamiento.',
+      pt: 'De manhã, 株式会社帝王 compartilhou vídeos do mundo antigo. Até um carrinho suspenso no ar aparecia neles. À noite, Moon sugeriu reunir fotos para ajudar na reconstrução. O site da época ainda tinha uma foto da prefeitura inteira.',
+      de: 'Am Morgen zeigte 株式会社帝王 Videos der alten Welt, sogar eine Lore schwebte darin in der Luft. Am Abend schlug Moon vor, Fotos für den Wiederaufbau zu sammeln. Auf der damaligen Website war noch das ganze Rathaus zu sehen.',
+      ru: 'Утром 株式会社帝王 опубликовал видео старого мира. В кадр попала даже зависшая в воздухе вагонетка. Вечером Moon предложил собрать фотографии для восстановления города. На старом сайте сохранился общий вид ратуши.',
+    },
+  },
+  {
+    date: '2022-06-04',
+    type: 'rebuild',
+    names: 'edamameRex_java · taiyaki5190 · YM',
+    sources: [
+      '982599800375623740/982604466471718982',
+      '982599800375623740/982605844204101712',
+      '982599800375623740/982606978952101909',
+    ],
+    headline: {
+      ja: '浮島をどう渡る？',
+      en: 'How would everyone cross?',
+      'zh-cn': '怎样往来于浮岛之间？',
+      ko: '떠 있는 섬을 어떻게 건널까?',
+      fr: 'Comment passer d’une île à l’autre ?',
+      es: '¿Cómo cruzar de isla en isla?',
+      pt: 'Como passar de uma ilha a outra?',
+      de: 'Wie kommt man von Insel zu Insel?',
+      ru: 'Как перебраться между островами?',
+    },
+    text: {
+      ja: '新ロビーの公開会議で、edamameRex_javaが浮島を提案した。島から島へ、ジャンプが苦手な人はどう渡るのか。taiyaki5190が移動の難しさを指摘し、YMからは昔のロビーや大きな建物を一部でも残したいという声が上がった。',
+      en: 'At the public lobby meeting, edamameRex_java suggested floating islands. What about players who struggle with jumps? taiyaki5190 raised the crossing problem, and YM wanted to preserve parts of the old lobby or its large builds.',
+      'zh-cn':
+        '在新大厅的公开会议上，edamameRex_java 提出了浮岛方案。不会跑酷的人怎么过岛？taiyaki5190 指出了通行难题，YM 则希望能保留一部分旧大厅或大型建筑。',
+      ko: '새 로비 공개 회의에서 edamameRex_java가 공중섬을 제안했다. 점프를 어려워하는 사람은 어떻게 섬을 건널까? taiyaki5190이 이동 문제를 짚었고 YM은 옛 로비나 대형 건축물 일부를 남기자고 했다.',
+      fr: 'Lors de la réunion publique sur le hall, edamameRex_java a proposé des îles flottantes. Comment traverser sans maîtriser les sauts ? taiyaki5190 a soulevé la question et YM a souhaité conserver une partie de l’ancien hall ou des grands bâtiments.',
+      es: 'En la reunión pública sobre el vestíbulo, edamameRex_java propuso islas flotantes. ¿Cómo cruzarían quienes tuvieran dificultades para saltar? taiyaki5190 señaló el problema y YM propuso conservar parte del antiguo vestíbulo o de las grandes construcciones.',
+      pt: 'Na reunião pública sobre o lobby, edamameRex_java sugeriu ilhas flutuantes. E quem tivesse dificuldade para pular? taiyaki5190 apontou o problema da travessia e YM quis preservar partes do antigo lobby ou das grandes construções.',
+      de: 'In der öffentlichen Lobby-Runde schlug edamameRex_java schwebende Inseln vor. Wie kommen Spieler hinüber, denen Sprünge schwerfallen? taiyaki5190 sprach das Problem an und YM wollte Teile der alten Lobby oder großer Bauwerke erhalten.',
+      ru: 'На открытой встрече о новом лобби edamameRex_java предложил парящие острова. Как быть тем, кому трудно прыгать? На эту проблему указал taiyaki5190, а YM предложил сохранить части прежнего лобби или крупных построек.',
     },
   },
   {
@@ -272,6 +338,35 @@ export const chapters: Chapter[] = [
       es: 'あすたん entró en la administración y たか se encargó de los sistemas.',
       pt: 'あすたん entrou na administração e たか assumiu os sistemas.',
       ru: 'あすたん вошёл в администрацию, а たか занялся системами.',
+    },
+  },
+  {
+    date: '2024-02-11',
+    type: 'memory',
+    names: '',
+    sources: [],
+    headline: {
+      ja: '建てかけの和風建築',
+      en: 'A build in progress',
+      'zh-cn': '建设中的日式建筑',
+      ko: '짓고 있는 일본식 건물',
+      fr: 'Un chantier de style japonais',
+      es: 'Una obra de estilo japonés',
+      pt: 'Uma obra em estilo japonês',
+      de: 'Ein Bauwerk im japanischen Stil',
+      ru: 'Стройка в японском стиле',
+    },
+    text: {
+      ja: '完成を待たずに、建築の途中をのぞいてみよう。公式チャンネルがこの日に公開した29秒の映像だ。',
+      en: 'Take a look at a Japanese-style building before the finishing touches. The official channel posted this 29-second tour that day.',
+      'zh-cn':
+        '在竣工之前，先看看这座日式建筑。官方频道当天发布了这段29秒的短片。',
+      ko: '완성되기 전의 모습을 먼저 둘러보자. 이날 공식 채널에 올라온 29초 영상이다.',
+      fr: 'Découvrez le bâtiment avant les finitions dans cette visite de 29 secondes publiée ce jour-là sur la chaîne officielle.',
+      es: 'Visita el edificio antes de los últimos retoques en este vídeo de 29 segundos que el canal oficial publicó ese día.',
+      pt: 'Veja a construção antes dos últimos retoques neste vídeo de 29 segundos publicado naquele dia pelo canal oficial.',
+      de: 'Ein Blick auf die Baustelle vor der Fertigstellung. Der offizielle Kanal veröffentlichte an diesem Tag einen 29 Sekunden langen Rundgang.',
+      ru: 'Загляните на стройку до окончания работ. В этот день на официальном канале появилась 29-секундная экскурсия.',
     },
   },
   {
