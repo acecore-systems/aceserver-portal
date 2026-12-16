@@ -553,9 +553,20 @@ function textContent(node, { skip } = {}) {
   if (node.nodeName === '#text') return node.value || ''
   if (isElement(node) && skip?.(node)) return ''
 
-  return (node.childNodes || [])
-    .map((child) => textContent(child, { skip }))
-    .join('')
+  const children = node.childNodes || []
+  // The inline person button stands in for a name in the original prose.
+  const content = isInlinePersonButton(node)
+    ? children.filter((child) =>
+        getAttribute(child, 'class')
+          ?.split(/\s+/u)
+          .includes('history-person-label'),
+      )
+    : children
+  return content.map((child) => textContent(child, { skip })).join('')
+}
+
+function isInlinePersonButton(element) {
+  return element.tagName === 'button' && hasAttribute(element, 'data-person')
 }
 
 function isElement(node) {
@@ -581,7 +592,7 @@ function hasAttribute(element, name) {
 
 function shouldRemoveElement(element) {
   return (
-    REMOVED_TAGS.has(element.tagName) ||
+    (REMOVED_TAGS.has(element.tagName) && !isInlinePersonButton(element)) ||
     hasAttribute(element, 'data-pagefind-ignore') ||
     getAttribute(element, 'aria-hidden') === 'true'
   )
