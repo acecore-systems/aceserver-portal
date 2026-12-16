@@ -16,7 +16,7 @@ import Icon from './Icon.astro'
 import ContributorRoadmap from './ContributorRoadmap.astro'
 import HistoryPeople from './HistoryPeople.astro'
 import HistoryMedia from './HistoryMedia.astro'
-import { guests } from '../data/history-crew'
+import { guests, distinctPeople, nameGroups } from '../data/history-crew'
 import ContributorRecords from './ContributorRecords.astro'
 
 interface Props {
@@ -41,7 +41,10 @@ const events = stops.map(({ icon, people: ids, titles }) => {
     icon,
     month,
     people,
-    guests: guests(ids[0]),
+    guests: distinctPeople(
+      guests(ids[0]),
+      people.map((p) => p.name),
+    ),
     title: titles[locale],
     rows: records.event(
       ids[0],
@@ -291,7 +294,11 @@ const routes = stations.map((_, i) => {
 })
 ---
 
-<section id="history" aria-labelledby="map-heading">
+<section
+  id="history"
+  data-name-groups={JSON.stringify(nameGroups)}
+  aria-labelledby="map-heading"
+>
   <h2 id="map-heading">
     <Icon name="map" />
     {copy.map}
@@ -542,7 +549,10 @@ const routes = stations.map((_, i) => {
                   <h4>{e.title}</h4>
                   <div class="faces">
                     {e.people.map((p) => (
-                      <details>
+                      <details
+                        data-profile-name={p.name}
+                        data-player={p.playerName}
+                      >
                         <summary>
                           <img
                             src={p.image}
@@ -655,12 +665,28 @@ const routes = stations.map((_, i) => {
     finder.hidden = false
     map.querySelector<HTMLElement>('.lanes')!.hidden = false
     const normalize = (s: string) => s.normalize('NFKC').toLowerCase()
+    const groupsByName = new Map<string, string[]>()
+    for (const group of JSON.parse(
+      map.dataset.nameGroups ?? '[]',
+    ) as string[][]) {
+      const terms = group.map(normalize)
+      for (const term of terms) groupsByName.set(term, terms)
+    }
     const items = Array.from(
       map.querySelectorAll<HTMLElement>(
         '[data-search]:not(.stop [data-search])',
       ),
       (node) => ({
         node,
+        names: new Set(
+          Array.from(
+            node.querySelectorAll<HTMLElement>(
+              '[data-person],[data-profile-name]',
+            ),
+            (el) =>
+              normalize(el.dataset.person ?? el.dataset.profileName ?? ''),
+          ),
+        ),
         media: !!node.querySelector('[data-photo],[data-film]'),
         text: normalize(
           (node.dataset.kind === 'hatt'
@@ -678,7 +704,8 @@ const routes = stations.map((_, i) => {
     function filter() {
       const term = normalize(input.value.trim())
       let hits = 0
-      for (const { node, text, media } of items) {
+      const related = groupsByName.get(term) ?? []
+      for (const { node, text, media, names } of items) {
         const kind = node.dataset.kind
         node.hidden =
           !(
@@ -687,7 +714,7 @@ const routes = stations.map((_, i) => {
             (lane === 'gallery' && media) ||
             (lane === 'team' && node.hasAttribute('data-team')) ||
             (lane === 'rebuild' && kind === 'crisis')
-          ) || !text.includes(term)
+          ) || !(text.includes(term) || related.some((name) => names.has(name)))
         if (!node.hidden) hits++
       }
       for (const archive of archives) {

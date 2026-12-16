@@ -1,0 +1,76 @@
+import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
+import { test } from 'node:test'
+import { readFileSync } from 'node:fs'
+import { parse } from 'parse5'
+
+test('Japanese archive preserves roles and sources and consolidates public labels', () => {
+  const { events, groups } = JSON.parse(
+    execFileSync(process.execPath, ['scripts/export-history-archive.mjs'], {
+      maxBuffer: 4 * 1024 * 1024,
+      encoding: 'utf8',
+    }),
+  )
+  const published = JSON.parse(
+    readFileSync('dist/history-knowledge.json', 'utf8'),
+  )
+  assert.equal(published.schema, 1)
+  assert.deepEqual(published.groups, groups)
+  assert.deepEqual(
+    published.events,
+    events.map(({ roles, sources, ...item }) => item),
+  )
+  assert.ok(
+    published.events.some(
+      (e) => e.date === '2022-04-29' && /40点.*40点.*20点/.test(e.summary),
+    ),
+  )
+  const byName = new Map()
+  for (const group of groups) {
+    for (const name of group) {
+      assert.ok(!byName.has(name))
+      byName.set(name, group[0])
+      assert.doesNotMatch(name, /^\d{16,}$/)
+    }
+  }
+  const page = parse(readFileSync('dist/contributors/index.html', 'utf8'))
+  const anchors = new Set()
+  function visit(node) {
+    for (const a of node.attrs ?? []) if (a.name === 'id') anchors.add(a.value)
+    for (const child of node.childNodes ?? []) visit(child)
+  }
+  visit(page)
+  assert.equal(events.filter((e) => e.kind === 'activity').length, 788)
+  assert.equal(events.flatMap((e) => e.roles).length, 65)
+  assert.equal(new Set(events.map((e) => e.id)).size, events.length)
+  assert.deepEqual(byName.get('taibon852'), byName.get('たいぼん'))
+  assert.equal(byName.get('たいぼん'), '_BE_taibon0727')
+  for (const e of events) {
+    assert.ok(anchors.has(e.anchor), e.anchor)
+    assert.ok(e.summary)
+    if (e.kind === 'future') assert.equal(e.date, null)
+    else assert.match(e.date, /^20\d\d(-\d\d){0,2}$/)
+    const keys = e.people.map((name) => byName.get(name) ?? name)
+    assert.equal(keys.length, new Set(keys).size, e.heading)
+    for (const source of e.sources)
+      assert.equal(new URL(source).protocol, 'https:')
+    for (const role of e.roles) {
+      assert.ok(e.sources.includes(role.source))
+      assert.ok(role.role)
+      assert.ok(
+        role.name === role.player || byName.get(role.name) === role.player,
+      )
+    }
+  }
+  const casino = events.find((e) => e.heading === 'POCKET ACES CASINO')
+  assert.equal(
+    casino.people.filter((n) => byName.get(n) === '_BE_taibon0727').length,
+    1,
+  )
+  const note = events.find(
+    (e) =>
+      e.summary.includes('POCKET ACES CASINO') &&
+      e.summary.includes('編集はtaibon0727'),
+  )
+  assert.ok(note.summary.includes('_BE_taibon0727'))
+})

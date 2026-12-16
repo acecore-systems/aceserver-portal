@@ -86,9 +86,40 @@ const aliases: Record<string, string> = {
   moon: 'Moon_666',
   ばもし: 'bamoshi4869',
   taibon0727: '_BE_taibon0727',
+  taibon852: '_BE_taibon0727',
 }
+// Only names already used in published credits belong here. Do not use a
+// shared face, case folding or a partial spelling as proof of identity.
+const playerByName = new Map<string, string>()
+for (const { name, playerName } of contributorProfiles) {
+  playerByName.set(name, playerName)
+  playerByName.set(playerName, playerName)
+}
+for (const [name, target] of Object.entries(aliases)) {
+  playerByName.set(name, playerByName.get(target) ?? target)
+}
+export function personKey(name: string) {
+  return playerByName.get(name) ?? name
+}
+export function distinctPeople(names: string[], existing: string[] = []) {
+  const seen = new Set(existing.map(personKey))
+  return names.filter((name) => {
+    const key = personKey(name)
+    if (seen.has(key)) return false
+    seen.add(key)
+    return true
+  })
+}
+const labels = new Map<string, Set<string>>()
+for (const [name, player] of playerByName) {
+  if (!labels.has(player)) labels.set(player, new Set([player]))
+  labels.get(player)!.add(name)
+}
+export const nameGroups = [...labels.values()]
+  .filter((group) => group.size > 1)
+  .map((group) => [...group])
 export function badge(name: string) {
-  const image = images.get(aliases[name] ?? name)
+  const image = images.get(personKey(name)) ?? images.get(name)
   const initial = name
     .replace(/^(_BE_)?_*/i, '')
     .slice(0, 1)
@@ -100,7 +131,7 @@ export function badge(name: string) {
   return { name, image, initial, hue }
 }
 export function guests(key: string | number) {
-  return credits[key]?.split(' ') ?? []
+  return distinctPeople(credits[key]?.split(' ') ?? [])
 }
 const names = new Set([
   ...images.keys(),
@@ -125,7 +156,6 @@ const pattern = new RegExp(
 export function mentions(row: string) {
   const body = row.replace(/<a\b[^>]*>.*?<\/a>/gs, '').replace(/<[^>]*>/g, '')
   const found = new Map<string, string>()
-  for (const [name] of body.matchAll(pattern))
-    found.set(badge(name).image ?? name, name)
+  for (const [name] of body.matchAll(pattern)) found.set(personKey(name), name)
   return [...found.values()]
 }
