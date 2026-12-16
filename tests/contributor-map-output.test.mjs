@@ -50,6 +50,22 @@ for (const locale of [
         attr(node, 'id') ?? attr(node, 'data-kind'),
       )
     }
+    const nameGroups = JSON.parse(attr(root, 'data-name-groups'))
+    assert.deepEqual(
+      nameGroups.find((group) => group.includes('Master_Yinfe')),
+      ['PillowKebap', 'Master_Yinfe'],
+    )
+    const tower = nodes.find(
+      (el) => attr(el, 'id') === 'event-betweenTowerNoneViolet',
+    )
+    const faces = [...elements(tower)].filter((el) =>
+      ['Master_Yinfe', 'PillowKebap'].includes(attr(el, 'data-person')),
+    )
+    assert.equal(faces.length, 1)
+    assert.equal(attr(faces[0], 'data-person'), 'Master_Yinfe')
+    const skin = [...elements(faces[0])].find((el) => el.tagName === 'img')
+    assert.ok(skin)
+    assert.equal(attr(skin, 'src'), '/uploads/contributors/pillowkebap.png')
     const festival = nodes.find((el) => attr(el, 'id') === 'event-festival')
     assert.equal(
       [...elements(festival)].filter((el) => has(el, 'data-person')).length,

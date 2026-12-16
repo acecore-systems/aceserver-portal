@@ -26,9 +26,13 @@ const known = new Set()
 function collect(node, kind, date, anchor, heading, skip = () => false) {
   const scope = [...walk(node)].filter((el) => !skip(el))
   const profiles = scope.filter((el) => has(el, 'data-profile-name'))
-  const people = scope
-    .filter((el) => has(el, 'data-person'))
-    .map((el) => attr(el, 'data-person'))
+  // Nested activities share the event's visible badges. Keep each row's own
+  // credits when exporting without attributing the entire event to that row.
+  const people = has(node, 'data-record-people')
+    ? JSON.parse(attr(node, 'data-record-people'))
+    : scope
+        .filter((el) => has(el, 'data-person'))
+        .map((el) => attr(el, 'data-person'))
   const roles = profiles.map((el) => ({
     name: attr(el, 'data-profile-name'),
     player: attr(el, 'data-player'),

@@ -62,6 +62,35 @@ test('Japanese archive preserves roles and sources and consolidates public label
       )
     }
   }
+  assert.equal(byName.get('Master_Yinfe'), 'PillowKebap')
+  assert.ok(!byName.has('Master') && !byName.has('マスター'))
+  const activities = events.filter(
+    (e) =>
+      e.kind === 'activity' &&
+      e.people.some((n) => byName.get(n) === 'PillowKebap'),
+  )
+  assert.ok(
+    activities.some(
+      (e) =>
+        e.summary.includes('Master_Yinfe') && e.summary.includes('エース杯'),
+    ),
+  )
+  assert.ok(
+    activities.some(
+      (e) => e.summary.includes('PillowKebap') && e.summary.includes('養蜂家'),
+    ),
+  )
+  const tower = activities.filter(
+    (e) => e.anchor === 'event-betweenTowerNoneViolet',
+  )
+  const report = tower.find((e) => e.summary.includes('養蜂家'))
+  assert.ok(report.people.includes('PillowKebap'))
+  assert.ok(!report.people.includes('Gui'))
+  assert.ok(
+    tower.some(
+      (e) => e.people.includes('Master_Yinfe') && e.people.includes('Gui'),
+    ),
+  )
   const casino = events.find((e) => e.heading === 'POCKET ACES CASINO')
   assert.equal(
     casino.people.filter((n) => byName.get(n) === '_BE_taibon0727').length,

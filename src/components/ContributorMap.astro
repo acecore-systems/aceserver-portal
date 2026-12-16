@@ -681,11 +681,19 @@ const routes = stations.map((_, i) => {
         names: new Set(
           Array.from(
             node.querySelectorAll<HTMLElement>(
-              '[data-person],[data-profile-name]',
+              '[data-person],[data-profile-name],[data-record-people]',
             ),
             (el) =>
-              normalize(el.dataset.person ?? el.dataset.profileName ?? ''),
-          ),
+              el.dataset.recordPeople
+                ? (JSON.parse(el.dataset.recordPeople) as string[]).map(
+                    normalize,
+                  )
+                : [
+                    normalize(
+                      el.dataset.person ?? el.dataset.profileName ?? '',
+                    ),
+                  ],
+          ).flat(),
         ),
         media: !!node.querySelector('[data-photo],[data-film]'),
         text: normalize(
