@@ -271,7 +271,12 @@ for (const [i, year] of years.entries()) {
     batch = []
   }
   const timeline = [
-    ...records.slices(year).map((group) => ({ date: group.date, group })),
+    ...records.remaining(year).flatMap(({ title, rows }) =>
+      rows.map((row) => ({
+        date: row.tick ?? row.date,
+        group: { title, rows: [row] },
+      })),
+    ),
     ...(year === '2026'
       ? ['2026-10', '2026-12'].map((scene) => ({ date: scene, scene }))
       : []),
@@ -283,13 +288,14 @@ for (const [i, year] of years.entries()) {
       .map((feature) => ({ date: feature.date, feature })),
   ].sort(
     (a, b) =>
-      a.date.slice(0, 7).localeCompare(b.date.slice(0, 7)) ||
-      Number('group' in a) - Number('group' in b) ||
-      a.date.localeCompare(b.date),
+      a.date.localeCompare(b.date) ||
+      Number('group' in a) - Number('group' in b),
   )
   let previousMonth = ''
   for (const entry of timeline) {
+    const month = entry.date.slice(0, 7)
     if ('event' in entry) {
+      if (batch.length && previousMonth !== month) add()
       batch.push(entry.event)
       if (batch.length === 3) add()
     } else {
@@ -298,19 +304,20 @@ for (const [i, year] of years.entries()) {
       else if ('group' in entry) {
         const last = stations.at(-1)
         if (
-          previousMonth === entry.date &&
+          previousMonth === month &&
           last?.archive.length &&
           last.archive.reduce((n, g) => n + g.rows.length, 0) +
             entry.group.rows.length <=
             5
         ) {
-          const same = last.archive.find((g) => g.title === entry.group.title)
-          if (same) same.rows.push(...entry.group.rows)
+          const same = last.archive.at(-1)
+          if (same?.title === entry.group.title)
+            same.rows.push(...entry.group.rows)
           else last.archive.push(entry.group)
         } else add(undefined, [entry.group])
       } else add(undefined, [], entry.scene)
     }
-    previousMonth = entry.date
+    previousMonth = month
   }
   if (batch.length) add()
   stations[start].id = 'year-' + year
@@ -329,39 +336,39 @@ for (const [i, future] of roadmapEntries.entries()) {
   })
 }
 records.check()
-// The rail meets the date badge at the card edge. Each bend starts and
-// ends at the centre, so any two visible stations can be neighbours.
-const bends = [
-  'M50 0 C50 21 16 3 16 30 L16 66 C16 94 50 76 50 100',
-  'M50 0 C50 18 30 8 30 30 V65 C30 86 50 77 50 100',
-  'M50 0 C50 16 22 13 22 30 C22 60 8 65 20 80 C21 90 50 87 50 100',
-  'M50 0 C50 16 11 10 11 30 V73 C11 90 50 85 50 100',
-  'M50 0 C50 11 25 15 25 30 V72 Q25 84 39 85 Q50 86 50 100',
-]
-const layout = [0, 2, 1, 3, 4, 0, 3, 1, 2, 4, 3]
-const pins = [16, 30, 22, 11, 25]
-const archiveMonths = stations.map(({ archive }) => {
-  if (locale !== 'ja' || !archive.length) return
-  const month = archive[0].rows[0].date
-  // A fallback month used for sorting alone is not a historical date.
-  return archive.some(({ rows }) =>
-    rows.some(({ original }) => {
-      const match = original.match(/^<p[^>]*>(?:20\d\d年)?(\d{1,2})月/)
-      return match && match[1].padStart(2, '0') === month.slice(5, 7)
-    }),
-  )
-    ? month
-    : undefined
-})
-
-const routes = stations.map((_, i) => {
-  const k = layout[i % layout.length]
-  return {
-    path: bends[k],
-    pin: pins[k],
-    right: [1, 2, 5, 7, 8].includes(i % 10),
-  }
-})
+// Each month has a single sign, even when it spans many cards. Its
+// sticky containing block ends at the next month, including after filtering.
+const periods = Array.from(
+  Map.groupBy(
+    stations,
+    (station) =>
+      station.feature?.date.slice(0, 7) ??
+      station.scene ??
+      station.stops[0]?.month ??
+      station.archive[0]?.rows[0].date ??
+      '',
+  ),
+  ([key, items]) => {
+    const dated = items.some(
+      (s) =>
+        s.feature ||
+        s.scene ||
+        s.stops.length ||
+        s.archive.some((g) =>
+          g.rows.some(
+            (row) =>
+              row.tick || /^<p[^>]*>(?:20\d\d年)?\d+月/.test(row.original),
+          ),
+        ),
+    )
+    return {
+      items,
+      date: dated ? key : key.slice(0, 4),
+      year: key.slice(0, 4),
+      month: dated ? Number(key.slice(5)) : undefined,
+    }
+  },
+)
 ---
 
 <section
@@ -486,245 +493,241 @@ const routes = stations.map((_, i) => {
       <HistoryMedia {locale} scene="origin" />
     </div>
     <div role="list">
-      {stations.map((station, index) => (
-        <div
-          role="listitem"
-          style={`--pin:${routes[index].pin}%;${station.feature ? '' : '--station:' + station.color}`}
-          data-right={routes[index].right ? 'true' : undefined}
-          data-feature={station.feature?.type}
-          data-era={station.year || undefined}
-          data-future={station.future?.id}
-          data-change={
-            station.feature?.type === 'team' &&
-            station.feature.cast.includes('→')
-              ? 'handover'
-              : station.feature?.teamChange
-                ? 'reform'
-                : undefined
-          }
-          id={
-            station.id ??
-            (station.feature
-              ? 'chapter-' + station.feature.date + '-' + station.feature.type
-              : undefined)
-          }
-          data-station
-        >
-          <svg
-            class="track wide-track"
-            viewBox="0 0 100 100"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-          >
-            <path d={routes[index].path} />
-            <path d={routes[index].path} />
-          </svg>
-          <svg
-            class="track small-track"
-            viewBox="0 0 100 100"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-          >
-            <path d="M20 0 C20 14 100 17 100 30 S20 45 20 64 V100" />
-            <path d="M20 0 C20 14 100 17 100 30 S20 45 20 64 V100" />
-          </svg>
-          <span class="pin" aria-hidden="true" />
-          <article>
-            <h3>
-              {station.future ? (
-                <>
-                  <Icon name="route" />
-                  {labels.roadmap}
-                </>
-              ) : (
-                station.year
+      {periods.map(({ items, date, year, month }) => (
+        <div class="rail-period" role="presentation">
+          {year && (
+            <time datetime={date}>
+              <span>{year}</span>
+              {month && (
+                <strong>
+                  {month}
+                  {locale === 'ja' && '月'}
+                </strong>
               )}
-            </h3>
-            {station.future && (
-              <ContributorRoadmap item={station.future} copy={labels} />
-            )}
-            {station.feature && (
-              <div
-                class="chapter"
-                data-search
-                data-kind={station.feature.type}
-                data-record-people={JSON.stringify(station.feature.credits)}
-                data-team={station.feature.teamChange || undefined}
-              >
-                <div class="kicker">
-                  <Icon name={station.feature.icon} />
-                  {station.feature.heading}
-                </div>
-                <time datetime={station.feature.date}>
-                  {station.feature.date.replaceAll('-', ' / ')}
-                </time>
-                {station.feature.type === 'hatt' &&
-                  station.feature.date === '2024-05-16' && (
-                    <p class="showtime">{station.feature.body} JST</p>
-                  )}
-                <div
-                  class="memory history-copy"
-                  set:html={station.feature.html}
-                />
-                <HistorySourcePhotos {locale} html={station.feature.html} />
-                {station.feature.type === 'hatt' &&
-                  station.feature.date === '2022-04-29' && (
-                    <div class="scores">
-                      {collage.criteria.map((name, i) => (
-                        <div>
-                          <b>{[40, 40, 20][i]}</b>
-                          {name}
+            </time>
+          )}
+          {items.map((station) => (
+            <div
+              role="listitem"
+              style={station.feature ? undefined : '--station:' + station.color}
+              data-feature={station.feature?.type}
+              data-era={station.year || undefined}
+              data-future={station.future?.id}
+              data-change={
+                station.feature?.type === 'team' &&
+                station.feature.cast.includes('→')
+                  ? 'handover'
+                  : station.feature?.teamChange
+                    ? 'reform'
+                    : undefined
+              }
+              id={
+                station.id ??
+                (station.feature
+                  ? 'chapter-' +
+                    station.feature.date +
+                    '-' +
+                    station.feature.type
+                  : undefined)
+              }
+              data-station
+            >
+              <article>
+                {station.future && (
+                  <h3>
+                    <Icon name="route" />
+                    {labels.roadmap}
+                  </h3>
+                )}
+                {station.future && (
+                  <ContributorRoadmap item={station.future} copy={labels} />
+                )}
+                {station.feature && (
+                  <div
+                    class="chapter"
+                    data-search
+                    data-kind={station.feature.type}
+                    data-record-people={JSON.stringify(station.feature.credits)}
+                    data-team={station.feature.teamChange || undefined}
+                  >
+                    <time
+                      class={
+                        station.feature.date.length === 10
+                          ? 'rail-day'
+                          : undefined
+                      }
+                      hidden={station.feature.date.length !== 10}
+                      datetime={station.feature.date}
+                    >
+                      {station.feature.date.length === 10
+                        ? Number(station.feature.date.slice(8)) +
+                          (locale === 'ja' ? '日' : '')
+                        : station.feature.date}
+                    </time>
+                    <div class="kicker">
+                      <Icon name={station.feature.icon} />
+                      {station.feature.heading}
+                    </div>
+
+                    {station.feature.type === 'hatt' &&
+                      station.feature.date === '2024-05-16' && (
+                        <p class="showtime">{station.feature.body} JST</p>
+                      )}
+                    <div
+                      class="memory history-copy"
+                      set:html={station.feature.html}
+                    />
+                    <HistorySourcePhotos {locale} html={station.feature.html} />
+                    {station.feature.type === 'hatt' &&
+                      station.feature.date === '2022-04-29' && (
+                        <div class="scores">
+                          {collage.criteria.map((name, i) => (
+                            <div>
+                              <b>{[40, 40, 20][i]}</b>
+                              {name}
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    {station.feature.date === '2025-09-22' && (
+                      <div class="memory">
+                        <Fragment set:html={roles} />
+                        <HistorySourcePhotos {locale} html={roles} />
+                      </div>
+                    )}
+                    {(station.feature.type === 'rebuild' ||
+                      station.feature.type === 'memory') && (
+                      <HistoryMedia {locale} scene={station.feature.date} />
+                    )}
+                    {station.feature.sources.length > 0 && (
+                      <div class="evidence">
+                        {station.feature.sources.map((mid, i) => (
+                          <a
+                            href={`https://discord.com/channels/737538781024092170/${mid.includes('/') ? mid : '774152638450237460/' + mid}`}
+                          >
+                            {labels.discordPostLink}
+                            {station.feature!.sources.length > 1
+                              ? ' ' + (i + 1)
+                              : ''}
+                            <Icon name="arrow-up-right" />
+                          </a>
+                        ))}
+                      </div>
+                    )}
+                    {station.feature.remaining && (
+                      <div
+                        class="history-credits"
+                        set:html={station.feature.remaining}
+                      />
+                    )}
+                  </div>
+                )}
+                {station.scene && (
+                  <div data-search>
+                    <HistoryMedia {locale} scene={station.scene} />
+                  </div>
+                )}
+                {station.stops.map((e) => {
+                  const card = eventCards.get(e)!
+                  return (
+                    <div
+                      class="stop"
+                      data-search
+                      data-record-people={JSON.stringify(
+                        card.credits.filter(
+                          (name) =>
+                            !e.people.some((person) => person.name === name),
+                        ),
+                      )}
+                      id={'event-' + (e.people[0]?.id ?? 'festival')}
+                    >
+                      <span class="symbol">
+                        <Icon name={e.icon} />
+                      </span>
+                      <div>
+                        <time hidden datetime={e.month}>
+                          {e.month.replace('-', ' / ')}
+                        </time>
+                        <h4>{e.title}</h4>
+                        {e.people.map((p) => (
+                          <div
+                            class="role"
+                            hidden
+                            data-person-detail={p.id}
+                            data-profile-name={p.name}
+                            data-player={p.playerName}
+                          >
+                            <strong>
+                              {labels.playerName} · {p.playerName}
+                            </strong>
+                            <p>{labels.profileDetails[p.id]}</p>
+                            <a href={p.source}>
+                              {'sourceKind' in p && p.sourceKind === 'recording'
+                                ? labels.recordingLink
+                                : labels.discordPostLink}{' '}
+                              <Icon name="arrow-up-right" />
+                            </a>
+                          </div>
+                        ))}
+                        {e.boat && (
+                          <div
+                            class="role"
+                            hidden
+                            data-person-detail={boatProfile.id}
+                          >
+                            <p>{labels.boatCourse}</p>
+                            <a href={boatCourseCredit.source}>
+                              {labels.discordPostLink}{' '}
+                              <Icon name="arrow-up-right" />
+                            </a>
+                          </div>
+                        )}
+                        {e.festival && (
+                          <div class="role history-copy">
+                            <p set:html={card.festival} />
+                            <a href={festivalCredits.source}>
+                              {labels.festival.link}{' '}
+                              <Icon name="arrow-up-right" />
+                            </a>
+                          </div>
+                        )}
+                      </div>
+                      {card.notes.map((note, i) => (
+                        <div class="inline-note history-copy">
+                          <p>
+                            <Fragment set:html={note} />{' '}
+                            <a href={e.people[i].source}>
+                              {labels.discordPostLink}
+                            </a>
+                          </p>
                         </div>
                       ))}
+                      {card.rows.length > 0 && (
+                        <ContributorRecords {locale} rows={card.rows} marked />
+                      )}
+                      {card.remaining && (
+                        <div
+                          class="history-credits"
+                          set:html={card.remaining}
+                        />
+                      )}
                     </div>
-                  )}
-                {station.feature.date === '2025-09-22' && (
-                  <div class="memory">
-                    <Fragment set:html={roles} />
-                    <HistorySourcePhotos {locale} html={roles} />
-                  </div>
-                )}
-                {(station.feature.type === 'rebuild' ||
-                  station.feature.type === 'memory') && (
-                  <HistoryMedia {locale} scene={station.feature.date} />
-                )}
-                {station.feature.sources.length > 0 && (
-                  <div class="evidence">
-                    {station.feature.sources.map((mid, i) => (
-                      <a
-                        href={`https://discord.com/channels/737538781024092170/${mid.includes('/') ? mid : '774152638450237460/' + mid}`}
-                      >
-                        {labels.discordPostLink}
-                        {station.feature!.sources.length > 1
-                          ? ' ' + (i + 1)
-                          : ''}
-                        <Icon name="arrow-up-right" />
-                      </a>
+                  )
+                })}
+                {station.archive.length > 0 && (
+                  <div class="archive">
+                    <h4>
+                      <Icon name="scroll-text" />
+                      {labels.history}
+                    </h4>
+                    {station.archive.map((g) => (
+                      <ContributorRecords {locale} {...g} />
                     ))}
                   </div>
                 )}
-                {station.feature.remaining && (
-                  <div
-                    class="history-credits"
-                    set:html={station.feature.remaining}
-                  />
-                )}
-              </div>
-            )}
-            {station.scene && (
-              <div data-search>
-                <HistoryMedia {locale} scene={station.scene} />
-              </div>
-            )}
-            {station.stops.map((e) => {
-              const card = eventCards.get(e)!
-              return (
-                <div
-                  class="stop"
-                  data-search
-                  data-record-people={JSON.stringify(
-                    card.credits.filter(
-                      (name) =>
-                        !e.people.some((person) => person.name === name),
-                    ),
-                  )}
-                  id={'event-' + (e.people[0]?.id ?? 'festival')}
-                >
-                  <span class="symbol">
-                    <Icon name={e.icon} />
-                  </span>
-                  <div>
-                    <time datetime={e.month}>
-                      {e.month.replace('-', ' / ')}
-                    </time>
-                    <h4>{e.title}</h4>
-                    {e.people.map((p) => (
-                      <div
-                        class="role"
-                        hidden
-                        data-person-detail={p.id}
-                        data-profile-name={p.name}
-                        data-player={p.playerName}
-                      >
-                        <strong>
-                          {labels.playerName} · {p.playerName}
-                        </strong>
-                        <p>{labels.profileDetails[p.id]}</p>
-                        <a href={p.source}>
-                          {'sourceKind' in p && p.sourceKind === 'recording'
-                            ? labels.recordingLink
-                            : labels.discordPostLink}{' '}
-                          <Icon name="arrow-up-right" />
-                        </a>
-                      </div>
-                    ))}
-                    {e.boat && (
-                      <div
-                        class="role"
-                        hidden
-                        data-person-detail={boatProfile.id}
-                      >
-                        <p>{labels.boatCourse}</p>
-                        <a href={boatCourseCredit.source}>
-                          {labels.discordPostLink}{' '}
-                          <Icon name="arrow-up-right" />
-                        </a>
-                      </div>
-                    )}
-                    {e.festival && (
-                      <div class="role history-copy">
-                        <p set:html={card.festival} />
-                        <a href={festivalCredits.source}>
-                          {labels.festival.link} <Icon name="arrow-up-right" />
-                        </a>
-                      </div>
-                    )}
-                  </div>
-                  {card.notes.map((note, i) => (
-                    <div class="inline-note history-copy">
-                      <p>
-                        <Fragment set:html={note} />{' '}
-                        <a href={e.people[i].source}>
-                          {labels.discordPostLink}
-                        </a>
-                      </p>
-                    </div>
-                  ))}
-                  {card.rows.length > 0 && (
-                    <ContributorRecords {locale} rows={card.rows} marked />
-                  )}
-                  {card.remaining && (
-                    <div class="history-credits" set:html={card.remaining} />
-                  )}
-                </div>
-              )
-            })}
-            {station.archive.length > 0 && (
-              <div class="archive">
-                <h4>
-                  <Icon name="scroll-text" />
-                  {archiveMonths[index] ? (
-                    <time datetime={archiveMonths[index]}>
-                      {station.year +
-                        '年' +
-                        Number(archiveMonths[index]?.slice(5, 7)) +
-                        '月'}
-                    </time>
-                  ) : (
-                    station.year
-                  )}{' '}
-                  · {labels.history}
-                </h4>
-                {station.archive.map((g) => (
-                  <ContributorRecords
-                    {locale}
-                    {...g}
-                    month={archiveMonths[index]}
-                  />
-                ))}
-              </div>
-            )}
-          </article>
+              </article>
+            </div>
+          ))}
         </div>
       ))}
     </div>
@@ -749,7 +752,6 @@ const routes = stations.map((_, i) => {
   </dialog>
 </section>
 <script>
-  import { connectRails } from '../scripts/history-rail'
   const map = document.querySelector<HTMLElement>('#history')
   if (map) {
     const finder = map.querySelector<HTMLElement>('#records')!
@@ -758,16 +760,35 @@ const routes = stations.map((_, i) => {
     const dialog = map.querySelector('dialog')!
     const title = dialog.querySelector('h2')!
     const content = dialog.querySelector<HTMLElement>('.reading')!
-    const redraw = connectRails(map)
+    const periods = map.querySelectorAll<HTMLElement>('.rail-period')
+    const days = map.querySelectorAll<HTMLTimeElement>('.rail-day')
+    function updateRail() {
+      for (const period of periods)
+        period.hidden = !period.querySelector('[data-station]:not([hidden])')
+      let last = ''
+      for (const day of days) {
+        if (day.closest('[data-search][hidden]')) continue
+        day.hidden = day.dateTime === last
+        last = day.dateTime
+      }
+    }
+    updateRail()
     finder.hidden = false
     // The header and search controls wrap independently at tablet widths.
     const toolbar = map.querySelector<HTMLElement>('#contributors')!
     const header = document.querySelector<HTMLElement>('[data-header]')
-    const heights = new ResizeObserver(() => {
+    const sign = map.querySelector<HTMLElement>('.rail-period > time')!
+    function measureHeaders() {
       if (header)
         map.style.setProperty('--site-height', header.offsetHeight + 'px')
       map.style.setProperty('--toolbar-height', toolbar.offsetHeight + 'px')
-    })
+      // Filtering can hide the first month. Retain the last visible height.
+      if (sign.offsetHeight)
+        map.style.setProperty('--sign-height', sign.offsetHeight + 'px')
+    }
+    measureHeaders()
+    const heights = new ResizeObserver(measureHeaders)
+    heights.observe(sign)
     if (header) heights.observe(header)
     heights.observe(toolbar)
     map.querySelector<HTMLElement>('.lanes')!.hidden = false
@@ -811,7 +832,12 @@ const routes = stations.map((_, i) => {
         text: normalize(
           (node.dataset.kind === 'hatt'
             ? 'ハットコラ はっとコラ Hattコラ Hatt Collage '
-            : '') + (node.textContent ?? ''),
+            : '') +
+            (node
+              .querySelector<HTMLTimeElement>(':scope > time')
+              ?.dateTime.replaceAll('-', ' / ') ?? '') +
+            ' ' +
+            (node.textContent ?? ''),
         ),
       }),
     )
@@ -859,7 +885,7 @@ const routes = stations.map((_, i) => {
           String(button.dataset.lane === lane),
         ),
       )
-      redraw()
+      updateRail()
       output.value = term || lane !== 'all' ? String(hits) : ''
     }
     function reset() {
@@ -1019,8 +1045,7 @@ const routes = stations.map((_, i) => {
   }
 </script>
 <style>
-  section,
-  [data-station] {
+  section {
     scroll-margin-top: 9rem;
   }
   section {
@@ -1052,7 +1077,7 @@ const routes = stations.map((_, i) => {
   summary:hover {
     text-decoration: underline;
   }
-  :global(#history svg:not(.track)) {
+  :global(#history svg) {
     width: 1.4em;
     height: 1.4em;
     flex: none;
@@ -1092,72 +1117,94 @@ const routes = stations.map((_, i) => {
     color: #174c48;
     padding: 0.25rem;
   }
-  [role='list'] {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  .terrain > [role='list'] {
+    --axis: clamp(2rem, 7vw, 5.5rem);
+    position: relative;
+    margin-top: 1.5rem;
+  }
+  .terrain > [role='list']::before {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    left: var(--axis);
+    transform: translateX(-50%);
+    width: 1rem;
+    border-inline: 4px solid #223d36;
+    background: repeating-linear-gradient(#ffdb88 0 9px, #223d36 9px 14px);
+    box-shadow: 0 0 0 2px #fff4d798;
+    z-index: -1;
+  }
+  .rail-period {
+    position: relative;
+    display: flow-root;
+    --rail-top: calc(
+      var(--site-height, 7.5rem) + var(--toolbar-height, 5rem) + 0.35rem
+    );
+  }
+  .rail-period > time {
+    display: block;
+    position: sticky;
+    top: var(--rail-top);
+    z-index: 1;
+    width: clamp(3.5rem, 10vw, 6rem);
+    margin-left: var(--axis);
+    transform: translateX(-50%);
+    text-align: center;
+    font-size: clamp(0.85rem, 1.8vw, 1.2rem);
+    line-height: 1.45;
+    font-weight: 900;
+    background: #163f38;
+    color: #fff;
+    border-radius: 0.6rem;
+    overflow: hidden;
+    box-shadow:
+      0 0 0 2px #fffef7,
+      0 4px #203a39;
+  }
+  .rail-period strong {
+    display: block;
+    background: #ffe3a3;
+    color: #203a39;
+    font-size: 1.15em;
+    font-weight: 900;
   }
   [data-station] {
     position: relative;
-    display: flex;
-    padding: 2.25rem 0;
-    --edge: var(--pin);
-    scroll-margin-top: 13rem;
+    padding: 1.5rem 0 1.5rem calc(2 * var(--axis));
   }
-  [data-station][data-right] {
-    justify-content: end;
+  [data-station] :global(.rail-day) {
+    position: absolute;
+    left: var(--axis);
+    transform: translateX(-50%);
+    background: #fff9df;
+    color: #163f38;
+    border: 2px solid #203a39;
+    border-radius: 2rem;
+    min-width: 2.85rem;
+    text-align: center;
+    line-height: 1.75rem;
+    font-weight: 850;
+    font-size: 0.9rem;
+    box-shadow: 0 2px #203a39;
+  }
+  [data-station] :global(.rail-day)::after {
+    content: '';
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    height: 3px;
+    width: calc(var(--axis) - 50%);
+    background: #203a39;
   }
   article {
-    position: relative;
-    margin-left: var(--edge);
-    width: min(69%, calc(98% - var(--edge)));
     border: 2px solid #203a39;
     box-shadow: 0 5px #203a39;
     border-radius: 16px;
     background: #fffef7;
-    padding: 1.6rem clamp(16px, 2.3vw, 32px) 0.75rem;
+    padding: 1rem clamp(14px, 2.3vw, 32px);
   }
-  [data-right] article {
-    margin-left: 0;
-    margin-right: var(--edge);
-  }
-  .track {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-    fill: none;
-    stroke: #25382f;
-    stroke-width: 15;
-    overflow: visible;
-  }
-  .track path {
-    vector-effect: non-scaling-stroke;
-  }
-  .track path + path {
-    stroke: #ffe4a0;
-    stroke-width: 7;
-    stroke-dasharray: 9 5;
-  }
-  [data-right] .track {
-    transform: scaleX(-1);
-  }
-  .pin {
-    position: absolute;
-    z-index: 1;
-    left: var(--edge);
-    top: 30%;
-    transform: translate(-50%, -50%);
-    border-radius: 50%;
-    background: var(--station);
-    border: 4px solid white;
-    width: 1.85rem;
-    height: 1.85rem;
-    box-shadow: 0 0 0 3px #203a39;
-  }
-  [data-right] .pin {
-    left: calc(100% - var(--edge));
+  [data-future] article {
+    position: relative;
   }
   h3 {
     position: absolute;
@@ -1171,10 +1218,6 @@ const routes = stations.map((_, i) => {
     font-weight: 900;
     font-size: 1.5rem;
     box-shadow: 0 2px 0 #203a39;
-  }
-  [data-right] h3 {
-    left: auto;
-    right: 1.3rem;
   }
   [data-feature='team'] {
     --station: #204c83;
@@ -1335,46 +1378,23 @@ const routes = stations.map((_, i) => {
   :global(html:has(#history dialog[open])) {
     overflow: hidden;
   }
-  .small-track {
-    display: none;
-  }
   @media (max-width: 700px) {
-    .small-track {
-      display: block;
+    .terrain > [role='list'] {
+      --axis: 1.55rem;
     }
-    .wide-track {
-      display: none;
+    .rail-period > time {
+      width: 3.05rem;
+      font-size: 0.78rem;
     }
     [data-station] {
-      --edge: 1.1rem;
-      padding-block: 1.9rem;
+      padding-left: 3.55rem;
     }
-    [data-station] article {
-      width: calc(100% - var(--edge));
-      padding-inline: 14px;
-      margin-left: var(--edge);
-      margin-right: 0;
+    [data-station] :global(.rail-day) {
+      min-width: 2.45rem;
+      font-size: 0.8rem;
     }
-    [data-station][data-right] {
-      justify-content: start;
-    }
-    [data-station] .pin {
-      left: var(--edge);
-      width: 1.25rem;
-      height: 1.25rem;
-      border-width: 3px;
-      box-shadow: 0 0 0 2px #203a39;
-    }
-    [data-station] .track {
-      left: 0;
-      width: var(--edge);
-      transform: none;
-    }
-    [data-station] .track path {
-      stroke-width: 8;
-    }
-    [data-station] .track path + path {
-      stroke-width: 4;
+    [data-station] :global(.rail-day)::after {
+      width: calc(2rem - 50%);
     }
     .lanes {
       gap: 5px;
@@ -1428,9 +1448,6 @@ const routes = stations.map((_, i) => {
       gap: 0.5rem;
     }
 
-    .track path + path {
-      stroke-width: 5;
-    }
     nav a {
       padding: 0.5rem;
     }
@@ -1449,8 +1466,7 @@ const routes = stations.map((_, i) => {
       text-align: center;
       font-size: clamp(0.69rem, 3.2vw, 0.9rem);
     }
-    section,
-    [data-station] {
+    section {
       scroll-margin-top: 6rem;
     }
   }
@@ -1519,9 +1535,6 @@ const routes = stations.map((_, i) => {
     border: 2px solid #203a39;
     border-radius: 14px;
   }
-  [data-station] {
-    scroll-margin-top: 13rem;
-  }
   #contributors {
     position: sticky;
     top: var(--site-height, 7.5rem);
@@ -1549,16 +1562,10 @@ const routes = stations.map((_, i) => {
     #contributors {
       position: static;
     }
-    [data-station] {
-      scroll-margin-top: 9rem;
-    }
   }
   @media (max-width: 550px) {
     nav {
       width: 100%;
-    }
-    [data-station] {
-      scroll-margin-top: 6rem;
     }
   }
   #history :global([hidden]) {
@@ -1636,17 +1643,6 @@ const routes = stations.map((_, i) => {
       0 8px #591520,
       0 0 38px #ff5c0099;
   }
-  [data-feature='crisis'] .track {
-    stroke: #4b0710;
-  }
-  [data-feature='crisis'] .track path + path {
-    stroke: #ffbb3b;
-  }
-  [data-feature='crisis'] .pin {
-    box-shadow:
-      0 0 0 4px #5d0c00,
-      0 0 20px 8px #ffad23;
-  }
   [data-feature='crisis'] .kicker {
     color: #fff;
     background: #a02814;
@@ -1718,26 +1714,10 @@ const routes = stations.map((_, i) => {
   .stop {
     min-width: 0;
   }
-  .archive h4:has(time) {
-    position: sticky;
-    top: calc(var(--site-height, 7.5rem) + var(--toolbar-height, 5rem));
-    z-index: 1;
-    background: #fffef7;
-    padding-block: 0.4rem;
-    border-bottom: 2px solid var(--station);
-  }
-  .archive h4 time {
-    font-size: 1.08rem;
-    font-weight: 850;
-  }
-  @media (max-width: 990px) {
-    .archive h4:has(time) {
-      top: var(--site-height, 11rem);
-    }
-  }
-  @media (max-width: 700px) and (min-height: 600px) {
-    .archive h4:has(time) {
-      top: calc(var(--site-height, 4.45rem) + var(--toolbar-height, 7rem));
+  @media (max-width: 990px) and (min-width: 701px),
+    (max-width: 990px) and (max-height: 599px) {
+    .rail-period {
+      --rail-top: calc(var(--site-height, 5rem) + 0.35rem);
     }
   }
   .archive h4 {
@@ -1855,10 +1835,11 @@ const routes = stations.map((_, i) => {
   .express span {
     padding: 0.55rem 0.75rem;
   }
-  /* Direct links to events land inside the card. Leave room for the
-     overhanging year badge as well as the sticky site and map headers. */
+  [data-station],
   .stop {
-    scroll-margin-top: 15.5rem;
+    scroll-margin-top: calc(
+      var(--rail-top) + var(--sign-height, 4rem) + 0.5rem
+    );
   }
   #history:has([data-lane]:not([data-lane='all'])[aria-pressed='true'])
     .express {
@@ -1886,9 +1867,6 @@ const routes = stations.map((_, i) => {
     }
     #contributors label {
       padding: 0.32rem 0.6rem;
-    }
-    [data-station] {
-      scroll-margin-top: 11.5rem;
     }
   }
 
@@ -1964,22 +1942,5 @@ const routes = stations.map((_, i) => {
     font-size: 1rem;
     padding: 0.25rem 0.65rem;
     max-width: 90%;
-  }
-  [data-future] .pin {
-    background: #e7fcff;
-    border-color: #12645d;
-    box-shadow: 0 0 0 3px white;
-  }
-  [data-future] .track path + path {
-    stroke: #96f8ed;
-  }
-  [data-connected] .track.wide-track {
-    display: block;
-    transform: none;
-    left: 0;
-    width: 100%;
-  }
-  [data-connected] .small-track {
-    display: none;
   }
 </style>

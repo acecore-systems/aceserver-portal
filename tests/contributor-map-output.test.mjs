@@ -263,6 +263,31 @@ for (const locale of [
       attr(el, 'data-person'),
     )
     assert.ok(festivalCredits.every((name) => festivalNames.includes(name)))
+    // A single chronological rail spans all activity cards. Undated plans
+    // must never get a fabricated day or month.
+    const periods = nodes.filter((el) => hasClass(el, 'rail-period'))
+    const months = []
+    const days = []
+    for (const period of periods) {
+      const sign = period.childNodes.find((el) => el.tagName === 'time')
+      if (!sign) {
+        assert.ok([...elements(period)].some((el) => has(el, 'data-future')))
+        continue
+      }
+      const month = attr(sign, 'datetime')
+      months.push(month)
+      for (const day of elements(period)) {
+        if (!hasClass(day, 'rail-day')) continue
+        const date = attr(day, 'datetime')
+        assert.match(date, /^\d{4}-\d\d-\d\d$/)
+        assert.equal(date.slice(0, 7), month)
+        days.push(date)
+      }
+    }
+    assert.ok(months.length >= 60)
+    assert.ok(days.length > 300)
+    assert.deepEqual(months, [...new Set(months)].sort())
+    assert.deepEqual(days, [...days].sort())
     const records = nodes.filter((el) => has(el, 'data-records'))
     let count = 0
     for (const node of records) {
