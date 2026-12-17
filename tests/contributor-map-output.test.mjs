@@ -64,9 +64,9 @@ for (const locale of [
       'history',
       'roadmap',
       'chapter-2021-08-27-team',
-      'chapter-2022-06-02-rebuild',
-      'chapter-2024-02-11-memory',
-      'event-festival',
+      'chapter-2022-05-30-crisis',
+      'chapter-2022-07-23-rebuild',
+      'chapter-2025-09-22-rebuild',
     ]
     const previewLinks = [...elements(preview)].filter(
       (el) => el.tagName === 'a',
