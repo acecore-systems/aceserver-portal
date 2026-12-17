@@ -1,80 +1,72 @@
 type Point = { x: number; y: number }
 type Segment = { a: Point; b: Point; c: Point; d: Point }
 
-// Each point is a turn with a vertical tangent. Cross between cards and
-// take shorter bends next to long records, including after a search.
+type Stop = {
+  top: number
+  bottom: number
+  x: number
+  edge: number
+  right: boolean
+}
+
+// The rail visits dates, not the corners of every card. In particular, a
+// photograph growing taller must not introduce new turns into the journey.
 function route(cards: HTMLElement[], bounds: DOMRect, clearance: number) {
+  const stops: Stop[] = []
+  const labels: [HTMLElement, number, number][] = []
   const points: Point[] = []
   const { width, height } = bounds
-  const edges = new Map<Element, number>()
-  for (const [index, card] of cards.entries()) {
+  for (const card of cards) {
     const rect = card.getBoundingClientRect()
     if (!rect.height) continue
     const right = !!card.closest('[data-right]')
     const edge = (right ? rect.right : rect.left) - bounds.left
-    edges.set(card, edge)
     const room = right ? width - edge : edge
-    const inset = Math.min(clearance, room / 2)
-    const top = Math.max(0, rect.top - bounds.top - clearance * 0.75)
-    const bottom = Math.min(height, rect.bottom - bounds.top + clearance * 0.75)
-    const bends = Math.max(
-      1,
-      Math.round((bottom - top) / (200 + (index % 4) * 45)),
-    )
-    for (let n = 0; n <= bends; n++) {
-      const reach = ((index * 7 + n * 3) % 11) / 55
-      const fraction = (n + index) % 2 ? 1 - reach : reach
-      const offset = inset + (room - 2 * inset) * fraction
-      points.push({
-        x: right ? width - offset : offset,
-        y: top + ((bottom - top) * n) / bends,
-      })
+    const offset = Math.max(Math.min(clearance, room / 2), room * 0.42)
+    const x = right ? width - offset : offset
+    const top = rect.top - bounds.top
+    const bottom = rect.bottom - bounds.top
+    if (!stops.length) points.push({ x, y: 0 })
+    stops.push({ top, bottom, x, edge, right })
+    const station = card.closest('[data-station]')
+    if (!station) continue
+    const period = station.parentElement!
+    const sign = period.querySelector('time')
+    if (
+      sign?.parentElement === period &&
+      station === period.querySelector('[data-station]:not([hidden])')
+    ) {
+      const y =
+        period.getBoundingClientRect().top - bounds.top + sign.offsetHeight / 2
+      if (y > 0) points.push({ x, y })
+    }
+    for (const day of card.querySelectorAll<HTMLElement>(
+      '.rail-day:not([hidden])',
+    )) {
+      const box = day.getBoundingClientRect()
+      if (!box.height) continue
+      points.push({ x, y: box.top + box.height / 2 - bounds.top })
+      labels.push([day, x, Math.abs(edge - x)])
     }
   }
-  if (points.length) {
-    points[0].y = 0
-    points[points.length - 1].y = height
-  }
+  if (stops.length) points.push({ x: stops.at(-1)!.x, y: height })
   const segments: Segment[] = []
   for (let i = 1; i < points.length; i++) {
     const a = points[i - 1],
       d = points[i]
-    const dx = d.x - a.x,
-      dy = d.y - a.y
-    if (Math.abs(dx) < 1.35 * dy) {
-      segments.push({
-        a,
-        b: { x: a.x, y: a.y + dy * 0.43 },
-        c: { x: d.x, y: d.y - dy * 0.43 },
-        d,
-      })
-      continue
-    }
-    // Round both ends of a long crossing independently. A single cubic
-    // would have to turn through nearly 90 degrees in just a few pixels.
-    const r = dy * 0.38
-    const run = Math.sign(dx) * r
-    const rise = ((dy - 2 * r) * run) / dx
-    const start = { x: a.x + run, y: a.y + r + rise }
-    const end = { x: d.x - run, y: d.y - r - rise }
-    const handle = 0.55
-    segments.push(
-      {
-        a,
-        b: { x: a.x, y: a.y + handle * r },
-        c: { x: start.x - handle * run, y: start.y - handle * rise },
-        d: start,
-      },
-      { a: start, b: start, c: end, d: end },
-      {
-        a: end,
-        b: { x: end.x + handle * run, y: end.y + handle * rise },
-        c: { x: d.x, y: d.y - handle * r },
-        d,
-      },
-    )
+    const rise = (d.y - a.y) * 0.38
+    segments.push({
+      a,
+      b: { x: a.x, y: a.y + rise },
+      c: { x: d.x, y: d.y - rise },
+      d,
+    })
   }
-  return { segments, edges }
+  for (const [day, x, link] of labels) {
+    day.style.setProperty('--x', x + 'px')
+    day.style.setProperty('--link', link + 'px')
+  }
+  return { segments, stops }
 }
 
 function cubic(a: number, b: number, c: number, d: number, t: number) {
@@ -135,7 +127,6 @@ export function connectRails(map: HTMLElement) {
   const rail = terrain.querySelector<HTMLElement>('.rail-route')!
   const buffer = rail.querySelector<HTMLElement>('.rail-buffer')!
   const signs = terrain.querySelectorAll<HTMLElement>('.rail-period > time')
-  const days = terrain.querySelectorAll<HTMLElement>('.rail-day')
   const cards = [
     ...terrain.querySelectorAll<HTMLElement>(
       '.origin,.prologue,.atlas,[data-station] > article,.context',
@@ -144,31 +135,19 @@ export function connectRails(map: HTMLElement) {
   const stations = [...terrain.querySelectorAll<HTMLElement>('[data-station]')]
   terrain.setAttribute('data-routed', '')
   let segments: Segment[] = []
+  let stops: Stop[] = []
   let end: HTMLElement | undefined
   let frame = 0
   let layout = true
   function draw() {
     frame = 0
     const bounds = rail.getBoundingClientRect()
-    const positions: [HTMLElement, number, number?][] = []
-    function locate(node: HTMLElement, edge?: number) {
-      const rect = node.getBoundingClientRect()
-      if (!rect.height || !segments.length) return
-      const x = xAt(segments, rect.top + rect.height / 2 - bounds.top)
-      positions.push([
-        node,
-        x,
-        edge === undefined ? undefined : Math.abs(x - edge),
-      ])
-    }
+    const clearance = parseFloat(getComputedStyle(signs[0]).width) / 2 + 6
     if (layout) {
       layout = false
-      const clearance = parseFloat(getComputedStyle(signs[0]).width) / 2 + 6
       const curve = route(cards, bounds, clearance)
       segments = curve.segments
-      days.forEach((day) =>
-        locate(day, curve.edges.get(day.closest('article')!)),
-      )
+      stops = curve.stops
       const last = stations.findLast((node) => !node.hidden)
       if (last) {
         const tail =
@@ -181,15 +160,31 @@ export function connectRails(map: HTMLElement) {
       buffer.hidden = !segments.length
       if (segments.length) {
         terrain.style.setProperty('--rail-origin', segments[0].a.x + 'px')
-        positions.push([buffer, segments[segments.length - 1].d.x])
+        buffer.style.setProperty('--x', segments.at(-1)!.d.x + 'px')
       }
       paint(rail, segments)
     }
-    signs.forEach((sign) => locate(sign))
-    for (const [node, x, link] of positions) {
-      node.style.setProperty('--x', x + 'px')
-      if (link !== undefined) node.style.setProperty('--link', link + 'px')
+    // At rest each month sign is on its own station. While it is pinned,
+    // leave it in the margin if the rail passes underneath the text.
+    if (!segments.length) return
+    const positions: [HTMLElement, number][] = []
+    for (const sign of signs) {
+      const rect = sign.getBoundingClientRect()
+      if (!rect.height) continue
+      const y = rect.top + rect.height / 2 - bounds.top
+      let x = xAt(segments, y)
+      const nearby = stops.find(
+        (stop) =>
+          stop.top < y + rect.height / 2 + 3 &&
+          stop.bottom > y - rect.height / 2 - 3,
+      )
+      if (nearby)
+        x = nearby.right
+          ? Math.max(x, nearby.edge + clearance)
+          : Math.min(x, nearby.edge - clearance)
+      positions.push([sign, x])
     }
+    for (const [sign, x] of positions) sign.style.setProperty('--x', x + 'px')
   }
   function queue() {
     if (!frame) frame = requestAnimationFrame(draw)

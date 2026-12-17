@@ -1111,7 +1111,7 @@ const periods = Array.from(
     overflow: clip;
     --gutter: clamp(12px, 3vw, 36px);
     --lane: clamp(10rem, 26vw, 20rem);
-    --cross-gap: clamp(9rem, 15vw, 13rem);
+    --cross-gap: clamp(5.5rem, 8vw, 8rem);
     --start: calc(var(--gutter) + 1.85rem);
     background: #d5e8c7;
     border: 2px solid #304a40;
@@ -1137,7 +1137,7 @@ const periods = Array.from(
     font-weight: 800;
   }
   .origin {
-    background: #fff5cd;
+    background: #fff5cdeb;
   }
   .origin a {
     color: #174c48;
@@ -1300,7 +1300,7 @@ const periods = Array.from(
     border: 2px solid #203a39;
     box-shadow: 0 5px #203a39;
     border-radius: 16px;
-    background: #fffef7;
+    background: #fffef7eb;
     padding: 1rem clamp(14px, 2.3vw, 32px);
   }
   [data-future] article {
@@ -1332,16 +1332,16 @@ const periods = Array.from(
     --station: #88551f;
   }
   [data-feature='team'] article {
-    background: #eff6ff;
+    background: #eff6ffeb;
   }
   [data-feature='crisis'] article {
-    background: #ffebe1;
+    background: #ffebe1eb;
   }
   [data-feature='rebuild'] article {
-    background: #e4f7ec;
+    background: #e4f7eceb;
   }
   [data-feature='memory'] article {
-    background: #fff3c8;
+    background: #fff3c8eb;
   }
   .chapter {
     padding: 0.6rem 0.2rem;
@@ -1480,7 +1480,7 @@ const periods = Array.from(
   @media (max-width: 700px) {
     .terrain {
       --lane: clamp(4.2rem, 22vw, 9rem);
-      --cross-gap: 7.25rem;
+      --cross-gap: 5rem;
     }
     .terrain[data-routed] [data-station] {
       --room: clamp(4.05rem, calc(var(--space) * 0.78), 9rem);
@@ -1635,7 +1635,7 @@ const periods = Array.from(
     max-width: 48rem;
     margin: auto;
     padding: 1rem;
-    background: #fffef7;
+    background: #fffef7eb;
     border: 2px solid #203a39;
     border-radius: 14px;
   }
@@ -1741,7 +1741,7 @@ const periods = Array.from(
   }
 
   [data-feature='crisis'] article {
-    background: linear-gradient(125deg, #fff3da, #ffd6bb);
+    background: linear-gradient(125deg, #fff3daeb, #ffd6bbeb);
     border: 3px solid #4f160c;
     box-shadow:
       0 0 0 4px #fa762c,
@@ -1782,7 +1782,7 @@ const periods = Array.from(
       0 0 0 3px #99d0ef;
   }
   [data-change] article {
-    background: #f1f7ff;
+    background: #f1f7ffeb;
   }
   [data-change] .kicker {
     font-size: 1.25rem;
@@ -1983,7 +1983,7 @@ const periods = Array.from(
   .prologue {
     max-width: 52rem;
     margin: 0.75rem auto 0.75rem var(--lane);
-    background: #fff7dfee;
+    background: #fff7dfeb;
     padding: 0.8rem 1rem;
     border-radius: 0.85rem;
     line-height: 1.7;
@@ -2004,7 +2004,7 @@ const periods = Array.from(
     --wash: linear-gradient(125deg, #311958aa, #b9438355, #1d275cbb);
   }
   [data-feature='hatt'] article {
-    background: #fff3fe;
+    background: #fff3feeb;
     border-color: #582756;
   }
   .scores {
@@ -2043,7 +2043,7 @@ const periods = Array.from(
     padding-block: 3.2rem;
   }
   [data-future] article {
-    background: #edfcff;
+    background: #edfcffeb;
     border-color: #154964;
   }
   [data-future] h3 {
