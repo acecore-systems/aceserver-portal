@@ -67,11 +67,17 @@ for (const locale of [
     const anchors = [
       'history',
       'roadmap',
-      'chapter-2021-08-27-team',
-      'chapter-2022-05-30-crisis',
+      'chapter-2020-12-21-team',
       'chapter-2022-07-23-rebuild',
-      'chapter-2025-09-22-rebuild',
+      'event-harubiePveMap',
+      'event-newAmagiMainLine',
     ]
+    assert.deepEqual(
+      [...elements(preview)]
+        .filter((el) => el.tagName === 'time')
+        .map((el) => attr(el, 'datetime')),
+      ['2020-12', '2022-07', '2024-03', '2026-04'],
+    )
     const previewLinks = [...elements(preview)].filter(
       (el) => el.tagName === 'a',
     )
