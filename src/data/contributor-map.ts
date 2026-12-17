@@ -4,54 +4,54 @@ import type { contributorProfiles } from './contributor-story'
 export const mapCopy = {
   ja: {
     map: '沿革マップ',
+    firstChat: '最初のゲーム内チャット',
     start: 'はっのワールドに誰でも遊びに来られるように、Guiがサーバーを開設。',
-    search: '名前や出来事を検索',
   },
   en: {
     map: 'History map',
+    firstChat: 'First recorded in-game chat message',
     start: 'Gui opened the server so anyone could visit はっ’s world.',
-    search: 'Search names or events',
   },
   'zh-cn': {
     map: '历程地图',
+    firstChat: '最早的游戏内聊天记录',
     start: 'Gui 开设了服务器，让所有人都能来 はっ 的世界游玩。',
-    search: '搜索名字或活动',
   },
   ko: {
     map: '연혁 지도',
+    firstChat: '최초의 게임 내 채팅 기록',
     start: 'Gui가 누구나 はっ의 월드에서 놀 수 있도록 서버를 열었습니다.',
-    search: '이름이나 행사 검색',
   },
   fr: {
     map: 'Carte historique',
+    firstChat: 'Premier message enregistré dans le chat du jeu',
     start:
       'Gui a ouvert le serveur pour que tout le monde puisse visiter le monde de はっ.',
-    search: 'Chercher un nom ou un événement',
   },
   de: {
     map: 'Zeitreise',
+    firstChat: 'Erster aufgezeichneter Chatbeitrag im Spiel',
     start:
       'Gui öffnete den Server für alle, die in der Welt von はっ spielen wollten.',
-    search: 'Namen oder Ereignisse suchen',
   },
   es: {
     map: 'Mapa histórico',
+    firstChat: 'Primer mensaje registrado en el chat del juego',
     start:
       'Gui abrió el servidor para que cualquiera pudiera visitar el mundo de はっ.',
-    search: 'Buscar nombres o eventos',
   },
   pt: {
     map: 'Mapa histórico',
+    firstChat: 'Primeira mensagem registrada no chat do jogo',
     start:
       'Gui abriu o servidor para que todos pudessem visitar o mundo de はっ.',
-    search: 'Buscar nomes ou eventos',
   },
   ru: {
     map: 'Карта истории',
+    firstChat: 'Первая запись игрового чата',
     start: 'Gui открыл сервер, чтобы все могли играть в мире はっ.',
-    search: 'Поиск по именам и событиям',
   },
-} satisfies Record<Locale, { map: string; start: string; search: string }>
+} satisfies Record<Locale, { map: string; start: string; firstChat: string }>
 type Stop = {
   icon: string
   people: (typeof contributorProfiles)[number]['id'][]
