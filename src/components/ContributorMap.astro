@@ -193,7 +193,7 @@ const features = [...milestones, ...snapshots, ...hattEvents, ...finished]
           mentions(feature.html),
           locale === 'ja' ? feature.html : '',
         )
-      : `<p>${renderer.plain(feature.body)}</p>`
+      : `<p>${renderer.plain(feature.body, locale === 'ja' ? feature.body : '')}</p>`
     return { ...feature, html, credits, remaining: renderer.remaining() }
   })
   .sort((a, b) => a.date.localeCompare(b.date))
