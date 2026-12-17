@@ -420,53 +420,6 @@ const periods = Array.from(
       ),
     )}
   </div>
-  <div class="express">
-    <a href="#chapter-2021-08-27-team">
-      <img
-        src="/uploads/history/main-HUB.jpg"
-        width="280"
-        height="120"
-        alt="HUB · Dynmap"
-        aria-hidden="true"
-      />
-      <span>2021 · Gui → KOTA-SAN</span>
-    </a>
-    <a href="#chapter-2022-05-30-crisis">
-      <img
-        src="/uploads/history/main-world_nether.jpg"
-        width="280"
-        height="120"
-        alt="Nether · Dynmap"
-        aria-hidden="true"
-      />
-      <span>2022 · {key.crisis}</span>
-    </a>
-    <a href="#event-filmingMap">
-      <img
-        src="https://i.ytimg.com/vi/03XvopRIHCc/hqdefault.jpg"
-        referrerpolicy="no-referrer"
-        width="280"
-        height="120"
-        alt={labels.recordingLink + ' · YouTube'}
-        aria-hidden="true"
-      />
-      <span>
-        2023 ·{' '}
-        {events.find((e) => e.people.some((p) => p.id === 'filmingMap'))!.title}
-      </span>
-    </a>
-    <a href="#event-festival">
-      <img
-        src="https://i.ytimg.com/vi/jQzpb3h4dMA/hqdefault.jpg"
-        referrerpolicy="no-referrer"
-        width="280"
-        height="120"
-        alt={labels.festival.title + ' · YouTube'}
-        aria-hidden="true"
-      />
-      <span>2025 · {labels.festival.title}</span>
-    </a>
-  </div>
   <div class="terrain" id="records">
     <div class="rail-route" aria-hidden="true"></div>
     <div class="origin" id={'year-' + years[0]} data-search>
@@ -1686,56 +1639,12 @@ const periods = Array.from(
     text-decoration: underline;
     color: #12606c;
   }
-  .express {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.65rem;
-  }
-  .express a {
-    border-radius: 0.75rem;
-    background: #112f32;
-    color: #fff;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    font-size: 0.85rem;
-    font-weight: 800;
-    overflow-wrap: anywhere;
-  }
-  .express a:hover,
-  .express a:focus-visible {
-    outline: 3px solid #b47c19;
-  }
-  .express img {
-    width: 100%;
-    height: clamp(5rem, 10vw, 8.5rem);
-    border-radius: 0;
-    object-fit: cover;
-    image-rendering: auto;
-  }
-  .express span {
-    padding: 0.55rem 0.75rem;
-  }
   #history,
   #records,
   .origin,
   [data-station],
   .stop {
     scroll-margin-top: calc(var(--site-height, 7.5rem) + 1rem);
-  }
-  #history:has([data-lane]:not([data-lane='all'])[aria-pressed='true'])
-    .express {
-    display: none;
-  }
-  @media (max-width: 720px) {
-    .express {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.4rem;
-    }
-    .express span {
-      font-size: 0.74rem;
-      padding: 0.35rem 0.5rem;
-    }
   }
   .prologue {
     max-width: 52rem;
