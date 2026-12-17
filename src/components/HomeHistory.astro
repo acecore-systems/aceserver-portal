@@ -1,8 +1,11 @@
 ---
 import Icon from './Icon.astro'
-import { mapCopy } from '../data/contributor-map'
+import { mapCopy, stops as mapStops } from '../data/contributor-map'
 import { contributorsPath } from '../data/contributors-page'
-import { contributorStoryCopy } from '../data/contributor-story'
+import {
+  contributorProfiles,
+  contributorStoryCopy,
+} from '../data/contributor-story'
 import { chapters } from '../data/history-chapters'
 import { badge } from '../data/history-crew'
 import { localizePath, type Locale } from '../i18n/config'
@@ -62,39 +65,35 @@ const copy = {
   },
 } satisfies Record<Locale, { open: string; image: string; caption: string }>
 const { open, image, caption } = copy[locale]
-const stops = [
+function eventStop(id: (typeof contributorProfiles)[number]['id']) {
+  const event = mapStops.find((stop) => stop.people[0] === id)
+  const profile = contributorProfiles.find((person) => person.id === id)
+  if (!event || !profile) throw new Error('Missing timeline event: ' + id)
+  return {
+    id: 'event-' + id,
+    month: profile.month,
+    title: event.titles[locale],
+    icon: event.icon,
+    people: [profile.name],
+  }
+}
+
+const chapterStops = [
   {
-    date: '2021-08-27',
+    date: '2020-12-21',
     type: 'team',
-    icon: 'users-round',
-    people: ['Gui', 'KOTA-SAN'],
+    icon: 'messages-square',
+    people: ['Gui'],
     title: {
-      ja: 'Guiがコタに運営の決定権を託す',
-      en: 'Gui hands decision-making to KOTA-SAN',
-      'zh-cn': 'Gui 将运营决策权交给 KOTA-SAN',
-      ko: 'Gui가 KOTA-SAN에게 운영 결정권을 맡기다',
-      es: 'Gui delega las decisiones en KOTA-SAN',
-      pt: 'Gui delega as decisões a KOTA-SAN',
-      fr: 'Gui confie les décisions à KOTA-SAN',
-      de: 'Gui überträgt KOTA-SAN die Entscheidungsbefugnis',
-      ru: 'Gui доверяет KOTA-SAN принятие решений',
-    },
-  },
-  {
-    date: '2022-05-30',
-    type: 'crisis',
-    icon: 'server-off',
-    people: ['Hatt', 'taka8621'],
-    title: {
-      ja: '大規模な荒らしでサーバーを一時閉鎖',
-      en: 'Mass griefing forces a temporary shutdown',
-      'zh-cn': '大规模恶意破坏导致服务器暂时关闭',
-      ko: '대규모 테러로 서버 일시 폐쇄',
-      es: 'Cierre temporal por vandalismo masivo',
-      pt: 'Servidor fechado temporariamente após vandalismo em massa',
-      fr: 'Fermeture temporaire après des actes de vandalisme massifs',
-      de: 'Vorübergehende Schließung nach massivem Griefing',
-      ru: 'Сервер временно закрывается из-за массового гриферства',
+      ja: 'Discordにグループごとの専用チャンネルが誕生',
+      en: 'Groups get their own Discord channels',
+      'zh-cn': '各社群有了专属的 Discord 频道',
+      ko: 'Discord에 모임별 전용 채널 개설',
+      es: 'Cada grupo puede tener su propio canal de Discord',
+      pt: 'Grupos ganham canais próprios no Discord',
+      fr: 'Chaque groupe peut avoir son salon Discord',
+      de: 'Gruppen bekommen eigene Discord-Kanäle',
+      ru: 'У групп появляются свои каналы в Discord',
     },
   },
   {
@@ -114,23 +113,6 @@ const stops = [
       ru: 'Открывается часть нового сервера выживания',
     },
   },
-  {
-    date: '2025-09-22',
-    type: 'rebuild',
-    icon: 'network',
-    people: ['sekisei'],
-    title: {
-      ja: 'サーバー運営を5部門に再編',
-      en: 'Server management splits into five divisions',
-      'zh-cn': '服务器运营团队重组为五个部门',
-      ko: '서버 운영을 5개 부서로 개편',
-      es: 'La gestión se divide en cinco áreas',
-      pt: 'A administração se divide em cinco áreas',
-      fr: 'L’équipe se réorganise en cinq pôles',
-      de: 'Die Serverleitung teilt sich in fünf Bereiche auf',
-      ru: 'Управление сервером делят на пять направлений',
-    },
-  },
 ].map(({ date, type, icon, people, title }) => {
   if (!chapters.some((entry) => entry.date === date && entry.type === type))
     throw new Error('Missing timeline feature: ' + date + '-' + type)
@@ -142,6 +124,12 @@ const stops = [
     people,
   }
 })
+
+const stops = [
+  ...chapterStops,
+  eventStop('harubiePveMap'),
+  eventStop('newAmagiMainLine'),
+]
 ---
 
 <section id="history-preview" aria-labelledby="history-preview-title">
