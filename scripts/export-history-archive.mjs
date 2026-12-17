@@ -26,7 +26,9 @@ function text(node) {
   const parts = []
   let inline = ''
   for (const child of node.childNodes ?? []) {
-    const label = personLabel(child)
+    const label = has(child, 'data-date-prefix')
+      ? text(child)
+      : personLabel(child)
     if (child.nodeName === '#text' || label !== undefined) {
       inline += label ?? child.value
     } else {
