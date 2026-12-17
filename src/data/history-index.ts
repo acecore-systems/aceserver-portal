@@ -7,6 +7,8 @@ export type HistoryRow = {
   photos: string[]
   clips: { id: string; start: number; label: string }[]
   date: string
+  prefix?: string
+  tick?: string
 }
 const films = new Set(
   'odlH97QpxRQ TAVYXXB6_TU eTLAjE9yMdw GSPs0_nNrus bTA-8EgoPiA 3q-s5AvluUY LCMEB9DmaC8 03XvopRIHCc rMmc6GhfNfE oCuCHHE1wf8 6qTAqXaM9l8 eggz_aqDGmU U1YbIpRy9Xk Fy27JdYPero V_EH0cc5wvM HFN7eY1vd1s S0mcxOZsTsg jQzpb3h4dMA jW3rnFezgX4 v39e-uacOOU 9ni2F4Wlhx4 vNqeb3PJyAQ a4vgJnywy6o AyDoNaEpXKA NnNBoKdGoOQ JQMP62SQrA0 u0HOfz3xaUw YzC75SLrPwM NqAzJ4gpALI wBTnGGmUQG4 nylh_mzyxsw PaSuid2P5oY yxiBkBJzX50 QMjySvHdpWw VVY_CEImZRU YCqrWXvfca8 _P7Z9PGE-uc TPsbwbmuRa4'.split(
@@ -258,7 +260,21 @@ export function historyIndex(japanese: string, translated: string) {
             shown.add(id)
           }
         }
+        // Only standalone dates belong on the rail. An inferred month is
+        // useful for sorting, but must not turn into a displayed date.
+        const prefix = original[i].match(
+          /^<p[^>]*>((?:(20\d\d)年)?(\d{1,2})月(?:(\d{1,2})日)?、)/,
+        )
+        const month =
+          prefix &&
+          (prefix[2] ?? dates[i].slice(0, 4)) + '-' + prefix[3].padStart(2, '0')
+        const tick =
+          month === dates[i]
+            ? month + (prefix?.[4] ? '-' + prefix[4].padStart(2, '0') : '')
+            : undefined
         return {
+          prefix: tick ? prefix?.[1] : undefined,
+          tick,
           html: markMediaLinks(blocks[i]),
           original: original[i],
           people: mentions(original[i]),
@@ -291,18 +307,6 @@ export function historyIndex(japanese: string, translated: string) {
           rows: claim(ids),
         }))
         .filter((group) => group.rows.length)
-    },
-    slices(year: string) {
-      return this.remaining(year).flatMap(({ title, rows }) => {
-        const parts: { date: string; title: string; rows: HistoryRow[] }[] = []
-        for (const row of rows) {
-          const last = parts.at(-1)
-          if (!last || last.date !== row.date || last.rows.length >= 5)
-            parts.push({ date: row.date, title, rows: [row] })
-          else last.rows.push(row)
-        }
-        return parts
-      })
     },
     check() {
       if (shown.size !== films.size)

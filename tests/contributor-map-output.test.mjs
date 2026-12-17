@@ -263,6 +263,67 @@ for (const locale of [
       attr(el, 'data-person'),
     )
     assert.ok(festivalCredits.every((name) => festivalNames.includes(name)))
+    // A single chronological rail spans all activity cards. Undated plans
+    // must never get a fabricated day or month.
+    const origin = nodes.find((el) => hasClass(el, 'origin'))
+    assert.equal(attr(origin, 'id'), 'year-2020')
+    assert.ok([...elements(origin)].some((el) => hasClass(el, 'rail-start')))
+    const originNodes = [...elements(origin)]
+    const firstChat = originNodes.find((el) => el.tagName === 'time')
+    assert.ok(firstChat)
+    assert.equal(attr(firstChat, 'datetime'), '2020-07-28')
+    const dateLabel = new Intl.DateTimeFormat(locale, {
+      dateStyle: 'long',
+      timeZone: 'UTC',
+    }).format(new Date('2020-07-28'))
+    assert.equal(firstChat.childNodes[0].value.trim(), dateLabel)
+    for (const href of [
+      'https://discord.com/channels/737538781024092170/737538781024092173/737597146961936454',
+      'https://discord.com/channels/737538781024092170/774152638450237460/880745650009047080',
+    ])
+      assert.ok(originNodes.some((el) => attr(el, 'href') === href))
+    const rail = nodes.filter((el) => hasClass(el, 'rail-route'))
+    assert.equal(rail.length, 1)
+    assert.ok(!nodes.some((el) => hasClass(el, 'rail-buffer')))
+    assert.ok(
+      !nodes.some(
+        (el) =>
+          el.tagName === 'nav' ||
+          el.tagName === 'input' ||
+          attr(el, 'id') === 'map-heading',
+      ),
+    )
+    assert.ok(
+      !contributorNodes.some((el) =>
+        ['#history', '#roadmap', '#records'].includes(attr(el, 'href')),
+      ),
+    )
+    const stations = nodes.filter((el) => has(el, 'data-station'))
+    assert.ok(stations.some((el) => has(el, 'data-right')))
+    assert.ok(stations.some((el) => !has(el, 'data-right')))
+    const periods = nodes.filter((el) => hasClass(el, 'rail-period'))
+    const months = []
+    const days = []
+    for (const period of periods) {
+      const sign = period.childNodes.find((el) => el.tagName === 'time')
+      if (!sign) {
+        assert.ok([...elements(period)].some((el) => has(el, 'data-future')))
+        continue
+      }
+      const month = attr(sign, 'datetime')
+      months.push(month)
+      for (const day of elements(period)) {
+        if (!hasClass(day, 'rail-day')) continue
+        const date = attr(day, 'datetime')
+        assert.match(date, /^\d{4}-\d\d-\d\d$/)
+        assert.equal(date.slice(0, 7), month)
+        days.push(date)
+      }
+    }
+    assert.ok(months.length >= 60)
+    assert.ok(days.length > 300)
+    assert.deepEqual(months, [...new Set(months)].sort())
+    assert.deepEqual(days, [...days].sort())
     const records = nodes.filter((el) => has(el, 'data-records'))
     let count = 0
     for (const node of records) {

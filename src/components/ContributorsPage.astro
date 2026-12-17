@@ -1,11 +1,9 @@
 ---
-import { contributorStoryCopy } from '../data/contributor-story'
 import { contributorsPageCopy } from '../data/contributors-page'
 import { localizePath, type Locale } from '../i18n/config'
 import { getUi } from '../i18n/translations'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import ContributorMap from './ContributorMap.astro'
-import { mapCopy } from '../data/contributor-map'
 import ContributorMosaic from './ContributorMosaic.astro'
 import Icon from './Icon.astro'
 import PageHero from './PageHero.astro'
@@ -16,7 +14,6 @@ interface Props {
 
 const { locale } = Astro.props
 const { title, lead } = contributorsPageCopy[locale]
-const copy = contributorStoryCopy[locale]
 
 const ui = getUi(locale)
 ---
@@ -25,23 +22,9 @@ const ui = getUi(locale)
   <div class="contributor-hero">
     <PageHero {title} {lead} eyebrow="Aceserver">
       <ContributorMosaic slot="decoration" />
-      <Fragment slot="actions">
-        <a class="asv-btn-green" href="#history">
-          <Icon name="route" />
-          {mapCopy[locale].map}
-        </a>
-        <a class="asv-btn-blue" href="#roadmap">
-          <Icon name="map" />
-          {copy.roadmap}
-        </a>
-        <a class="asv-btn-blue" href="#records">
-          <Icon name="search" />
-          {mapCopy[locale].search}
-        </a>
-      </Fragment>
     </PageHero>
   </div>
-  <div class="directory">
+  <div class="directory" id="contributors">
     <ContributorMap {locale} />
     <div class="directory-links">
       <a href={localizePath(locale, '/')}>
