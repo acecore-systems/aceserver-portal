@@ -14,9 +14,19 @@ void initialize().catch((error) => {
     button.textContent = 'ログイン情報を更新'
     form.append(button)
     document.body.append(form)
+    const description = document.createElement('p')
+    description.textContent =
+      '更新しても解決しない場合は、すべてのAcecoreサービスからログアウトしてから、もう一度AcecoreIDでログインしてください。'
+    const logout = document.createElement('a')
+    logout.href = ACCESS_TEAM_LOGOUT_URL
+    logout.textContent = 'すべてのAcecoreサービスからログアウト'
+    logout.rel = 'noreferrer'
+    document.body.append(description, logout)
   }
 })
 
+const ACCESS_TEAM_LOGOUT_URL =
+  'https://acecore.cloudflareaccess.com/cdn-cgi/access/logout'
 const INITIALIZE_FALLBACK_MESSAGE =
   'CMSを開始できませんでした。AcecoreIDのログインと連携GitHubの編集権限を確認してください。'
 const MAX_INITIALIZATION_ERROR_BYTES = 4 * 1024
