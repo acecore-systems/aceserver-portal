@@ -194,7 +194,7 @@ const features = [...milestones, ...snapshots, ...hattEvents, ...finished]
           mentions(feature.html),
           locale === 'ja' ? feature.html : '',
         )
-      : `<p>${renderer.plain(feature.body)}</p>`
+      : `<p>${renderer.plain(feature.body, locale === 'ja' ? feature.body : '')}</p>`
     return { ...feature, html, credits, remaining: renderer.remaining() }
   })
   .sort((a, b) => a.date.localeCompare(b.date))
@@ -340,6 +340,20 @@ const bends = [
 ]
 const layout = [0, 2, 1, 3, 4, 0, 3, 1, 2, 4, 3]
 const pins = [16, 30, 22, 11, 25]
+const archiveMonths = stations.map(({ archive }) => {
+  if (locale !== 'ja' || !archive.length) return
+  const month = archive[0].rows[0].date
+  // A fallback month used for sorting alone is not a historical date.
+  return archive.some(({ rows }) =>
+    rows.some(({ original }) => {
+      const match = original.match(/^<p[^>]*>(?:20\d\d年)?(\d{1,2})月/)
+      return match && match[1].padStart(2, '0') === month.slice(5, 7)
+    }),
+  )
+    ? month
+    : undefined
+})
+
 const routes = stations.map((_, i) => {
   const k = layout[i % layout.length]
   return {
@@ -689,10 +703,24 @@ const routes = stations.map((_, i) => {
               <div class="archive">
                 <h4>
                   <Icon name="scroll-text" />
-                  {station.year} · {labels.history}
+                  {archiveMonths[index] ? (
+                    <time datetime={archiveMonths[index]}>
+                      {station.year +
+                        '年' +
+                        Number(archiveMonths[index]?.slice(5, 7)) +
+                        '月'}
+                    </time>
+                  ) : (
+                    station.year
+                  )}{' '}
+                  · {labels.history}
                 </h4>
                 {station.archive.map((g) => (
-                  <ContributorRecords {locale} {...g} />
+                  <ContributorRecords
+                    {locale}
+                    {...g}
+                    month={archiveMonths[index]}
+                  />
                 ))}
               </div>
             )}
@@ -732,6 +760,16 @@ const routes = stations.map((_, i) => {
     const content = dialog.querySelector<HTMLElement>('.reading')!
     const redraw = connectRails(map)
     finder.hidden = false
+    // The header and search controls wrap independently at tablet widths.
+    const toolbar = map.querySelector<HTMLElement>('#contributors')!
+    const header = document.querySelector<HTMLElement>('[data-header]')
+    const heights = new ResizeObserver(() => {
+      if (header)
+        map.style.setProperty('--site-height', header.offsetHeight + 'px')
+      map.style.setProperty('--toolbar-height', toolbar.offsetHeight + 'px')
+    })
+    if (header) heights.observe(header)
+    heights.observe(toolbar)
     map.querySelector<HTMLElement>('.lanes')!.hidden = false
     const normalize = (s: string) => s.normalize('NFKC').toLowerCase()
     const groupsByName = new Map<string, string[]>()
@@ -852,6 +890,7 @@ const routes = stations.map((_, i) => {
           person.closest('p,li') ?? context.querySelector('.history-copy')
         if (body) {
           const copy = body.cloneNode(true) as HTMLElement
+          copy.querySelector('[data-date-prefix]')?.removeAttribute('hidden')
           for (const button of copy.querySelectorAll('button[data-person]'))
             button.replaceWith(
               document.createTextNode(
@@ -1021,7 +1060,7 @@ const routes = stations.map((_, i) => {
   .terrain {
     position: relative;
     isolation: isolate;
-    overflow: hidden;
+    overflow: clip;
     --gutter: clamp(12px, 3vw, 36px);
     background: #d5e8c7;
     border: 2px solid #304a40;
@@ -1485,7 +1524,7 @@ const routes = stations.map((_, i) => {
   }
   #contributors {
     position: sticky;
-    top: 7.5rem;
+    top: var(--site-height, 7.5rem);
     z-index: 2;
     background: #fff5df;
     padding: 0.3rem 0;
@@ -1679,6 +1718,28 @@ const routes = stations.map((_, i) => {
   .stop {
     min-width: 0;
   }
+  .archive h4:has(time) {
+    position: sticky;
+    top: calc(var(--site-height, 7.5rem) + var(--toolbar-height, 5rem));
+    z-index: 1;
+    background: #fffef7;
+    padding-block: 0.4rem;
+    border-bottom: 2px solid var(--station);
+  }
+  .archive h4 time {
+    font-size: 1.08rem;
+    font-weight: 850;
+  }
+  @media (max-width: 990px) {
+    .archive h4:has(time) {
+      top: var(--site-height, 11rem);
+    }
+  }
+  @media (max-width: 700px) and (min-height: 600px) {
+    .archive h4:has(time) {
+      top: calc(var(--site-height, 4.45rem) + var(--toolbar-height, 7rem));
+    }
+  }
   .archive h4 {
     margin-bottom: 0.4rem;
   }
@@ -1816,7 +1877,7 @@ const routes = stations.map((_, i) => {
   @media (max-width: 700px) and (min-height: 600px) {
     #contributors {
       position: sticky;
-      top: 4.45rem;
+      top: var(--site-height, 4.45rem);
       gap: 0.25rem;
     }
     #contributors nav {

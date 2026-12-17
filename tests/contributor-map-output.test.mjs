@@ -68,9 +68,9 @@ for (const locale of [
       'history',
       'roadmap',
       'chapter-2021-08-27-team',
-      'chapter-2022-06-02-rebuild',
-      'chapter-2024-02-11-memory',
-      'event-festival',
+      'chapter-2022-05-30-crisis',
+      'chapter-2022-07-23-rebuild',
+      'chapter-2025-09-22-rebuild',
     ]
     const previewLinks = [...elements(preview)].filter(
       (el) => el.tagName === 'a',
@@ -132,6 +132,11 @@ for (const locale of [
       assert.ok([...elements(detail)].some((el) => el.tagName === 'a'))
     }
     if (locale === 'ja') {
+      assert.equal(
+        personButtons.filter((button) => attr(button, 'data-person') === 'みか')
+          .length,
+        2,
+      )
       const namesInProse = new Set(
         personButtons
           .filter((button) =>
@@ -141,9 +146,40 @@ for (const locale of [
           .filter((el) => hasClass(el, 'history-person-label'))
           .map((el) => el.childNodes[0].value),
       )
-      for (const name of ['Moon', 'sh', 'YM', 'NCGpotechi', '山田', 'ゆり'])
+      for (const name of [
+        'Moon',
+        'sh',
+        'YM',
+        'NCGpotechi',
+        '山田',
+        'ゆり',
+        'はっくん',
+        '西木野瀬賀氏',
+        '瑠奈',
+        'あかりん',
+        '椛',
+        'ミンク',
+        '雑っ区',
+        'ウェンティ',
+        '村人J',
+        'あまつ',
+      ])
         assert.ok(namesInProse.has(name), name)
     }
+    const mugi = personButtons.filter((button) =>
+      [...elements(button)].some(
+        (el) =>
+          hasClass(el, 'history-person-label') &&
+          ['ﾑｷﾞ', 'Mugi', 'Муги', '무기'].includes(el.childNodes[0].value),
+      ),
+    )
+    assert.ok(mugi.length >= (locale === 'ja' ? 21 : 1))
+    for (const button of mugi)
+      assert.ok(
+        [...elements(button)].some(
+          (el) => attr(el, 'src') === '/uploads/contributors/mugishino.png',
+        ),
+      )
     const nameGroups = JSON.parse(attr(root, 'data-name-groups'))
     assert.deepEqual(
       nameGroups.find((group) => group.includes('Master_Yinfe')),
