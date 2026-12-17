@@ -11,7 +11,6 @@ const errors = []
 const LOCALES = ['ja', 'en', 'zh-cn', 'es', 'pt', 'fr', 'ko', 'de', 'ru']
 const TRANSLATED_LOCALES = LOCALES.filter((locale) => locale !== 'ja')
 const EXPECTED_STORY_SLUGS = new Set([
-  'aceserver-contributors',
   'aceserver-hijacked',
   'aceserver-portal-launch',
   'aceserver-beginners-guide',
@@ -229,6 +228,7 @@ async function validatePages() {
   const routes = new Set(LOCALES.map((locale) => localizedRoute(locale, '/')))
   for (const locale of LOCALES) {
     routes.add(localizedRoute(locale, '/alpha-diary/'))
+    routes.add(localizedRoute(locale, '/contributors/'))
     routes.add(localizedRoute(locale, '/skin-maker/'))
     routes.add(localizedRoute(locale, '/skin-maker/store/'))
   }

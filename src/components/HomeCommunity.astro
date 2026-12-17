@@ -15,6 +15,7 @@ import { isWithinPublicationWindow } from '../utils/publication-window'
 import { externalLinkAttrs } from '../utils/links'
 import youtube from '../data/external/youtube-videos.json'
 import activity from '../data/external/community-activity.json'
+import { timeAttackCourses } from '../data/content'
 import Icon from './Icon.astro'
 
 interface Props {
@@ -49,6 +50,11 @@ const fullDate = (value: string) =>
     timeStyle: 'short',
     timeZone: 'Asia/Tokyo',
   }).format(new Date(value))
+// レース記録の候補。記録の有無は表示時に読み取り API で確かめる。
+const raceRecordCourses = timeAttackCourses.map((course) => ({
+  id: course.id,
+  name: course.name,
+}))
 ---
 
 {mode === 'status' && (
@@ -258,6 +264,66 @@ const fullDate = (value: string) =>
         ))}
       </div>
     </section>
+    {locale === 'ja' && (
+      <section
+        class="race-records"
+        aria-labelledby="race-records-title"
+        aria-busy="true"
+        data-race-records
+        data-courses={JSON.stringify(raceRecordCourses)}
+      >
+        <header class="community-heading">
+          <div>
+            <p class="eyebrow">TIME ATTACK</p>
+            <h2 id="race-records-title">サーバーでのレース記録</h2>
+            <p>
+              登録コースの総合記録から、記録のあるコースを1つ選んで上位5件を表示します。再読み込みするたびに、コースが変わります。
+            </p>
+          </div>
+        </header>
+        <div class="community-card race-records-card">
+          <p class="race-records-status" data-race-status>
+            記録を読み込んでいます…
+          </p>
+          <noscript>
+            <p class="race-records-status">
+              記録の表示には JavaScript が必要です。
+            </p>
+          </noscript>
+          <div data-race-body hidden>
+            <h3 class="race-records-course" data-race-course></h3>
+            <div
+              class="race-records-table-wrap"
+              role="region"
+              tabindex="0"
+              aria-label="コースの総合ランキング"
+            >
+              <table class="race-records-table">
+                <thead>
+                  <tr>
+                    <th scope="col">順位</th>
+                    <th scope="col">プレイヤー</th>
+                    <th scope="col">タイム</th>
+                    <th scope="col">達成日</th>
+                  </tr>
+                </thead>
+                <tbody data-race-ranking></tbody>
+              </table>
+            </div>
+            <div class="race-records-actions">
+              <a class="asv-btn-primary" href="/time-attack/">
+                <span>他の記録を見る</span>
+                <Icon name="chevron-right" />
+              </a>
+              <a class="asv-btn-primary" href="/time-attack/" data-race-detail>
+                <span>記録詳細を見る</span>
+                <Icon name="chevron-right" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
     <div class="explore-grid">
       <section
         class="community-card map-card"
@@ -466,7 +532,11 @@ const fullDate = (value: string) =>
 <script>
   import '../scripts/home-community'
   import { initPublicationWindowRuntime } from '../scripts/publication-window'
+  import { initHomeRaceRecords } from '../scripts/time-attack'
   initPublicationWindowRuntime()
+  document
+    .querySelectorAll<HTMLElement>('[data-race-records]')
+    .forEach((root) => initHomeRaceRecords(root))
 </script>
 
 <style>
@@ -1046,5 +1116,85 @@ const fullDate = (value: string) =>
     .build-card img {
       transition: none;
     }
+  }
+  /* レース記録は読み込み中の高さを確保し、表示に切り替わるときのずれを抑える。 */
+  /* 表の最小幅で同じ列の他のセクションまで広げないよう、インライン方向の内容サイズを切り離す。 */
+  .race-records {
+    contain: inline-size;
+  }
+  .race-records-card {
+    min-height: 26rem;
+  }
+  .race-records [hidden] {
+    display: none !important;
+  }
+  .race-records-status {
+    margin: 0;
+    color: #5b4a33;
+    font-weight: 800;
+  }
+  .race-records-course {
+    margin: 0 0 16px;
+    font-size: 1.2rem;
+    overflow-wrap: anywhere;
+  }
+  .race-records-table-wrap {
+    overflow-x: auto;
+  }
+  .race-records-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .race-records-table th {
+    padding: 8px 10px;
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-align: left;
+    white-space: nowrap;
+  }
+  .race-records-table :global(td) {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e6dfcc;
+    vertical-align: middle;
+  }
+  .race-records-table :global(.rr-rank) {
+    width: 4rem;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+  }
+  .race-records-table :global(.rr-player) {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .race-records-table :global(.ta-head) {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+  }
+  .race-records-table :global(.rr-name) {
+    font-weight: 900;
+    overflow-wrap: anywhere;
+  }
+  .race-records-table :global(.rr-time) {
+    font-size: 1.05rem;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .race-records-table :global(.rr-date) {
+    color: #5b4a33;
+    font-size: 0.85rem;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .race-records-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
   }
 </style>

@@ -1,0 +1,96 @@
+---
+import { contributorStoryCopy } from '../data/contributor-story'
+import { contributorsPageCopy } from '../data/contributors-page'
+import { localizePath, type Locale } from '../i18n/config'
+import { getUi } from '../i18n/translations'
+import BaseLayout from '../layouts/BaseLayout.astro'
+import ContributorMap from './ContributorMap.astro'
+import { mapCopy } from '../data/contributor-map'
+import ContributorMosaic from './ContributorMosaic.astro'
+import Icon from './Icon.astro'
+import PageHero from './PageHero.astro'
+
+interface Props {
+  locale: Locale
+}
+
+const { locale } = Astro.props
+const { title, lead } = contributorsPageCopy[locale]
+const copy = contributorStoryCopy[locale]
+
+const ui = getUi(locale)
+---
+
+<BaseLayout locale={locale} title={title} description={lead} plainBackground>
+  <div class="contributor-hero">
+    <PageHero {title} {lead} eyebrow="Aceserver">
+      <ContributorMosaic slot="decoration" />
+      <Fragment slot="actions">
+        <a class="asv-btn-green" href="#history">
+          <Icon name="route" />
+          {mapCopy[locale].map}
+        </a>
+        <a class="asv-btn-blue" href="#roadmap">
+          <Icon name="map" />
+          {copy.roadmap}
+        </a>
+        <a class="asv-btn-blue" href="#records">
+          <Icon name="search" />
+          {mapCopy[locale].search}
+        </a>
+      </Fragment>
+    </PageHero>
+  </div>
+  <div class="directory">
+    <ContributorMap {locale} />
+    <div class="directory-links">
+      <a href={localizePath(locale, '/')}>
+        {ui.homeTitleParts.join('')}
+        <Icon name="chevron-right" />
+      </a>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .contributor-hero {
+    --asv-hero-background: #f7faf2;
+    --asv-hero-color: #15283c;
+    --asv-hero-border: #78a450;
+    --asv-hero-height: auto;
+    --asv-hero-title-size: clamp(2.55rem, 5.25vw, 5rem);
+  }
+
+  .directory {
+    max-width: 80rem;
+    margin-inline: auto;
+    padding: 0 clamp(12px, 5vw, 56px) clamp(36px, 6vw, 90px);
+    color: #15283c;
+  }
+
+  .directory-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .directory-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 18px;
+    border: 1px solid #c9d7d7;
+    border-radius: 12px;
+    background: #f0f7f6;
+    color: #125e66;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .directory-links a:hover {
+    background: #dff1ee;
+    text-decoration: underline;
+  }
+</style>

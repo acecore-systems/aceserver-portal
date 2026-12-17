@@ -13,6 +13,12 @@ import {
   fetchSkinPng,
 } from '../functions/_lib/time-attack-head.ts'
 import { TIME_ATTACK_MAX_BODY_BYTES } from '../functions/_lib/time-attack.ts'
+import {
+  RACE_RECORD_ROWS,
+  parseRaceRecordCatalog,
+  pickRandomCourse,
+  selectRaceRecordCourses,
+} from '../src/scripts/home-race-records.ts'
 
 const ORIGIN = 'https://asv.acecore.net'
 const SECRET = 'synthetic-time-attack-secret-for-tests-only'
@@ -1158,5 +1164,62 @@ test('course API adds diffMs, keeps the current laps only, and takes skin from t
   assert.equal(
     detail.wrHistory.some((entry) => entry.totalMs === 30000),
     false,
+  )
+})
+
+test('home race record catalog keeps only well-formed entries', () => {
+  assert.deepEqual(parseRaceRecordCatalog(undefined), [])
+  assert.deepEqual(parseRaceRecordCatalog('not json'), [])
+  assert.deepEqual(parseRaceRecordCatalog('{"id":"kuwa_race_track"}'), [])
+  assert.deepEqual(
+    parseRaceRecordCatalog(
+      JSON.stringify([
+        { id: 'kuwa_race_track', name: 'くわサーキット' },
+        { id: 3, name: 'not a string id' },
+        null,
+        { id: 'teikoku_race_track' },
+      ]),
+    ),
+    [{ id: 'kuwa_race_track', name: 'くわサーキット' }],
+  )
+})
+
+test('home race record keeps registered courses that have at least one record', () => {
+  const catalog = [
+    { id: 'Lumisia_athletic', name: 'Lumisiaアスレチック' },
+    { id: 'kkr_race_track', name: 'ココラヘンノサーキット' },
+    { id: 'kuwa_race_track', name: 'くわサーキット' },
+  ]
+  const record = {
+    uuid: UUID_A,
+    name: 'Notch',
+    totalMs: 90000,
+    recordedAt: 1765760000000,
+    skin: null,
+  }
+  const summaries = [
+    { id: 'Lumisia_athletic', top: null },
+    { id: 'kkr_race_track', top: record },
+    { id: 'unregistered_course', top: record },
+    { id: 'kuwa_race_track', top: null },
+  ]
+  assert.deepEqual(selectRaceRecordCourses(catalog, summaries), [catalog[1]])
+  assert.deepEqual(selectRaceRecordCourses(catalog, []), [])
+})
+
+test('home race record random pick covers every candidate and is empty without one', () => {
+  assert.equal(RACE_RECORD_ROWS, 5)
+  assert.equal(pickRandomCourse([]), undefined)
+  assert.equal(
+    pickRandomCourse(['a', 'b', 'c'], () => 0),
+    'a',
+  )
+  assert.equal(
+    pickRandomCourse(['a', 'b', 'c'], () => 0.5),
+    'b',
+  )
+  assert.equal(
+    pickRandomCourse(['a', 'b', 'c'], () => 0.999999),
+    'c',
   )
 })

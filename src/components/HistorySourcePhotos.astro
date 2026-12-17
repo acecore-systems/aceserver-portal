@@ -1,0 +1,169 @@
+---
+import { parseFragment, type DefaultTreeAdapterTypes } from 'parse5'
+import type { Locale } from '../i18n/config'
+import archive from '../data/history-photos.json'
+import Icon from './Icon.astro'
+
+interface Props {
+  html: string
+  locale: Locale
+}
+interface SourcePhoto {
+  file: string
+  width: number
+  height: number
+  labels?: Record<Locale, string>
+}
+const { html, locale } = Astro.props
+const bySource: Record<string, SourcePhoto[]> = archive
+const sourceText = {
+  ja: '写真の出典',
+  en: 'Photo source',
+  'zh-cn': '图片来源',
+  ko: '사진 출처',
+  de: 'Bildquelle',
+  fr: 'Source de la photo',
+  es: 'Fuente de la imagen',
+  pt: 'Fonte da imagem',
+  ru: 'Источник фотографии',
+}[locale]
+
+function plainText(node: DefaultTreeAdapterTypes.Node): string {
+  if ('value' in node) return node.value
+  return 'childNodes' in node ? node.childNodes.map(plainText).join('') : ''
+}
+
+const photos = []
+const seen = new Set<string>()
+for (const [, href, link] of html.matchAll(
+  /<a\b[^>]*href="(https:\/\/[^"]+)"[^>]*>(.*?)<\/a>/gs,
+)) {
+  const source = href.replaceAll('&amp;', '&')
+  const matches = bySource[source]
+  if (!matches || seen.has(source)) continue
+  seen.add(source)
+
+  const originalLabel = plainText(parseFragment(link)).trim()
+  for (const [index, photo] of matches.entries()) {
+    const label = photo.labels?.[locale] ?? originalLabel
+    const position =
+      matches.length > 1 ? ` (${index + 1}/${matches.length})` : ''
+    photos.push({
+      ...photo,
+      src: '/uploads/' + photo.file,
+      thumbnail: '/uploads/' + photo.file.replace(/\.webp$/, '-sm.webp'),
+      caption: label + position,
+      source,
+    })
+  }
+}
+---
+
+{photos.length > 0 && (
+  <div class:list={['source-photos', { compact: photos.length >= 3 }]}>
+    {photos.map(({ src, thumbnail, width, height, caption, source }) => (
+      <figure data-history-source={source}>
+        <a
+          class="photo"
+          href={src}
+          aria-label={caption}
+          data-photo
+          data-photo-source={source}
+          data-photo-source-label={sourceText}
+        >
+          <img
+            {width}
+            {height}
+            alt={caption}
+            src={thumbnail}
+            loading="lazy"
+            decoding="async"
+          />
+          <Icon name="maximize-2" />
+        </a>
+        <figcaption>
+          {caption}
+          <a class="source" href={source}>
+            {sourceText}
+            <Icon name="arrow-up-right" />
+          </a>
+        </figcaption>
+      </figure>
+    ))}
+  </div>
+)}
+
+<style>
+  .source-photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+    gap: 0.65rem;
+    grid-column: 1 / -1;
+    margin: 0.8rem 0;
+    width: 100%;
+    min-width: 0;
+  }
+  figure {
+    margin: 0;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 0.7rem;
+    color: #fff;
+    background: #122f30;
+  }
+  .photo {
+    position: relative;
+    display: block;
+    cursor: zoom-in;
+    color: inherit;
+  }
+  .photo:focus-visible {
+    outline: 3px solid #eab936;
+    outline-offset: -3px;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+  }
+  .photo :global(svg) {
+    position: absolute;
+    right: 0.45rem;
+    bottom: 0.45rem;
+    box-sizing: content-box;
+    padding: 0.35rem;
+    border-radius: 0.35rem;
+    background: #122f30;
+  }
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 0.7rem;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+  .source {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.24rem;
+    color: #b6e8dc;
+    text-decoration: underline;
+  }
+  .source :global(svg) {
+    flex: none;
+  }
+  @media (max-width: 550px) {
+    .source-photos.compact {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.45rem;
+    }
+    .compact figcaption {
+      padding: 0.45rem 0.6rem;
+    }
+  }
+</style>

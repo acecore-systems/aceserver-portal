@@ -1,0 +1,520 @@
+---
+import type { HistoryRow } from '../data/history-index'
+import Icon from './Icon.astro'
+import type { Locale } from '../i18n/config'
+import { contributorStoryCopy } from '../data/contributor-story'
+interface Props {
+  locale: Locale
+  scene?: string
+  videos?: string[]
+  photos?: string[]
+  clips?: HistoryRow['clips']
+}
+const {
+  locale,
+  scene,
+  videos = [],
+  photos: comparisons = [],
+  clips = [],
+} = Astro.props
+const [compare, resource, rpg, hub, oldSite, short] = {
+  ja: [
+    '比較用',
+    '資源ワールド',
+    'RPGワールド',
+    'HUB',
+    '旧サイトの地図（撮影時期不明）',
+    '建てかけの和風建築',
+  ],
+  en: [
+    'For comparison',
+    'Resource world',
+    'RPG world',
+    'Hub',
+    'Old site map (date unknown)',
+    'A Japanese-style build in progress',
+  ],
+  'zh-cn': [
+    '对照图',
+    '资源世界',
+    'RPG 世界',
+    '大厅',
+    '旧站地图（拍摄时间不详）',
+    '建造中的日式建筑',
+  ],
+  ko: [
+    '비교용',
+    '자원 월드',
+    'RPG 월드',
+    '허브',
+    '옛 사이트 지도 (촬영일 미상)',
+    '짓고 있는 일본식 건물',
+  ],
+  fr: [
+    'Comparaison',
+    'Monde de ressources',
+    'Monde RPG',
+    'Hub',
+    'Ancienne carte (date inconnue)',
+    'Un bâtiment japonais en chantier',
+  ],
+  es: [
+    'Comparación',
+    'Mundo de recursos',
+    'Mundo RPG',
+    'Hub',
+    'Mapa antiguo (fecha desconocida)',
+    'Una construcción japonesa en curso',
+  ],
+  pt: [
+    'Comparação',
+    'Mundo de recursos',
+    'Mundo RPG',
+    'Hub',
+    'Mapa antigo (data desconhecida)',
+    'Construção japonesa em andamento',
+  ],
+  de: [
+    'Zum Vergleich',
+    'Ressourcenwelt',
+    'RPG-Welt',
+    'Hub',
+    'Alte Karte (Datum unbekannt)',
+    'Ein japanisches Bauwerk entsteht',
+  ],
+  ru: [
+    'Для сравнения',
+    'Мир ресурсов',
+    'Мир RPG',
+    'Хаб',
+    'Старая карта (дата неизвестна)',
+    'Строительство в японском стиле',
+  ],
+}[locale]
+const maps: Record<string, [string, string | number, string?]> = {
+  mapMain: ['world-map-main-20261025.webp', 5, '2026.10.25'],
+  mapResource: ['world-map-sigen-20261025.webp', resource, '2026.10.25'],
+  hub: ['history/main-HUB.jpg', hub, '2026.12.16'],
+  oldRpg: ['legacy-world-rpg.png', rpg],
+  mapRpg: ['world-map-rpg-20261025.webp', rpg, '2026.10.25'],
+  oldResource: ['legacy-world-resource.png', resource],
+  season: ['world-map-season-a-20261025.webp', 8, '2026.10.25'],
+  mapLobby: ['world-map-lobby-20261025.webp', 4, '2026.10.25'],
+}
+const clock = (n: number) =>
+  [Math.floor(n / 3600), Math.floor(n / 60) % 60, n % 60]
+    .slice(n < 3600 ? 1 : 0)
+    .map((x) => String(x).padStart(2, '0'))
+    .join(':')
+const captions = {
+  ja: [
+    '旧サイトの地図（撮影時期不明）',
+    '公式マップ',
+    '飛行船と街並み',
+    '街の中心部',
+    'ロビー',
+    'メインワールド',
+    '水辺の街',
+    '野球場',
+    'シーズンα',
+  ],
+  en: [
+    'Map from the old site (date unknown)',
+    'Official map',
+    'Airship above the town',
+    'Town centre',
+    'Lobby',
+    'Main world',
+    'Waterfront',
+    'Baseball park',
+    'Season α',
+  ],
+  'zh-cn': [
+    '旧站地图（拍摄时间不详）',
+    '官方地图',
+    '飞艇与城镇',
+    '城镇中心',
+    '大厅',
+    '主世界',
+    '滨水区',
+    '棒球场',
+    '赛季 α',
+  ],
+  ko: [
+    '옛 사이트 지도 (촬영일 미상)',
+    '공식 지도',
+    '비행선과 마을',
+    '마을 중심부',
+    '로비',
+    '메인 월드',
+    '물가의 마을',
+    '야구장',
+    '시즌 α',
+  ],
+  de: [
+    'Karte der alten Website (Datum unbekannt)',
+    'Offizielle Karte',
+    'Luftschiff über der Stadt',
+    'Stadtzentrum',
+    'Lobby',
+    'Hauptwelt',
+    'Ufer',
+    'Baseballstadion',
+    'Saison α',
+  ],
+  es: [
+    'Mapa del sitio anterior (sin fecha)',
+    'Mapa oficial',
+    'Dirigible sobre la ciudad',
+    'Centro urbano',
+    'Vestíbulo',
+    'Mundo principal',
+    'Ribera',
+    'Estadio de béisbol',
+    'Temporada α',
+  ],
+  pt: [
+    'Mapa do site antigo (sem data)',
+    'Mapa oficial',
+    'Dirigível sobre a cidade',
+    'Centro da cidade',
+    'Lobby',
+    'Mundo principal',
+    'Orla',
+    'Estádio de beisebol',
+    'Temporada α',
+  ],
+  fr: [
+    'Carte de l’ancien site (date inconnue)',
+    'Carte officielle',
+    'Dirigeable au-dessus de la ville',
+    'Centre-ville',
+    'Accueil',
+    'Monde principal',
+    'Bord de l’eau',
+    'Stade de baseball',
+    'Saison α',
+  ],
+  ru: [
+    'Карта со старого сайта (дата неизвестна)',
+    'Официальная карта',
+    'Дирижабль над городом',
+    'Центр города',
+    'Лобби',
+    'Основной мир',
+    'Набережная',
+    'Бейсбольный стадион',
+    'Сезон α',
+  ],
+}[locale]
+const gallery: Record<string, [string, number, string?][]> = {
+  origin: [
+    ['legacy-scc.png', 2],
+    ['legacy-world-main.png', 3],
+  ],
+  '2022-06-16': [['history/lobby-world.jpg', 4, '2026.12.16']],
+  '2022-07-23': [['history/main-world.jpg', 5, '2026.12.16']],
+  '2026-10': [
+    ['current-world-city-20261015.jpg', 3, '2026.10.15'],
+    ['current-world-stadium-20261015.jpg', 7, '2026.10.15'],
+    ['current-world-waterfront-20261015.jpg', 6, '2026.10.15'],
+    ['world-map-main-20261025.webp', 5, '2026.10.25'],
+  ],
+  '2026-12': [
+    ['history/season-a-world.jpg', 8, '2026.12.16'],
+    ['world-map-season-a-20261025.webp', 8, '2026.10.25'],
+  ],
+}
+const photos = (scene ? (gallery[scene] ?? []) : []).map(
+  ([file, label, date]) => ({
+    file,
+    text: [captions[label], date ? captions[1] : captions[0], date]
+      .filter(Boolean)
+      .join(' · '),
+  }),
+)
+for (const key of comparisons) {
+  const [file, world, date] = maps[key]
+  const label = typeof world === 'number' ? captions[world] : world
+  photos.push({
+    file,
+    text: [compare, label, date ? captions[1] : oldSite, date]
+      .filter(Boolean)
+      .join(' · '),
+  })
+}
+const filmIds = [...new Set([...videos, ...clips.map((c) => c.id)])]
+if (scene === '2024-02-11') filmIds.push('kM4xFR0zjLM')
+// Public preview frames served by the player, not copies of recordings.
+const frames: Record<string, number[]> = {
+  odlH97QpxRQ: [1, 2],
+  kM4xFR0zjLM: [1, 2, 3],
+  rMmc6GhfNfE: [1, 2, 3],
+  eggz_aqDGmU: [1, 2, 3],
+  V_EH0cc5wvM: [1, 2, 3],
+  Fy27JdYPero: [1, 2, 3],
+  TAVYXXB6_TU: [1, 3],
+  eTLAjE9yMdw: [1, 2],
+  GSPs0_nNrus: [2, 3],
+  'bTA-8EgoPiA': [1, 3],
+  '3q-s5AvluUY': [2, 3],
+  LCMEB9DmaC8: [1, 2, 3],
+  '03XvopRIHCc': [1, 2, 3],
+  oCuCHHE1wf8: [1, 2, 3],
+  '6qTAqXaM9l8': [2, 3],
+  U1YbIpRy9Xk: [2, 3],
+  HFN7eY1vd1s: [1, 2, 3],
+  S0mcxOZsTsg: [3],
+  jQzpb3h4dMA: [1, 3],
+  YzC75SLrPwM: [2, 3],
+  NqAzJ4gpALI: [2, 3],
+  nylh_mzyxsw: [3],
+  yxiBkBJzX50: [2, 3],
+  VVY_CEImZRU: [3],
+}
+const community = {
+  ja: '参加者の動画',
+  en: 'Community video',
+  'zh-cn': '玩家视频',
+  ko: '참가자 영상',
+  de: 'Community-Video',
+  fr: 'Vidéo de la communauté',
+  pt: 'Vídeo da comunidade',
+  es: 'Vídeo de la comunidad',
+  ru: 'Видео участника',
+}[locale]
+---
+
+{photos.length + filmIds.length > 0 && (
+  <div class="pictures">
+    {photos.map(({ file, text }) => {
+      return (
+        <a href={'/uploads/' + file} data-photo>
+          <img
+            loading="lazy"
+            width="560"
+            height="320"
+            src={'/uploads/' + file}
+            alt={text}
+          />
+          <span>
+            {text}
+            <Icon name="maximize-2" />
+          </span>
+        </a>
+      )
+    })}
+    {filmIds.map((id) => {
+      const moments = clips.filter((clip) => clip.id === id)
+      const first = moments[0]
+      const primary = videos.includes(id) || id === 'kM4xFR0zjLM'
+      const url = 'https://www.youtube.com/watch?v=' + id
+      const recording =
+        id === 'kM4xFR0zjLM'
+          ? short
+          : id === 'NqAzJ4gpALI'
+            ? community
+            : contributorStoryCopy[locale].recordingLink
+      return (
+        <div class:list={['film', { excerpt: !primary }]}>
+          <a
+            href={first ? url + '&t=' + first.start + 's' : url}
+            data-film={id}
+            data-start={first?.start}
+          >
+            <img
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              width="480"
+              height="360"
+              src={'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'}
+              alt={(first?.label ?? recording) + ' · YouTube'}
+            />
+            <span>
+              <Icon name="play" />
+              {first ? clock(first.start) + ' · ' + first.label : recording}
+            </span>
+          </a>
+          {moments.length > 1 && (
+            <div class="moments">
+              {moments.slice(1).map(({ start, label }) => (
+                <a
+                  href={url + '&t=' + start + 's'}
+                  data-film={id}
+                  data-start={start}
+                >
+                  <Icon name="play" />
+                  <b>{clock(start)}</b>
+                  {label}
+                </a>
+              ))}
+            </div>
+          )}
+          {primary && frames[id] && (
+            <div class="strip">
+              {frames[id].map((n) => {
+                const still =
+                  'https://i.ytimg.com/vi/' + id + '/hq' + n + '.jpg'
+                return (
+                  <a
+                    href={'https://www.youtube.com/watch?v=' + id}
+                    data-photo
+                    data-still={still}
+                  >
+                    <img
+                      loading="lazy"
+                      width="480"
+                      height="360"
+                      src={still}
+                      referrerpolicy="no-referrer"
+                      alt={recording + ' · YouTube · ' + n}
+                    />
+                  </a>
+                )
+              })}
+            </div>
+          )}
+        </div>
+      )
+    })}
+  </div>
+)}
+<style>
+  .pictures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+    gap: 0.6rem;
+    margin: 0.8rem 0;
+    grid-column: 1/-1;
+    width: 100%;
+    min-width: 0;
+  }
+  a {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #122f30;
+    border-radius: 0.7rem;
+    cursor: zoom-in;
+    color: #fff;
+    text-decoration: none;
+  }
+  a[data-film] {
+    cursor: pointer;
+  }
+  a:hover,
+  a:focus-visible {
+    outline: 3px solid #eab936;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+  }
+  span {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    font-weight: 700;
+  }
+  span :global(svg) {
+    flex: none;
+  }
+  .film {
+    min-width: 0;
+  }
+  .moments {
+    display: grid;
+    gap: 0.28rem;
+    margin-top: 0.32rem;
+  }
+  .moments a,
+  .excerpt > a {
+    flex-direction: row;
+    align-items: center;
+    background: #e1f2ec;
+    color: #104d43;
+    font-weight: 700;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    text-align: left;
+  }
+  .moments a {
+    gap: 0.55rem;
+    padding: 0.52rem 0.7rem;
+  }
+  .moments b {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .moments :global(svg),
+  .excerpt :global(svg) {
+    flex: none;
+  }
+  .excerpt > a > img {
+    width: clamp(5.5rem, 25%, 11rem);
+    flex: none;
+  }
+  .film > a:hover,
+  .moments a:hover {
+    text-decoration: underline;
+  }
+  .strip {
+    display: flex;
+    gap: 0.35rem;
+    margin-top: 0.4rem;
+  }
+  .strip a {
+    flex: 1;
+    min-width: 0;
+    border-radius: 0.42rem;
+  }
+  .strip img {
+    object-fit: cover;
+    aspect-ratio: 16/9;
+  }
+
+  :global(#history .history-copy a[data-post-media]) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    margin: 0.16em 0.16em 0.16em 0;
+    padding: 0.22em 0.58em;
+    max-width: 100%;
+    border: 1px solid #aacec7;
+    border-radius: 0.5em;
+    color: #104d43;
+    background: #edf9f6;
+    font-size: 0.86em;
+    line-height: 1.5;
+    font-weight: 650;
+    text-decoration: none;
+    vertical-align: middle;
+  }
+  :global(#history .history-copy a[data-post-media]::before) {
+    content: '';
+    width: 1.18em;
+    height: 1.18em;
+    flex: none;
+    background: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='M3 6h4l2-3h6l2 3h4q1 0 1 1v13H2V7q0-1 1-1Z'/%3E%3Ccircle cx='12' cy='13' r='4'/%3E%3C/svg%3E")
+      center / contain no-repeat;
+  }
+  :global(#history .history-copy a[data-post-media='film']::before) {
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='4' width='20' height='16' rx='3' fill='none' stroke='black' stroke-width='2'/%3E%3Cpath d='m10 8 6 4-6 4z'/%3E%3C/svg%3E");
+  }
+  :global(#history .history-copy a[data-post-media]::after) {
+    content: '↗';
+  }
+  :global(
+    #history .history-copy a[data-post-media]:is(:hover, :focus-visible)
+  ) {
+    outline: 2px solid #23766a;
+    background: #fff;
+  }
+</style>

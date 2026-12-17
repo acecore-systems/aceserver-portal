@@ -2,6 +2,13 @@
 // API 値は textContent と検証済みの src だけで扱い、HTML として解釈しない。
 import { isTimeAttackCourseId } from '../data/time-attack-id'
 import {
+  RACE_RECORD_ROWS,
+  parseRaceRecordCatalog,
+  pickRandomCourse,
+  selectRaceRecordCourses,
+  type RaceRecordCourse,
+} from './home-race-records'
+import {
   DEFAULT_HEAD_SRC,
   formatDiff,
   formatRecordDate,
@@ -500,4 +507,88 @@ export function initTimeAttackCourse(root: HTMLElement) {
     return
   }
   void load()
+}
+
+// トップページの「サーバーでのレース記録」。記録のある登録コースから 1 件を選び、総合の上位 5 件を表示する。
+// 取得の失敗、表示できるコースがない、記録が空のときは、セクションごと非表示にする。
+export function initHomeRaceRecords(root: HTMLElement) {
+  const catalog = parseRaceRecordCatalog(root.dataset.courses).filter(
+    (course) => isTimeAttackCourseId(course.id),
+  )
+  if (catalog.length === 0) {
+    root.hidden = true
+    return
+  }
+  void loadHomeRaceRecord(root, catalog)
+}
+
+async function loadHomeRaceRecord(
+  root: HTMLElement,
+  catalog: RaceRecordCourse[],
+) {
+  try {
+    const list = await requestJson('/api/time-attack/courses')
+    if (list.status !== 200) throw new Error('unexpected status')
+    const course = pickRandomCourse(
+      selectRaceRecordCourses(catalog, parseCourseList(list.body)),
+    )
+    if (!course) {
+      root.hidden = true
+      return
+    }
+    const detail = await requestJson(courseDetailUrl(course.id))
+    if (detail.status !== 200) throw new Error('unexpected status')
+    const { ranking } = parseCourseDetail(detail.body)
+    if (ranking.length === 0) {
+      root.hidden = true
+      return
+    }
+    renderHomeRaceRecord(root, course, ranking)
+  } catch {
+    root.hidden = true
+  }
+}
+
+function renderHomeRaceRecord(
+  root: HTMLElement,
+  course: RaceRecordCourse,
+  ranking: RankingRow[],
+) {
+  const query = <T extends HTMLElement>(selector: string) =>
+    root.querySelector<T>(selector)!
+  const rows = Array.from({ length: RACE_RECORD_ROWS }, (_, index) => {
+    const row: RankingRow | undefined = ranking[index]
+    const tr = createElement('tr')
+    if (!row) {
+      // 5 人未満のときは空いた行を「-」で埋める。順位は位置をそのまま示す。
+      tr.append(
+        createElement('td', 'rr-rank', String(index + 1)),
+        createElement('td', '', '-'),
+        createElement('td', 'rr-time', '-'),
+        createElement('td', 'rr-date', '-'),
+      )
+      return tr
+    }
+    const player = createElement('span', 'rr-player')
+    player.append(
+      createHeadIcon(row.skin),
+      createElement('span', 'rr-name', row.name),
+    )
+    const playerCell = createElement('td')
+    playerCell.append(player)
+    tr.append(
+      createElement('td', 'rr-rank', String(row.rank)),
+      playerCell,
+      createElement('td', 'rr-time', formatTime(row.totalMs)),
+      createElement('td', 'rr-date', formatRecordDate(row.recordedAt)),
+    )
+    return tr
+  })
+  query('[data-race-ranking]').replaceChildren(...rows)
+  query('[data-race-course]').textContent = course.name
+  query<HTMLAnchorElement>('[data-race-detail]').href =
+    `/time-attack/${encodeURIComponent(course.id)}/`
+  query('[data-race-status]').hidden = true
+  query('[data-race-body]').hidden = false
+  root.setAttribute('aria-busy', 'false')
 }
