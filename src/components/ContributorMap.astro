@@ -16,6 +16,7 @@ import Icon from './Icon.astro'
 import ContributorRoadmap from './ContributorRoadmap.astro'
 import { historyPeople } from '../data/history-people'
 import HistoryMedia from './HistoryMedia.astro'
+import HistorySourcePhotos from './HistorySourcePhotos.astro'
 import {
   guests,
   distinctPeople,
@@ -477,7 +478,10 @@ const routes = stations.map((_, i) => {
         <Icon name="arrow-up-right" />
       </a>
     </div>
-    <div class="prologue" data-search set:html={intro} />
+    <div class="prologue" data-search>
+      <Fragment set:html={intro} />
+      <HistorySourcePhotos {locale} html={intro} />
+    </div>
     <div class="atlas" data-search>
       <HistoryMedia {locale} scene="origin" />
     </div>
@@ -498,7 +502,6 @@ const routes = stations.map((_, i) => {
                 ? 'reform'
                 : undefined
           }
-
           id={
             station.id ??
             (station.feature
@@ -525,7 +528,7 @@ const routes = stations.map((_, i) => {
             <path d="M20 0 C20 14 100 17 100 30 S20 45 20 64 V100" />
             <path d="M20 0 C20 14 100 17 100 30 S20 45 20 64 V100" />
           </svg>
-          <span class="pin" aria-hidden="true"></span>
+          <span class="pin" aria-hidden="true" />
           <article>
             <h3>
               {station.future ? (
@@ -563,6 +566,7 @@ const routes = stations.map((_, i) => {
                   class="memory history-copy"
                   set:html={station.feature.html}
                 />
+                <HistorySourcePhotos {locale} html={station.feature.html} />
                 {station.feature.type === 'hatt' &&
                   station.feature.date === '2022-04-29' && (
                     <div class="scores">
@@ -575,7 +579,10 @@ const routes = stations.map((_, i) => {
                     </div>
                   )}
                 {station.feature.date === '2025-09-22' && (
-                  <div class="memory" set:html={roles} />
+                  <div class="memory">
+                    <Fragment set:html={roles} />
+                    <HistorySourcePhotos {locale} html={roles} />
+                  </div>
                 )}
                 {(station.feature.type === 'rebuild' ||
                   station.feature.type === 'memory') && (
@@ -723,6 +730,7 @@ const routes = stations.map((_, i) => {
     </div>
     <footer class="context" data-search>
       <div set:html={closing} />
+      <HistorySourcePhotos {locale} html={closing} />
       <p>{labels.discordNote}</p>
     </footer>
   </div>
@@ -944,8 +952,9 @@ const routes = stations.map((_, i) => {
           content.replaceChildren(picture)
         }
         const link = document.createElement('a')
-        link.href = media.href
-        link.textContent = media.textContent?.trim() || caption
+        link.href = media.dataset.photoSource || media.href
+        link.textContent =
+          media.dataset.photoSourceLabel || media.textContent?.trim() || caption
         content.append(link)
         dialog.classList.add('viewer')
         dialog.showModal()

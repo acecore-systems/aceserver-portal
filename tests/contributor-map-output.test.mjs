@@ -3,6 +3,10 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { parse } from 'parse5'
 
+const historyPhotos = JSON.parse(
+  await readFile('src/data/history-photos.json', 'utf8'),
+)
+
 function* elements(root) {
   for (const child of root.childNodes ?? []) {
     if (child.tagName) yield child
@@ -263,7 +267,61 @@ for (const locale of [
       }
     }
     assert.equal(count, 788)
-    assert.equal(nodes.filter((el) => has(el, 'data-photo')).length, 72)
+    const sourcePhotos = nodes.filter((el) => has(el, 'data-history-source'))
+    assert.equal(
+      nodes.filter(
+        (el) => has(el, 'data-photo') && !has(el, 'data-photo-source'),
+      ).length,
+      72,
+    )
+    const renderedPhotos = new Map(
+      sourcePhotos.map((figure) => {
+        const children = [...elements(figure)]
+        const image = children.find((node) => node.tagName === 'img')
+        const zoom = children.find((node) => has(node, 'data-photo'))
+        const source = attr(figure, 'data-history-source')
+        assert.equal(attr(zoom, 'data-photo-source'), source)
+        assert.ok(children.some((node) => attr(node, 'href') === source))
+        assert.ok(attr(image, 'alt')?.trim())
+        assert.equal(attr(zoom, 'aria-label'), attr(image, 'alt'))
+        const caption = children.find((node) => node.tagName === 'figcaption')
+        assert.ok(
+          caption.childNodes.some(
+            (node) => node.value?.trim() === attr(image, 'alt'),
+          ),
+        )
+        assert.equal(attr(image, 'loading'), 'lazy')
+        return [source + ' ' + attr(zoom, 'href'), image]
+      }),
+    )
+    const expectedPhotos = Object.entries(historyPhotos).flatMap(
+      ([source, images]) =>
+        images.map(({ file, width, height }, index) => ({
+          source,
+          file,
+          width,
+          height,
+          position: images.length > 1 ? ` (${index + 1}/${images.length})` : '',
+        })),
+    )
+    assert.equal(renderedPhotos.size, expectedPhotos.length)
+    assert.ok(
+      sourcePhotos.some((figure) =>
+        attr(figure, 'data-history-source').endsWith('/779638511208103936'),
+      ),
+    )
+    for (const { source, file, width, height, position } of expectedPhotos) {
+      const image = renderedPhotos.get(source + ' /uploads/' + file)
+      assert.ok(image, source + ' ' + file)
+      assert.equal(attr(image, 'width'), String(width))
+      assert.equal(attr(image, 'height'), String(height))
+      assert.ok(attr(image, 'alt').endsWith(position), source + ' ' + file)
+      assert.match(file, /^history\/[a-zA-Z0-9_-]+\.webp$/)
+      const thumbnail = '/uploads/' + file.replace(/\.webp$/, '-sm.webp')
+      assert.equal(attr(image, 'src'), thumbnail)
+      assert.ok((await stat('dist' + thumbnail)).size > 0)
+      assert.ok((await stat('dist/uploads/' + file)).size > 0)
+    }
     const future = nodes.filter((el) => has(el, 'data-future'))
     assert.equal(future.length, 5)
     assert.equal(attr(future[0], 'id'), 'roadmap')

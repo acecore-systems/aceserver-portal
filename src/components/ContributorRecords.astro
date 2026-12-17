@@ -1,5 +1,6 @@
 ---
 import HistoryMedia from './HistoryMedia.astro'
+import HistorySourcePhotos from './HistorySourcePhotos.astro'
 import { historyPeople } from '../data/history-people'
 import type { Locale } from '../i18n/config'
 import type { HistoryRow } from '../data/history-index'
@@ -59,6 +60,7 @@ const ticks = rows.map(({ html, date }) => {
           {tick?.label && <time datetime={tick.iso}>{tick.label}</time>}
           <HistoryMedia {locale} {videos} {photos} {clips} />
           <div class="history-copy" set:html={copy} />
+          <HistorySourcePhotos {locale} html={html} />
           {remaining && <div class="history-credits" set:html={remaining} />}
         </div>
       )
