@@ -265,6 +265,12 @@ for (const locale of [
     assert.ok(festivalCredits.every((name) => festivalNames.includes(name)))
     // A single chronological rail spans all activity cards. Undated plans
     // must never get a fabricated day or month.
+    const origin = nodes.find((el) => hasClass(el, 'origin'))
+    assert.equal(attr(origin, 'id'), 'year-2020')
+    assert.ok([...elements(origin)].some((el) => hasClass(el, 'rail-start')))
+    const rail = nodes.filter((el) => hasClass(el, 'rail-route'))
+    assert.equal(rail.length, 1)
+    assert.ok([...elements(rail[0])].some((el) => hasClass(el, 'rail-buffer')))
     const periods = nodes.filter((el) => hasClass(el, 'rail-period'))
     const months = []
     const days = []

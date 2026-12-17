@@ -320,7 +320,7 @@ for (const [i, year] of years.entries()) {
     previousMonth = month
   }
   if (batch.length) add()
-  stations[start].id = 'year-' + year
+  if (i > 0) stations[start].id = 'year-' + year
 }
 const intro = records.memory(0)
 const roles = records.memory(1)
@@ -472,8 +472,13 @@ const periods = Array.from(
     </nav>
   </div>
   <div class="terrain">
-    <div class="origin" data-search>
-      <Icon name="flag" />
+    <div class="rail-route" aria-hidden="true">
+      <span class="rail-buffer" />
+    </div>
+    <div class="origin" id={'year-' + years[0]} data-search>
+      <span class="rail-start">
+        <Icon name="flag" />
+      </span>
       <span
         class="history-copy"
         set:html={historyPeople([]).plain(copy.start, mapCopy.ja.start)}
@@ -752,6 +757,7 @@ const periods = Array.from(
   </dialog>
 </section>
 <script>
+  import { connectRails } from '../scripts/history-rail'
   const map = document.querySelector<HTMLElement>('#history')
   if (map) {
     const finder = map.querySelector<HTMLElement>('#records')!
@@ -762,7 +768,9 @@ const periods = Array.from(
     const content = dialog.querySelector<HTMLElement>('.reading')!
     const periods = map.querySelectorAll<HTMLElement>('.rail-period')
     const days = map.querySelectorAll<HTMLTimeElement>('.rail-day')
+    const redraw = connectRails(map)
     function updateRail() {
+      redraw()
       for (const period of periods)
         period.hidden = !period.querySelector('[data-station]:not([hidden])')
       let last = ''
@@ -1087,6 +1095,9 @@ const periods = Array.from(
     isolation: isolate;
     overflow: clip;
     --gutter: clamp(12px, 3vw, 36px);
+    --lane: clamp(10rem, 26vw, 20rem);
+    --inset: clamp(2rem, 5vw, 3.25rem);
+    --start: calc(var(--gutter) + 1.85rem);
     background: #d5e8c7;
     border: 2px solid #304a40;
     border-radius: 22px;
@@ -1103,7 +1114,7 @@ const periods = Array.from(
   .origin {
     width: fit-content;
     max-width: min(100%, 46rem);
-    margin: auto;
+    margin-left: var(--lane);
     padding: 1rem;
     border: 2px solid #1c3931;
     box-shadow: 0 4px #1c3931;
@@ -1118,21 +1129,58 @@ const periods = Array.from(
     padding: 0.25rem;
   }
   .terrain > [role='list'] {
-    --axis: clamp(2rem, 7vw, 5.5rem);
     position: relative;
     margin-top: 1.5rem;
   }
-  .terrain > [role='list']::before {
-    content: '';
+  .rail-route {
     position: absolute;
-    inset-block: 0;
-    left: var(--axis);
-    transform: translateX(-50%);
-    width: 1rem;
-    border-inline: 4px solid #223d36;
-    background: repeating-linear-gradient(#ffdb88 0 9px, #223d36 9px 14px);
-    box-shadow: 0 0 0 2px #fff4d798;
+    top: var(--start);
+    left: var(--gutter);
+    bottom: calc(var(--gutter) + 0.75rem);
+    width: var(--lane);
+    padding-inline: var(--inset);
+    background-image: linear-gradient(
+      to right,
+      transparent calc(50% - 6px),
+      #223d36 calc(50% - 6px) calc(50% + 6px),
+      transparent calc(50% + 6px)
+    );
+    background-repeat: repeat-y;
+    background-position: left top;
+    background-size: 100% auto;
     z-index: -1;
+    pointer-events: none;
+  }
+  .rail-start,
+  .rail-buffer {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border: 3px solid #203a39;
+    box-shadow: 0 0 0 2px #fffef7;
+    border-radius: 50%;
+  }
+  .rail-start {
+    left: calc(var(--gutter) + var(--rail-origin, var(--lane) / 2));
+    top: var(--start);
+    font-size: 1rem;
+    width: 2.85rem;
+    height: 2.85rem;
+    display: grid;
+    place-items: center;
+    color: #163f38;
+    background: #ffe3a3;
+  }
+  .rail-buffer {
+    left: var(--x, 50%);
+    top: 100%;
+    width: 2rem;
+    height: 0.8rem;
+    background: repeating-linear-gradient(
+      120deg,
+      #ffdb88 0 5px,
+      #803b2c 5px 10px
+    );
+    border-radius: 3px;
   }
   .rail-period {
     position: relative;
@@ -1147,7 +1195,7 @@ const periods = Array.from(
     top: var(--rail-top);
     z-index: 1;
     width: clamp(3.5rem, 10vw, 6rem);
-    margin-left: var(--axis);
+    margin-left: var(--x, calc(var(--lane) / 2));
     transform: translateX(-50%);
     text-align: center;
     font-size: clamp(0.85rem, 1.8vw, 1.2rem);
@@ -1170,11 +1218,11 @@ const periods = Array.from(
   }
   [data-station] {
     position: relative;
-    padding: 1.5rem 0 1.5rem calc(2 * var(--axis));
+    padding: 1.5rem 0 1.5rem var(--lane);
   }
   [data-station] :global(.rail-day) {
     position: absolute;
-    left: var(--axis);
+    left: var(--x, calc(var(--lane) / 2));
     transform: translateX(-50%);
     background: #fff9df;
     color: #163f38;
@@ -1193,7 +1241,7 @@ const periods = Array.from(
     left: 100%;
     top: 50%;
     height: 3px;
-    width: calc(var(--axis) - 50%);
+    width: calc(var(--lane) - var(--x, var(--lane) / 2) - 50%);
     background: #203a39;
   }
   article {
@@ -1379,23 +1427,25 @@ const periods = Array.from(
     overflow: hidden;
   }
   @media (max-width: 700px) {
-    .terrain > [role='list'] {
-      --axis: 1.55rem;
+    .terrain {
+      --lane: clamp(4.2rem, 22vw, 9rem);
+      --inset: 1.45rem;
+    }
+    .origin {
+      font-size: clamp(1.05rem, 4.5vw, 1.35rem);
+      line-height: 1.55;
+      padding: 0.65rem 0.7rem;
     }
     .rail-period > time {
       width: 3.05rem;
       font-size: 0.78rem;
     }
-    [data-station] {
-      padding-left: 3.55rem;
-    }
+
     [data-station] :global(.rail-day) {
       min-width: 2.45rem;
       font-size: 0.8rem;
     }
-    [data-station] :global(.rail-day)::after {
-      width: calc(2rem - 50%);
-    }
+
     .lanes {
       gap: 5px;
     }
@@ -1582,7 +1632,7 @@ const periods = Array.from(
 
   .atlas {
     max-width: 54rem;
-    margin: 1rem auto 0;
+    margin: 1rem auto 0 var(--lane);
   }
 
   [data-station]:before {
@@ -1590,6 +1640,7 @@ const periods = Array.from(
     position: absolute;
     --blend: clamp(48px, 8vw, 96px);
     inset: calc(-1 * var(--blend)) calc(0px - var(--gutter));
+    bottom: calc(-1 * max(var(--blend), var(--tail, 0px)));
     mask-image:
       linear-gradient(transparent, #000 calc(var(--blend) * 2)),
       radial-gradient(
@@ -1835,6 +1886,11 @@ const periods = Array.from(
   .express span {
     padding: 0.55rem 0.75rem;
   }
+  .origin {
+    scroll-margin-top: calc(
+      var(--site-height, 7.5rem) + var(--toolbar-height, 5rem) + 1rem
+    );
+  }
   [data-station],
   .stop {
     scroll-margin-top: calc(
@@ -1872,7 +1928,7 @@ const periods = Array.from(
 
   .prologue {
     max-width: 52rem;
-    margin: 0.75rem auto;
+    margin: 0.75rem auto 0.75rem var(--lane);
     background: #fff7dfee;
     padding: 0.8rem 1rem;
     border-radius: 0.85rem;
@@ -1880,6 +1936,7 @@ const periods = Array.from(
   }
   .context {
     margin-top: 3rem;
+    margin-left: var(--lane);
     line-height: 1.8;
     font-size: 0.92rem;
   }
