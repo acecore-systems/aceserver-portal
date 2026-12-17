@@ -271,6 +271,9 @@ for (const locale of [
     const rail = nodes.filter((el) => hasClass(el, 'rail-route'))
     assert.equal(rail.length, 1)
     assert.ok([...elements(rail[0])].some((el) => hasClass(el, 'rail-buffer')))
+    const stations = nodes.filter((el) => has(el, 'data-station'))
+    assert.ok(stations.some((el) => has(el, 'data-right')))
+    assert.ok(stations.some((el) => !has(el, 'data-right')))
     const periods = nodes.filter((el) => hasClass(el, 'rail-period'))
     const months = []
     const days = []

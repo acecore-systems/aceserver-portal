@@ -336,6 +336,20 @@ for (const [i, future] of roadmapEntries.entries()) {
   })
 }
 records.check()
+const placement = new Map(
+  stations.map(
+    (station, index) =>
+      [
+        station,
+        {
+          right: [0, 2, 3, 6, 7, 8, 10, 12, 13, 17, 19, 20].includes(
+            index % 23,
+          ),
+          space: [26, 34, 23, 31, 28, 36, 24, 33, 29, 25, 32][index % 11],
+        },
+      ] as const,
+  ),
+)
 // Each month has a single sign, even when it spans many cards. Its
 // sticky containing block ends at the next month, including after filtering.
 const periods = Array.from(
@@ -490,7 +504,7 @@ const periods = Array.from(
         <Icon name="arrow-up-right" />
       </a>
     </div>
-    <div class="prologue" data-search>
+    <div class="prologue" data-right data-search>
       <Fragment set:html={intro} />
       <HistorySourcePhotos {locale} html={intro} />
     </div>
@@ -514,7 +528,8 @@ const periods = Array.from(
           {items.map((station) => (
             <div
               role="listitem"
-              style={station.feature ? undefined : '--station:' + station.color}
+              data-right={placement.get(station)!.right || undefined}
+              style={`--space:${placement.get(station)!.space}%;${station.feature ? '' : '--station:' + station.color}`}
               data-feature={station.feature?.type}
               data-era={station.year || undefined}
               data-future={station.future?.id}
@@ -1096,7 +1111,7 @@ const periods = Array.from(
     overflow: clip;
     --gutter: clamp(12px, 3vw, 36px);
     --lane: clamp(10rem, 26vw, 20rem);
-    --inset: clamp(2rem, 5vw, 3.25rem);
+    --cross-gap: clamp(9rem, 15vw, 13rem);
     --start: calc(var(--gutter) + 1.85rem);
     background: #d5e8c7;
     border: 2px solid #304a40;
@@ -1138,7 +1153,7 @@ const periods = Array.from(
     left: var(--gutter);
     bottom: calc(var(--gutter) + 0.75rem);
     width: var(--lane);
-    padding-inline: var(--inset);
+
     background-image: linear-gradient(
       to right,
       transparent calc(50% - 6px),
@@ -1150,6 +1165,30 @@ const periods = Array.from(
     background-size: 100% auto;
     z-index: -1;
     pointer-events: none;
+  }
+  .terrain[data-routed] .rail-route {
+    width: auto;
+    right: var(--gutter);
+    background: none;
+  }
+  #history .rail-route :global(svg) {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    overflow: visible;
+    fill: none;
+  }
+  .rail-route :global(path) {
+    stroke: #223d36;
+    stroke-width: 16;
+    stroke-linecap: round;
+  }
+  .rail-route :global(path + path) {
+    stroke: #ffdb88;
+    stroke-width: 8;
+    stroke-dasharray: 9 5;
+    stroke-linecap: butt;
   }
   .rail-start,
   .rail-buffer {
@@ -1195,8 +1234,7 @@ const periods = Array.from(
     top: var(--rail-top);
     z-index: 1;
     width: clamp(3.5rem, 10vw, 6rem);
-    margin-left: var(--x, calc(var(--lane) / 2));
-    transform: translateX(-50%);
+    transform: translateX(calc(var(--x, var(--lane) / 2) - 50%));
     text-align: center;
     font-size: clamp(0.85rem, 1.8vw, 1.2rem);
     line-height: 1.45;
@@ -1241,8 +1279,22 @@ const periods = Array.from(
     left: 100%;
     top: 50%;
     height: 3px;
-    width: calc(var(--lane) - var(--x, var(--lane) / 2) - 50%);
+    width: calc(var(--link, var(--lane) / 2) - 50%);
     background: #203a39;
+  }
+  .terrain[data-routed] [data-station] {
+    --room: max(var(--space), 8rem);
+    padding: calc(var(--cross-gap) / 2) 0 calc(var(--cross-gap) / 2) var(--room);
+  }
+  .terrain[data-routed] [data-station][data-right] {
+    padding-inline: 0 var(--room);
+  }
+  .terrain[data-routed] [data-right] :global(.rail-day)::after {
+    right: 100%;
+    left: auto;
+  }
+  .terrain[data-routed] .prologue {
+    margin: var(--cross-gap) var(--lane) var(--cross-gap) 0;
   }
   article {
     border: 2px solid #203a39;
@@ -1290,7 +1342,6 @@ const periods = Array.from(
   }
   [data-feature='memory'] article {
     background: #fff3c8;
-    max-width: 33rem;
   }
   .chapter {
     padding: 0.6rem 0.2rem;
@@ -1429,7 +1480,10 @@ const periods = Array.from(
   @media (max-width: 700px) {
     .terrain {
       --lane: clamp(4.2rem, 22vw, 9rem);
-      --inset: 1.45rem;
+      --cross-gap: 7.25rem;
+    }
+    .terrain[data-routed] [data-station] {
+      --room: clamp(4.05rem, calc(var(--space) * 0.78), 9rem);
     }
     .origin {
       font-size: clamp(1.05rem, 4.5vw, 1.35rem);
@@ -1935,7 +1989,7 @@ const periods = Array.from(
     line-height: 1.7;
   }
   .context {
-    margin-top: 3rem;
+    margin-top: calc(var(--cross-gap) / 2);
     margin-left: var(--lane);
     line-height: 1.8;
     font-size: 0.92rem;
