@@ -9,55 +9,41 @@ interface Props {
   rows: HistoryRow[]
   locale: Locale
   marked?: boolean
-  month?: string
 }
-const { title, rows, locale, marked, month } = Astro.props
-// Only lift standalone dates. Ranges, qualifiers and dates in running prose
-// belong to the original sentence. The archive sort key can be inferred.
-const ticks = rows.map(({ html, date }) => {
-  if (locale !== 'ja') return
-  const match = html.match(
-    /^<p[^>]*>((?:(20\d\d)年)?(\d{1,2})月(?:(\d{1,2})日)?、)/,
-  )
-  if (!match) return
-  const [, prefix, year, m, day] = match
-  const ym = (year ?? date.slice(0, 4)) + '-' + m.padStart(2, '0')
-  const iso = ym + (day ? '-' + day.padStart(2, '0') : '')
-  const label =
-    (month === ym ? '' : (year ? year + '年' : '') + m + '月') +
-    (day ? day + '日' : '')
-  return { prefix, iso, label }
-})
+const { title, rows, locale, marked } = Astro.props
 ---
 
 <section data-records>
   {title && <h5>{title}</h5>}
   {rows.map(
-    ({ html, original, videos, people, date, photos, clips }, index) => {
-      const tick = ticks[index]
+    ({ html, original, videos, people, date, photos, clips, tick, prefix }) => {
+      // Event cards can cite several months. Keep their dates in context.
+      const day = !marked && tick?.length === 10 ? tick : undefined
       const renderer = historyPeople(people)
       const body = marked ? html : renderer.html(html, [], original)
-      const copy = tick
-        ? body.replace(
-            tick.prefix,
-            '<span hidden data-date-prefix>' + tick.prefix + '</span>',
-          )
-        : body
+      const copy =
+        !marked && locale === 'ja' && prefix
+          ? body.replace(
+              prefix,
+              '<span hidden data-date-prefix>' + prefix + '</span>',
+            )
+          : body
       const remaining = marked ? '' : renderer.remaining()
       return (
         <div
           data-search
-          data-same-day={
-            (tick && tick.iso === ticks[index - 1]?.iso) || undefined
-          }
-          data-tick={tick?.iso}
           data-period={date.slice(0, 4)}
           data-record-people={JSON.stringify(people)}
           data-record-videos={
             videos.length ? JSON.stringify(videos) : undefined
           }
         >
-          {tick?.label && <time datetime={tick.iso}>{tick.label}</time>}
+          {day && (
+            <time class="rail-day" datetime={day}>
+              {Number(day.slice(8))}
+              {locale === 'ja' && '日'}
+            </time>
+          )}
           <HistoryMedia {locale} {videos} {photos} {clips} />
           <div class="history-copy" set:html={copy} />
           <HistorySourcePhotos {locale} html={html} />
@@ -85,41 +71,6 @@ const ticks = rows.map(({ html, date }) => {
   }
   [data-search] + [data-search] {
     border-top: 1px dashed #b4c9c2;
-  }
-  section:has([data-tick]) [data-search] {
-    position: relative;
-    margin-inline-start: 0.32rem;
-    padding-inline-start: 1rem;
-    border-inline-start: 2px solid #9dbeb3;
-  }
-  [data-tick]::before {
-    content: '';
-    position: absolute;
-    left: -0.36rem;
-    top: 1.2rem;
-    width: 0.6rem;
-    height: 0.6rem;
-    border-radius: 50%;
-    background: var(--station, #194e43);
-    box-shadow: 0 0 0 3px #fffef7;
-  }
-  time {
-    display: block;
-    width: fit-content;
-    font-size: 0.9rem;
-    font-weight: 850;
-    color: var(--station, #194e43);
-    margin-bottom: 0.35rem;
-    line-height: 1.6rem;
-    font-variant-numeric: tabular-nums;
-  }
-  [data-search]:not([hidden]) + [data-same-day] {
-    border-top: none;
-    padding-top: 0;
-  }
-  [data-search]:not([hidden]) + [data-same-day] time,
-  [data-search]:not([hidden]) + [data-same-day]::before {
-    display: none;
   }
   .history-copy :global(a) {
     color: #12606c;
