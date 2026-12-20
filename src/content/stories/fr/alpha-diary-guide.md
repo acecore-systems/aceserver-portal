@@ -5,11 +5,11 @@ date: 2026-09-25T00:00:00+09:00
 tags:
   - Actualités
 author: Gui
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 image: /uploads/stories/alpha-diary-guide-hero.webp
 imageAlt: Illustration d'un journal ouvert et d'un calendrier dans un paysage de blocs
 translationOf: alpha-diary-guide
-sourceHash: sha256:6414ea4652e83325ff91f2152a94e778e54b5076add570fffe2b6f3397a526ba
+sourceHash: sha256:f7828b06f5d373be3491a29c142fb13ca03bcf90bc0e71b2bb42ae8572b90706
 ---
 
 Le journal illustré d'Alpha réunit des dessins et des textes d'Aceserver classés par date. Commencez sur la [page du journal](/fr/alpha-diary/).
@@ -23,6 +23,12 @@ Vous pouvez commencer par la page du jour ou sélectionner une date qui vous int
 ## Quand aucune entrée n’apparaît à une date
 
 Si l’illustration ou le texte ne s’affiche pas encore pour la date choisie, essayez un autre jour dans le calendrier. Commencez par une entrée disponible et précisez sa date si vous posez une question à Alpha.
+
+## Que signifient « l’année dernière » et « ce jour-là » ?
+
+Regardez la date de la page du journal que vous lisez. Si une page de 2025 évoque « l’été dernier », cherchez l’été 2024 dans le calendrier. En remontant à partir d’aujourd’hui, vous risquez de vous tromper d’année.
+
+Deux scènes au même endroit peuvent se dérouler à des dates différentes. Comparez les dessins et regardez qui était là à chaque fois.
 
 ## Posez les questions qui vous viennent
 

@@ -3,6 +3,7 @@ import test from 'node:test'
 
 import {
   extractMarkdownTargets,
+  localizeStoryTarget,
   extractStoryMarkdownTargets,
 } from '../scripts/markdown-targets.mjs'
 
@@ -132,4 +133,13 @@ description: "![例](/frontmatter-only.webp)"
   ])
   assert.deepEqual(result.images, [])
   assert.deepEqual(result.missingReferences, [])
+})
+
+test('読みものでは日本語専用のタイムアタック一覧だけ元のパスを維持する', () => {
+  assert.equal(localizeStoryTarget('fr', '/time-attack/'), '/time-attack/')
+  assert.equal(localizeStoryTarget('fr', '/contributors/'), '/fr/contributors/')
+  assert.equal(
+    localizeStoryTarget('fr', '/time-attack-extra/'),
+    '/fr/time-attack-extra/',
+  )
 })

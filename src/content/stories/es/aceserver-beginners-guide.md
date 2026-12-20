@@ -2,9 +2,9 @@
 title: 'Guía para principiantes de Aceserver: portal, mapas, vídeos, WIKI y conexión'
 description: ¿Es tu primera vez en Aceserver? Aprende cuándo usar el portal oficial, los mapas, los vídeos y la WIKI, y dónde comprobar si no puedes entrar.
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:8bcb8231b6d380f51bb010d02fc1dd387fe1f3bfed06f0fe7b9dda97399478d9
+sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -73,6 +73,10 @@ Para visitarlas en el juego, consulta la guía actual de desplazamiento y las re
 Para construir y convivir, empieza por el servidor Life. Ve al servidor de recursos para reunir materiales, o a un servidor de temporada para explorar un mundo de una versión concreta. Para minijuegos, consulta los servidores de contenido. Si quieres proponer un proyecto duradero, lee la guía de servidores conceptuales. La [guía de servidores en la WIKI](https://asv-wiki.acecore.net/article/other-server/) reúne sus propósitos y reglas. Comprueba en Discord cuáles están disponibles ahora.
 
 Para conocer la tienda y las monedas, consulta la [guía de monedas y Mi página en la WIKI](https://asv-wiki.acecore.net/article/currency-web/). Confirma en el tablón de Discord los precios y demás condiciones que puedan cambiar.
+
+## Elige un circuito que te apetezca probar
+
+Si te gustan las carreras o el parkour, consulta la [lista de circuitos de contrarreloj (en japonés)](/time-attack/). Verás el mejor tiempo absoluto y el número de participantes de cada circuito. Abre la ficha de uno que te interese para ver los tiempos de otros jugadores.
 
 ## Usa los vídeos para conocer el ambiente del servidor
 

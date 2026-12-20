@@ -14,6 +14,7 @@ import { JA_UI, TRANSLATIONS } from '../src/i18n/translations.ts'
 import { COMMUNITY_UI } from '../src/data/community-ui.ts'
 import {
   extractStoryMarkdownTargets,
+  isJapaneseOnlyStoryTarget,
   localizeStoryTarget,
 } from './markdown-targets.mjs'
 
@@ -588,6 +589,7 @@ async function validateStories() {
       for (const link of markdown.links) {
         if (
           link.target.startsWith('/') &&
+          !isJapaneseOnlyStoryTarget(link.target) &&
           !link.target.startsWith(`/${locale}/`)
         ) {
           fail(

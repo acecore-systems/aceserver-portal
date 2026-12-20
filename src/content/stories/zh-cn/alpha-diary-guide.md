@@ -5,11 +5,11 @@ date: 2026-09-25T00:00:00+09:00
 tags:
   - 公告
 author: Gui
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 image: /uploads/stories/alpha-diary-guide-hero.webp
 imageAlt: 方块风景中的打开的绘图日记和日期日历插图
 translationOf: alpha-diary-guide
-sourceHash: sha256:6414ea4652e83325ff91f2152a94e778e54b5076add570fffe2b6f3397a526ba
+sourceHash: sha256:f7828b06f5d373be3491a29c142fb13ca03bcf90bc0e71b2bb42ae8572b90706
 ---
 
 阿尔法君的绘画日记收录了 Aceserver 按日期记录的画与文字。可以从[绘画日记页面](/zh-cn/alpha-diary/)进入。
@@ -23,6 +23,12 @@ sourceHash: sha256:6414ea4652e83325ff91f2152a94e778e54b5076add570fffe2b6f3397a52
 ## 找不到某一天的记录时
 
 如果选中的日期还没有显示插图或文字，可以在日历中打开其他日期。先阅读已有的记录，提问时写明日期，方便说明你想了解的内容。
+
+## 读到“去年”或“那天”时
+
+先看看你正在读的那篇日记的日期。比如，2025 年的一篇日记里写着“去年夏天”，就打开日历，翻到 2024 年夏天。如果从今天往回推，可能会找错年份。
+
+即便地点相同，也可能是不同日子发生的事。不妨对比一下画里的细节，看看当时还有谁在场。
 
 ## 询问感兴趣的事
 

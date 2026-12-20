@@ -1,5 +1,6 @@
 import { access, readdir, readFile } from 'node:fs/promises'
 import path from 'node:path'
+import { isJapaneseOnlyStoryTarget } from './markdown-targets.mjs'
 import { fileURLToPath } from 'node:url'
 
 import {
@@ -332,6 +333,10 @@ function inspectInternalLinks(html, locale, scope, knownRoutes) {
     if (
       locale !== 'ja' &&
       !pathname.startsWith(`/${locale}/`) &&
+      !(
+        scope.startsWith(`${locale}:/${locale}/stories/`) &&
+        isJapaneseOnlyStoryTarget(href)
+      ) &&
       !pathname.startsWith('/admin/') &&
       !pathname.startsWith('/uploads/')
     ) {

@@ -5,11 +5,11 @@ date: 2026-09-25T00:00:00+09:00
 tags:
   - Neuigkeiten
 author: Gui
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 image: /uploads/stories/alpha-diary-guide-hero.webp
 imageAlt: Illustration eines offenen Tagebuchs und Kalenders in einer Blocklandschaft
 translationOf: alpha-diary-guide
-sourceHash: sha256:6414ea4652e83325ff91f2152a94e778e54b5076add570fffe2b6f3397a526ba
+sourceHash: sha256:f7828b06f5d373be3491a29c142fb13ca03bcf90bc0e71b2bb42ae8572b90706
 ---
 
 Alpha-kuns Bildertagebuch enthält Zeichnungen und Texte aus Aceserver, geordnet nach Datum. Der Einstieg ist die [Tagebuchseite](/de/alpha-diary/).
@@ -23,6 +23,12 @@ Beginne mit dem heutigen Eintrag oder wähle im Kalender einen Tag, der dich int
 ## Wenn für ein Datum kein Eintrag verfügbar ist
 
 Wenn Bild oder Text für das gewählte Datum noch fehlen, öffne im Kalender einen anderen Tag. Beginne mit einem vorhandenen Eintrag und nenne sein Datum, wenn du Alpha dazu befragst.
+
+## Was bedeutet „letztes Jahr“ oder „an jenem Tag“?
+
+Achte auf das Datum des Tagebucheintrags. Steht in einem Eintrag von 2025 „letzten Sommer“, dann schau im Kalender im Sommer 2024 nach. Wenn du von heute aus zurückrechnest, landest du womöglich im falschen Jahr.
+
+Auch wenn derselbe Ort vorkommt, kann es um verschiedene Tage gehen. Vergleiche die Bilder und achte darauf, wer jeweils dabei war.
 
 ## Frage nach, was dich interessiert
 

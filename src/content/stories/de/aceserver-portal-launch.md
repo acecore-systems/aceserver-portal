@@ -2,7 +2,7 @@
 title: 'Aceserver-Portal veröffentlicht | Teilnahme, Wiki und Weltkarten'
 description: Wir haben die zuvor auf Discord, Wiki, Videos und Weltkarten verteilten Informationen vor dem Beitritt in einem gemeinsamen Einstieg gebündelt.
 translationOf: aceserver-portal-launch
-sourceHash: sha256:63ad63b246cc398492535615e6e4fa3c296bab0a7f8cf321886fdf4ff6183f3c
+sourceHash: sha256:1310e37508df9a85254454a728dd84bd65bac670cee402ee3ae7175861c6da2a
 date: 2026-06-07T10:00:00+09:00
 tags:
   - Ankündigung
@@ -10,7 +10,7 @@ tags:
 author: Gui
 image: /uploads/stories/aceserver-portal-launch.webp
 imageAlt: Startseite des Aceserver-Portals vor einer Minecraft-Stadt
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 ---
 
 Dies ist die Ankündigung des Portalstarts vom 7. Juni 2026. Wer jetzt teilnehmen möchte, verschafft sich zunächst im Portal einen Überblick und prüft anschließend die aktuellen Anleitungen und Regeln für seine Edition im offiziellen Discord und Wiki.
@@ -36,6 +36,12 @@ Deshalb haben wir das Portal als klaren Eingang zu den bestehenden Informationsq
 ## Videos, Weltkarten und Wiki bleiben miteinander verbunden
 
 Die Startseite erklärt den Server und den Beitritt kurz und führt anschließend zu Videos und den Karten der einzelnen Welten. Informationen, die laufend aktualisiert werden, etwa Spielhinweise und Regeln, bleiben im Wiki. Das Portal konzentriert sich darauf, die Einstiege zu ordnen.
+
+## So erkundest du die neue Zeitleiste
+
+Seit dem Update im Dezember 2026 kannst du die Geschichte des Servers von der Startseite aus erkunden. Schau dir zuerst die vier Wendepunkte an und öffne dann die [Zeitleiste](/de/contributors/), um mehr über eine bestimmte Zeit zu erfahren.
+
+Jahr und Monat bleiben beim Scrollen sichtbar. Wähle einen Namen aus, um weitere Aktivitäten dieser Person zu entdecken. Manche Einträge zeigen auch Screenshots oder Werke aus der damaligen Zeit.
 
 ## Eine dauerhaft aktualisierbare Struktur
 

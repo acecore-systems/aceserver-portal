@@ -2,7 +2,7 @@
 title: 'Aceserver Portal Launch | Joining, Wiki, and World Map Links'
 description: We brought the pre-join information that had been split across Discord, the Wiki, videos, and world maps together into one clear entry point.
 translationOf: aceserver-portal-launch
-sourceHash: sha256:63ad63b246cc398492535615e6e4fa3c296bab0a7f8cf321886fdf4ff6183f3c
+sourceHash: sha256:1310e37508df9a85254454a728dd84bd65bac670cee402ee3ae7175861c6da2a
 date: 2026-06-07T10:00:00+09:00
 tags:
   - Announcement
@@ -10,7 +10,7 @@ tags:
 author: Gui
 image: /uploads/stories/aceserver-portal-launch.webp
 imageAlt: The Aceserver Portal homepage shown over a Minecraft cityscape
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 ---
 
 This is the portal launch announcement from June 7, 2026. If you are joining now, start with the portal overview, then check the latest official Discord and Wiki guidance for your edition’s joining instructions and rules.
@@ -36,6 +36,12 @@ We therefore designed the portal as a clear entrance connecting the existing inf
 ## Keeping Videos, World Maps, and the Wiki Connected
 
 The homepage gives a short introduction to the server and how to join, then guides visitors to videos and the maps for each world. Information that continues to change, such as play instructions and rules, remains on the Wiki, while the portal concentrates on organizing the entry points.
+
+## Explore the timeline added after launch
+
+Since the December 2026 update, you can explore the server’s history from the home page. Start with the four turning points, then open the [timeline](/en/contributors/) to explore a period that interests you.
+
+The year and month stay in view as you scroll. Select a person’s name to find other activities they took part in. Some entries include screenshots or creations from the time, so you can see what it was like.
 
 ## A Structure That Can Keep Being Updated
 

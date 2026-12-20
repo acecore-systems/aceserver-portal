@@ -2,7 +2,7 @@
 title: '에이스서버 포털 공개｜참가 방법·WIKI·월드맵 안내'
 description: Discord, Wiki, 동영상, 월드 맵에 나뉘어 있던 참가 전 정보를 하나의 입구로 정리했습니다.
 translationOf: aceserver-portal-launch
-sourceHash: sha256:63ad63b246cc398492535615e6e4fa3c296bab0a7f8cf321886fdf4ff6183f3c
+sourceHash: sha256:1310e37508df9a85254454a728dd84bd65bac670cee402ee3ae7175861c6da2a
 date: 2026-06-07T10:00:00+09:00
 tags:
   - 공지
@@ -10,7 +10,7 @@ tags:
 author: Gui
 image: /uploads/stories/aceserver-portal-launch.webp
 imageAlt: Minecraft 거리 풍경을 배경으로 한 Aceserver Portal의 첫 화면
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 ---
 
 이 글은 2026년 6월 7일 포털 공개 소식입니다. 지금 참가하려면 먼저 포털에서 전체 모습을 살펴보고, 공식 Discord와 WIKI의 최신 안내에서 자신의 에디션에 맞는 참가 방법과 규칙을 확인하세요.
@@ -36,6 +36,12 @@ Aceserver에 참가하기 전에는 확인하고 싶은 정보가 여러 가지 
 ## 동영상, 월드 맵, Wiki를 서로 단절시키지 않기
 
 첫 화면에서는 서버 소개와 참가 방법을 짧게 알리고 동영상과 각 월드 맵으로 이동할 수 있게 했습니다. 플레이 방법과 규칙처럼 계속 바뀌는 정보는 Wiki에서 안내하고, Portal은 입구를 정리하는 역할에 집중합니다.
+
+## 포털 공개 후 추가된 연표 살펴보기
+
+2026년 12월 업데이트로 첫 화면에서 서버의 역사를 더 쉽게 살펴볼 수 있게 됐어요. 먼저 네 가지 전환점을 읽고, 궁금한 시기가 있다면 [연표](/ko/contributors/)를 열어 보세요.
+
+화면을 스크롤해도 연도와 월이 계속 표시됩니다. 기록에 나오는 사람의 이름을 선택하면 그 사람이 참여한 다른 활동도 찾아볼 수 있어요. 당시의 스크린샷이나 작품이 있는 기록은 글과 함께 감상해 보세요.
 
 ## 계속 갱신할 수 있는 구성
 
