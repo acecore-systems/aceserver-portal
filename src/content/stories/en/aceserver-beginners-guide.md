@@ -2,9 +2,9 @@
 title: 'Aceserver Beginner Guide: Portal, World Maps, Videos, WIKI, and Connection Help'
 description: New to Aceserver? Learn when to use the official portal, world maps, videos, and WIKI, and where to check if you cannot join.
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:8bcb8231b6d380f51bb010d02fc1dd387fe1f3bfed06f0fe7b9dda97399478d9
+sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -73,6 +73,10 @@ To visit in game, check the latest travel guidance and world rules, and obtain t
 For building and social play, start with the Life server. Visit the Resource server to gather materials, or a Season server to explore a world for a particular version. For minigames, look at the Content servers. If you want to propose a longer-running project, read the Concept server guidance. The [WIKI server guide](https://asv-wiki.acecore.net/article/other-server/) links to each server's purpose and rules. Check Discord for which servers are currently available.
 
 For shops and currency, see the [WIKI currency and My Page guide](https://asv-wiki.acecore.net/article/currency-web/). Check the Discord bulletin board before using prices or other conditions that may change.
+
+## Find a course you’d like to try
+
+If you enjoy racing or parkour, check out the [Time Attack course list (in Japanese)](/time-attack/). Each course shows the fastest time overall and the number of participants. Pick one that looks fun and open its details to see what times other players have set.
 
 ## Use videos to understand the server atmosphere
 

@@ -2,9 +2,9 @@
 title: 'Aceserver 新手指南：Portal、世界地图、视频、WIKI 与连接问题'
 description: 第一次来到 Aceserver？了解何时使用官方 Portal、世界地图、视频和 WIKI，以及无法加入时应查看哪里。
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:8bcb8231b6d380f51bb010d02fc1dd387fe1f3bfed06f0fe7b9dda97399478d9
+sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -73,6 +73,10 @@ Portal 是最新信息的入口，并不是记住连接细节的地方。连接�
 想要建造和交流，可以从生活服开始；收集材料可前往资源服，体验各版本的世界可查看赛季服。小游戏等内容请查看内容服；如果想提出长期企划，请阅读概念服的说明。[WIKI 服务器指南](https://asv-wiki.acecore.net/article/other-server/)汇总了各服务器的用途和规则入口。目前可以进入哪些服务器，请以 Discord 公告为准。
 
 如需了解商店与货币，请查看 [WIKI 的货币和个人页面指南](https://asv-wiki.acecore.net/article/currency-web/)。使用价格等可能变动的条件前，请先核对 Discord 公告板。
+
+## 挑一条想挑战的赛道
+
+如果你喜欢竞速或跑酷，可以打开[计时挑战赛道列表（日语）](/time-attack/)。每条赛道都会显示总排名第一的成绩和参与人数。选一条感兴趣的赛道，打开详情看看其他玩家用了多长时间。
 
 ## 用视频了解服务器的氛围
 

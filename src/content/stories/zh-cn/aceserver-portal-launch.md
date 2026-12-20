@@ -2,7 +2,7 @@
 title: 'Aceserver门户上线｜参加方法、WIKI与世界地图入口'
 description: 将原本分散在 Discord、Wiki、视频和世界地图中的加入前信息，整理到一个统一入口。
 translationOf: aceserver-portal-launch
-sourceHash: sha256:63ad63b246cc398492535615e6e4fa3c296bab0a7f8cf321886fdf4ff6183f3c
+sourceHash: sha256:1310e37508df9a85254454a728dd84bd65bac670cee402ee3ae7175861c6da2a
 date: 2026-06-07T10:00:00+09:00
 tags:
   - 公告
@@ -10,7 +10,7 @@ tags:
 author: Gui
 image: /uploads/stories/aceserver-portal-launch.webp
 imageAlt: 以 Minecraft 城镇为背景的 Aceserver Portal 首页
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 ---
 
 这是2026年6月7日的门户上线公告。现在想参加的玩家，请先在门户了解整体情况，再通过官方Discord和WIKI的最新指南确认自己版本的参加方法与规则。
@@ -36,6 +36,12 @@ Aceserver 支持 Java 版和基岩版玩家。此次 Portal 将服务器简介�
 ## 不让视频、世界地图与 Wiki 彼此割裂
 
 首页会简要说明服务器概况和加入方式，并引导访客前往视频和各个世界地图。玩法和规则等会持续更新的信息仍由 Wiki 维护，Portal 则专注于整理入口。
+
+## 如何查看门户上线后新增的时间线
+
+2026 年 12 月更新后，从首页就能更方便地了解服务器的历史。先看看四个重要转折点，再打开[历史时间线](/zh-cn/contributors/)，找到你感兴趣的时期。
+
+滚动页面时，年份和月份会一直显示在屏幕上。点选记录中的人名，还能找到这个人参与过的其他活动。有些记录附有当时的截图和作品，可以边读边看。
 
 ## 可以持续更新的结构
 

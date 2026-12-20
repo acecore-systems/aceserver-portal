@@ -2,7 +2,7 @@
 title: 'Lancement du portail Aceserver | Rejoindre, consulter le Wiki et les cartes'
 description: Nous avons réuni en un seul point d’entrée les informations préalables qui étaient réparties entre Discord, le Wiki, les vidéos et les cartes.
 translationOf: aceserver-portal-launch
-sourceHash: sha256:63ad63b246cc398492535615e6e4fa3c296bab0a7f8cf321886fdf4ff6183f3c
+sourceHash: sha256:1310e37508df9a85254454a728dd84bd65bac670cee402ee3ae7175861c6da2a
 date: 2026-06-07T10:00:00+09:00
 tags:
   - Annonce
@@ -10,7 +10,7 @@ tags:
 author: Gui
 image: /uploads/stories/aceserver-portal-launch.webp
 imageAlt: Page d’accueil du portail Aceserver sur fond de ville Minecraft
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 ---
 
 Voici l’annonce du lancement du portail du 7 juin 2026. Pour rejoindre le serveur aujourd’hui, consultez d’abord sa présentation, puis les dernières instructions et règles pour votre édition sur le Discord officiel et le Wiki.
@@ -36,6 +36,12 @@ Nous avons donc conçu le portail comme une entrée claire vers les sources exis
 ## Des vidéos, des cartes et un Wiki qui restent reliés
 
 La page d’accueil présente brièvement le serveur et la façon de participer, puis dirige vers les vidéos et les cartes de chaque monde. Les informations qui évoluent, comme les façons de jouer et les règles, restent dans le Wiki ; le portail se concentre sur l’organisation des accès.
+
+## Explorer la chronologie ajoutée après le lancement
+
+Depuis la mise à jour de décembre 2026, vous pouvez découvrir l’histoire du serveur à partir de la page d’accueil. Commencez par les quatre moments clés, puis ouvrez la [chronologie](/fr/contributors/) pour explorer la période qui vous intéresse.
+
+Le mois et l’année restent visibles quand vous faites défiler les événements. Sélectionnez le nom d’une personne pour retrouver ses autres activités. Certaines entrées présentent aussi des captures d’écran et des créations de l’époque.
 
 ## Une structure qui peut continuer à évoluer
 
