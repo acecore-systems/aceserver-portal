@@ -672,7 +672,14 @@ test('画像と本文をexpected HEAD付きの1 commitでmainへ直接保存す�
         ).toString('utf8'),
       )
       assert.equal(pending.version, 1)
-      assert.deepEqual(pending.stories, {})
+      // 固定ページの保存で、別の記事の翻訳待ちを消したり書き換えたりしない。
+      const previous = JSON.parse(
+        await readFile(
+          new URL('../' + pendingTranslationPath, import.meta.url),
+          'utf8',
+        ),
+      )
+      assert.deepEqual(pending.stories, previous.stories)
       assert.notEqual(
         pending.fixed.previousSourceHash,
         pending.fixed.sourceHash,
