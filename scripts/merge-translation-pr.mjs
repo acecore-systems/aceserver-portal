@@ -13,6 +13,7 @@ import {
 } from './translation-change-policy.mjs'
 import {
   BATCH_BRANCH,
+  META_TITLE,
   BATCH_TITLE,
   fixedHash,
   hashPublishedFile,
@@ -427,7 +428,7 @@ function isBatchPullRequest(pr, repository, slug) {
     pr.headRepositoryFullName?.toLowerCase() ===
       repository.repository.toLowerCase() &&
     pr.headRef?.startsWith(BATCH_BRANCH) &&
-    pr.title === BATCH_TITLE
+    [BATCH_TITLE, META_TITLE].includes(pr.title)
   )
 }
 

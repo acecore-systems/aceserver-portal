@@ -16,6 +16,7 @@ import {
 } from './portal-batch-fixed.mjs'
 
 export const MODULE = 'src/i18n/translations.ts'
+export const META_TITLE = '[翻訳] Aceserver PortalのMeta差分翻訳'
 export const BATCH_TITLE = '[翻訳] Aceserver PortalのOpenAI Batch翻訳'
 export const BATCH_BRANCH = 'automation/portal-translation/'
 const STORY = 'src/content/stories/'
@@ -222,10 +223,14 @@ export function batchRequests(plan, tasks, review) {
       body: {
         model: plan.route.model,
         reasoning: { effort: plan.route.effort },
-        store: false,
-        background: false,
-        truncation: 'disabled',
-        service_tier: 'default',
+        ...(plan.route.provider === 'meta'
+          ? { store: true, background: true }
+          : {
+              store: false,
+              background: false,
+              truncation: 'disabled',
+              service_tier: 'default',
+            }),
         max_output_tokens: MAX_OUTPUT,
         instructions:
           plan.deltaVersion === 1

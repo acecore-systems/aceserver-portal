@@ -25,7 +25,7 @@ import {
   buildTasks,
   fixedHash,
   hashPublishedFile,
-  loadRoute,
+  META_TITLE,
   MODULE,
   parseOutput,
   signBatchReceipt,
@@ -36,6 +36,12 @@ import {
 } from './portal-batch-plan.mjs'
 
 import { collectDelta, deltaRows } from './portal-delta-retry.mjs'
+import {
+  isMetaRoute,
+  loadMetaRoute,
+  dispatchMeta,
+  collectMeta,
+} from './portal-meta-background.mjs'
 const JOURNAL = 'automation/portal-translation-journal'
 const DIR = '.portal-translation-batch'
 const PHASES = [
@@ -107,10 +113,10 @@ export function createTranslationClients(env, fetchImpl = fetch) {
   if (
     !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/u.test(repo ?? '') ||
     !env.GITHUB_TOKEN ||
-    !env.OPENAI_TRANSLATION_API_KEY
+    !(env.OPENAI_TRANSLATION_API_KEY || env.META_TRANSLATION_API_KEY)
   ) {
     throw new Error(
-      'Portal Batch requires repository automation credentials and a scoped OpenAI key.',
+      'Portal Batch requires repository automation credentials and a scoped provider key.',
     )
   }
   const request = async (
@@ -119,6 +125,7 @@ export function createTranslationClients(env, fetchImpl = fetch) {
     path,
     { method = 'GET', body, statuses = [] } = {},
   ) => {
+    if (!token?.trim()) throw new Error('Missing scoped provider key.')
     const isJson = body !== undefined && !(body instanceof FormData)
     const response = await fetchImpl(base + path, {
       method,
@@ -155,6 +162,14 @@ export function createTranslationClients(env, fetchImpl = fetch) {
       request(
         'https://api.github.com/repos/' + repo,
         env.GITHUB_TOKEN,
+        path,
+        options,
+      ),
+    metaEnabled: Boolean(env.META_TRANSLATION_API_KEY?.trim()),
+    meta: (path, options) =>
+      request(
+        'https://api.meta.ai/v1',
+        env.META_TRANSLATION_API_KEY,
         path,
         options,
       ),
@@ -275,7 +290,9 @@ function assertPlan(receipt, key, env, repo) {
     !Array.isArray(plan.paths) ||
     plan.paths.length === 0 ||
     typeof plan.route?.model !== 'string' ||
-    plan.route.effort !== 'medium' ||
+    !(isMetaRoute(plan.route)
+      ? plan.deltaVersion === 1
+      : plan.route.provider === undefined && plan.route.effort === 'medium') ||
     !Array.isArray(plan.sourceVersions) ||
     plan.sourceVersions.length !== plan.paths.length ||
     !plan.sourceVersions.every((version) => shaPattern.test(version)) ||
@@ -373,6 +390,11 @@ export async function dispatchPhase({
   input,
   confirmedRejection = false,
 }) {
+  if (isMetaRoute(current.state.plan?.route)) {
+    if (!api.metaEnabled || confirmedRejection)
+      throw new Error('Meta credentials unavailable or incompatible recovery.')
+    return dispatchMeta({ api, store, key, current, phase, input })
+  }
   const operation = current.state.phases[phase]
   if (operation?.id) return current
   const inputHash = hashSourceText(input)
@@ -479,6 +501,7 @@ async function phaseOutput(
   route,
   delta = false,
 ) {
+  if (isMetaRoute(route)) return collectMeta(api, key, phase, operation, tasks)
   if (!/^batch_[A-Za-z0-9_-]+$/u.test(operation.id))
     throw new Error('Invalid saved Batch ID.')
   const result = await (await api.openai('/batches/' + operation.id)).json()
@@ -660,7 +683,11 @@ export function storyGroups(stories, fixed) {
 async function submit({ api, store, env }) {
   const task = resolveTranslationTask()
   if (!task) return
-  const route = loadRoute()
+  if (!api.metaEnabled)
+    throw new Error(
+      'Missing Meta translation credential. No fallback permitted.',
+    )
+  const route = loadMetaRoute()
   const { repository, headSha } = task
   const checkout = mainSha()
   const translations = task.changedFiles.some(
@@ -930,13 +957,25 @@ export async function publish({ api, env, key, plan, state, files }) {
       key,
       head,
       route: plan.route,
-      phases: state.phases,
+      phases: isMetaRoute(plan.route)
+        ? Object.fromEntries(
+            Object.entries(state.phases).map(([phase, op]) => [
+              phase,
+              {
+                inputHash: op.inputHash,
+                count: Object.keys(op.entries).length,
+              },
+            ]),
+          )
+        : state.phases,
       files: hashes,
     },
     env.PORTAL_TRANSLATION_CONTRACT_SECRET,
   )
   const body = [
-    'OpenAI Batchで翻訳と校閲を行いました。',
+    isMetaRoute(plan.route)
+      ? 'Meta Model APIで差分翻訳と校閲を行いました。'
+      : 'OpenAI Batchで翻訳と校閲を行いました。',
     '',
     'translation-source-sha:' + plan.head,
     plan.marker,
@@ -944,7 +983,13 @@ export async function publish({ api, env, key, plan, state, files }) {
   ].join('\n')
   await api.github('/pulls', {
     method: 'POST',
-    body: { title: BATCH_TITLE, body, head: branch, base: 'main', draft: true },
+    body: {
+      title: isMetaRoute(plan.route) ? META_TITLE : BATCH_TITLE,
+      body,
+      head: branch,
+      base: 'main',
+      draft: true,
+    },
   })
 }
 
@@ -954,6 +999,8 @@ async function collectOne({ api, store, env, key, retry, recovery }) {
   if (current.state.disposition) return store.removeArchived(key)
   const contract = assertPlan(current.state, key, env, api.repo)
   const { plan } = current.state
+  if (isMetaRoute(plan.route) && !api.metaEnabled)
+    throw new Error('Missing Meta translation credential.')
   const finish = (disposition) => store.finish(key, current, disposition)
   if (!isCurrent(plan, contract)) return finish('stale')
   // A reviewed translation may already have landed via a separate PR.
