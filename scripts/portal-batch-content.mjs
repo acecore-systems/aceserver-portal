@@ -70,7 +70,7 @@ export function projectFixedSource(path, text) {
   return result
 }
 
-function storyParts(text) {
+export function storyParts(text) {
   const match = normalizeSourceText(text).match(
     /^---\n([\s\S]*?)\n---\n([\s\S]*)$/u,
   )
@@ -87,18 +87,23 @@ export function storyPayload(text) {
   }
 }
 
-function protectedTokens(text) {
+export const reviewedImageAlt = Symbol('reviewedImageAlt')
+function protectedTokens(text, allowLocalizedAlt) {
   return [
     ...text.matchAll(
-      /(?:https?:\/\/[^\s"'<>]+|\{[a-z][a-z\d_-]*\}|\x60+[^]*?\x60+|<!--[^]*?-->|<\/?[A-Za-z][^>]*>)/giu,
+      /(?:https?:\/\/[^\s"'<>)、。]+|\{[a-z][a-z\d_-]*\}|\x60+[^]*?\x60+|<!--[^]*?-->|<\/?[A-Za-z][^>]*>)/giu,
     ),
-  ].map(([token]) => token)
+  ].map(([token]) =>
+    allowLocalizedAlt && token.startsWith('<img ')
+      ? token.replace(/ alt="[^"<>]*"/u, ' alt=""')
+      : token,
+  )
 }
 
 export function assertTranslatedText(
   original,
   translated,
-  { markdown = false } = {},
+  { markdown = false, allowLocalizedAlt = false } = {},
 ) {
   if (
     typeof translated !== 'string' ||
@@ -111,8 +116,8 @@ export function assertTranslatedText(
   if (!markdown && /<|https?:\/\//iu.test(translated))
     throw new Error('Fixed translations must contain plain text.')
   if (
-    JSON.stringify(protectedTokens(original)) !==
-    JSON.stringify(protectedTokens(translated))
+    JSON.stringify(protectedTokens(original, allowLocalizedAlt)) !==
+    JSON.stringify(protectedTokens(translated, allowLocalizedAlt))
   )
     throw new Error('Translation modified a protected token.')
 }
@@ -135,7 +140,10 @@ export function buildTranslatedStory(original, translated, slug, locale) {
     assertTranslatedText(expected.tags[index], tag)
     return tag
   })
-  assertTranslatedText(body, translated.body, { markdown: true })
+  assertTranslatedText(body, translated.body, {
+    markdown: true,
+    allowLocalizedAlt: translated[reviewedImageAlt] === true,
+  })
   output.translationOf = slug
   output.sourceHash = 'sha256:' + hashSourceText(original)
   const result =

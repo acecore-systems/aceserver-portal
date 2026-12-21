@@ -150,7 +150,11 @@ export function localizeStoryTarget(locale, target) {
   return target
 }
 
-export function localizeMarkdownLinks(source, locale) {
+export function localizeMarkdownLinks(
+  source,
+  locale,
+  transform = (url) => localizeStoryTarget(locale, url),
+) {
   const changes = []
   const definitions = new Set()
   const tree = fromMarkdown(source)
@@ -163,7 +167,7 @@ export function localizeMarkdownLinks(source, locale) {
       !(node.type === 'definition' && definitions.has(node.identifier))
     )
       return
-    const target = localizeStoryTarget(locale, node.url)
+    const target = transform(node.url)
     if (target === node.url) return
     const start = node.position.start.offset
     const segment = source.slice(start, node.position.end.offset)
