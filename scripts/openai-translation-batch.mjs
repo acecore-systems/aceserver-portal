@@ -20,6 +20,7 @@ import {
   BATCH_BRANCH,
   BATCH_TITLE,
   batchRequests,
+  assertBatchBudget,
   buildTasks,
   fixedHash,
   hashPublishedFile,
@@ -607,6 +608,32 @@ async function legacyOwnsSource(api, contract, secret) {
     )
   })
 }
+export function storyNeedsTranslation(
+  path,
+  checkout,
+  read = readSourceFileAtCommit,
+) {
+  if (!path.startsWith('src/content/stories/')) return false
+  const source = read(checkout, path)
+  const name = path.split('/').at(-1)
+  return TRANSLATED_LOCALES.some((locale) => {
+    const translated = read(
+      checkout,
+      'src/content/stories/' + locale + '/' + name,
+    )
+    return source === null
+      ? translated !== null
+      : !translated
+          ?.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/u)?.[1]
+          .split(/\r?\n/u)
+          .includes('sourceHash: sha256:' + hashSourceText(source))
+  })
+}
+
+export function storyGroups(stories, fixed) {
+  return [...stories.map((path) => [path]), ...(fixed.length ? [fixed] : [])]
+}
+
 async function submit({ api, store, env }) {
   const task = resolveTranslationTask()
   if (!task) return
@@ -619,20 +646,9 @@ async function submit({ api, store, env }) {
     ? await loadFixedTranslations(readSourceFileAtCommit(checkout, MODULE))
     : null
   const currentFixedHash = translations ? fixedHash(checkout) : null
-  const pendingStories = task.changedFiles.filter((path) => {
-    if (!path.startsWith('src/content/stories/')) return false
-    const source = readSourceFileAtCommit(checkout, path)
-    const name = path.split('/').at(-1)
-    return TRANSLATED_LOCALES.some((locale) => {
-      const translated = readSourceFileAtCommit(
-        checkout,
-        'src/content/stories/' + locale + '/' + name,
-      )
-      return source === null
-        ? translated !== null
-        : !translated?.includes('sourceHash: sha256:' + hashSourceText(source))
-    })
-  })
+  const pendingStories = task.changedFiles.filter((path) =>
+    storyNeedsTranslation(path, checkout),
+  )
   const translatedFixedHashes = new Set(
     Object.values(translations ?? {}).map(({ sourceHash }) => sourceHash),
   )
@@ -669,74 +685,97 @@ async function submit({ api, store, env }) {
         readSourceFileAtCommit(headSha, path),
     )
   }
-  const changedFiles = [...pendingStories, ...pendingFixed]
-  if (!changedFiles.length) return
+  const groups = storyGroups(pendingStories, pendingFixed)
+  if (!groups.length) return
   const base = task.baseSha ?? git('rev-parse', headSha + '^')
   git('merge-base', '--is-ancestor', base, headSha)
-  const contract = createTranslationSourceContract({
-    repository,
-    sourceCommit: headSha,
-    changedFiles,
-    readSourceFile: (path) => readSourceFileAtCommit(headSha, path),
-    nonce: Buffer.from(headSha.slice(0, 32), 'hex').toString('base64url'),
-  })
-  const plan = {
-    repository,
-    base,
-    sourceVersions: contract.sources.map(({ path }) =>
-      git('log', '-1', '--format=%H', headSha, '--', path),
-    ),
-    fixedBase,
-    head: headSha,
-    paths: contract.sources.map(({ path }) => path),
-    fixedHash: changedFiles.some(
-      (path) => !path.startsWith('src/content/stories/'),
-    )
-      ? fixedHash(headSha)
-      : null,
-    route,
-    marker: formatTranslationSourceMarker(contract, {
-      secret: env.PORTAL_TRANSLATION_CONTRACT_SECRET,
-    }),
+  const prepared = []
+  for (const changedFiles of groups) {
+    const work = await prepare(changedFiles)
+    if (work) prepared.push(work)
   }
-  if (
-    !isCurrent(plan, contract) ||
-    (await legacyOwnsSource(
-      api,
-      contract,
+  // Check the full submission before the first write or billable operation.
+  assertBatchBudget(
+    prepared.flatMap(({ input }) =>
+      input
+        ? input
+            .trim()
+            .split('\n')
+            .map((line) => JSON.parse(line))
+        : [],
+    ),
+  )
+  for (const work of prepared) await dispatch(work)
+
+  async function prepare(changedFiles) {
+    const contract = createTranslationSourceContract({
+      repository,
+      sourceCommit: headSha,
+      changedFiles,
+      readSourceFile: (path) => readSourceFileAtCommit(headSha, path),
+      nonce: Buffer.from(headSha.slice(0, 32), 'hex').toString('base64url'),
+    })
+    const plan = {
+      repository,
+      base,
+      sourceVersions: contract.sources.map(({ path }) =>
+        git('log', '-1', '--format=%H', headSha, '--', path),
+      ),
+      fixedBase: changedFiles === pendingFixed ? fixedBase : null,
+      head: headSha,
+      paths: contract.sources.map(({ path }) => path),
+      fixedHash: changedFiles.some(
+        (path) => !path.startsWith('src/content/stories/'),
+      )
+        ? fixedHash(headSha)
+        : null,
+      route,
+      marker: formatTranslationSourceMarker(contract, {
+        secret: env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+      }),
+    }
+    if (
+      !isCurrent(plan, contract) ||
+      (await legacyOwnsSource(
+        api,
+        contract,
+        env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+      ))
+    )
+      return
+    const tasks = await buildTasks(plan)
+    const input = batchRequests(plan, tasks)
+    const key = workKey(plan, contract)
+    const approval = signBatchReceipt(
+      { plan },
       env.PORTAL_TRANSLATION_CONTRACT_SECRET,
-    ))
-  )
-    return
-  const tasks = await buildTasks(plan)
-  const input = batchRequests(plan, tasks)
-  const key = workKey(plan, contract)
-  const approval = signBatchReceipt(
-    { plan },
-    env.PORTAL_TRANSLATION_CONTRACT_SECRET,
-  )
-  let current = await store.read(key)
-  if (!current)
-    current = await store.write(key, {
-      plan,
-      approval,
-      phases: {},
-      acceptedAt: new Date().toISOString(),
-    })
-  if (
-    current &&
-    input &&
-    current.state.approval === approval &&
-    !current.state.disposition
-  )
-    await dispatchPhase({
-      api,
-      store,
-      current,
-      key,
-      phase: 'translation',
-      input,
-    })
+    )
+    return { key, plan, approval, input }
+  }
+  async function dispatch({ key, plan, approval, input }) {
+    let current = await store.read(key)
+    if (!current)
+      current = await store.write(key, {
+        plan,
+        approval,
+        phases: {},
+        acceptedAt: new Date().toISOString(),
+      })
+    if (
+      current &&
+      input &&
+      current.state.approval === approval &&
+      !current.state.disposition
+    )
+      await dispatchPhase({
+        api,
+        store,
+        current,
+        key,
+        phase: 'translation',
+        input,
+      })
+  }
 }
 
 function publicationFiles(files, commit) {
@@ -860,6 +899,12 @@ async function collectOne({ api, store, env, key, retry, recovery }) {
   const { plan } = current.state
   const finish = (disposition) => store.finish(key, current, disposition)
   if (!isCurrent(plan, contract)) return finish('stale')
+  // A reviewed translation may already have landed via a separate PR.
+  if (plan.paths.every((path) => path.startsWith('src/content/stories/'))) {
+    const checkout = mainSha()
+    if (!plan.paths.some((path) => storyNeedsTranslation(path, checkout)))
+      return finish('already-translated')
+  }
   if (
     await legacyOwnsSource(
       api,
