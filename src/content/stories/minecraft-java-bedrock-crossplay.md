@@ -15,7 +15,7 @@ relatedStories:
   - minecraft-server-cannot-join
   - minecraft-server-osusume
   - minecraft-server-setup
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: "2026-12-21T09:45:00+09:00"
 ---
 
 Java版と統合版は、対応サーバーなら一緒に遊べます。友達のPCがJava版、スマホやゲーム機が統合版という組み合わせでも、サーバーが両方の接続を受け入れていれば、同じサーバーで建築や冒険を楽しめます。
@@ -71,6 +71,10 @@ Java版と統合版は別のクライアントで、接続の仕組みも異な�
 ![公開サーバーのロビーで、仲間が地図を囲んで合流するブロック調のイメージ](/uploads/stories/minecraft-java-bedrock-crossplay-hub.webp)
 
 まずは[エースサーバーのポータル](/)でワールドマップや動画を見て、[公式Discord](https://discord.gg/KtEjYbPQ35)で参加前の最新案内を確認してください。詳しいルールや遊び方は[Aceserver WIKI](https://asv-wiki.acecore.net)にまとまっています。
+
+## 片方だけ入れたときの見分け方
+
+たとえば、PCの友達は参加できて、スマホの自分だけ入れないとします。最初にPC側が起動した版を聞き、次に参加先の案内で統合版の接続先を探します。Java版用のアドレスしか載っていなければ、ポート番号を推測せず管理者に確認しましょう。両方に対応している場合は[接続できないときの確認手順](/stories/minecraft-server-cannot-join/)へ進んでください。
 
 ## まとめ
 

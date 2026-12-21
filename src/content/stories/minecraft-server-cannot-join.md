@@ -14,7 +14,7 @@ relatedStories:
   - minecraft-java-bedrock-crossplay
   - minecraft-server-setup
   - minecraft-server-osusume
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: "2026-12-21T09:45:00+09:00"
 ---
 
 マイクラサーバーに入れないときは、表示されたエラーとサーバーの案内を照らし合わせ、エディション・バージョン・参加条件を確認してから、アカウントや通信を切り分けます。何度も接続を試す前に、一度に一つずつ確認するのがポイントです。
@@ -125,3 +125,7 @@ Nintendo Switch版のMinecraftは統合版です。Java版専用の案内では�
 - [Minecraft統合版のマルチプレイ接続トラブルシューティング](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [Minecraft Java版でオンラインサーバーに参加する方法](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Nintendo Switch Onlineのオンラインプレイ案内](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## 管理者に伝える例
+
+「昨日は入れたのに今日は入れない」だけでは、管理者はどの記録を見ればよいか絞れません。たとえば「日本時間の19時10分ごろ、スマホの統合版で参加ボタンを押した直後に止まりました。同じ時間に友達は参加できました」と伝え、ゲームのバージョンとエラー文を添えましょう。画像を送る前に、メールアドレスや招待コードが写っていないか確認してください。
