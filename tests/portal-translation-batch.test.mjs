@@ -358,3 +358,67 @@ test('400確認後のみ同一ファイルを一度再利用し、結果不明�
   assert.equal(await invoke(true), null)
   assert.equal(posts, 1)
 })
+import { assertBatchBudget } from '../scripts/portal-batch-plan.mjs'
+import {
+  storyGroups,
+  storyNeedsTranslation,
+} from '../scripts/openai-translation-batch.mjs'
+
+test('記事は1本ごとに分け、固定データはまとめ、全体の費用上限を維持', () => {
+  assert.deepEqual(storyGroups(['a', 'b'], ['c', 'd']), [
+    ['a'],
+    ['b'],
+    ['c', 'd'],
+  ])
+  assert.deepEqual(storyGroups([], []), [])
+  assert.throws(
+    () => assertBatchBudget(Array(50).fill({ body: 'a'.repeat(35000) })),
+    /USD 3/,
+  )
+  assert.throws(
+    () => assertBatchBudget(Array(81).fill({ body: 'a' })),
+    /request budget/,
+  )
+})
+test('長文8言語で上限を超えたときだけ旧日本語を省き、既訳と新しい本文は残す', () => {
+  const plan = { route: loadRoute() }
+  const source =
+    '---\ntitle: Title\ndescription: Intro\ntags: [A]\n---\nnew text'
+  const tasks = Array.from({ length: 8 }, (_, i) => ({
+    id: String(i),
+    locale: 'en',
+    source,
+    previous: { body: 'a'.repeat(49000) },
+    translation: 'b'.repeat(2000),
+  }))
+  const input = batchRequests(plan, tasks)
+  assert.ok(Buffer.byteLength(input) <= 400000)
+  const data = JSON.parse(JSON.parse(input.split('\n')[0]).body.input)
+  assert.equal(data.source.body.trim(), 'new text')
+  assert.equal(data.existingTranslation, tasks[0].translation)
+  assert.ok(!Object.hasOwn(data, 'previousSource'))
+  assert.ok(batchRequests(plan, tasks.slice(0, 1)).includes('previousSource'))
+  assert.throws(
+    () =>
+      batchRequests(
+        plan,
+        tasks.map((t) => ({ ...t, translation: 'b'.repeat(55000) })),
+      ),
+    /byte budget/,
+  )
+})
+test('8言語すべてが同じ日本語原本に追従済みの場合だけ再依頼を省く', () => {
+  const path = 'src/content/stories/a.md'
+  const source = 'original'
+  const valid =
+    '---\nsourceHash: sha256:' + hashSourceText(source) + '\n---\ntranslation'
+  const read = (_, f) => (f === path ? source : valid)
+  assert.equal(storyNeedsTranslation(path, 'HEAD', read), false)
+  for (const mismatch of [null, '---\ntitle: old\n---\n' + valid])
+    assert.equal(
+      storyNeedsTranslation(path, 'HEAD', (ref, f) =>
+        f.includes('/en/') ? mismatch : read(ref, f),
+      ),
+      true,
+    )
+})

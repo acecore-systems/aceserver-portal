@@ -139,6 +139,24 @@ function format(properties) {
   }
 }
 
+export function assertBatchBudget(rows) {
+  // Sol Batch short-context rates: USD 1/M input, USD 5/M output.
+  // Use serialized UTF-8 bytes plus framing headroom as a conservative input estimate.
+  let estimatedMicroUsd = 0
+  for (const row of rows) {
+    const inputUpperEstimate =
+      Buffer.byteLength(JSON.stringify(row.body)) + 1024
+    if (inputUpperEstimate > 100_000)
+      throw new Error('A translation request exceeds the short-context budget.')
+    estimatedMicroUsd += inputUpperEstimate + MAX_OUTPUT * 5
+  }
+  if (estimatedMicroUsd > PHASE_BUDGET_MICRO_USD)
+    throw new Error('Portal Batch exceeds the estimated USD 3 phase budget.')
+
+  if (rows.length > MAX_REQUESTS)
+    throw new Error('Portal Batch exceeds its request budget.')
+}
+
 export function batchRequests(plan, tasks, review) {
   const rows = tasks.filter(requiresInference).map((task) => {
     const source = task.fields ?? storyPayload(task.source)
@@ -182,19 +200,19 @@ export function batchRequests(plan, tasks, review) {
       },
     }
   })
-  // Sol Batch short-context rates: USD 1/M input, USD 5/M output.
-  // Use serialized UTF-8 bytes plus framing headroom as a conservative input estimate.
-  let estimatedMicroUsd = 0
-  for (const row of rows) {
-    const inputUpperEstimate =
-      Buffer.byteLength(JSON.stringify(row.body)) + 1024
-    if (inputUpperEstimate > 100_000)
-      throw new Error('A translation request exceeds the short-context budget.')
-    estimatedMicroUsd += inputUpperEstimate + MAX_OUTPUT * 5
-  }
-  if (estimatedMicroUsd > PHASE_BUDGET_MICRO_USD)
-    throw new Error('Portal Batch exceeds the estimated USD 3 phase budget.')
   const input = rows.map((row) => JSON.stringify(row)).join('\n') + '\n'
+  // Only redundant historical context may be omitted. Never truncate the source,
+  // existing translation or review. Keep prior accepted inputs byte-identical.
+  if (
+    !review &&
+    Buffer.byteLength(input) > MAX_BYTES &&
+    tasks.some((t) => t.previous != null && !t.fields)
+  )
+    return batchRequests(
+      plan,
+      tasks.map((task) => ({ ...task, previous: undefined })),
+    )
+  assertBatchBudget(rows)
   if (rows.length > MAX_REQUESTS || Buffer.byteLength(input) > MAX_BYTES)
     throw new Error('Portal Batch exceeds its request or byte budget.')
   return rows.length ? input : null
