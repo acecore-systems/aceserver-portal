@@ -4,7 +4,7 @@ description:
   마인크래프트 서버에 접속할 수 없을 때 확인할 절차를 Java Edition·Bedrock Edition·Switch별로
   설명합니다. 오류 표시를 바탕으로 에디션, 버전, 계정, 네트워크를 구분하고 Aceserver의 공식 안내를 어디서 확인할 수 있는지도 알려 드립니다.
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -13,7 +13,7 @@ tags:
 author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: 컴퓨터, 스마트폰, 게임 컨트롤러로 갈라지는 길 앞에서 지도를 든 블록풍 여행자가 접속 경로를 선택하는 풍경
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 마인크래프트 서버에 접속할 수 없을 때는 표시된 오류와 서버 안내를 대조하고, 에디션·버전·참여 조건을 확인한 다음 계정이나 네트워크 문제를 구분해 살펴보세요. 여러 번 접속을 시도하기 전에 한 번에 하나씩 확인하는 것이 중요합니다.
@@ -124,3 +124,7 @@ Nintendo Switch용 Minecraft는 Bedrock Edition입니다. Java Edition 전용 �
 - [Minecraft Bedrock Edition 멀티플레이 접속 문제 해결](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [Minecraft Java Edition에서 온라인 서버에 참가하는 방법](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Nintendo Switch Online 온라인 플레이 안내](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## 관리자에게 알리는 예시
+
+“어제는 됐는데 오늘은 안 돼요”만으로는 관리자가 어떤 기록을 봐야 할지 알기 어렵습니다. “일본 시간 19시 10분쯤 휴대폰의 베드락 에디션에서 참가 버튼을 누르자마자 멈췄어요. 같은 시간에 친구는 접속했어요”처럼 상황을 설명하고 게임 버전과 오류 문구를 덧붙이세요. 화면을 보내기 전에 이메일 주소나 초대 코드가 보이지 않는지 확인하세요.

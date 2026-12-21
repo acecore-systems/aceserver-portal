@@ -8,8 +8,8 @@ image: /uploads/stories/minecraft-skin-maker-cover-v2.webp
 imageAlt: 'Illustration de mannequins en blocs blancs et d’une palette représentant la création de skins. Ce n’est pas un résultat généré.'
 relatedStories: [aceserver-beginners-guide]
 translationOf: minecraft-skin-maker-guide
-sourceHash: sha256:61e65a55f4e2072769abf24e6d06857c649156989104c475f6440696060c8d2f
-lastUpdated: 2026-10-14T12:00:00+09:00
+sourceHash: sha256:e85aede870eacb70779291fb8c2942c97d91702086c03f20a439331a2cd6c26a
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Le [créateur de skins](/fr/skin-maker/) génère de nouvelles skins Minecraft à partir de texte et d’une image facultative. Vérifiez en 3D et sauvegardez un PNG 64×64. Vous pouvez aussi charger votre propre PNG de 64×64 et le modifier à la main sans utiliser l’IA.
@@ -57,3 +57,7 @@ Charger votre propre PNG ne permet pas de le publier dans la boutique. Remplacer
 Choisissez « Copier et modifier » sur une carte ou dans sa vue 3D pour ouvrir une copie dans le créateur. Le type de bras et les pixels sont conservés. Dessinez en 3D ou consentez à une modification partielle par IA. L’original n’est jamais écrasé. Enregistrez le PNG ou saisissez un nom et consentez à publier un skin distinct. Copier ne publie rien automatiquement. Modifier après publication crée une nouvelle œuvre. Retirer la copie n’affecte pas l’original.
 
 Publiez dans les 24 heures suivant la copie, tant que l’original est public. Les clés de publication et de retrait restent uniquement sur cette page. Copier et modifier à la main ne consomment pas d’IA. Les modifications par IA partagent les limites de génération. Les copies sont limitées à cinq publications par jour et une par minute, avec un plafond pour le site.
+
+## Essayer un skin en privé
+
+Dupliquez un skin de la boutique, changez seulement la couleur des manches et regardez le dos du personnage. Enregistrez le PNG. Vous pouvez vous arrêter là sans publier votre création dans la boutique. Indiquez la partie modifiée dans le nom du fichier pour faciliter la comparaison avec l’original.

@@ -2,7 +2,7 @@
 title: Java 版和基岩版能一起玩吗？如何识别兼容服务器
 description: 只要服务器在官方说明中明确支持两个版本，Minecraft Java 版和基岩版就能一起游玩。本文介绍识别方法与加入前的确认要点。
 translationOf: minecraft-java-bedrock-crossplay
-sourceHash: sha256:a946adb478ba239cd402c6dc95c22f687fc0670be8d78250a7c90578b58a298f
+sourceHash: sha256:f8e5943a5b08ca37ec2bd890ea3b52c935ffb7d1cd50b96def8d743160da06ee
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -12,7 +12,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-crossplay-cover-v2.webp'
 imageAlt: '电脑和平板通过桥梁连接到同一个方块岛的概念插图，并非实际连接画面'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Java 版和基岩版玩家可以在兼容的服务器中一起游玩。只要服务器接受两个版本的连接，使用 Java 版电脑的朋友与使用手机或游戏机基岩版的朋友，就能在同一服务器建造和冒险。
@@ -68,6 +68,10 @@ Java 版和基岩版使用不同客户端，连接方式也不同。要接纳基
 Aceserver 是一台可从 Java 版或基岩版加入的免费公开 Minecraft 服务器。如果你正在寻找能让使用不同版本的朋友一起游玩的服务器，它会是一个有力的选择。
 
 先在 [Aceserver Portal](/zh-cn/) 查看世界地图和视频，再到[官方 Discord](https://discord.gg/KtEjYbPQ35)确认最新的加入说明。详细规则和玩法信息汇总在 [Aceserver WIKI](https://asv-wiki.acecore.net)。
+
+## 只有一个人能加入时怎么排查
+
+假设朋友能用电脑加入，你却无法用手机加入。先问朋友启动的是哪个版本，再查看服务器说明中基岩版的连接信息。如果只列出了 Java 版地址，请向管理员确认，不要猜测端口。若两个版本都支持，请查看[连接故障排查步骤](/zh-cn/stories/minecraft-server-cannot-join/)。
 
 ## 总结
 

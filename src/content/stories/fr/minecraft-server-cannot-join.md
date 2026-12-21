@@ -5,7 +5,7 @@ description: 'Découvrez quoi vérifier lorsque vous ne pouvez pas rejoindre un
   serveur Minecraft : édition, version, compte et réseau, avec des étapes
   adaptées à Java, Bedrock et Switch.'
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -15,7 +15,7 @@ author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: Un voyageur en style blocs tient une carte devant des chemins menant à
   un ordinateur, un smartphone et une manette de jeu
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Lorsque vous ne pouvez pas rejoindre un serveur Minecraft, comparez le message d’erreur aux consignes du serveur, puis vérifiez l’édition, la version et les conditions d’accès avant de contrôler le compte et la connexion. Pour mieux cerner la cause, vérifiez les éléments un par un au lieu de réessayer sans cesse.
@@ -126,3 +126,7 @@ Les écrans du jeu, les conditions des services en ligne et les menus des appare
 - [Résoudre les problèmes de connexion multijoueur dans Minecraft Bedrock Edition](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [Comment rejoindre un serveur en ligne dans Minecraft Java Edition](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Guide Nintendo Switch Online pour le jeu en ligne](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## Exemple de message à l’administrateur
+
+« Hier ça marchait » aide peu à retrouver une erreur. Précisez par exemple « Vers 19 h 10, heure du Japon, sur Bedrock mobile, le jeu s’est bloqué juste après avoir touché Rejoindre. Mon ami a pu se connecter au même moment. » Ajoutez la version du jeu et le message d’erreur. Vérifiez qu’aucune adresse électronique ni aucun code d’invitation ne figure sur votre capture.

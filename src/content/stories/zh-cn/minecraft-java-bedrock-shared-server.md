@@ -2,7 +2,7 @@
 title: 如何让 Java 版与基岩版共用自己的服务器：安全跨平台设置
 description: 介绍如何通过 Geyser 与 Floodgate 安全地邀请基岩版朋友加入自己的 Java 版服务器，并说明免费主机的选择和公开前检查。
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: '方块服务器小屋连接电脑和通过桥梁接入的平板，管理工具箱独立放置的概念插图'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 如果想邀请使用手机、平板、Windows 或游戏机基岩版的朋友加入自己的 Java 版服务器，可以在 Java 版服务器中安装 Geyser 与 Floodgate。Geyser 负责把基岩版连接桥接到 Java 版服务器，Floodgate 则让服务器能安全识别基岩版账号。
@@ -164,3 +164,7 @@ _先在 LAN 中测试两个版本，再让另一网络中的一名已在白名�
 - [Paper server.properties 参考](https://docs.papermc.io/paper/reference/server-properties/)
 - [Aternos Geyser 指南](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Minecraft Java 版与基岩版比较](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## 逐一测试连接
+
+先用 Java 版加入，站在一座显眼的建筑前。请另一位玩家用基岩版加入，确认两人能否看到同一座建筑和彼此。如果双方都能加入却看不到对方，请检查是否在同一个服务器和同一个世界。若只有一方失败，请记下出错的版本、时间和提示，便于查找日志。

@@ -2,9 +2,9 @@
 title: 'Recommended Minecraft servers in Japan: 6 picks by Java/Bedrock support and play style'
 description: A guide to public Minecraft servers in Japan, based on the editions, play styles, and joining information confirmed on their official sites.
 translationOf: minecraft-server-osusume
-sourceHash: sha256:f0c40b2b24ae1a8c8583001f3e7a97355aea3c18bf1ab96f77e04770a7660705
+sourceHash: sha256:bda1527211f414e51d3d8c065c0aca39dc3e70aae43857c914025fdf867face6
 date: 2026-08-01T10:00:00+09:00
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 tags:
   - Minecraft
   - Minecraft server
@@ -79,3 +79,7 @@ Before joining, check the [Aceserver portal](/en/), [official Discord](https://d
 ## If you are unsure, compare the official guides
 
 Do not decide only because a server is popular or well known. Compare each server's joining steps, rules, and world descriptions. After checking Java/Bedrock support, whether your friends can join, and whether the play style fits, try the one that interests you most.
+
+## How to pick one server together
+
+If you both love building but one of you plays Bedrock Edition, first check that both of you can join. Then compare the rules. Can you build together on the same plot? Do you need permission first? If the rules have changed since this article appeared, follow the current official instructions.

@@ -8,8 +8,8 @@ image: /uploads/stories/minecraft-skin-maker-cover-v2.webp
 imageAlt: 'Illustration of blank block mannequins and a paint palette representing skin creation. Not an example of generated output.'
 relatedStories: [aceserver-beginners-guide]
 translationOf: minecraft-skin-maker-guide
-sourceHash: sha256:61e65a55f4e2072769abf24e6d06857c649156989104c475f6440696060c8d2f
-lastUpdated: 2026-10-14T12:00:00+09:00
+sourceHash: sha256:e85aede870eacb70779291fb8c2942c97d91702086c03f20a439331a2cd6c26a
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 The [Skin Maker](/en/skin-maker/) creates new Minecraft skins from text and an optional reference image. Review the result in 3D and save a 64×64 PNG. You can also load your own 64×64 PNG and edit it by hand without using AI.
@@ -57,3 +57,7 @@ Loading your own PNG does not enable store publication. Replacing a generated sk
 Choose “Copy and edit” on a store card or its 3D detail to open a copy in the Skin Maker. The arm type and pixels are preserved. Draw on it in 3D or consent to a partial AI edit. The original is never overwritten. Save the edited PNG, or enter a name and consent to publish it as a separate skin. Copying alone does not publish anything. Further edits after publication create another work. Withdrawing a copy does not affect the original.
 
 Publish a copy within 24 hours of copying while the original is still public. Publication and withdrawal keys stay only on this page. Copying and manual editing use no AI quota. AI edits share generation limits. Copied skins are limited to five publications per day and one per minute, with a site-wide cap as well.
+
+## Try a skin without publishing it
+
+Duplicate a skin you like from the store, change just the sleeve color and check it from behind. Save the PNG. You can stop there without listing your edit in the store. Name the file after the part you changed so you can compare it with the original later.

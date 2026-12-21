@@ -5,7 +5,7 @@ description: Saiba como verificar edição, versão, conta e conexão quando nã
   conseguir entrar em um servidor de Minecraft, com orientações para Java,
   Bedrock e Switch.
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -15,7 +15,7 @@ author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: Um viajante em estilo de blocos com um mapa escolhe entre caminhos
   para um computador, celular e controle de jogo
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Quando não conseguir entrar em um servidor de Minecraft, compare a mensagem de erro com as orientações do servidor. Confira a edição, a versão e as condições para participar; depois, verifique a conta e a conexão. Antes de tentar se conectar repetidamente, faça as verificações uma de cada vez.
@@ -126,3 +126,7 @@ As telas do jogo e do dispositivo, assim como as condições dos serviços on-li
 - [Solução de problemas de conexão multijogador do Minecraft Bedrock Edition](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [Como entrar em um servidor on-line de Minecraft Java Edition](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Orientações do Nintendo Switch Online para jogar on-line](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## O que informar ao administrador
+
+“Ontem funcionava” dá poucas pistas para consultar os registros. Tente dizer “Por volta das 19h10 no horário do Japão, o jogo travou logo depois que toquei em Entrar na Bedrock pelo celular. Meu amigo entrou nessa mesma hora”. Inclua a versão do jogo e a mensagem de erro. Confira se a captura de tela não mostra endereços de e-mail ou códigos de convite antes de enviá-la.

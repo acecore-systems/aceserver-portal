@@ -5,7 +5,7 @@ description: 'Что проверить, если не удается подкл
   с учетом сообщения об ошибке проверьте редакцию и версию игры, условия входа, настройки аккаунта и
   сети. Также указаны официальные источники Aceserver.'
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -15,7 +15,7 @@ author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: Путешественник в блочном стиле с картой выбирает путь к компьютеру,
   смартфону или игровому контроллеру
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Если не удается подключиться к серверу Minecraft, сопоставьте сообщение об ошибке с инструкциями сервера. Затем проверьте редакцию игры, версию и условия входа, а после этого — аккаунт и сеть. Перед повторной попыткой проверяйте причины по одной.
@@ -126,3 +126,7 @@ Minecraft для Nintendo Switch относится к Bedrock Edition. Инст
 - [Устранение неполадок с подключением к мультиплееру Minecraft Bedrock Edition](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [Как подключиться к онлайн-серверу Minecraft Java Edition](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Информация Nintendo Switch Online об онлайн-игре](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## Что сообщить администратору
+
+По фразе «Вчера всё работало» сложно найти запись в журнале. Например, напишите «Около 19:10 по японскому времени игра зависла сразу после нажатия кнопки входа в Bedrock на телефоне. В это же время друг смог войти». Укажите версию игры и текст ошибки. Перед отправкой снимка экрана убедитесь, что на нём нет адресов электронной почты и кодов приглашения.

@@ -8,8 +8,8 @@ image: /uploads/stories/minecraft-skin-maker-cover-v2.webp
 imageAlt: 'Illustration weißer Blockfiguren und einer Farbpalette als Symbol für die Skin-Erstellung. Kein generiertes Skin-Beispiel.'
 relatedStories: [aceserver-beginners-guide]
 translationOf: minecraft-skin-maker-guide
-sourceHash: sha256:61e65a55f4e2072769abf24e6d06857c649156989104c475f6440696060c8d2f
-lastUpdated: 2026-10-14T12:00:00+09:00
+sourceHash: sha256:e85aede870eacb70779291fb8c2942c97d91702086c03f20a439331a2cd6c26a
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Der [Skin Maker](/de/skin-maker/) erstellt neue Minecraft-Skins aus Text und optionalem Referenzbild. Prüfen Sie das Ergebnis in 3D und speichern Sie ein 64×64-PNG. Du kannst auch eine eigene 64×64-PNG laden und ohne KI von Hand bearbeiten.
@@ -57,3 +57,7 @@ Das Laden einer eigenen PNG ermöglicht keine Veröffentlichung im Store. Ersetz
 Wähle „Kopieren und bearbeiten“ auf einer Karte oder in der 3D-Ansicht, um eine Kopie im Skin Maker zu öffnen. Armtyp und Pixel bleiben erhalten. Zeichne in 3D oder stimme einer partiellen KI-Bearbeitung zu. Das Original wird nie überschrieben. Speichere das PNG oder gib einen Namen ein und stimme der Veröffentlichung als separaten Skin zu. Kopieren veröffentlicht nichts automatisch. Weitere Änderungen nach Veröffentlichung werden zu einem neuen Werk. Die Rücknahme der Kopie betrifft das Original nicht.
 
 Veröffentliche innerhalb von 24 Stunden nach dem Kopieren, solange das Original öffentlich ist. Die Schlüssel zur Veröffentlichung und Rücknahme bleiben nur auf dieser Seite. Kopieren und manuelles Bearbeiten verbrauchen kein KI-Kontingent. KI-Änderungen teilen die Generierungslimits. Kopien sind auf fünf Veröffentlichungen pro Tag und eine pro Minute begrenzt; zusätzlich gilt ein Seitenlimit.
+
+## Einen Skin für dich ausprobieren
+
+Dupliziere einen Skin aus dem Store, ändere nur die Farbe der Ärmel und prüfe die Rückansicht. Speichere die PNG-Datei. Du musst deine Änderung nicht im Store veröffentlichen. Benenne die Datei nach dem geänderten Teil, damit du sie später leichter mit dem Original vergleichen kannst.

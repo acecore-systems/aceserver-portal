@@ -5,7 +5,7 @@ description: Prüfen Sie bei Verbindungsproblemen Edition, Version, Konto und
   Switch, ordnet Fehlermeldungen ein und nennt offizielle
   Aceserver-Anlaufstellen.
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -15,7 +15,7 @@ author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: Ein Reisender im Blockstil mit Karte wählt zwischen Wegen zu Computer,
   Smartphone und Gamecontroller
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Wenn Sie keinem Minecraft-Server beitreten können, gleichen Sie die Fehlermeldung mit den Serverhinweisen ab. Prüfen Sie danach Edition, Version und Beitrittsbedingungen und grenzen Sie mögliche Probleme mit Konto und Netzwerk ein. Versuchen Sie nicht wiederholt, eine Verbindung herzustellen, sondern prüfen Sie die Punkte einzeln.
@@ -126,3 +126,7 @@ Bildschirme im Spiel, Einstellungen der Geräte und Bedingungen für Onlinediens
 - [Fehlerbehebung bei Verbindungsproblemen im Mehrspieler von Minecraft Bedrock](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [Einem Online-Server in Minecraft Java Edition beitreten](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Nintendo Switch Online: Hinweise zum Online-Spielen](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## Was die Serverleitung wissen muss
+
+„Gestern ging es noch“ lässt sich im Protokoll schwer finden. Schreib zum Beispiel „Gegen 19:10 Uhr japanischer Zeit blieb Bedrock auf meinem Handy direkt nach dem Tippen auf Beitreten hängen. Mein Freund kam zur gleichen Zeit rein.“ Ergänze Spielversion und Fehlermeldung. Prüfe vor dem Senden, ob der Screenshot E-Mail-Adressen oder Einladungscodes zeigt.
