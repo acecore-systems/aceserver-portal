@@ -14,7 +14,7 @@ relatedStories:
   - minecraft-java-bedrock-crossplay
   - minecraft-server-setup
   - minecraft-server-osusume
-lastUpdated: "2026-12-21T09:45:00+09:00"
+lastUpdated: '2026-12-21T09:45:00+09:00'
 ---
 
 マイクラサーバーに入れないときは、表示されたエラーとサーバーの案内を照らし合わせ、エディション・バージョン・参加条件を確認してから、アカウントや通信を切り分けます。何度も接続を試す前に、一度に一つずつ確認するのがポイントです。

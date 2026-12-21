@@ -15,7 +15,7 @@ relatedStories:
   - minecraft-server-cannot-join
   - minecraft-server-osusume
   - minecraft-server-setup
-lastUpdated: "2026-12-21T09:45:00+09:00"
+lastUpdated: '2026-12-21T09:45:00+09:00'
 ---
 
 Java版と統合版は、対応サーバーなら一緒に遊べます。友達のPCがJava版、スマホやゲーム機が統合版という組み合わせでも、サーバーが両方の接続を受け入れていれば、同じサーバーで建築や冒険を楽しめます。

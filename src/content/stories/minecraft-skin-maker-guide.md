@@ -7,7 +7,7 @@ tags: [Minecraft, Aceserver, Skin Maker]
 image: /uploads/stories/minecraft-skin-maker-cover-v2.webp
 imageAlt: '白いブロック人形と絵具パレットによるスキン作成の説明用イラスト。生成スキンの実例ではない。'
 relatedStories: [aceserver-beginners-guide]
-lastUpdated: "2026-12-21T09:45:00+09:00"
+lastUpdated: '2026-12-21T09:45:00+09:00'
 ---
 
 文章や任意の参考画像から、Minecraft用の新しいスキンを作れる[スキンメーカー](/skin-maker/)があります。生成した見た目は3D表示で確認し、64×64 PNGとして保存できます。自作の64×64 PNGを読み込み、AIを使わず手で編集することもできます。
