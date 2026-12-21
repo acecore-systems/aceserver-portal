@@ -1,3 +1,4 @@
+import { storyParts } from './portal-batch-content.mjs'
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -34,9 +35,17 @@ import {
   fixedSources,
 } from './portal-batch-plan.mjs'
 
+import { collectDelta, deltaRows } from './portal-delta-retry.mjs'
 const JOURNAL = 'automation/portal-translation-journal'
 const DIR = '.portal-translation-batch'
-const PHASES = ['translation', 'review', 'translation-retry', 'review-retry']
+const PHASES = [
+  'translation',
+  'review',
+  'translation-retry',
+  'review-retry',
+  'review-api-retry',
+  'review-api-retry-retry',
+]
 const TERMINAL = new Set(['failed', 'expired', 'cancelled'])
 const shaPattern = /^[a-f0-9]{40}$/u
 const hashPattern = /^[a-f0-9]{64}$/u
@@ -461,7 +470,15 @@ async function readBatchFile(api, id) {
   return (await api.openai('/files/' + id + '/content')).text()
 }
 
-async function phaseOutput(api, key, phase, operation, tasks, route) {
+async function phaseOutput(
+  api,
+  key,
+  phase,
+  operation,
+  tasks,
+  route,
+  delta = false,
+) {
   if (!/^batch_[A-Za-z0-9_-]+$/u.test(operation.id))
     throw new Error('Invalid saved Batch ID.')
   const result = await (await api.openai('/batches/' + operation.id)).json()
@@ -480,6 +497,12 @@ async function phaseOutput(api, key, phase, operation, tasks, route) {
   const raw = result.output_file_id
     ? await readBatchFile(api, result.output_file_id)
     : ''
+  if (delta) {
+    const errors = result.error_file_id
+      ? await readBatchFile(api, result.error_file_id)
+      : ''
+    return deltaRows(raw + '\n' + errors, tasks, route.model)
+  }
   const output = parseOutput(raw, tasks, route.model, { partial })
   if (!partial) return { output, expired: false }
   const candidates = tasks.filter(
@@ -708,6 +731,38 @@ async function submit({ api, store, env }) {
   for (const work of prepared) await dispatch(work)
 
   async function prepare(changedFiles) {
+    const storyBases = {}
+    const story = changedFiles[0]
+    if (
+      story.startsWith('src/content/stories/') &&
+      readSourceFileAtCommit(headSha, story) !== null
+    ) {
+      const pending = new Map()
+      for (const locale of TRANSLATED_LOCALES) {
+        const text = readSourceFileAtCommit(
+          headSha,
+          story.replace('/stories/', '/stories/' + locale + '/'),
+        )
+        if (text) pending.set(locale, storyParts(text).fields.sourceHash)
+      }
+      for (const sha of [
+        headSha,
+        base,
+        ...git('log', '-n', '80', '--format=%H', headSha, '--', story).split(
+          '\n',
+        ),
+      ]) {
+        if (!pending.size) break
+        const source = readSourceFileAtCommit(sha, story)
+        if (!source) continue
+        const hash = 'sha256:' + hashSourceText(source)
+        for (const [locale, want] of pending)
+          if (hash === want) {
+            storyBases[locale] = sha
+            pending.delete(locale)
+          }
+      }
+    }
     const contract = createTranslationSourceContract({
       repository,
       sourceCommit: headSha,
@@ -716,6 +771,8 @@ async function submit({ api, store, env }) {
       nonce: Buffer.from(headSha.slice(0, 32), 'hex').toString('base64url'),
     })
     const plan = {
+      deltaVersion: 1,
+      storyBases,
       repository,
       base,
       sourceVersions: contract.sources.map(({ path }) =>
@@ -918,6 +975,16 @@ async function collectOne({ api, store, env, key, retry, recovery }) {
     throw new Error('Translation exceeded the collection window.')
   }
   const tasks = await buildTasks(plan)
+  if (
+    plan.deltaVersion === 1 &&
+    tasks.some(
+      (t) =>
+        t.target &&
+        readSourceFileAtCommit(mainSha(), t.target) !==
+          readSourceFileAtCommit(plan.head, t.target),
+    )
+  )
+    return finish('stale')
   const translationInput = batchRequests(plan, tasks)
   if (recovery) {
     const op = current.state.phases.translation
@@ -935,17 +1002,30 @@ async function collectOne({ api, store, env, key, retry, recovery }) {
   }
   let translated = {}
   if (translationInput) {
-    const result = await completePhase({
-      api,
-      store,
-      key,
-      current,
-      phase: 'translation',
-      input: translationInput,
-      tasks,
-      route: plan.route,
-      retry,
-    })
+    const result =
+      plan.deltaVersion === 1
+        ? await collectDelta({
+            api,
+            store,
+            key,
+            current,
+            plan,
+            tasks,
+            retry,
+            dispatchPhase,
+            phaseOutput,
+          })
+        : await completePhase({
+            api,
+            store,
+            key,
+            current,
+            phase: 'translation',
+            input: translationInput,
+            tasks,
+            route: plan.route,
+            retry,
+          })
     if (!result) return
     current = result.current
     translated = result.output
@@ -963,7 +1043,7 @@ async function collectOne({ api, store, env, key, retry, recovery }) {
       await writeFixedTranslations(previous, fixed, plan.fixedHash),
     )
   }
-  if (translationInput) {
+  if (translationInput && plan.deltaVersion !== 1) {
     const input = batchRequests(plan, tasks, translated)
     const result = await completePhase({
       api,

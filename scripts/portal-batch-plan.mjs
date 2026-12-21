@@ -78,6 +78,9 @@ export function fixedHash(commit, read = readSourceFileAtCommit) {
   return 'sha256:' + hashSourceText(text)
 }
 
+import { planStoryDelta } from './portal-delta.mjs'
+import { storyParts } from './portal-batch-content.mjs'
+
 export async function buildTasks(plan, read = readSourceFileAtCommit) {
   const tasks = []
   const translations = plan.fixedHash
@@ -93,6 +96,29 @@ export async function buildTasks(plan, read = readSourceFileAtCommit) {
       const slug = path.slice(STORY.length, -3)
       for (const locale of TRANSLATED_LOCALES) {
         const target = STORY + locale + '/' + slug + '.md'
+        if (plan.deltaVersion === 1 && source !== null) {
+          const translation = read(plan.head, target)
+          const hash = translation && storyParts(translation).fields.sourceHash
+          if (hash === 'sha256:' + hashSourceText(source)) continue
+          const base = plan.storyBases?.[locale]
+          const delta = planStoryDelta(
+            source,
+            base ? read(base, path) : previous,
+            translation,
+            slug,
+            locale,
+          )
+          tasks.push({
+            id: String(tasks.length),
+            locale,
+            source,
+            target,
+            slug,
+            delta,
+            fields: delta.fields,
+          })
+          continue
+        }
         tasks.push({
           id: String(tasks.length),
           target,
@@ -169,7 +195,14 @@ export function batchRequests(plan, tasks, review) {
           ]),
         )
     const formatProperties = review
-      ? { verdict: { type: 'string', enum: ['pass', 'reject'] } }
+      ? plan.deltaVersion === 1
+        ? {
+            verdicts: {
+              type: 'array',
+              items: { type: 'string', enum: ['pass', 'reject'] },
+            },
+          }
+        : { verdict: { type: 'string', enum: ['pass', 'reject'] } }
       : task.fields
         ? { values: stringList }
         : storyFields
@@ -194,7 +227,13 @@ export function batchRequests(plan, tasks, review) {
         truncation: 'disabled',
         service_tier: 'default',
         max_output_tokens: MAX_OUTPUT,
-        instructions,
+        instructions:
+          plan.deltaVersion === 1
+            ? instructions +
+              (review
+                ? ' Return one verdict per field in source order.'
+                : ' Return one value per field. Preserve each Markdown block as a single block with identical link destinations.')
+            : instructions,
         input: JSON.stringify(data),
         text: { format: format(formatProperties) },
       },
@@ -271,7 +310,17 @@ export function translatedChanges(tasks, output, baseline) {
   const stories = new Map()
   for (const task of tasks) {
     const result = output[task.id]
-    if (task.fields) {
+    if (task.delta) {
+      stories.set(
+        task.target,
+        buildTranslatedStory(
+          task.source,
+          task.delta.fill(result?.values ?? []),
+          task.slug,
+          task.locale,
+        ),
+      )
+    } else if (task.fields) {
       const locale = baseline[task.locale]
       if (!fixed.has(task.locale)) fixed.set(task.locale, {})
       const values = fixed.get(task.locale)

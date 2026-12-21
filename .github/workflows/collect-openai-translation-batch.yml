@@ -14,7 +14,7 @@ on:
         required: false
         type: string
       retry_key:
-        description: Optional journal key for one retry of confirmed expired rows
+        description: Optional journal key for retrying confirmed failed fields or rows once
         type: string
 
 permissions:
