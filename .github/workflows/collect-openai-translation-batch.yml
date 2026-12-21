@@ -9,6 +9,10 @@ on:
         description: Check credential access using read-only Files and Batch requests
         type: boolean
         default: true
+      rejected_key:
+        description: One manual recovery after confirmed HTTP 400 only. Never use for timeouts or unknown outcomes.
+        required: false
+        type: string
       retry_key:
         description: Optional journal key for one retry of confirmed expired rows
         type: string
@@ -121,5 +125,6 @@ jobs:
           OPENAI_TRANSLATION_API_KEY: ${{ secrets.OPENAI_TRANSLATION_API_KEY }}
           PORTAL_TRANSLATION_CONTRACT_SECRET: ${{ secrets.PORTAL_TRANSLATION_CONTRACT_SECRET }}
           GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          PORTAL_CONFIRMED_REJECTION_KEY: ${{ inputs.rejected_key }}
           PORTAL_TRANSLATION_RETRY_KEY: ${{ inputs.retry_key }}
         run: node scripts/openai-translation-batch.mjs collect

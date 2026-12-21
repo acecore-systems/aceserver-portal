@@ -51,6 +51,47 @@ const toContent = (value) =>
 const fromContent = (value) =>
   JSON.parse(Buffer.from(value, 'base64').toString('utf8'))
 
+// Never include raw provider messages, request data or identifiers in public CI.
+async function providerFailure(response, path, method) {
+  const action =
+    path === '/batches' ? 'Batch' : path === '/files' ? 'File' : 'Provider'
+  const { error } = (await response.json().catch(() => ({}))) ?? {}
+  const values = [error?.code, error?.type, error?.param, error?.message]
+    .filter((v) => typeof v === 'string')
+    .join(' ')
+  const reason =
+    [
+      [
+        /billing|hard.limit|insufficient.quota|credit.balance|funds/i,
+        'billing-or-quota',
+      ],
+      [/enqueued|queue.limit|rate.limit/i, 'queue-limit'],
+      [
+        /model.not.found|model.*access|access.*model|model.*not.*(support|available)|invalid.model/i,
+        'model-access',
+      ],
+      [/service_tier/i, 'service-tier'],
+      [/completion_window/i, 'completion-window'],
+      [/metadata/i, 'metadata'],
+      [/custom_id/i, 'custom-id'],
+      [/input_file|file.*(ready|process|empty|invalid|purpose)/i, 'input-file'],
+      [/jsonl|invalid.json/i, 'jsonl-format'],
+      [/endpoint/i, 'endpoint'],
+      [/permission|scope/i, 'permission'],
+      [/model/i, 'model'],
+    ].find(([pattern]) => pattern.test(values))?.[1] ?? 'unclassified'
+  return new Error(
+    action +
+      ' API request failed (' +
+      method +
+      ' ' +
+      response.status +
+      ', ' +
+      reason +
+      ').',
+  )
+}
+
 export function createTranslationClients(env, fetchImpl = fetch) {
   const repo = env.GITHUB_REPOSITORY
   if (
@@ -85,7 +126,9 @@ export function createTranslationClients(env, fetchImpl = fetch) {
       redirect: 'error',
       signal: AbortSignal.timeout(30_000),
     })
-    if (!response.ok && !statuses.includes(response.status))
+    if (!response.ok && !statuses.includes(response.status)) {
+      if (base === 'https://api.openai.com/v1')
+        throw await providerFailure(response, path, method)
       throw new Error(
         'Translation API request failed (' +
           method +
@@ -93,6 +136,7 @@ export function createTranslationClients(env, fetchImpl = fetch) {
           response.status +
           ').',
       )
+    }
     return response
   }
   return {
@@ -264,10 +308,17 @@ async function locateBatch(api, key, phase, fileId) {
         batch.metadata?.portal_phase === phase &&
         batch.input_file_id === fileId,
     )
+    if (
+      data.some(
+        (batch) => batch.input_file_id === fileId && !result.includes(batch),
+      )
+    )
+      throw new Error('Batch file has conflicting metadata.')
     if (result.length > 1)
       throw new Error('Provider returned duplicate Batch IDs.')
     if (result.length) return result[0]
-    if (!more) return null
+    if (more === false) return null
+    if (more !== true) break
     if (!last || last === after) break
     after = last
   }
@@ -310,6 +361,7 @@ export async function dispatchPhase({
   current,
   phase,
   input,
+  confirmedRejection = false,
 }) {
   const operation = current.state.phases[phase]
   if (operation?.id) return current
@@ -329,6 +381,23 @@ export async function dispatchPhase({
     if (!/^file[-_][A-Za-z0-9_-]+$/u.test(operation.fileId))
       throw new Error('Saved Batch input identity is invalid.')
     const found = await locateBatch(api, key, phase, operation.fileId)
+    if (
+      !found &&
+      confirmedRejection &&
+      phase === 'translation' &&
+      !operation.recoveryAttempted
+    ) {
+      const file = await readBatchFile(api, operation.fileId)
+      if (hashSourceText(file) !== inputHash)
+        throw new Error('Saved Batch file differs from the approved input.')
+      const claim = await save({
+        fileId: operation.fileId,
+        recoveryAttempted: true,
+      })
+      if (!claim) return null
+      current = claim
+      return create(operation.fileId)
+    }
     if (!found) {
       console.log(
         'Batch creation outcome is uncertain; awaiting reconciliation without resending.',
@@ -366,20 +435,23 @@ export async function dispatchPhase({
   const claimed = await save({ fileId: upload.id })
   if (!claimed) return null
   current = claimed
-  const result = await (
-    await api.openai('/batches', {
-      method: 'POST',
-      body: {
-        input_file_id: upload.id,
-        endpoint,
-        completion_window: '24h',
-        metadata: { portal_plan: key, portal_phase: phase },
-      },
-    })
-  ).json()
-  if (!/^batch_[A-Za-z0-9_-]+$/u.test(result.id ?? ''))
-    throw new Error('Provider returned an invalid Batch ID.')
-  return save({ fileId: upload.id, id: result.id })
+  return create(upload.id)
+  async function create(fileId) {
+    const result = await (
+      await api.openai('/batches', {
+        method: 'POST',
+        body: {
+          input_file_id: fileId,
+          endpoint,
+          completion_window: '24h',
+          metadata: { portal_plan: key, portal_phase: phase },
+        },
+      })
+    ).json()
+    if (!/^batch_[A-Za-z0-9_-]+$/u.test(result.id ?? ''))
+      throw new Error('Provider returned an invalid Batch ID.')
+    return save({ fileId, id: result.id })
+  }
 }
 
 async function readBatchFile(api, id) {
@@ -780,7 +852,7 @@ export async function publish({ api, env, key, plan, state, files }) {
   })
 }
 
-async function collectOne({ api, store, env, key, retry }) {
+async function collectOne({ api, store, env, key, retry, recovery }) {
   let current = await store.read(key)
   if (!current) return
   if (current.state.disposition) return store.removeArchived(key)
@@ -802,6 +874,20 @@ async function collectOne({ api, store, env, key, retry }) {
   }
   const tasks = await buildTasks(plan)
   const translationInput = batchRequests(plan, tasks)
+  if (recovery) {
+    const op = current.state.phases.translation
+    if (!translationInput || !op?.fileId || op.id || op.recoveryAttempted)
+      throw new Error('Not eligible for rejected Batch recovery.')
+    return dispatchPhase({
+      api,
+      store,
+      key,
+      current,
+      phase: 'translation',
+      input: translationInput,
+      confirmedRejection: true,
+    })
+  }
   let translated = {}
   if (translationInput) {
     const result = await completePhase({
@@ -886,12 +972,24 @@ export async function run(command, env = process.env) {
   if (command === 'submit') return submit({ api, store, env })
   if (command === 'collect') {
     const retry = env.PORTAL_TRANSLATION_RETRY_KEY || null
+    const recovery = env.PORTAL_CONFIRMED_REJECTION_KEY || null
+    if (
+      recovery &&
+      (env.GITHUB_EVENT_NAME !== 'workflow_dispatch' ||
+        retry ||
+        !hashPattern.test(recovery))
+    )
+      throw new Error('Invalid rejection recovery request.')
     if (retry && !hashPattern.test(retry))
       throw new Error('Invalid manual retry key.')
     let failed = 0
-    for (const key of retry ? [retry] : await store.keys()) {
+    for (const key of recovery
+      ? [recovery]
+      : retry
+        ? [retry]
+        : await store.keys()) {
       try {
-        await collectOne({ api, store, env, key, retry })
+        await collectOne({ api, store, env, key, retry, recovery })
       } catch (error) {
         failed += 1
         console.error(key.slice(0, 12) + ': ' + error.message)
