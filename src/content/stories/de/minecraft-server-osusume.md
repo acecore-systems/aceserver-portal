@@ -2,9 +2,9 @@
 title: 'Empfohlene Minecraft-Server in Japan: 6 Optionen nach Java/Bedrock und Spielstil'
 description: Ein Überblick über öffentliche Minecraft-Server in Japan anhand der auf ihren offiziellen Seiten bestätigten Editionen, Spielweisen und Beitrittsinformationen.
 translationOf: minecraft-server-osusume
-sourceHash: sha256:f0c40b2b24ae1a8c8583001f3e7a97355aea3c18bf1ab96f77e04770a7660705
+sourceHash: sha256:bda1527211f414e51d3d8c065c0aca39dc3e70aae43857c914025fdf867face6
 date: 2026-08-01T10:00:00+09:00
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 tags:
   - Minecraft
   - Minecraft-Server
@@ -79,3 +79,7 @@ Sieh dir vor dem Beitritt das [Aceserver-Portal](/de/), den [offiziellen Discord
 ## Wenn du unsicher bist, vergleiche die offiziellen Anleitungen
 
 Entscheide nicht nur, weil ein Server beliebt oder bekannt ist. Vergleiche Beitrittsschritte, Regeln und Weltbeschreibungen. Prüfe Java-/Bedrock-Unterstützung, ob deine Freunde beitreten können und ob der Spielstil passt, und probiere dann den Server aus, der dich am meisten interessiert.
+
+## Gemeinsam einen Server auswählen
+
+Wenn ihr beide gern baut und einer Bedrock spielt, prüft zuerst, ob ihr beide beitreten könnt. Vergleicht dann die Regeln. Dürft ihr gemeinsam auf demselben Grundstück bauen? Braucht ihr vorher eine Genehmigung? Falls sich seit Veröffentlichung etwas geändert hat, gelten die aktuellen offiziellen Hinweise.

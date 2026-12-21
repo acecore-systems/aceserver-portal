@@ -2,9 +2,9 @@
 title: '日本推荐 Minecraft 服务器 6 选：按 Java/Bedrock 支持与玩法比较'
 description: 根据各官方站点确认的版本支持、玩法和加入说明，介绍日本的公开 Minecraft 服务器。
 translationOf: minecraft-server-osusume
-sourceHash: sha256:f0c40b2b24ae1a8c8583001f3e7a97355aea3c18bf1ab96f77e04770a7660705
+sourceHash: sha256:bda1527211f414e51d3d8c065c0aca39dc3e70aae43857c914025fdf867face6
 date: 2026-08-01T10:00:00+09:00
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 tags:
   - Minecraft
   - Minecraft 服务器
@@ -79,3 +79,7 @@ Aceserver 是一台任何人都可以通过 Java 或 Bedrock 加入的免费公�
 ## 如果还在犹豫，请比较官方说明
 
 不要只因为服务器人气高或有名就决定。请比较各服务器的加入方式、规则和世界说明。确认 Java/Bedrock 支持、能否和朋友一起玩，以及玩法是否合适后，先试试最感兴趣的一台。
+
+## 和朋友一起选定服务器
+
+即使两人都喜欢建筑，只要有一人使用基岩版，就要先确认双方都能加入。再比较各服规则，看看能否在同一块地上一起建造，开工前是否要申请。若规则与本文发布时不同，请以最新官方说明为准。

@@ -2,7 +2,7 @@
 title: 'Как открыть свой Java-сервер для Bedrock: безопасная настройка кроссплея'
 description: Узнайте, как безопасно пригласить друзей с Bedrock на свой Java-сервер через Geyser и Floodgate, выбрать бесплатный хостинг и проверить настройки до публикации.
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: 'Концептуальная иллюстрация дома-сервера из блоков с ПК, планшетом через мост и отдельным ящиком для администрирования'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Чтобы пригласить на собственный Java-сервер друзей, использующих Bedrock на телефонах, планшетах, Windows или консолях, практично установить на Java-сервер Geyser и Floodgate. Geyser связывает подключения Bedrock с Java-сервером, а Floodgate помогает серверу безопасно распознавать учётные записи Bedrock.
@@ -164,3 +164,7 @@ _Сначала проверьте обе редакции в LAN, затем п
 - [Справочник Paper server.properties](https://docs.papermc.io/paper/reference/server-properties/)
 - [Руководство Aternos по Geyser](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Сравнение Minecraft Java и Bedrock](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## Проверяйте подключения по очереди
+
+Зайдите с Java и встаньте перед заметным зданием. Попросите другого игрока войти с Bedrock. Видите ли вы одно и то же здание и друг друга? Если оба вошли, но не видите друг друга, проверьте, совпадают ли сервер и мир. Если войти не удалось только одному, запишите издание, время и текст ошибки, чтобы найти нужные записи в журнале.

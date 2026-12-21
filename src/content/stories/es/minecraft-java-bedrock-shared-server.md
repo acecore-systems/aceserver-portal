@@ -2,7 +2,7 @@
 title: 'Cómo compartir tu servidor Java con Bedrock: configuración segura de juego cruzado'
 description: Aprende a invitar de forma segura a amistades de Bedrock a tu propio servidor Java con Geyser y Floodgate, elegir un host gratuito y revisar la configuración antes de abrirlo.
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: 'Ilustración conceptual de una casa-servidor de bloques conectada a un PC y a una tableta mediante un puente, con una caja de administración aparte'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Para invitar a tu propio servidor Java a amistades que usan Bedrock en móviles, tabletas, Windows o consolas, una opción práctica es instalar Geyser y Floodgate en el servidor Java. Geyser conecta las comunicaciones de Bedrock con el servidor Java, mientras Floodgate permite identificar las cuentas de Bedrock de forma segura.
@@ -164,3 +164,7 @@ Cuando se confirman estos puntos, amistades de Java y Bedrock pueden empezar a j
 - [Referencia de server.properties de Paper](https://docs.papermc.io/paper/reference/server-properties/)
 - [Guía de Geyser de Aternos](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Comparación de Java y Bedrock de Minecraft](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## Prueba una conexión cada vez
+
+Entra con Java y sitúate frente a un edificio fácil de reconocer. Pide a otra persona que entre con Bedrock. ¿Veis el mismo edificio y podéis veros? Si ambos entráis pero no os veis, comprobad que estáis en el mismo servidor y mundo. Si solo falla una conexión, anota la edición, la hora y el mensaje para localizar el error en los registros.

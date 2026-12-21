@@ -2,7 +2,7 @@
 title: 'How to Share Your Own Java Server with Bedrock: Safe Cross-Play Setup'
 description: Learn how to safely invite Bedrock friends to your own Java server with Geyser and Floodgate, choose a free host, and check settings before opening access.
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: 'Conceptual illustration of a block-style server house connected to a PC and a tablet through a bridge, with a separate administration box'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 To invite friends using Bedrock on phones, tablets, Windows, or consoles to your own Java server, a Java server with Geyser and Floodgate is a practical option. Geyser bridges Bedrock connections to the Java server, while Floodgate lets the server identify Bedrock accounts safely.
@@ -164,3 +164,7 @@ Once these points are confirmed, Java and Bedrock friends can begin playing in t
 - [Paper server.properties reference](https://docs.papermc.io/paper/reference/server-properties/)
 - [Aternos Geyser guide](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Minecraft Java and Bedrock comparison](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## Test one connection at a time
+
+Join on Java Edition and stand in front of a distinctive building. Have a second player join on Bedrock Edition. Can you both see the building and each other? If you can both connect but can't see each other, check that you're on the same server and in the same world. If only one connection fails, note the edition, time and error message to narrow down the log entries.

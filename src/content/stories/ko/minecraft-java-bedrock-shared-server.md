@@ -2,7 +2,7 @@
 title: 'Java 서버를 베드락과 함께 쓰는 방법: 안전한 크로스플레이 설정'
 description: Geyser와 Floodgate로 베드락 친구를 자신의 Java 서버에 안전하게 초대하고, 무료 호스트를 고르는 방법과 공개 전 점검 항목을 안내합니다.
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: '서버를 나타내는 블록 집에 PC와 다리를 거친 태블릿이 연결되고 관리 상자는 별도로 놓인 개념 일러스트'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 휴대폰, 태블릿, Windows, 콘솔의 베드락 친구를 자신의 Java 서버에 초대하려면 Java 서버에 Geyser와 Floodgate를 설치하는 구성이 실용적입니다. Geyser는 베드락 연결을 Java 서버로 이어 주고, Floodgate는 서버가 베드락 계정을 안전하게 식별할 수 있게 합니다.
@@ -164,3 +164,7 @@ _먼저 LAN에서 두 에디션을 시험한 뒤, 다른 네트워크에 있는 
 - [Paper server.properties 참고](https://docs.papermc.io/paper/reference/server-properties/)
 - [Aternos Geyser 안내](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Minecraft Java와 Bedrock 비교](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## 한 번에 하나씩 접속 테스트하기
+
+먼저 자바 에디션으로 접속해 눈에 띄는 건물 앞에 서세요. 다른 사람이 베드락 에디션으로 들어온 뒤 같은 건물과 서로의 모습이 보이는지 확인하세요. 둘 다 접속했는데 서로 보이지 않는다면 서버와 월드가 같은지 살펴보세요. 한쪽만 실패하면 에디션과 시각, 오류 메시지를 기록해 두면 로그를 찾기 쉽습니다.
