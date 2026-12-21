@@ -5,11 +5,11 @@ date: 2026-09-25T00:00:00+09:00
 tags:
   - Novedades
 author: Gui
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 image: /uploads/stories/alpha-diary-guide-hero.webp
 imageAlt: Ilustración de un diario abierto y un calendario en un paisaje de bloques
 translationOf: alpha-diary-guide
-sourceHash: sha256:6414ea4652e83325ff91f2152a94e778e54b5076add570fffe2b6f3397a526ba
+sourceHash: sha256:f7828b06f5d373be3491a29c142fb13ca03bcf90bc0e71b2bb42ae8572b90706
 ---
 
 El diario ilustrado de Alfa reúne dibujos y textos de Aceserver organizados por fecha. Puedes empezar en la [página del diario](/es/alpha-diary/).
@@ -23,6 +23,12 @@ Empieza por la página de hoy o selecciona en el calendario una fecha que te int
 ## Si no encuentras la entrada de un día
 
 Si todavía no aparecen la ilustración o el texto de la fecha elegida, prueba con otro día del calendario. Empieza por una entrada que puedas leer e indica su fecha si le haces una pregunta a Alpha.
+
+## ¿Qué significan «el año pasado» o «aquel día»?
+
+Fíjate en la fecha de la entrada que estás leyendo. Si una entrada de 2025 menciona «el verano pasado», busca el verano de 2024 en el calendario. Si cuentas hacia atrás desde hoy, podrías equivocarte de año.
+
+Aunque aparezca el mismo lugar, los hechos pueden haber ocurrido en días distintos. Compara los dibujos y fíjate en quién estaba allí en cada ocasión.
 
 ## Pregunta por lo que descubras
 

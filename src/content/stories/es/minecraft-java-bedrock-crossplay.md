@@ -2,7 +2,7 @@
 title: ¿Pueden jugar juntos Java y Bedrock? Cómo identificar un servidor compatible
 description: Minecraft Java Edition y Bedrock Edition pueden jugar juntos en servidores que anuncian oficialmente soporte para ambas ediciones. Aprende a reconocerlos y qué revisar antes de entrar.
 translationOf: minecraft-java-bedrock-crossplay
-sourceHash: sha256:a946adb478ba239cd402c6dc95c22f687fc0670be8d78250a7c90578b58a298f
+sourceHash: sha256:f8e5943a5b08ca37ec2bd890ea3b52c935ffb7d1cd50b96def8d743160da06ee
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -12,7 +12,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-crossplay-cover-v2.webp'
 imageAlt: 'Ilustración conceptual de un PC y una tableta unidos por puentes a una isla de bloques; no es una pantalla de conexión real'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Los jugadores de Java y Bedrock pueden jugar juntos en un servidor compatible. Si el servidor acepta conexiones de ambas ediciones, amistades que usan Java en PC y otras que usan Bedrock en móviles o consolas pueden construir y vivir aventuras en el mismo servidor.
@@ -68,6 +68,10 @@ Hacer estas tres comprobaciones primero ayuda a evitar problemas como que solo u
 Aceserver es un servidor público gratuito de Minecraft al que se puede entrar desde Java Edition o Bedrock Edition. Es una opción sólida si buscas un servidor donde amistades que usan ediciones distintas puedan jugar juntas.
 
 Empieza en el [portal de Aceserver](/es/) para explorar los mapas de mundos y los videos, y luego consulta la información de acceso más reciente en el [Discord oficial](https://discord.gg/KtEjYbPQ35). Las reglas detalladas y la información de juego se reúnen en la [WIKI de Aceserver](https://asv-wiki.acecore.net).
+
+## Si solo uno de los dos puede entrar
+
+Si tu amigo entra desde el PC pero tú no puedes desde el móvil, pregúntale qué edición ha abierto. Busca los datos de conexión de Bedrock en la guía del servidor. Si solo figura la dirección de Java, pregunta al administrador en vez de adivinar el puerto. Si admite ambas ediciones, consulta la [guía de conexión](/es/stories/minecraft-server-cannot-join/).
 
 ## Resumen
 

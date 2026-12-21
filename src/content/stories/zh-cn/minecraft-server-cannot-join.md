@@ -4,7 +4,7 @@ description:
   无法加入 Minecraft 服务器时，按错误提示检查游戏类型（Java 版或基岩版）、游戏版本号、账户和网络。本文介绍 Java 版、基岩版与 Switch
   的排查要点，以及使用 Aceserver 时的官方查询渠道。
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -13,7 +13,7 @@ tags:
 author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: 手持地图的方块风旅行者站在通往电脑、智能手机和游戏手柄的道路前，选择连接目标
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 无法加入 Minecraft 服务器时，先对照屏幕显示的错误和服务器说明，确认游戏类型（Java 版或基岩版）、游戏版本号及加入条件，再逐项排查账户和网络。反复尝试连接之前，一次只检查一项更容易定位问题。
@@ -124,3 +124,7 @@ Nintendo Switch 版 Minecraft 属于基岩版，不能按照仅适用于 Java �
 - [Minecraft 基岩版多人游戏连接问题排查](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [如何加入 Minecraft Java 版在线服务器](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Nintendo Switch Online 在线游玩说明](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## 如何向管理员说明情况
+
+只说“昨天能进，今天进不去”，管理员很难定位记录。可以这样写：“日本时间 19 点 10 分左右，我用手机玩基岩版，点加入后立刻卡住了。同一时间朋友能正常加入。”再附上游戏版本和报错原文。发送截图前，请确认没有露出邮箱地址或邀请码。

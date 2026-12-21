@@ -2,7 +2,7 @@
 title: 'Lanzamiento del portal de Aceserver | Participación, Wiki y mapas'
 description: Reunimos en una sola entrada la información previa para participar que estaba repartida entre Discord, la Wiki, los vídeos y los mapas.
 translationOf: aceserver-portal-launch
-sourceHash: sha256:63ad63b246cc398492535615e6e4fa3c296bab0a7f8cf321886fdf4ff6183f3c
+sourceHash: sha256:1310e37508df9a85254454a728dd84bd65bac670cee402ee3ae7175861c6da2a
 date: 2026-06-07T10:00:00+09:00
 tags:
   - Anuncio
@@ -10,7 +10,7 @@ tags:
 author: Gui
 image: /uploads/stories/aceserver-portal-launch.webp
 imageAlt: Página principal del Portal de Aceserver sobre un paisaje urbano de Minecraft
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 ---
 
 Este es el anuncio de lanzamiento del portal del 7 de junio de 2026. Para participar ahora, consulta primero la visión general del portal y después las instrucciones y reglas actuales de tu edición en el Discord oficial y la Wiki.
@@ -36,6 +36,12 @@ Por eso diseñamos el portal como una entrada clara hacia las fuentes existentes
 ## Vídeos, mapas y Wiki sin quedar aislados
 
 La página principal explica brevemente el servidor y cómo participar, y después conduce a los vídeos y a los mapas de cada mundo. La información que sigue cambiando, como la forma de jugar y las reglas, se mantiene en la Wiki; el portal se concentra en ordenar los accesos.
+
+## Cómo consultar la cronología que añadimos tras el lanzamiento
+
+Desde la actualización de diciembre de 2026, puedes explorar la historia del servidor desde la página de inicio. Repasa los cuatro momentos clave y abre la [cronología](/es/contributors/) para conocer mejor la época que te interese.
+
+El año y el mes siguen a la vista mientras te desplazas. Selecciona el nombre de una persona para descubrir en qué otras actividades participó. Algunas entradas incluyen capturas de pantalla y creaciones de la época.
 
 ## Una estructura que puede seguir actualizándose
 

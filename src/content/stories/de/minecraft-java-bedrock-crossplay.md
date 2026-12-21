@@ -2,7 +2,7 @@
 title: Können Java und Bedrock zusammen spielen? So erkennst du einen kompatiblen Server
 description: Minecraft Java Edition und Bedrock Edition können auf Servern zusammen spielen, die beide Editionen offiziell unterstützen. Erfahre, woran du sie erkennst und was du vor dem Beitritt prüfen solltest.
 translationOf: minecraft-java-bedrock-crossplay
-sourceHash: sha256:a946adb478ba239cd402c6dc95c22f687fc0670be8d78250a7c90578b58a298f
+sourceHash: sha256:f8e5943a5b08ca37ec2bd890ea3b52c935ffb7d1cd50b96def8d743160da06ee
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -12,7 +12,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-crossplay-cover-v2.webp'
 imageAlt: 'Konzeptillustration eines PCs und Tablets mit Brücken zu derselben Blockinsel, kein tatsächlicher Verbindungsbildschirm'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Java- und Bedrock-Spieler können auf einem kompatiblen Server zusammen spielen. Wenn der Server Verbindungen von beiden Editionen akzeptiert, können Freunde mit Java auf dem PC und mit Bedrock auf Mobilgeräten oder Konsolen auf demselben Server bauen und Abenteuer erleben.
@@ -68,6 +68,10 @@ Diese drei Prüfungen helfen, Probleme zu vermeiden, etwa dass nur eine Person n
 Aceserver ist ein kostenloser öffentlicher Minecraft-Server, dem man sowohl mit Java Edition als auch mit Bedrock Edition beitreten kann. Er ist eine gute Option, wenn du einen Server suchst, auf dem Freunde mit unterschiedlichen Editionen zusammen spielen können.
 
 Sieh dir zuerst im [Aceserver-Portal](/de/) Weltkarten und Videos an und prüfe dann die aktuellen Beitrittsinformationen im [offiziellen Discord](https://discord.gg/KtEjYbPQ35). Detaillierte Regeln und Spielinformationen findest du im [Aceserver-WIKI](https://asv-wiki.acecore.net).
+
+## Wenn nur einer von euch beitreten kann
+
+Dein Freund kommt am PC auf den Server, du aber nicht am Handy? Frag, welche Edition er gestartet hat, und suche in der Serveranleitung nach den Verbindungsdaten für Bedrock. Steht dort nur eine Java-Adresse, frag die Serverleitung, statt den Port zu erraten. Unterstützt der Server beide Editionen, hilft die [Anleitung zur Fehlersuche](/de/stories/minecraft-server-cannot-join/).
 
 ## Zusammenfassung
 

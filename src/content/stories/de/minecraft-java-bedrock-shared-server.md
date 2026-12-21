@@ -2,7 +2,7 @@
 title: 'Eigenen Java-Server mit Bedrock teilen: sichere Crossplay-Konfiguration'
 description: Erfahre, wie du Bedrock-Freunde mit Geyser und Floodgate sicher auf deinen Java-Server einlädst, einen kostenlosen Hoster auswählst und die Einstellungen vor der Freigabe prüfst.
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: 'Konzeptillustration eines Serverhauses aus Blöcken mit PC und über eine Brücke angeschlossenem Tablet sowie separatem Verwaltungskasten'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Wenn du Freunde auf Bedrock von Telefonen, Tablets, Windows oder Konsolen auf deinen eigenen Java-Server einladen möchtest, ist ein Java-Server mit Geyser und Floodgate eine praktische Option. Geyser überbrückt Bedrock-Verbindungen zum Java-Server, während Floodgate dem Server hilft, Bedrock-Konten sicher zu erkennen.
@@ -164,3 +164,7 @@ Wenn diese Punkte bestätigt sind, können Java- und Bedrock-Freunde in derselbe
 - [Paper server.properties-Referenz](https://docs.papermc.io/paper/reference/server-properties/)
 - [Aternos-Geyser-Anleitung](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Minecraft-Vergleich von Java und Bedrock](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## Verbindungen einzeln testen
+
+Betritt den Server mit Java und stell dich vor ein markantes Gebäude. Lass eine zweite Person mit Bedrock beitreten. Seht ihr dasselbe Gebäude und könnt ihr euch gegenseitig sehen? Falls ihr beide verbunden seid, euch aber nicht seht, prüft Server und Welt. Scheitert nur eine Verbindung, helfen Edition, Uhrzeit und Fehlermeldung bei der Suche im Protokoll.

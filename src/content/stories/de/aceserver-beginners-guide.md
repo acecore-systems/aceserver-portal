@@ -2,9 +2,9 @@
 title: 'Aceserver-Einsteigerleitfaden: Portal, Weltkarten, Videos, WIKI und Verbindung'
 description: Neu bei Aceserver? Erfahre, wann du das offizielle Portal, Weltkarten, Videos und das WIKI nutzt und wo du nachsiehst, wenn du nicht beitreten kannst.
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:8bcb8231b6d380f51bb010d02fc1dd387fe1f3bfed06f0fe7b9dda97399478d9
+sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -73,6 +73,10 @@ Wenn du die Orte im Spiel besuchen möchtest, prüfe die aktuellen Hinweise zur 
 Für Bauen und Austausch beginne auf dem Life-Server. Auf dem Ressourcenserver kannst du Materialien sammeln; auf einem Season-Server eine Welt zu einer bestimmten Version erkunden. Für Minispiele sieh dir die Content-Server an. Wenn du ein längerfristiges Projekt vorschlagen möchtest, lies die Hinweise zu Concept-Servern. Der [Serverleitfaden im WIKI](https://asv-wiki.acecore.net/article/other-server/) verlinkt Zweck und Regeln der einzelnen Server. Prüfe auf Discord, welche gerade verfügbar sind.
 
 Informationen zu Shops und Währungen findest du im [WIKI-Leitfaden zu Währungen und My Page](https://asv-wiki.acecore.net/article/currency-web/). Prüfe Preise und andere veränderliche Bedingungen vor der Nutzung am Discord-Schwarzen Brett.
+
+## Finde eine Strecke, die du ausprobieren möchtest
+
+Wenn du Rennen oder Parkour magst, schau dir die [Strecken für die Zeitläufe (auf Japanisch)](/time-attack/) an. Zu jeder Strecke siehst du die Bestzeit und die Zahl der Teilnehmenden. Öffne die Details einer Strecke, die dich interessiert, und sieh dir die Zeiten der anderen an.
 
 ## Nutze Videos, um die Serveratmosphäre zu verstehen
 

@@ -2,7 +2,7 @@
 title: 'Como compartilhar seu servidor Java com Bedrock: configuração segura de cross-play'
 description: Saiba como convidar com segurança amigos do Bedrock para seu próprio servidor Java usando Geyser e Floodgate, escolher uma hospedagem gratuita e verificar as configurações antes de abrir o acesso.
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: 'Ilustração conceitual de uma casa-servidor de blocos ligada a um PC e a um tablet por uma ponte, com caixa de administração separada'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Para convidar amigos que usam Bedrock em celulares, tablets, Windows ou consoles para seu próprio servidor Java, uma opção prática é instalar Geyser e Floodgate no servidor Java. O Geyser faz a ponte das conexões Bedrock para o servidor Java, e o Floodgate permite que o servidor identifique contas Bedrock com segurança.
@@ -164,3 +164,7 @@ Depois que esses pontos forem confirmados, amigos de Java e Bedrock poderão com
 - [Referência de server.properties do Paper](https://docs.papermc.io/paper/reference/server-properties/)
 - [Guia de Geyser da Aternos](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Comparação de Java e Bedrock do Minecraft](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## Teste uma conexão por vez
+
+Entre pela Java e fique diante de uma construção fácil de reconhecer. Peça a outra pessoa que entre pela Bedrock. Vocês conseguem ver a mesma construção e um ao outro? Se ambos entraram, mas não se veem, confiram se estão no mesmo servidor e no mesmo mundo. Se só uma conexão falhar, anote a edição, o horário e a mensagem para localizar o erro nos registros.

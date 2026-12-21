@@ -5,11 +5,11 @@ date: 2026-09-25T00:00:00+09:00
 tags:
   - News
 author: Gui
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 image: /uploads/stories/alpha-diary-guide-hero.webp
 imageAlt: Illustration of an open diary and date calendar in a block-style landscape
 translationOf: alpha-diary-guide
-sourceHash: sha256:6414ea4652e83325ff91f2152a94e778e54b5076add570fffe2b6f3397a526ba
+sourceHash: sha256:f7828b06f5d373be3491a29c142fb13ca03bcf90bc0e71b2bb42ae8572b90706
 ---
 
 Alpha-kun's picture diary is a collection of dated drawings and writing from Aceserver. You can begin on the [picture diary page](/en/alpha-diary/).
@@ -23,6 +23,12 @@ Start with today's page or select a date that interests you in the calendar. To 
 ## When there is no entry for a date
 
 If the illustration or text for your chosen date is unavailable, try another date in the calendar. Start with an entry you can read, and include its date if you ask Alpha about it.
+
+## What does “last year” or “that day” mean?
+
+Start with the date of the diary entry you’re reading. If a 2025 entry mentions “last summer,” for example, open the calendar to the summer of 2024. Counting back from today could take you to the wrong year.
+
+Two entries can describe different visits to the same place. Compare what you see in the drawings and who was there.
 
 ## Ask about what you notice
 

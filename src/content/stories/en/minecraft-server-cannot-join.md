@@ -5,7 +5,7 @@ description: "Find out what to check when you can't join a Minecraft server:
   connection. Includes separate guidance for Java, Bedrock, Switch, and
   Aceserver."
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -15,7 +15,7 @@ author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: A block-style traveler holding a map chooses among paths to a
   computer, smartphone, and game controller
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 When you cannot join a Minecraft server, compare the error message with the server’s guidance. Check the edition, version, and joining requirements first, then narrow down account or connection issues. Check one thing at a time before trying to connect repeatedly.
@@ -126,3 +126,7 @@ Game and device screens, as well as online-service conditions, may change. When 
 - [Minecraft Bedrock Edition multiplayer connection troubleshooting](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [How to join an online Minecraft Java Edition server](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Nintendo Switch Online guidance for online play](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## What to tell the administrator
+
+“It worked yesterday” gives the administrator little to search for. Try “Around 19:10 Japan time, the game froze just after I tapped Join on my phone in Bedrock Edition. My friend got in at the same time.” Include your game version and the error text. Before sending a screenshot, check for email addresses and invite codes.

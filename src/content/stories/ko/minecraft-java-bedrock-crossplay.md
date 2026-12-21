@@ -2,7 +2,7 @@
 title: 자바판과 베드락 에디션은 함께 플레이할 수 있나요? 지원 서버를 구분하는 방법
 description: Minecraft Java Edition과 Bedrock Edition은 양쪽 접속을 공식적으로 안내하는 서버라면 함께 플레이할 수 있습니다. 지원 서버를 확인하는 법과 참가 전 점검할 항목을 소개합니다.
 translationOf: minecraft-java-bedrock-crossplay
-sourceHash: sha256:a946adb478ba239cd402c6dc95c22f687fc0670be8d78250a7c90578b58a298f
+sourceHash: sha256:f8e5943a5b08ca37ec2bd890ea3b52c935ffb7d1cd50b96def8d743160da06ee
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -12,7 +12,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-crossplay-cover-v2.webp'
 imageAlt: 'PC와 태블릿을 다리로 하나의 블록 섬에 연결한 개념 일러스트이며 실제 접속 화면이 아님'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 자바판과 베드락 에디션 플레이어는 호환되는 서버에서 함께 플레이할 수 있습니다. 서버가 두 에디션의 접속을 모두 받는다면, PC의 Java를 사용하는 친구와 모바일 또는 콘솔의 Bedrock을 사용하는 친구가 같은 서버에서 건축과 모험을 즐길 수 있습니다.
@@ -68,6 +68,10 @@ Java와 Bedrock은 별도의 클라이언트와 다른 접속 방식을 사용�
 Aceserver는 Java Edition 또는 Bedrock Edition에서 참가할 수 있는 무료 공개 Minecraft 서버입니다. 다른 에디션을 쓰는 친구들과 함께 플레이할 서버를 찾고 있다면 좋은 선택지가 될 수 있습니다.
 
 [Aceserver 포털](/ko/)에서 월드 맵과 영상을 먼저 살펴보고, [공식 Discord](https://discord.gg/KtEjYbPQ35)에서 최신 참가 안내를 확인하세요. 자세한 규칙과 플레이 정보는 [Aceserver WIKI](https://asv-wiki.acecore.net)에 모여 있습니다.
+
+## 한 사람만 접속할 수 있다면
+
+친구는 PC로 접속했는데 나는 휴대폰으로 들어갈 수 없다고 해 볼게요. 먼저 친구가 실행한 에디션을 물어보고 서버 안내에서 베드락 에디션 접속 정보를 찾아보세요. 자바 에디션 주소만 있다면 포트를 추측하지 말고 관리자에게 문의하세요. 두 에디션을 모두 지원한다면 [접속 문제 해결 방법](/ko/stories/minecraft-server-cannot-join/)을 확인하세요.
 
 ## 정리
 

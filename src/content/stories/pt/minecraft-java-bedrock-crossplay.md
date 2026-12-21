@@ -2,7 +2,7 @@
 title: Java e Bedrock podem jogar juntos? Como identificar um servidor compatível
 description: Minecraft Java Edition e Bedrock Edition podem jogar juntos em servidores que anunciam oficialmente suporte para as duas edições. Saiba como reconhecê-los e o que verificar antes de entrar.
 translationOf: minecraft-java-bedrock-crossplay
-sourceHash: sha256:a946adb478ba239cd402c6dc95c22f687fc0670be8d78250a7c90578b58a298f
+sourceHash: sha256:f8e5943a5b08ca37ec2bd890ea3b52c935ffb7d1cd50b96def8d743160da06ee
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -12,7 +12,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-crossplay-cover-v2.webp'
 imageAlt: 'Ilustração conceitual de um PC e tablet ligados por pontes a uma ilha de blocos; não é uma tela real de conexão'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Jogadores de Java e Bedrock podem jogar juntos em um servidor compatível. Se o servidor aceita conexões das duas edições, amigos que usam Java no PC e pessoas que usam Bedrock no celular ou no console podem construir e se aventurar no mesmo servidor.
@@ -68,6 +68,10 @@ Fazer essas três verificações antes ajuda a evitar problemas como apenas uma 
 Aceserver é um servidor público gratuito de Minecraft que aceita jogadores de Java Edition e Bedrock Edition. É uma boa opção se você procura um servidor onde amigos que usam edições diferentes possam jogar juntos.
 
 Comece pelo [portal do Aceserver](/pt/) para explorar mapas dos mundos e vídeos, depois confira as informações de entrada mais recentes no [Discord oficial](https://discord.gg/KtEjYbPQ35). As regras detalhadas e as informações de jogo estão reunidas na [WIKI do Aceserver](https://asv-wiki.acecore.net).
+
+## Quando só uma pessoa consegue entrar
+
+Seu amigo entrou pelo PC e você não consegue pelo celular? Pergunte qual edição ele abriu e procure os dados de conexão da Bedrock nas instruções do servidor. Se só houver um endereço Java, consulte o administrador em vez de tentar adivinhar a porta. Se as duas edições forem aceitas, siga o [guia de conexão](/pt/stories/minecraft-server-cannot-join/).
 
 ## Resumo
 

@@ -2,7 +2,7 @@
 title: 'Comment partager son serveur Java avec Bedrock : configuration de cross-play sûre'
 description: Découvrez comment inviter en sécurité des amis sur Bedrock sur votre propre serveur Java avec Geyser et Floodgate, choisir un hébergement gratuit et vérifier les réglages avant l'ouverture.
 translationOf: minecraft-java-bedrock-shared-server
-sourceHash: sha256:1cf7f0fc312533bba07e7685f6d623f97319b7dd9d9814821dec1d6bb9926a1f
+sourceHash: sha256:07756c09ddb3b4cfdb62591ca2415535b2c8db5bfb34c072302e533c5cbbef67
 date: 2026-08-09T10:00:00+09:00
 tags:
   - Minecraft
@@ -14,7 +14,7 @@ tags:
 author: Gui
 image: '/uploads/stories/minecraft-java-bedrock-shared-server-cover-v2.webp'
 imageAlt: 'Illustration conceptuelle d’une maison-serveur en blocs reliée à un PC et, par un pont, à une tablette, avec un coffre d’administration séparé'
-lastUpdated: 2026-10-09T15:00:00+09:00
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Pour inviter sur votre serveur Java des amis qui utilisent Bedrock sur téléphone, tablette, Windows ou console, installer Geyser et Floodgate sur le serveur Java est une option pratique. Geyser fait le pont entre les connexions Bedrock et le serveur Java, tandis que Floodgate permet au serveur d'identifier les comptes Bedrock de façon sûre.
@@ -164,3 +164,7 @@ Après confirmation de ces points, des amis Java et Bedrock peuvent commencer à
 - [Référence server.properties de Paper](https://docs.papermc.io/paper/reference/server-properties/)
 - [Guide Geyser d'Aternos](https://support.aternos.org/hc/en-us/articles/360051047631-Allow-Bedrock-players-on-your-Java-server-with-Geyser)
 - [Comparaison Minecraft Java et Bedrock](https://www.minecraft.net/en-us/article/java-or-bedrock-edition)
+
+## Testez une connexion à la fois
+
+Connectez-vous avec Java et placez-vous devant un bâtiment reconnaissable. Demandez à une autre personne de vous rejoindre avec Bedrock. Voyez-vous le même bâtiment et pouvez-vous vous voir ? Sinon, vérifiez que vous êtes sur le même serveur et dans le même monde. Si une seule connexion échoue, notez l’édition, l’heure et le message pour retrouver l’incident dans les journaux.

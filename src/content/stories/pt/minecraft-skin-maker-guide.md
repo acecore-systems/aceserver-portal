@@ -8,8 +8,8 @@ image: /uploads/stories/minecraft-skin-maker-cover-v2.webp
 imageAlt: 'Ilustração de manequins de blocos brancos e uma paleta que representa a criação de skins. Não é um resultado gerado.'
 relatedStories: [aceserver-beginners-guide]
 translationOf: minecraft-skin-maker-guide
-sourceHash: sha256:61e65a55f4e2072769abf24e6d06857c649156989104c475f6440696060c8d2f
-lastUpdated: 2026-10-14T12:00:00+09:00
+sourceHash: sha256:e85aede870eacb70779291fb8c2942c97d91702086c03f20a439331a2cd6c26a
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 O [criador de skins](/pt/skin-maker/) gera novas skins de Minecraft com texto e imagem opcional. Confira em 3D e salve um PNG de 64×64. Você também pode carregar seu próprio PNG de 64×64 e editá-lo à mão sem usar IA.
@@ -57,3 +57,7 @@ Carregar seu próprio PNG não permite publicá-lo na loja. Substituir um skin g
 Escolha “Copiar e editar” em um cartão ou na visualização 3D para abrir uma cópia no criador. O tipo de braços e os pixels são preservados. Desenhe em 3D ou autorize uma edição parcial com IA. O original nunca é sobrescrito. Salve o PNG ou informe um nome e autorize a publicação como outra skin. Copiar não publica automaticamente. Editar novamente após publicar cria outra obra. Retirar a cópia não afeta o original.
 
 Publique em até 24 horas após copiar, enquanto o original continuar público. As chaves para publicar e retirar ficam apenas nesta página. Copiar e editar manualmente não consomem IA. Edições com IA compartilham os limites de geração. Cópias têm um limite de cinco publicações por dia e uma por minuto, além do limite do site.
+
+## Como testar uma skin em particular
+
+Duplique uma skin da loja, mude só a cor das mangas e confira a parte de trás. Salve o PNG. Você pode parar por aí sem publicar sua versão na loja. Inclua no nome do arquivo a parte alterada para facilitar a comparação com o original.

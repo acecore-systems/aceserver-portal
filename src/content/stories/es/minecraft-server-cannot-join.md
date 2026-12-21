@@ -5,7 +5,7 @@ description: 'Qué comprobar si no puedes entrar a un servidor de Minecraft:
   edición, versión, cuenta y conexión en Java, Bedrock y Switch, además de las
   guías oficiales de Aceserver.'
 translationOf: minecraft-server-cannot-join
-sourceHash: sha256:e6eea0d05f70fa8fcf92af6a97fbca2d2ec95a906a3e63236d9cdff123bafabd
+sourceHash: sha256:f5b4819a6987c57c72aa8316b1b3d00a01fe961670ba2b19982105a990914389
 date: 2026-08-08T10:00:00+09:00
 tags:
   - Minecraft
@@ -15,7 +15,7 @@ author: Gui
 image: /uploads/stories/minecraft-server-cannot-join-hero.webp
 imageAlt: Una persona viajera de estilo bloques, con un mapa, elige entre rutas
   hacia una computadora, un teléfono y un mando de juego
-lastUpdated: 2026-10-19T12:52:23Z
+lastUpdated: 2026-12-21T09:45:00+09:00
 ---
 
 Si no puedes entrar a un servidor de Minecraft, compara el error que aparece con las indicaciones del servidor. Comprueba la edición, la versión y las condiciones de acceso; después, revisa la cuenta y la conexión. En lugar de intentarlo muchas veces, comprueba un aspecto cada vez.
@@ -126,3 +126,7 @@ Las pantallas del juego y de los dispositivos, así como las condiciones de los 
 - [Solución de problemas de conexión multijugador de Minecraft Bedrock Edition](https://help.minecraft.net/hc/en-us/articles/4409236107789-Minecraft-Bedrock-Edition-Multiplayer-Connectivity-Issues)
 - [Cómo entrar a un servidor en línea de Minecraft Java Edition](https://help.minecraft.net/hc/en-us/articles/32899741198989-Play-Minecraft-Java-Edition-Online-in-a-Multiplayer-Server)
 - [Guía de Nintendo Switch Online para jugar en línea](https://support.nintendo.com/jp/nso/services/onlineplay/index.html)
+
+## Qué contar al administrador
+
+«Ayer funcionaba» da pocas pistas. Prueba con «Hacia las 19:10, hora de Japón, el juego se quedó bloqueado justo después de tocar Unirse en Bedrock desde el móvil. Mi amigo pudo entrar al mismo tiempo». Añade la versión y el mensaje de error. Comprueba que la captura no muestre correos ni códigos de invitación antes de enviarla.

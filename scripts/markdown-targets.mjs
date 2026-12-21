@@ -123,7 +123,13 @@ export function extractStoryMarkdownTargets(source) {
   }
 }
 
+// The time attack index is published only in Japanese.
+export function isJapaneseOnlyStoryTarget(target) {
+  return target === '/time-attack/'
+}
+
 export function localizeStoryTarget(locale, target) {
+  if (isJapaneseOnlyStoryTarget(target)) return target
   if (target.startsWith('/')) {
     return `/${locale}${target}`
   }

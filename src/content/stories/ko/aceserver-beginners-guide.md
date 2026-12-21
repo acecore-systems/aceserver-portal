@@ -2,9 +2,9 @@
 title: 'Aceserver 초보자 가이드: 포털, 월드 맵, 동영상, WIKI, 접속 문제'
 description: Aceserver가 처음이신가요? 공식 포털, 월드 맵, 동영상, WIKI를 언제 이용하는지와 접속할 수 없을 때 확인할 곳을 안내합니다.
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:8bcb8231b6d380f51bb010d02fc1dd387fe1f3bfed06f0fe7b9dda97399478d9
+sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-11-17T00:00:00+09:00
+lastUpdated: 2026-12-20T19:00:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -73,6 +73,10 @@ Java와 Bedrock이 함께 플레이할 수 있는 조건과 지원 서버를 구
 건축과 교류를 즐기려면 생활 서버부터 살펴보세요. 재료 수집은 자원 서버, 버전별 월드 탐험은 시즌 서버가 적합합니다. 미니게임 등은 콘텐츠 서버를 확인하세요. 장기 프로젝트를 제안하고 싶다면 콘셉트 서버 안내를 읽어 보세요. 각 서버의 목적과 규칙은 [WIKI 서버 안내](https://asv-wiki.acecore.net/article/other-server/)에 모여 있습니다. 현재 입장 가능한 서버는 Discord 공지에서 확인하세요.
 
 상점과 화폐에 대해서는 [WIKI 화폐 및 마이페이지 안내](https://asv-wiki.acecore.net/article/currency-web/)를 참고하세요. 가격처럼 바뀔 수 있는 조건은 이용 전에 Discord 게시판을 확인하세요.
+
+## 도전해 보고 싶은 코스 찾기
+
+레이스나 파쿠르에 관심이 있다면 [타임 어택 코스 목록(일본어)](/time-attack/)을 열어 보세요. 코스마다 종합 1위 기록과 참가자 수가 표시됩니다. 마음에 드는 코스를 골라 상세 화면에서 다른 참가자들의 기록을 살펴보세요.
 
 ## 동영상으로 서버 분위기 파악하기
 
