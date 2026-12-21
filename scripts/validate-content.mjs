@@ -735,8 +735,10 @@ async function validateCmsConfig() {
   }
   if (
     !adminPage.includes('href="/admin/cms-notice.css"') ||
-    !adminInit.includes('保存すると自動で公開されます') ||
-    !adminInit.includes('通常は数分でサイトに反映されます。') ||
+    !adminInit.includes('原稿の保存時に下書き・予約・即時公開を選べます') ||
+    !adminInit.includes(
+      '下書きもGitHubで公開されます。画像の同時保存は予約できません。',
+    ) ||
     !adminInit.includes('画像の削除は参照確認を伴うPull Request')
   ) {
     fail(scope, 'CMS must explain that saving publishes automatically')

@@ -157,9 +157,9 @@ const noticeClose = document.createElement('button')
 
 notice.className = 'cms-publish-notice'
 notice.setAttribute('aria-label', 'CMSの公開方法')
-noticeTitle.textContent = '保存すると自動で公開されます'
+noticeTitle.textContent = '原稿の保存時に下書き・予約・即時公開を選べます'
 noticeBody.textContent =
-  '通常は数分でサイトに反映されます。画像の削除は参照確認を伴うPull Requestで行います。'
+  '下書きもGitHubで公開されます。画像の同時保存は予約できません。画像の削除は参照確認を伴うPull Requestで行います。'
 noticeClose.className = 'cms-publish-notice__close'
 noticeClose.type = 'button'
 noticeClose.setAttribute('aria-label', '公開方法の案内を閉じる')
