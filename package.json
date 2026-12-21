@@ -22,7 +22,7 @@
     "test:alpha": "node --experimental-strip-types --test tests/alpha-chat.test.mjs tests/alpha-chat-service-adapter.test.mjs tests/alpha-diary-service-adapter.test.mjs tests/alpha-diary-metrics.test.mjs tests/alpha-diary-ui.test.mjs tests/alpha-diary-wait.test.mjs",
     "test:portal-vectorize": "node --experimental-strip-types --test tests/portal-vectorize.test.mjs tests/portal-sync-receipt.test.mjs",
     "test:search": "node --experimental-strip-types --test tests/search-api.test.mjs tests/network-search-contract.test.mjs tests/alpha-search-embedding.test.mjs tests/embedding-policy.test.mjs",
-    "test:cms": "node --experimental-strip-types --import=./scripts/json-module-loader.mjs --test --test-concurrency=1 --test-isolation=none tests/cms-*.test.mjs",
+    "test:cms": "node --experimental-strip-types --import=./scripts/json-module-loader.mjs --test --test-concurrency=1 --test-isolation=none tests/cms-*.test.mjs && node --experimental-test-module-mocks --test publication/queue.test.mjs",
     "test:discord-cta": "node --experimental-strip-types --test tests/discord-cta-metrics.test.mjs",
     "test:content": "node --test tests/content-validation.test.mjs tests/story-source-metadata.test.mjs",
     "test:skin-maker": "node --experimental-strip-types --test tests/skin-maker.test.mjs tests/skin-editor.test.mjs tests/skin-store.test.mjs",

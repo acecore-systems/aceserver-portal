@@ -29,6 +29,14 @@ export async function getGitHubEditor(
   { forceRefresh = false }: { forceRefresh?: boolean } = {},
 ) {
   const id = await getAcecoreGitHubId(request, env)
+  return verifyPublicationEditor(id, env, forceRefresh)
+}
+
+export async function verifyPublicationEditor(
+  id: string,
+  env: CmsEditorEnv,
+  forceRefresh = true,
+) {
   const token = await getGitHubAppToken(env, { forceRefresh })
   const user = await getCurrentGitHubUser(token, id)
 
