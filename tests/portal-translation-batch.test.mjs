@@ -285,3 +285,76 @@ test('PR本文は署名と実ファイルhashを対応づけ、編集を検出�
     /signature/,
   )
 })
+import { createTranslationClients } from '../scripts/openai-translation-batch.mjs'
+import { hashSourceText } from '../scripts/translation-source-contract.mjs'
+test('公開ログにはAPI本文や識別子を出さず障害の種類だけを残す', async () => {
+  const api = createTranslationClients(
+    {
+      GITHUB_REPOSITORY: 'test/site',
+      GITHUB_TOKEN: 'mock',
+      OPENAI_TRANSLATION_API_KEY: 'mock',
+    },
+    async () =>
+      Response.json(
+        {
+          error: {
+            code: 'billing_hard_limit_reached',
+            message: 'private user text',
+          },
+        },
+        { status: 400 },
+      ),
+  )
+  await assert.rejects(api.openai('/batches', { method: 'POST' }), {
+    message: 'Batch API request failed (POST 400, billing-or-quota).',
+  })
+})
+test('400確認後のみ同一ファイルを一度再利用し、結果不明時は再送しない', async () => {
+  const key = 'b'.repeat(64)
+  const input = 'approved'
+  let current = {
+    sha: '1',
+    state: {
+      phases: {
+        translation: { inputHash: hashSourceText(input), fileId: 'file-test' },
+      },
+    },
+  }
+  let posts = 0
+  let file = 'wrong'
+  const store = {
+    async write(k, state, sha) {
+      assert.equal(k, key)
+      if (sha !== current.sha) return null
+      return (current = { sha: '2', state })
+    },
+  }
+  const api = {
+    async openai(path, options) {
+      if (path.startsWith('/batches?'))
+        return Response.json({ data: [], has_more: false })
+      if (path === '/files/file-test/content') return new Response(file)
+      assert.equal(path, '/batches')
+      assert.equal(options.body.input_file_id, 'file-test')
+      posts++
+      throw new Error('lost')
+    },
+  }
+  const invoke = (approved) =>
+    dispatchPhase({
+      api,
+      store,
+      key,
+      current,
+      phase: 'translation',
+      input,
+      confirmedRejection: approved,
+    })
+  assert.equal(await invoke(false), null)
+  await assert.rejects(invoke(true), /differs/)
+  assert.equal(posts, 0)
+  file = input
+  await assert.rejects(invoke(true), /lost/)
+  assert.equal(await invoke(true), null)
+  assert.equal(posts, 1)
+})
