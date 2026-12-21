@@ -40,7 +40,8 @@ function fixture(mode) {
         assert.equal(url, 'https://api.meta.ai/v1/responses')
         const body = JSON.parse(options.body)
         assert.equal(body.model, 'muse-ember-1.1')
-        assert.equal(body.reasoning.effort, 'low')
+        assert.equal(body.reasoning.effort, 'max')
+        assert.equal(body.max_output_tokens, 32768)
         assert.equal(body.background, true)
         assert.equal(body.store, true)
         assert.equal(body.service_tier, undefined)
@@ -152,4 +153,11 @@ test('競合した回収は送信意図を確保した一方だけがPOSTする'
   const results = await Promise.all([dispatchPhase(a), dispatchPhase(a)])
   assert.equal(results.filter(Boolean).length, 1)
   assert.equal(requests.length, 2)
+})
+
+test('旧lowの回収・再開では入力と出力枠を変えない', () => {
+  const old = { ...plan, route: { ...plan.route, effort: 'low' } }
+  const request = JSON.parse(batchRequests(old, tasks.slice(0, 1)))
+  assert.equal(request.body.reasoning.effort, 'low')
+  assert.equal(request.body.max_output_tokens, 6000)
 })

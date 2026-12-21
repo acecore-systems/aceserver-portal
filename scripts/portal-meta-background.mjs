@@ -19,16 +19,16 @@ export function loadMetaRoute() {
   if (
     catalog.schema_version !== 1 ||
     r?.provider !== 'meta' ||
-    r.profile !== 'text.default' ||
+    r.profile !== 'text.background' ||
     r.api_model_id !== model ||
     r.execution_mode !== 'realtime' ||
-    (r.reasoning_effort !== undefined && r.reasoning_effort !== 'low')
+    r.reasoning_effort !== 'max'
   )
     throw new Error('Invalid Portal Meta translation route.')
   return {
     provider: 'meta',
     model,
-    effort: 'low',
+    effort: 'max',
     revision: catalog.policy_revision,
   }
 }
@@ -36,7 +36,7 @@ export function isMetaRoute(route) {
   return (
     route?.provider === 'meta' &&
     route.model === model &&
-    route.effort === 'low'
+    ['max', 'low'].includes(route.effort)
   )
 }
 
@@ -88,7 +88,7 @@ export async function dispatchMeta({ api, store, key, current, phase, input }) {
     if (
       !/^\d+$/u.test(id) ||
       body.model !== model ||
-      body.reasoning?.effort !== 'low' ||
+      body.reasoning?.effort !== current.state.plan.route.effort ||
       body.background !== true ||
       body.store !== true
     )

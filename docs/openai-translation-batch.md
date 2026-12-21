@@ -18,7 +18,7 @@ Portalの翻訳をMeta Model APIへ切り替える設定と、結果の回収・
 
 ### 設定
 
-- Actions secret に META_TRANSLATION_API_KEY を登録する。新規の翻訳・校閲と再試行は portal.translation.background の muse-ember-1.1、reasoning low、[Meta Responses API](https://dev.meta.ai/docs/protocols/responses) の background と store を使用する。日本語の変更箇所と校閲対象はMeta側に保存されるため、非公開情報は含めない。
+- Actions secret に META_TRANSLATION_API_KEY を登録する。新規の翻訳・校閲と再試行は portal.translation.background の muse-ember-1.1、reasoning max、[Meta Responses API](https://dev.meta.ai/docs/protocols/responses) の background と store を使用する。日本語の変更箇所と校閲対象はMeta側に保存されるため、非公開情報は含めない。
 - 回収ワークフローの check_credentials は GET /v1/models/muse-ember-1.1 でモデル閲覧権限だけを確認する。生成テストは行わない。
 - 既存の PORTAL_OPENAI_TRANSLATION_ENABLED は互換性のため翻訳自動化全体の有効化スイッチとして維持する。無効時は新規送信を停止する。鍵不足やエラー時に別事業者へ切り替えない。旧署名済みジョブだけが OPENAI_TRANSLATION_API_KEY を使い、従来のBatchで回収・校閲する。
 

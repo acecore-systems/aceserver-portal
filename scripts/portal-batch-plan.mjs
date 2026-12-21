@@ -24,6 +24,7 @@ const ROUTE = 'portal.translation.batch'
 const MAX_REQUESTS = 80
 const MAX_BYTES = 400_000
 const MAX_OUTPUT = 6000
+const META_MAX_OUTPUT = 32768
 const PHASE_BUDGET_MICRO_USD = 3_000_000
 
 export function loadRoute() {
@@ -175,7 +176,11 @@ export function assertBatchBudget(rows) {
       Buffer.byteLength(JSON.stringify(row.body)) + 1024
     if (inputUpperEstimate > 100_000)
       throw new Error('A translation request exceeds the short-context budget.')
-    estimatedMicroUsd += inputUpperEstimate + MAX_OUTPUT * 5
+    // Meta standard rates, including reasoning tokens. Keep the same phase ceiling.
+    estimatedMicroUsd +=
+      row.body.model === 'muse-ember-1.1'
+        ? Math.ceil(inputUpperEstimate * 0.07 + META_MAX_OUTPUT * 0.35)
+        : inputUpperEstimate + MAX_OUTPUT * 5
   }
   if (estimatedMicroUsd > PHASE_BUDGET_MICRO_USD)
     throw new Error('Portal Batch exceeds the estimated USD 3 phase budget.')
@@ -231,7 +236,10 @@ export function batchRequests(plan, tasks, review) {
               truncation: 'disabled',
               service_tier: 'default',
             }),
-        max_output_tokens: MAX_OUTPUT,
+        max_output_tokens:
+          plan.route.provider === 'meta' && plan.route.effort === 'max'
+            ? META_MAX_OUTPUT
+            : MAX_OUTPUT,
         instructions:
           plan.deltaVersion === 1
             ? instructions +
