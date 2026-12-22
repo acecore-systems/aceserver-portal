@@ -2,9 +2,9 @@
 title: 'Aceserver 초보자 가이드: 포털, 월드 맵, 동영상, WIKI, 접속 문제'
 description: Aceserver가 처음이신가요? 공식 포털, 월드 맵, 동영상, WIKI를 언제 이용하는지와 접속할 수 없을 때 확인할 곳을 안내합니다.
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
+sourceHash: sha256:37d9ac1a01e99c013264fc37dad64939e34a1c0c12fa725bfd290e047d1315d7
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-12-20T19:00:00+09:00
+lastUpdated: 2026-12-21T17:54:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -106,7 +106,9 @@ Java, Bedrock, Switch, 모바일의 멀티플레이 선택지를 먼저 정리�
 
 서버에 들어갈 수 없는 이유는 게임 에디션, 버전, Microsoft 계정, 네트워크, 서버의 현재 안내 등 여러 가지일 수 있습니다. 먼저 [Minecraft 서버에 들어갈 수 없을 때 확인할 사항](/ko/stories/minecraft-server-cannot-join/)에서 기기에 관계없이 적용되는 기본 점검을 해 보세요.
 
-그다음 Aceserver에 대해서는 공식 Discord와 WIKI의 최신 안내를 확인합니다. 접속 주소, 포트, Switch 참가 방법, 점검, 참가 조건은 일반 설명이 아니라 공식 안내를 기준으로 해야 합니다.
+먼저 공식 Discord에서 점검 공지를 확인하고, WIKI의 접속 절차를 지금 보이는 화면과 비교해 보세요. 서버 주소나 포트, Switch 접속 방법, 참가 조건이 예전 영상과 다르다면 공식 Discord와 WIKI의 최신 안내를 따라 주세요.
+
+그래도 접속할 수 없다면 도움을 요청할 때 사용 중인 기기, Java 에디션인지 Bedrock 에디션인지, 어느 단계에서 막혔는지, 화면에 어떤 오류 메시지가 표시되는지 알려 주세요. 화면을 직접 볼 수 없는 사람도 상황을 파악할 수 있습니다.
 
 ![게임 에디션, 버전, 계정, 네트워크를 차례로 확인한 뒤 공식 안내로 돌아가는 블록 스타일 접속 확인 그림](/uploads/stories/aceserver-beginners-guide-connection-check.png)
 
@@ -126,9 +128,3 @@ Java, Bedrock, Switch, 모바일의 멀티플레이 선택지를 먼저 정리�
 예를 들어 마을을 구경하기, 자원을 조금 모으기, 거점 후보지를 찾기, 동영상에서 본 장소를 맵에서 찾아보기 같은 시작 방법이 있습니다. 공식 포털, Discord, WIKI를 즐겨찾기에 저장하면 필요할 때 신뢰할 수 있는 정보로 돌아갈 수 있습니다.
 
 서버에서 플레이하기 전후에는 [알파군의 그림일기](/ko/stories/alpha-diary-guide/)에서 날짜별 기록을 읽을 수도 있습니다. 궁금한 날짜를 직접 고르고 자신만의 속도로 살펴보세요.
-
-## 요약
-
-Aceserver를 처음 플레이한다면 공식 포털에서 전체를 보고, 공식 Discord에서 최신 안내를 확인하고, WIKI의 참가 방법과 규칙을 읽은 뒤 들어가는 흐름을 추천합니다. 월드 맵과 동영상은 가 보고 싶은 장소와 서버 분위기를 알아보는 데 사용할 수 있습니다.
-
-접속 정보와 규칙은 바뀔 수 있습니다. 이 글보다 현재 공식 Discord와 WIKI 안내를 우선하여 안전하게 첫걸음을 시작하세요.

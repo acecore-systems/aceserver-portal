@@ -285,3 +285,140 @@ test('PR本文は署名と実ファイルhashを対応づけ、編集を検出�
     /signature/,
   )
 })
+import { createTranslationClients } from '../scripts/openai-translation-batch.mjs'
+import { hashSourceText } from '../scripts/translation-source-contract.mjs'
+test('公開ログにはAPI本文や識別子を出さず障害の種類だけを残す', async () => {
+  const api = createTranslationClients(
+    {
+      GITHUB_REPOSITORY: 'test/site',
+      GITHUB_TOKEN: 'mock',
+      OPENAI_TRANSLATION_API_KEY: 'mock',
+    },
+    async () =>
+      Response.json(
+        {
+          error: {
+            code: 'billing_hard_limit_reached',
+            message: 'private user text',
+          },
+        },
+        { status: 400 },
+      ),
+  )
+  await assert.rejects(api.openai('/batches', { method: 'POST' }), {
+    message: 'Batch API request failed (POST 400, billing-or-quota).',
+  })
+})
+test('400確認後のみ同一ファイルを一度再利用し、結果不明時は再送しない', async () => {
+  const key = 'b'.repeat(64)
+  const input = 'approved'
+  let current = {
+    sha: '1',
+    state: {
+      phases: {
+        translation: { inputHash: hashSourceText(input), fileId: 'file-test' },
+      },
+    },
+  }
+  let posts = 0
+  let file = 'wrong'
+  const store = {
+    async write(k, state, sha) {
+      assert.equal(k, key)
+      if (sha !== current.sha) return null
+      return (current = { sha: '2', state })
+    },
+  }
+  const api = {
+    async openai(path, options) {
+      if (path.startsWith('/batches?'))
+        return Response.json({ data: [], has_more: false })
+      if (path === '/files/file-test/content') return new Response(file)
+      assert.equal(path, '/batches')
+      assert.equal(options.body.input_file_id, 'file-test')
+      posts++
+      throw new Error('lost')
+    },
+  }
+  const invoke = (approved) =>
+    dispatchPhase({
+      api,
+      store,
+      key,
+      current,
+      phase: 'translation',
+      input,
+      confirmedRejection: approved,
+    })
+  assert.equal(await invoke(false), null)
+  await assert.rejects(invoke(true), /differs/)
+  assert.equal(posts, 0)
+  file = input
+  await assert.rejects(invoke(true), /lost/)
+  assert.equal(await invoke(true), null)
+  assert.equal(posts, 1)
+})
+import { assertBatchBudget } from '../scripts/portal-batch-plan.mjs'
+import {
+  storyGroups,
+  storyNeedsTranslation,
+} from '../scripts/openai-translation-batch.mjs'
+
+test('記事は1本ごとに分け、固定データはまとめ、全体の費用上限を維持', () => {
+  assert.deepEqual(storyGroups(['a', 'b'], ['c', 'd']), [
+    ['a'],
+    ['b'],
+    ['c', 'd'],
+  ])
+  assert.deepEqual(storyGroups([], []), [])
+  assert.throws(
+    () => assertBatchBudget(Array(50).fill({ body: 'a'.repeat(35000) })),
+    /USD 3/,
+  )
+  assert.throws(
+    () => assertBatchBudget(Array(81).fill({ body: 'a' })),
+    /request budget/,
+  )
+})
+test('長文8言語で上限を超えたときだけ旧日本語を省き、既訳と新しい本文は残す', () => {
+  const plan = { route: loadRoute() }
+  const source =
+    '---\ntitle: Title\ndescription: Intro\ntags: [A]\n---\nnew text'
+  const tasks = Array.from({ length: 8 }, (_, i) => ({
+    id: String(i),
+    locale: 'en',
+    source,
+    previous: { body: 'a'.repeat(49000) },
+    translation: 'b'.repeat(2000),
+  }))
+  const input = batchRequests(plan, tasks)
+  assert.ok(Buffer.byteLength(input) <= 400000)
+  const data = JSON.parse(JSON.parse(input.split('\n')[0]).body.input)
+  assert.equal(data.source.body.trim(), 'new text')
+  assert.equal(data.existingTranslation, tasks[0].translation)
+  assert.ok(!Object.hasOwn(data, 'previousSource'))
+  assert.ok(batchRequests(plan, tasks.slice(0, 1)).includes('previousSource'))
+  assert.throws(
+    () =>
+      batchRequests(
+        plan,
+        tasks.map((t) => ({ ...t, translation: 'b'.repeat(55000) })),
+      ),
+    /byte budget/,
+  )
+})
+test('8言語すべてが同じ日本語原本に追従済みの場合だけ再依頼を省く', () => {
+  const path = 'src/content/stories/a.md'
+  const source = 'original'
+  const valid =
+    '---\nsourceHash: sha256:' + hashSourceText(source) + '\n---\ntranslation'
+  const read = (_, f) => (f === path ? source : valid)
+  assert.equal(storyNeedsTranslation(path, 'HEAD', read), false)
+  for (const mismatch of [null, '---\ntitle: old\n---\n' + valid])
+    assert.equal(
+      storyNeedsTranslation(path, 'HEAD', (ref, f) =>
+        f.includes('/en/') ? mismatch : read(ref, f),
+      ),
+      true,
+    )
+})

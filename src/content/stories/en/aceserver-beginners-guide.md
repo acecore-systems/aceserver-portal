@@ -2,9 +2,9 @@
 title: 'Aceserver Beginner Guide: Portal, World Maps, Videos, WIKI, and Connection Help'
 description: New to Aceserver? Learn when to use the official portal, world maps, videos, and WIKI, and where to check if you cannot join.
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
+sourceHash: sha256:37d9ac1a01e99c013264fc37dad64939e34a1c0c12fa725bfd290e047d1315d7
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-12-20T19:00:00+09:00
+lastUpdated: 2026-12-21T17:54:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -106,7 +106,9 @@ If you first want to sort out multiplayer choices for Java, Bedrock, Switch, and
 
 Unable to join can have many causes: your game edition, version, Microsoft account, network, or the server's current guidance. First use [What to Check When You Cannot Join a Minecraft Server](/en/stories/minecraft-server-cannot-join/) for general troubleshooting that applies across devices.
 
-Then check the latest official Discord and WIKI information for Aceserver. Connection destinations, ports, Switch joining steps, maintenance, and requirements must come from official guidance, not a general explanation.
+Check the official Discord for maintenance notices, then compare what you see on your screen with the joining instructions on the WIKI. If an older video shows a different server address, port, way to join on Switch, or entry requirement, follow the latest instructions on Discord and the WIKI.
+
+If you still can’t connect, tell us which device you’re using, whether you play Java or Bedrock Edition, where you got stuck, and the exact error message. That helps someone who can’t see your screen understand what happened.
 
 ![A block-style connection check that reviews game edition, version, account, and network before returning to official guidance](/uploads/stories/aceserver-beginners-guide-connection-check.png)
 
@@ -126,9 +128,3 @@ After you get in, you do not need to start a large build or device right away. R
 For example, tour a town, gather a few resources, look for a possible base location, or find a place you saw in a video on the map. Bookmark the official portal, Discord, and WIKI so you can return to reliable information whenever you need it.
 
 Before or after playing, you can read dated records in [Alpha-kun’s picture diary](/en/stories/alpha-diary-guide/). Choose a date that interests you and explore at your own pace.
-
-## Summary
-
-For a first visit to Aceserver, start with the official portal, check the newest news on the official Discord, then read the WIKI joining guide and rules before entering. Use world maps and videos to find places you want to explore and to understand the server atmosphere.
-
-Connection information and rules can change. Give priority to the current official Discord and WIKI guidance over this article, and take your first step safely.

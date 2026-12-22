@@ -1,10 +1,10 @@
-# PortalのOpenAI Batch翻訳
+# PortalのMeta差分翻訳と旧Batch回収
 
 種類: 手順書
 状態: 有効
 確認日: 未確認
 
-Portalの翻訳をOpenAI Batchへ切り替える設定と、結果の回収・再試行の手順をまとめます。
+Portalの翻訳をMeta Model APIへ切り替える設定と、結果の回収・再試行の手順をまとめます。
 
 ## 目的
 
@@ -18,16 +18,19 @@ Portalの翻訳をOpenAI Batchへ切り替える設定と、結果の回収・�
 
 ### 設定
 
-- PortalのActions secret `OPENAI_TRANSLATION_API_KEY` に、翻訳専用OpenAIプロジェクトのキーを登録する。FilesとBatchの読み書きが必要。既存のPortal Translation Bot Appと `PORTAL_TRANSLATION_CONTRACT_SECRET` を使う。
-- デフォルトブランチから [Collect Portal Translation Batch](../.github/workflows/collect-openai-translation-batch.yml) の資格確認を実行する。FilesとBatchの一覧へGETだけ行い、応答本文やIDをログへ出さない。
-- 資格確認に成功してから、PortalのActions variable `PORTAL_OPENAI_TRANSLATION_ENABLED` を `true` にする。設定前の新規受付は既存Copilotを使う。切替後にOpenAIが利用できない場合は受付ジョブが失敗する。経路の切替前に既存Copilot翻訳PRと回収中のBatchを確認する。
-- 中央配布の `portal.translation.batch` を [ai-model-routerの配布コミット](https://github.com/acecore-systems/ai-model-router/blob/ab307da2d31c0cc6aff81531651b610950eae437/dist/consumers/aceserver-portal.json) に固定している。OpenAI Responses Batchを翻訳・校閲とも GPT-6.2 Sol の medium で実行する。
+- Actions secret に META_TRANSLATION_API_KEY を登録する。新規の翻訳・校閲と再試行は portal.translation.background の muse-ember-1.1、reasoning max、[Meta Responses API](https://dev.meta.ai/docs/protocols/responses) の background と store を使用する。日本語の変更箇所と校閲対象はMeta側に保存されるため、非公開情報は含めない。
+- 回収ワークフローの check_credentials は GET /v1/models/muse-ember-1.1 でモデル閲覧権限だけを確認する。生成テストは行わない。
+- 既存の PORTAL_OPENAI_TRANSLATION_ENABLED は互換性のため翻訳自動化全体の有効化スイッチとして維持する。無効時は新規送信を停止する。鍵不足やエラー時に別事業者へ切り替えない。旧署名済みジョブだけが OPENAI_TRANSLATION_API_KEY を使い、従来のBatchで回収・校閲する。
 
 ### 回収と再試行
 
-毎時17分の定期回収では、軽量ランナーでjournalのツリーを確認する。未処理分のactiveディレクトリが存在しないと確認できた場合だけ本回収を省く。照会失敗時と手動回収時は通常どおり回収する。専用のjournal branchに署名済み受付、Batchと入力ファイルの識別子、処理結果を保存する。完了済み証跡は別ディレクトリに保管する。作成応答を失った場合は元の入力ファイルとmetadataで照合し、追加投入を止めたまま回収する。
+毎時17分の定期回収では、軽量ランナーでjournalのツリーを確認する。未処理分のactiveディレクトリが存在しないと確認できた場合だけ本回収を省く。照会失敗時と手動回収時は通常どおり回収する。専用のjournal branchに署名済み受付と行ごとの送信意図を記録してからPOSTする。応答IDの保存後はGETのみで取得し、モデル、受付、工程、入力ハッシュ、行IDを照合する。HTTP 429の拒否行は手動再試行対象とし、未着手分は次回の回収に回す。通信切断や応答IDの保存失敗で dispatching のままなら追加送信せず、管理画面と受付記録を照合する。rejected_key は旧Batch専用。
 
-期限切れ時に実行済みの行を `custom_id` で保存済み結果から復元する。エラーファイルが明示した `batch_expired` の行のみ、回収ワークフローの `check_credentials` をオフにし、ログに出た `retry_key` を入力して再試行できる。一工程につき一回、最大20行。翻訳・校閲の各投入は最大80行、400 KB、1行あたり最大6,000出力トークン、推定3 USDを上限とする。料金基準は[OpenAIの短文脈Batch価格](https://developers.openai.com/api/docs/pricing)を参照。回収期限は受付後5日。
+新しい受付では、記事の各言語の sourceHash に対応する日本語版を直前の版または最大80件の履歴から探す。見出し・段落・リスト等のMarkdownブロック、タイトル、説明、画像の代替テキスト、タグを照合し、追加・変更した部分だけ翻訳・校閲する。削除だけならAPIを呼ばない。固定ページは引き続きフィールドの差分を使う。既訳の対応を確認できない場合や処理中に対応する翻訳が変更された場合は停止する。
+
+検証失敗・校閲差し戻し・明示的な期限切れや一時的なAPI障害の場合は回収ワークフローで資格確認をオフにし、ログに出た retry_key を指定する。受理済み出力から合格部分を復元し、失敗したフィールドのみ再翻訳・再校閲する。結果がないことが確定した行や件数不一致で対応を判断できない行は行単位とする。校閲APIの失敗は校閲だけを再試行する。各再試行は最大20行で一回まで。応答欠落や重複など受付結果が不明な場合は自動再送しない。旧方式の受付は従来どおり期限切れ行だけ再試行する。
+
+翻訳・校閲の各投入は最大80行、400 KB、1行あたり最大6,000出力トークン、推定3 USDを上限とする。[Metaの料金](https://dev.meta.ai/docs/pricing-rate-limits)よりも保守的な旧単価で上限を判定する。旧料金基準は[OpenAIの短文脈Batch価格](https://developers.openai.com/api/docs/pricing)を参照。回収期限は受付後5日。
 
 校閲を通過した結果は、同じ受付につき1つのDraft PRになる。Portal専用Appの発行元、署名済み原文と変更ファイル、最新ソース、Portal CI、および検証済みheadを通常のマージワークフローで確認する。
 
@@ -42,3 +45,15 @@ Portalの翻訳をOpenAI Batchへ切り替える設定と、結果の回収・�
 ## 参照
 
 該当なし
+
+### 旧OpenAI Batch作成がHTTP 400で拒否された場合
+
+翻訳の作成時にHTTP 400が返ったことをログと受付記録で確認し、原因を確認または切り分けるために再実行の承認を得た場合に限り、回収画面で `check_credentials` をオフにして `rejected_key` に対象の受付キーを指定する。タイムアウトや通信切断など結果が不明な場合は指定しない。期限切れ行の `retry_key` とは併用しない。
+
+既存の署名、原本の版、Batch一覧、保存済み入力ファイルを照合する。一致するBatchがあれば回収し、未登録のときだけ受付記録に試行済みと書き込んでから、同じ入力ファイルを1回だけ再利用する。自動回収では再送しない。診断ログには固定の分類とHTTPステータスだけを出し、APIの生のエラー本文は出さない。
+
+### 複数記事と容量上限
+
+記事は1本ごとに8言語の依頼を作り、固定データは別にまとめる。最初の送信前に受付分を合計して80行・推定3米ドルの上限を確認する。個別ファイルが400 KBを超える場合は翻訳入力から補助資料の旧日本語だけを省く。日本語正本、既訳、校閲入力は切り捨てない。上限内に収まらなければ停止する。
+
+請求・利用枠の拒否が出たら課金設定を確認し、同じ依頼を繰り返さない。別途レビューした8言語の翻訳がmainに反映されている場合は、各ファイルの先頭のsourceHashと日本語原本を照合し、回収時に受付を完了する。引き継ぎ記録に名前が残っているだけで未翻訳とは判断しない。

@@ -1,3 +1,4 @@
+import { storyParts } from './portal-batch-content.mjs'
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -20,10 +21,11 @@ import {
   BATCH_BRANCH,
   BATCH_TITLE,
   batchRequests,
+  assertBatchBudget,
   buildTasks,
   fixedHash,
   hashPublishedFile,
-  loadRoute,
+  META_TITLE,
   MODULE,
   parseOutput,
   signBatchReceipt,
@@ -33,9 +35,23 @@ import {
   fixedSources,
 } from './portal-batch-plan.mjs'
 
+import { collectDelta, deltaRows } from './portal-delta-retry.mjs'
+import {
+  isMetaRoute,
+  loadMetaRoute,
+  dispatchMeta,
+  collectMeta,
+} from './portal-meta-background.mjs'
 const JOURNAL = 'automation/portal-translation-journal'
 const DIR = '.portal-translation-batch'
-const PHASES = ['translation', 'review', 'translation-retry', 'review-retry']
+const PHASES = [
+  'translation',
+  'review',
+  'translation-retry',
+  'review-retry',
+  'review-api-retry',
+  'review-api-retry-retry',
+]
 const TERMINAL = new Set(['failed', 'expired', 'cancelled'])
 const shaPattern = /^[a-f0-9]{40}$/u
 const hashPattern = /^[a-f0-9]{64}$/u
@@ -51,15 +67,56 @@ const toContent = (value) =>
 const fromContent = (value) =>
   JSON.parse(Buffer.from(value, 'base64').toString('utf8'))
 
+// Never include raw provider messages, request data or identifiers in public CI.
+async function providerFailure(response, path, method) {
+  const action =
+    path === '/batches' ? 'Batch' : path === '/files' ? 'File' : 'Provider'
+  const { error } = (await response.json().catch(() => ({}))) ?? {}
+  const values = [error?.code, error?.type, error?.param, error?.message]
+    .filter((v) => typeof v === 'string')
+    .join(' ')
+  const reason =
+    [
+      [
+        /billing|hard.limit|insufficient.quota|credit.balance|funds/i,
+        'billing-or-quota',
+      ],
+      [/enqueued|queue.limit|rate.limit/i, 'queue-limit'],
+      [
+        /model.not.found|model.*access|access.*model|model.*not.*(support|available)|invalid.model/i,
+        'model-access',
+      ],
+      [/service_tier/i, 'service-tier'],
+      [/completion_window/i, 'completion-window'],
+      [/metadata/i, 'metadata'],
+      [/custom_id/i, 'custom-id'],
+      [/input_file|file.*(ready|process|empty|invalid|purpose)/i, 'input-file'],
+      [/jsonl|invalid.json/i, 'jsonl-format'],
+      [/endpoint/i, 'endpoint'],
+      [/permission|scope/i, 'permission'],
+      [/model/i, 'model'],
+    ].find(([pattern]) => pattern.test(values))?.[1] ?? 'unclassified'
+  return new Error(
+    action +
+      ' API request failed (' +
+      method +
+      ' ' +
+      response.status +
+      ', ' +
+      reason +
+      ').',
+  )
+}
+
 export function createTranslationClients(env, fetchImpl = fetch) {
   const repo = env.GITHUB_REPOSITORY
   if (
     !/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/u.test(repo ?? '') ||
     !env.GITHUB_TOKEN ||
-    !env.OPENAI_TRANSLATION_API_KEY
+    !(env.OPENAI_TRANSLATION_API_KEY || env.META_TRANSLATION_API_KEY)
   ) {
     throw new Error(
-      'Portal Batch requires repository automation credentials and a scoped OpenAI key.',
+      'Portal Batch requires repository automation credentials and a scoped provider key.',
     )
   }
   const request = async (
@@ -68,6 +125,7 @@ export function createTranslationClients(env, fetchImpl = fetch) {
     path,
     { method = 'GET', body, statuses = [] } = {},
   ) => {
+    if (!token?.trim()) throw new Error('Missing scoped provider key.')
     const isJson = body !== undefined && !(body instanceof FormData)
     const response = await fetchImpl(base + path, {
       method,
@@ -85,7 +143,9 @@ export function createTranslationClients(env, fetchImpl = fetch) {
       redirect: 'error',
       signal: AbortSignal.timeout(30_000),
     })
-    if (!response.ok && !statuses.includes(response.status))
+    if (!response.ok && !statuses.includes(response.status)) {
+      if (base === 'https://api.openai.com/v1')
+        throw await providerFailure(response, path, method)
       throw new Error(
         'Translation API request failed (' +
           method +
@@ -93,6 +153,7 @@ export function createTranslationClients(env, fetchImpl = fetch) {
           response.status +
           ').',
       )
+    }
     return response
   }
   return {
@@ -101,6 +162,14 @@ export function createTranslationClients(env, fetchImpl = fetch) {
       request(
         'https://api.github.com/repos/' + repo,
         env.GITHUB_TOKEN,
+        path,
+        options,
+      ),
+    metaEnabled: Boolean(env.META_TRANSLATION_API_KEY?.trim()),
+    meta: (path, options) =>
+      request(
+        'https://api.meta.ai/v1',
+        env.META_TRANSLATION_API_KEY,
         path,
         options,
       ),
@@ -221,7 +290,9 @@ function assertPlan(receipt, key, env, repo) {
     !Array.isArray(plan.paths) ||
     plan.paths.length === 0 ||
     typeof plan.route?.model !== 'string' ||
-    plan.route.effort !== 'medium' ||
+    !(isMetaRoute(plan.route)
+      ? plan.deltaVersion === 1
+      : plan.route.provider === undefined && plan.route.effort === 'medium') ||
     !Array.isArray(plan.sourceVersions) ||
     plan.sourceVersions.length !== plan.paths.length ||
     !plan.sourceVersions.every((version) => shaPattern.test(version)) ||
@@ -264,10 +335,17 @@ async function locateBatch(api, key, phase, fileId) {
         batch.metadata?.portal_phase === phase &&
         batch.input_file_id === fileId,
     )
+    if (
+      data.some(
+        (batch) => batch.input_file_id === fileId && !result.includes(batch),
+      )
+    )
+      throw new Error('Batch file has conflicting metadata.')
     if (result.length > 1)
       throw new Error('Provider returned duplicate Batch IDs.')
     if (result.length) return result[0]
-    if (!more) return null
+    if (more === false) return null
+    if (more !== true) break
     if (!last || last === after) break
     after = last
   }
@@ -310,7 +388,13 @@ export async function dispatchPhase({
   current,
   phase,
   input,
+  confirmedRejection = false,
 }) {
+  if (isMetaRoute(current.state.plan?.route)) {
+    if (!api.metaEnabled || confirmedRejection)
+      throw new Error('Meta credentials unavailable or incompatible recovery.')
+    return dispatchMeta({ api, store, key, current, phase, input })
+  }
   const operation = current.state.phases[phase]
   if (operation?.id) return current
   const inputHash = hashSourceText(input)
@@ -329,6 +413,23 @@ export async function dispatchPhase({
     if (!/^file[-_][A-Za-z0-9_-]+$/u.test(operation.fileId))
       throw new Error('Saved Batch input identity is invalid.')
     const found = await locateBatch(api, key, phase, operation.fileId)
+    if (
+      !found &&
+      confirmedRejection &&
+      phase === 'translation' &&
+      !operation.recoveryAttempted
+    ) {
+      const file = await readBatchFile(api, operation.fileId)
+      if (hashSourceText(file) !== inputHash)
+        throw new Error('Saved Batch file differs from the approved input.')
+      const claim = await save({
+        fileId: operation.fileId,
+        recoveryAttempted: true,
+      })
+      if (!claim) return null
+      current = claim
+      return create(operation.fileId)
+    }
     if (!found) {
       console.log(
         'Batch creation outcome is uncertain; awaiting reconciliation without resending.',
@@ -366,20 +467,23 @@ export async function dispatchPhase({
   const claimed = await save({ fileId: upload.id })
   if (!claimed) return null
   current = claimed
-  const result = await (
-    await api.openai('/batches', {
-      method: 'POST',
-      body: {
-        input_file_id: upload.id,
-        endpoint,
-        completion_window: '24h',
-        metadata: { portal_plan: key, portal_phase: phase },
-      },
-    })
-  ).json()
-  if (!/^batch_[A-Za-z0-9_-]+$/u.test(result.id ?? ''))
-    throw new Error('Provider returned an invalid Batch ID.')
-  return save({ fileId: upload.id, id: result.id })
+  return create(upload.id)
+  async function create(fileId) {
+    const result = await (
+      await api.openai('/batches', {
+        method: 'POST',
+        body: {
+          input_file_id: fileId,
+          endpoint,
+          completion_window: '24h',
+          metadata: { portal_plan: key, portal_phase: phase },
+        },
+      })
+    ).json()
+    if (!/^batch_[A-Za-z0-9_-]+$/u.test(result.id ?? ''))
+      throw new Error('Provider returned an invalid Batch ID.')
+    return save({ fileId, id: result.id })
+  }
 }
 
 async function readBatchFile(api, id) {
@@ -388,7 +492,16 @@ async function readBatchFile(api, id) {
   return (await api.openai('/files/' + id + '/content')).text()
 }
 
-async function phaseOutput(api, key, phase, operation, tasks, route) {
+async function phaseOutput(
+  api,
+  key,
+  phase,
+  operation,
+  tasks,
+  route,
+  delta = false,
+) {
+  if (isMetaRoute(route)) return collectMeta(api, key, phase, operation, tasks)
   if (!/^batch_[A-Za-z0-9_-]+$/u.test(operation.id))
     throw new Error('Invalid saved Batch ID.')
   const result = await (await api.openai('/batches/' + operation.id)).json()
@@ -407,6 +520,12 @@ async function phaseOutput(api, key, phase, operation, tasks, route) {
   const raw = result.output_file_id
     ? await readBatchFile(api, result.output_file_id)
     : ''
+  if (delta) {
+    const errors = result.error_file_id
+      ? await readBatchFile(api, result.error_file_id)
+      : ''
+    return deltaRows(raw + '\n' + errors, tasks, route.model)
+  }
   const output = parseOutput(raw, tasks, route.model, { partial })
   if (!partial) return { output, expired: false }
   const candidates = tasks.filter(
@@ -535,10 +654,40 @@ async function legacyOwnsSource(api, contract, secret) {
     )
   })
 }
+export function storyNeedsTranslation(
+  path,
+  checkout,
+  read = readSourceFileAtCommit,
+) {
+  if (!path.startsWith('src/content/stories/')) return false
+  const source = read(checkout, path)
+  const name = path.split('/').at(-1)
+  return TRANSLATED_LOCALES.some((locale) => {
+    const translated = read(
+      checkout,
+      'src/content/stories/' + locale + '/' + name,
+    )
+    return source === null
+      ? translated !== null
+      : !translated
+          ?.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/u)?.[1]
+          .split(/\r?\n/u)
+          .includes('sourceHash: sha256:' + hashSourceText(source))
+  })
+}
+
+export function storyGroups(stories, fixed) {
+  return [...stories.map((path) => [path]), ...(fixed.length ? [fixed] : [])]
+}
+
 async function submit({ api, store, env }) {
   const task = resolveTranslationTask()
   if (!task) return
-  const route = loadRoute()
+  if (!api.metaEnabled)
+    throw new Error(
+      'Missing Meta translation credential. No fallback permitted.',
+    )
+  const route = loadMetaRoute()
   const { repository, headSha } = task
   const checkout = mainSha()
   const translations = task.changedFiles.some(
@@ -547,20 +696,9 @@ async function submit({ api, store, env }) {
     ? await loadFixedTranslations(readSourceFileAtCommit(checkout, MODULE))
     : null
   const currentFixedHash = translations ? fixedHash(checkout) : null
-  const pendingStories = task.changedFiles.filter((path) => {
-    if (!path.startsWith('src/content/stories/')) return false
-    const source = readSourceFileAtCommit(checkout, path)
-    const name = path.split('/').at(-1)
-    return TRANSLATED_LOCALES.some((locale) => {
-      const translated = readSourceFileAtCommit(
-        checkout,
-        'src/content/stories/' + locale + '/' + name,
-      )
-      return source === null
-        ? translated !== null
-        : !translated?.includes('sourceHash: sha256:' + hashSourceText(source))
-    })
-  })
+  const pendingStories = task.changedFiles.filter((path) =>
+    storyNeedsTranslation(path, checkout),
+  )
   const translatedFixedHashes = new Set(
     Object.values(translations ?? {}).map(({ sourceHash }) => sourceHash),
   )
@@ -597,74 +735,131 @@ async function submit({ api, store, env }) {
         readSourceFileAtCommit(headSha, path),
     )
   }
-  const changedFiles = [...pendingStories, ...pendingFixed]
-  if (!changedFiles.length) return
+  const groups = storyGroups(pendingStories, pendingFixed)
+  if (!groups.length) return
   const base = task.baseSha ?? git('rev-parse', headSha + '^')
   git('merge-base', '--is-ancestor', base, headSha)
-  const contract = createTranslationSourceContract({
-    repository,
-    sourceCommit: headSha,
-    changedFiles,
-    readSourceFile: (path) => readSourceFileAtCommit(headSha, path),
-    nonce: Buffer.from(headSha.slice(0, 32), 'hex').toString('base64url'),
-  })
-  const plan = {
-    repository,
-    base,
-    sourceVersions: contract.sources.map(({ path }) =>
-      git('log', '-1', '--format=%H', headSha, '--', path),
-    ),
-    fixedBase,
-    head: headSha,
-    paths: contract.sources.map(({ path }) => path),
-    fixedHash: changedFiles.some(
-      (path) => !path.startsWith('src/content/stories/'),
-    )
-      ? fixedHash(headSha)
-      : null,
-    route,
-    marker: formatTranslationSourceMarker(contract, {
-      secret: env.PORTAL_TRANSLATION_CONTRACT_SECRET,
-    }),
+  const prepared = []
+  for (const changedFiles of groups) {
+    const work = await prepare(changedFiles)
+    if (work) prepared.push(work)
   }
-  if (
-    !isCurrent(plan, contract) ||
-    (await legacyOwnsSource(
-      api,
-      contract,
+  // Check the full submission before the first write or billable operation.
+  assertBatchBudget(
+    prepared.flatMap(({ input }) =>
+      input
+        ? input
+            .trim()
+            .split('\n')
+            .map((line) => JSON.parse(line))
+        : [],
+    ),
+  )
+  for (const work of prepared) await dispatch(work)
+
+  async function prepare(changedFiles) {
+    const storyBases = {}
+    const story = changedFiles[0]
+    if (
+      story.startsWith('src/content/stories/') &&
+      readSourceFileAtCommit(headSha, story) !== null
+    ) {
+      const pending = new Map()
+      for (const locale of TRANSLATED_LOCALES) {
+        const text = readSourceFileAtCommit(
+          headSha,
+          story.replace('/stories/', '/stories/' + locale + '/'),
+        )
+        if (text) pending.set(locale, storyParts(text).fields.sourceHash)
+      }
+      for (const sha of [
+        headSha,
+        base,
+        ...git('log', '-n', '80', '--format=%H', headSha, '--', story).split(
+          '\n',
+        ),
+      ]) {
+        if (!pending.size) break
+        const source = readSourceFileAtCommit(sha, story)
+        if (!source) continue
+        const hash = 'sha256:' + hashSourceText(source)
+        for (const [locale, want] of pending)
+          if (hash === want) {
+            storyBases[locale] = sha
+            pending.delete(locale)
+          }
+      }
+    }
+    const contract = createTranslationSourceContract({
+      repository,
+      sourceCommit: headSha,
+      changedFiles,
+      readSourceFile: (path) => readSourceFileAtCommit(headSha, path),
+      nonce: Buffer.from(headSha.slice(0, 32), 'hex').toString('base64url'),
+    })
+    const plan = {
+      deltaVersion: 1,
+      storyBases,
+      repository,
+      base,
+      sourceVersions: contract.sources.map(({ path }) =>
+        git('log', '-1', '--format=%H', headSha, '--', path),
+      ),
+      fixedBase: changedFiles === pendingFixed ? fixedBase : null,
+      head: headSha,
+      paths: contract.sources.map(({ path }) => path),
+      fixedHash: changedFiles.some(
+        (path) => !path.startsWith('src/content/stories/'),
+      )
+        ? fixedHash(headSha)
+        : null,
+      route,
+      marker: formatTranslationSourceMarker(contract, {
+        secret: env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+      }),
+    }
+    if (
+      !isCurrent(plan, contract) ||
+      (await legacyOwnsSource(
+        api,
+        contract,
+        env.PORTAL_TRANSLATION_CONTRACT_SECRET,
+      ))
+    )
+      return
+    const tasks = await buildTasks(plan)
+    const input = batchRequests(plan, tasks)
+    const key = workKey(plan, contract)
+    const approval = signBatchReceipt(
+      { plan },
       env.PORTAL_TRANSLATION_CONTRACT_SECRET,
-    ))
-  )
-    return
-  const tasks = await buildTasks(plan)
-  const input = batchRequests(plan, tasks)
-  const key = workKey(plan, contract)
-  const approval = signBatchReceipt(
-    { plan },
-    env.PORTAL_TRANSLATION_CONTRACT_SECRET,
-  )
-  let current = await store.read(key)
-  if (!current)
-    current = await store.write(key, {
-      plan,
-      approval,
-      phases: {},
-      acceptedAt: new Date().toISOString(),
-    })
-  if (
-    current &&
-    input &&
-    current.state.approval === approval &&
-    !current.state.disposition
-  )
-    await dispatchPhase({
-      api,
-      store,
-      current,
-      key,
-      phase: 'translation',
-      input,
-    })
+    )
+    return { key, plan, approval, input }
+  }
+  async function dispatch({ key, plan, approval, input }) {
+    let current = await store.read(key)
+    if (!current)
+      current = await store.write(key, {
+        plan,
+        approval,
+        phases: {},
+        acceptedAt: new Date().toISOString(),
+      })
+    if (
+      current &&
+      input &&
+      current.state.approval === approval &&
+      !current.state.disposition
+    )
+      await dispatchPhase({
+        api,
+        store,
+        current,
+        key,
+        phase: 'translation',
+        input,
+      })
+  }
 }
 
 function publicationFiles(files, commit) {
@@ -762,13 +957,25 @@ export async function publish({ api, env, key, plan, state, files }) {
       key,
       head,
       route: plan.route,
-      phases: state.phases,
+      phases: isMetaRoute(plan.route)
+        ? Object.fromEntries(
+            Object.entries(state.phases).map(([phase, op]) => [
+              phase,
+              {
+                inputHash: op.inputHash,
+                count: Object.keys(op.entries).length,
+              },
+            ]),
+          )
+        : state.phases,
       files: hashes,
     },
     env.PORTAL_TRANSLATION_CONTRACT_SECRET,
   )
   const body = [
-    'OpenAI Batchで翻訳と校閲を行いました。',
+    isMetaRoute(plan.route)
+      ? 'Meta Model APIで差分翻訳と校閲を行いました。'
+      : 'OpenAI Batchで翻訳と校閲を行いました。',
     '',
     'translation-source-sha:' + plan.head,
     plan.marker,
@@ -776,18 +983,32 @@ export async function publish({ api, env, key, plan, state, files }) {
   ].join('\n')
   await api.github('/pulls', {
     method: 'POST',
-    body: { title: BATCH_TITLE, body, head: branch, base: 'main', draft: true },
+    body: {
+      title: isMetaRoute(plan.route) ? META_TITLE : BATCH_TITLE,
+      body,
+      head: branch,
+      base: 'main',
+      draft: true,
+    },
   })
 }
 
-async function collectOne({ api, store, env, key, retry }) {
+async function collectOne({ api, store, env, key, retry, recovery }) {
   let current = await store.read(key)
   if (!current) return
   if (current.state.disposition) return store.removeArchived(key)
   const contract = assertPlan(current.state, key, env, api.repo)
   const { plan } = current.state
+  if (isMetaRoute(plan.route) && !api.metaEnabled)
+    throw new Error('Missing Meta translation credential.')
   const finish = (disposition) => store.finish(key, current, disposition)
   if (!isCurrent(plan, contract)) return finish('stale')
+  // A reviewed translation may already have landed via a separate PR.
+  if (plan.paths.every((path) => path.startsWith('src/content/stories/'))) {
+    const checkout = mainSha()
+    if (!plan.paths.some((path) => storyNeedsTranslation(path, checkout)))
+      return finish('already-translated')
+  }
   if (
     await legacyOwnsSource(
       api,
@@ -801,20 +1022,57 @@ async function collectOne({ api, store, env, key, retry }) {
     throw new Error('Translation exceeded the collection window.')
   }
   const tasks = await buildTasks(plan)
+  if (
+    plan.deltaVersion === 1 &&
+    tasks.some(
+      (t) =>
+        t.target &&
+        readSourceFileAtCommit(mainSha(), t.target) !==
+          readSourceFileAtCommit(plan.head, t.target),
+    )
+  )
+    return finish('stale')
   const translationInput = batchRequests(plan, tasks)
-  let translated = {}
-  if (translationInput) {
-    const result = await completePhase({
+  if (recovery) {
+    const op = current.state.phases.translation
+    if (!translationInput || !op?.fileId || op.id || op.recoveryAttempted)
+      throw new Error('Not eligible for rejected Batch recovery.')
+    return dispatchPhase({
       api,
       store,
       key,
       current,
       phase: 'translation',
       input: translationInput,
-      tasks,
-      route: plan.route,
-      retry,
+      confirmedRejection: true,
     })
+  }
+  let translated = {}
+  if (translationInput) {
+    const result =
+      plan.deltaVersion === 1
+        ? await collectDelta({
+            api,
+            store,
+            key,
+            current,
+            plan,
+            tasks,
+            retry,
+            dispatchPhase,
+            phaseOutput,
+          })
+        : await completePhase({
+            api,
+            store,
+            key,
+            current,
+            phase: 'translation',
+            input: translationInput,
+            tasks,
+            route: plan.route,
+            retry,
+          })
     if (!result) return
     current = result.current
     translated = result.output
@@ -832,7 +1090,7 @@ async function collectOne({ api, store, env, key, retry }) {
       await writeFixedTranslations(previous, fixed, plan.fixedHash),
     )
   }
-  if (translationInput) {
+  if (translationInput && plan.deltaVersion !== 1) {
     const input = batchRequests(plan, tasks, translated)
     const result = await completePhase({
       api,
@@ -886,12 +1144,24 @@ export async function run(command, env = process.env) {
   if (command === 'submit') return submit({ api, store, env })
   if (command === 'collect') {
     const retry = env.PORTAL_TRANSLATION_RETRY_KEY || null
+    const recovery = env.PORTAL_CONFIRMED_REJECTION_KEY || null
+    if (
+      recovery &&
+      (env.GITHUB_EVENT_NAME !== 'workflow_dispatch' ||
+        retry ||
+        !hashPattern.test(recovery))
+    )
+      throw new Error('Invalid rejection recovery request.')
     if (retry && !hashPattern.test(retry))
       throw new Error('Invalid manual retry key.')
     let failed = 0
-    for (const key of retry ? [retry] : await store.keys()) {
+    for (const key of recovery
+      ? [recovery]
+      : retry
+        ? [retry]
+        : await store.keys()) {
       try {
-        await collectOne({ api, store, env, key, retry })
+        await collectOne({ api, store, env, key, retry, recovery })
       } catch (error) {
         failed += 1
         console.error(key.slice(0, 12) + ': ' + error.message)

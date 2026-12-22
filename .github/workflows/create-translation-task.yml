@@ -34,7 +34,7 @@ permissions:
 
 jobs:
   create-translation-task:
-    if: vars.PORTAL_OPENAI_TRANSLATION_ENABLED != 'true' || inputs.dry_run
+    if: inputs.dry_run
     runs-on: ubuntu-latest
 
     steps:
@@ -50,7 +50,6 @@ jobs:
 
       - name: Create translation PR task
         env:
-          COPILOT_AGENT_TOKEN: ${{ secrets.COPILOT_AGENT_TOKEN }}
           PORTAL_TRANSLATION_CONTRACT_SECRET: ${{ secrets.PORTAL_TRANSLATION_CONTRACT_SECRET }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -92,9 +91,9 @@ jobs:
 
       - run: npm ci
 
-      - name: Submit translation Batch
+      - name: Submit Meta background translations
         env:
-          OPENAI_TRANSLATION_API_KEY: ${{ secrets.OPENAI_TRANSLATION_API_KEY }}
+          META_TRANSLATION_API_KEY: ${{ secrets.META_TRANSLATION_API_KEY }}
           PORTAL_TRANSLATION_CONTRACT_SECRET: ${{ secrets.PORTAL_TRANSLATION_CONTRACT_SECRET }}
           GITHUB_TOKEN: ${{ steps.app.outputs.token }}
           GITHUB_EVENT_BEFORE: ${{ github.event.before }}

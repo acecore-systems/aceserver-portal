@@ -139,3 +139,7 @@ Voyageの検索クエリ・文書同期・同期プローブでは、`config/ai-
 - Production secrets: `CMS_GITHUB_APP_CLIENT_ID`、`CMS_GITHUB_APP_CLIENT_SECRET`、`CMS_GITHUB_APP_INSTALLATION_ID`、`CMS_OAUTH_STATE_SECRET`。Previewには設定しません。
 
 移行の本番切替条件と旧認証へのロールバックは [AcecoreID管理ログイン移行](docs/acecoreid-admin-migration.md) を参照してください。旧OAuthの説明が残る運用資料より、この移行手順を優先します。
+
+## CMS の下書きと予約公開
+
+通常の保存は即時公開です。管理画面の「下書き・公開予約」から、日本時間で公開開始を指定できます。[操作と本番の有効化手順](publication/README.md)を参照してください。

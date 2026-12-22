@@ -2,9 +2,9 @@
 title: 'Aceserver 新手指南：Portal、世界地图、视频、WIKI 与连接问题'
 description: 第一次来到 Aceserver？了解何时使用官方 Portal、世界地图、视频和 WIKI，以及无法加入时应查看哪里。
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
+sourceHash: sha256:37d9ac1a01e99c013264fc37dad64939e34a1c0c12fa725bfd290e047d1315d7
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-12-20T19:00:00+09:00
+lastUpdated: 2026-12-21T17:54:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -106,7 +106,9 @@ Portal 是最新信息的入口，并不是记住连接细节的地方。连接�
 
 无法加入可能由游戏版本、版本号、Microsoft 帐户、网络或服务器当前说明等多种原因造成。请先阅读[无法加入 Minecraft 服务器时的检查方法](/zh-cn/stories/minecraft-server-cannot-join/)，进行适用于各种设备的基本排查。
 
-之后再确认 Aceserver 的官方 Discord 和 WIKI 最新说明。连接地址、端口、Switch 加入步骤、维护和参加条件必须以官方说明为准，而不是通用文章。
+接下来，先在官方 Discord 查看维护公告，再对照 WIKI 上的加入步骤，看看自己的屏幕显示到了哪一步。如果旧视频里的服务器地址、端口、Switch 加入方式或参加条件与最新说明不一致，请以官方 Discord 和 WIKI 的最新说明为准。
+
+如果还是连不上，求助时请说明你使用的设备、玩的是 Java 版还是基岩版、卡在哪一步，以及屏幕上的报错原文。这样，即使对方看不到你的屏幕，也能了解情况。
 
 ![依次确认游戏版本类型、客户端版本、帐户和网络后再查看官方说明的方块风格连接检查图](/uploads/stories/aceserver-beginners-guide-connection-check.png)
 
@@ -126,9 +128,3 @@ Portal 是最新信息的入口，并不是记住连接细节的地方。连接�
 例如参观城镇、收集一点资源、寻找基地候选地点，或在地图上寻找视频里看到的地方。收藏官方 Portal、Discord 和 WIKI，遇到问题时就能回到可靠信息。
 
 游玩前后，也可以通过[阿尔法君的绘画日记](/zh-cn/stories/alpha-diary-guide/)阅读不同日期的记录。自己选择感兴趣的日期，按照自己的节奏探索。
-
-## 总结
-
-第一次来到 Aceserver 时，先从官方 Portal 开始，在官方 Discord 查看最新信息，再阅读 WIKI 的参加方法和规则后进入游戏。世界地图和视频可以帮助你找到想探索的地方，并了解服务器的氛围。
-
-连接信息和规则可能变化。请优先使用当前官方 Discord 和 WIKI 的说明，安全地开始你的第一步。

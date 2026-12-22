@@ -16,6 +16,7 @@ import {
 } from './portal-batch-fixed.mjs'
 
 export const MODULE = 'src/i18n/translations.ts'
+export const META_TITLE = '[翻訳] Aceserver PortalのMeta差分翻訳'
 export const BATCH_TITLE = '[翻訳] Aceserver PortalのOpenAI Batch翻訳'
 export const BATCH_BRANCH = 'automation/portal-translation/'
 const STORY = 'src/content/stories/'
@@ -23,6 +24,7 @@ const ROUTE = 'portal.translation.batch'
 const MAX_REQUESTS = 80
 const MAX_BYTES = 400_000
 const MAX_OUTPUT = 6000
+const META_MAX_OUTPUT = 32768
 const PHASE_BUDGET_MICRO_USD = 3_000_000
 
 export function loadRoute() {
@@ -78,6 +80,9 @@ export function fixedHash(commit, read = readSourceFileAtCommit) {
   return 'sha256:' + hashSourceText(text)
 }
 
+import { planStoryDelta } from './portal-delta.mjs'
+import { storyParts } from './portal-batch-content.mjs'
+
 export async function buildTasks(plan, read = readSourceFileAtCommit) {
   const tasks = []
   const translations = plan.fixedHash
@@ -93,6 +98,29 @@ export async function buildTasks(plan, read = readSourceFileAtCommit) {
       const slug = path.slice(STORY.length, -3)
       for (const locale of TRANSLATED_LOCALES) {
         const target = STORY + locale + '/' + slug + '.md'
+        if (plan.deltaVersion === 1 && source !== null) {
+          const translation = read(plan.head, target)
+          const hash = translation && storyParts(translation).fields.sourceHash
+          if (hash === 'sha256:' + hashSourceText(source)) continue
+          const base = plan.storyBases?.[locale]
+          const delta = planStoryDelta(
+            source,
+            base ? read(base, path) : previous,
+            translation,
+            slug,
+            locale,
+          )
+          tasks.push({
+            id: String(tasks.length),
+            locale,
+            source,
+            target,
+            slug,
+            delta,
+            fields: delta.fields,
+          })
+          continue
+        }
         tasks.push({
           id: String(tasks.length),
           target,
@@ -139,6 +167,28 @@ function format(properties) {
   }
 }
 
+export function assertBatchBudget(rows) {
+  // Sol Batch short-context rates: USD 1/M input, USD 5/M output.
+  // Use serialized UTF-8 bytes plus framing headroom as a conservative input estimate.
+  let estimatedMicroUsd = 0
+  for (const row of rows) {
+    const inputUpperEstimate =
+      Buffer.byteLength(JSON.stringify(row.body)) + 1024
+    if (inputUpperEstimate > 100_000)
+      throw new Error('A translation request exceeds the short-context budget.')
+    // Meta standard rates, including reasoning tokens. Keep the same phase ceiling.
+    estimatedMicroUsd +=
+      row.body.model === 'muse-ember-1.1'
+        ? Math.ceil(inputUpperEstimate * 0.07 + META_MAX_OUTPUT * 0.35)
+        : inputUpperEstimate + MAX_OUTPUT * 5
+  }
+  if (estimatedMicroUsd > PHASE_BUDGET_MICRO_USD)
+    throw new Error('Portal Batch exceeds the estimated USD 3 phase budget.')
+
+  if (rows.length > MAX_REQUESTS)
+    throw new Error('Portal Batch exceeds its request budget.')
+}
+
 export function batchRequests(plan, tasks, review) {
   const rows = tasks.filter(requiresInference).map((task) => {
     const source = task.fields ?? storyPayload(task.source)
@@ -151,7 +201,14 @@ export function batchRequests(plan, tasks, review) {
           ]),
         )
     const formatProperties = review
-      ? { verdict: { type: 'string', enum: ['pass', 'reject'] } }
+      ? plan.deltaVersion === 1
+        ? {
+            verdicts: {
+              type: 'array',
+              items: { type: 'string', enum: ['pass', 'reject'] },
+            },
+          }
+        : { verdict: { type: 'string', enum: ['pass', 'reject'] } }
       : task.fields
         ? { values: stringList }
         : storyFields
@@ -171,30 +228,43 @@ export function batchRequests(plan, tasks, review) {
       body: {
         model: plan.route.model,
         reasoning: { effort: plan.route.effort },
-        store: false,
-        background: false,
-        truncation: 'disabled',
-        service_tier: 'default',
-        max_output_tokens: MAX_OUTPUT,
-        instructions,
+        ...(plan.route.provider === 'meta'
+          ? { store: true, background: true }
+          : {
+              store: false,
+              background: false,
+              truncation: 'disabled',
+              service_tier: 'default',
+            }),
+        max_output_tokens:
+          plan.route.provider === 'meta' && plan.route.effort === 'max'
+            ? META_MAX_OUTPUT
+            : MAX_OUTPUT,
+        instructions:
+          plan.deltaVersion === 1
+            ? instructions +
+              (review
+                ? ' Return one verdict per field in source order.'
+                : ' Return one value per field. Preserve each Markdown block as a single block with identical link destinations.')
+            : instructions,
         input: JSON.stringify(data),
         text: { format: format(formatProperties) },
       },
     }
   })
-  // Sol Batch short-context rates: USD 1/M input, USD 5/M output.
-  // Use serialized UTF-8 bytes plus framing headroom as a conservative input estimate.
-  let estimatedMicroUsd = 0
-  for (const row of rows) {
-    const inputUpperEstimate =
-      Buffer.byteLength(JSON.stringify(row.body)) + 1024
-    if (inputUpperEstimate > 100_000)
-      throw new Error('A translation request exceeds the short-context budget.')
-    estimatedMicroUsd += inputUpperEstimate + MAX_OUTPUT * 5
-  }
-  if (estimatedMicroUsd > PHASE_BUDGET_MICRO_USD)
-    throw new Error('Portal Batch exceeds the estimated USD 3 phase budget.')
   const input = rows.map((row) => JSON.stringify(row)).join('\n') + '\n'
+  // Only redundant historical context may be omitted. Never truncate the source,
+  // existing translation or review. Keep prior accepted inputs byte-identical.
+  if (
+    !review &&
+    Buffer.byteLength(input) > MAX_BYTES &&
+    tasks.some((t) => t.previous != null && !t.fields)
+  )
+    return batchRequests(
+      plan,
+      tasks.map((task) => ({ ...task, previous: undefined })),
+    )
+  assertBatchBudget(rows)
   if (rows.length > MAX_REQUESTS || Buffer.byteLength(input) > MAX_BYTES)
     throw new Error('Portal Batch exceeds its request or byte budget.')
   return rows.length ? input : null
@@ -253,7 +323,17 @@ export function translatedChanges(tasks, output, baseline) {
   const stories = new Map()
   for (const task of tasks) {
     const result = output[task.id]
-    if (task.fields) {
+    if (task.delta) {
+      stories.set(
+        task.target,
+        buildTranslatedStory(
+          task.source,
+          task.delta.fill(result?.values ?? []),
+          task.slug,
+          task.locale,
+        ),
+      )
+    } else if (task.fields) {
       const locale = baseline[task.locale]
       if (!fixed.has(task.locale)) fixed.set(task.locale, {})
       const values = fixed.get(task.locale)

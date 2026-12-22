@@ -2,9 +2,9 @@
 title: 'Guide du débutant Aceserver : portail, cartes, vidéos, WIKI et connexion'
 description: Vous découvrez Aceserver ? Apprenez quand utiliser le portail officiel, les cartes, les vidéos et le WIKI, et où vérifier si vous ne pouvez pas rejoindre le serveur.
 translationOf: aceserver-beginners-guide
-sourceHash: sha256:9d98fc4392dd4af9dff0e8cbd2028e8822c5faef63f22b536c6e5bce766c9107
+sourceHash: sha256:37d9ac1a01e99c013264fc37dad64939e34a1c0c12fa725bfd290e047d1315d7
 date: 2026-08-09T10:00:00+09:00
-lastUpdated: 2026-12-20T19:00:00+09:00
+lastUpdated: 2026-12-21T17:54:00+09:00
 tags:
   - Minecraft
   - Aceserver
@@ -106,7 +106,9 @@ Si vous souhaitez d'abord organiser les choix multijoueurs pour Java, Bedrock, S
 
 L'impossibilité de rejoindre peut avoir plusieurs causes : édition du jeu, version, compte Microsoft, réseau ou informations actuelles du serveur. Commencez par [Ce qu'il faut vérifier lorsqu'on ne peut pas rejoindre un serveur Minecraft](/fr/stories/minecraft-server-cannot-join/) pour effectuer les vérifications générales valables sur tous les appareils.
 
-Vérifiez ensuite les informations actuelles du Discord officiel et du WIKI pour Aceserver. Destinations de connexion, ports, étapes Switch, maintenance et conditions doivent provenir des informations officielles, pas d'une explication générale.
+Consultez les annonces de maintenance sur le Discord officiel, puis comparez les étapes du WIKI avec ce qui s’affiche à l’écran. Si une ancienne vidéo indique une autre adresse de serveur, un autre port, une autre procédure sur Switch ou des conditions d’accès différentes, suivez les consignes les plus récentes du Discord officiel et du WIKI.
+
+Si vous ne parvenez toujours pas à vous connecter, précisez dans votre demande d’aide quel appareil vous utilisez, si vous jouez à l’édition Java ou Bedrock, à quelle étape vous bloquez et quel message d’erreur s’affiche. Les personnes qui ne voient pas votre écran pourront ainsi comprendre la situation.
 
 ![Vérification de connexion en style blocs qui examine l'édition du jeu, la version, le compte et le réseau avant de revenir aux informations officielles](/uploads/stories/aceserver-beginners-guide-connection-check.png)
 
@@ -126,9 +128,3 @@ Une fois entré, vous n'avez pas besoin de commencer immédiatement une grande c
 Par exemple, visitez une ville, récoltez quelques ressources, cherchez un emplacement de base ou trouvez sur la carte un lieu vu dans une vidéo. Enregistrez le portail officiel, Discord et le WIKI pour retrouver des informations fiables quand vous en aurez besoin.
 
 Avant ou après avoir joué, vous pouvez lire les récits datés dans le [journal illustré d’Alpha-kun](/fr/stories/alpha-diary-guide/). Choisissez une date qui vous intrigue et avancez à votre rythme.
-
-## Résumé
-
-Pour une première visite sur Aceserver, commencez par le portail officiel, vérifiez les dernières nouvelles sur le Discord officiel et lisez le guide de participation et les règles du WIKI avant d'entrer. Les cartes et les vidéos vous aident à trouver des lieux à explorer et à comprendre l'ambiance du serveur.
-
-Les informations de connexion et les règles peuvent changer. Donnez priorité au Discord officiel et au WIKI actuels plutôt qu'à cet article, puis faites votre premier pas en sécurité.
