@@ -75,6 +75,41 @@ test('CMS初期化は許可済みの認証診断だけをHTTP status付きで表
   const recovery = appended.find((node) => node.tagName === 'form')
   assert.equal(recovery.method, 'post')
   assert.equal(recovery.action, '/admin/api/refresh-session')
+  const description = appended.find(
+    (node) =>
+      node.tagName === 'p' &&
+      node.textContent ===
+        '更新しても解決しない場合は、すべてのAcecoreサービスからログアウトしてから、もう一度AcecoreIDでログインしてください。',
+  )
+  const logout = appended.find((node) => node.tagName === 'a')
+  assert.equal(
+    logout.href,
+    'https://acecore.cloudflareaccess.com/cdn-cgi/access/logout',
+  )
+  assert.equal(logout.textContent, 'すべてのAcecoreサービスからログアウト')
+  assert.equal(logout.rel, 'noreferrer')
+  assert.equal(logout.target, undefined)
+  assert.ok(appended.indexOf(recovery) < appended.indexOf(description))
+  assert.ok(appended.indexOf(description) < appended.indexOf(logout))
+})
+
+test('CMS初期化は再ログインを求めない502ではフォームもログアウトリンクも出さない', async () => {
+  const { appended, cmsCalls } = await runAdminInit(
+    Response.json(
+      { code: 'CMS_AUTH_IDENTITY_UNAVAILABLE', message: 'server detail' },
+      { status: 502 },
+    ),
+  )
+
+  assert.equal(
+    appended.some((node) => node.tagName === 'form'),
+    false,
+  )
+  assert.equal(
+    appended.some((node) => node.tagName === 'a'),
+    false,
+  )
+  assert.deepEqual(cmsCalls, [])
 })
 
 test('CMS初期化はリポジトリ編集権限なしを固定codeで表示する', async () => {
