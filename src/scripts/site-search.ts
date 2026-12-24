@@ -1,3 +1,4 @@
+import { matchHistoryHeadlines } from '../lib/match-history-headlines.ts'
 import {
   getSafePublicPathname,
   normalizeNetworkSearchResults,
@@ -50,11 +51,15 @@ async function runSearch(root: HTMLElement) {
 
   status.textContent = root.dataset.loading || ''
 
-  const semanticResults = await loadSemanticResults(query, locale)
+  const chapters = matchHistoryHeadlines(
+    JSON.parse(root.dataset.history || '[]'),
+    query,
+  )
+  const semanticResults = await loadSemanticResults(query, locale, chapters)
   const localResults =
     semanticResults.length > 0
       ? semanticResults
-      : await loadPagefindResults(query)
+      : await loadPagefindResults(query, chapters)
 
   appendResults(localList, localResults)
   if (localResults.length > 0) {
@@ -70,6 +75,7 @@ async function runSearch(root: HTMLElement) {
 async function loadSemanticResults(
   query: string,
   locale: string,
+  chapters: SearchResult[],
 ): Promise<SearchResult[]> {
   const controller = new AbortController()
   const timeout = window.setTimeout(
@@ -90,7 +96,7 @@ async function loadSemanticResults(
     })
     if (!response.ok) return []
 
-    return normalizeLocalResults(await response.json())
+    return normalizeLocalResults(await response.json(), chapters)
   } catch {
     return []
   } finally {
@@ -98,7 +104,10 @@ async function loadSemanticResults(
   }
 }
 
-async function loadPagefindResults(query: string): Promise<SearchResult[]> {
+async function loadPagefindResults(
+  query: string,
+  chapters: SearchResult[],
+): Promise<SearchResult[]> {
   try {
     const pagefind = await withTimeout(
       import(/* @vite-ignore */ PAGEFIND_MODULE_URL),
@@ -116,9 +125,15 @@ async function loadPagefindResults(query: string): Promise<SearchResult[]> {
         ),
     )
 
-    return entries
+    const results = entries
       .map((entry, index) => normalizePagefindResult(entry, index + 1))
       .filter((entry): entry is SearchResult => entry !== null)
+    if (!chapters.length) return results
+    const path = chapters[0].url.split('#')[0]
+    return [
+      ...chapters,
+      ...results.filter((entry) => entry.url !== path),
+    ].slice(0, MAX_RESULT_COUNT)
   } catch {
     return []
   }
@@ -167,7 +182,10 @@ async function loadNetworkResults(root: HTMLElement, query: string) {
   }
 }
 
-function normalizeLocalResults(payload: unknown): SearchResult[] {
+function normalizeLocalResults(
+  payload: unknown,
+  chapters: SearchResult[],
+): SearchResult[] {
   if (
     !isRecord(payload) ||
     payload.ok !== true ||
@@ -181,7 +199,10 @@ function normalizeLocalResults(payload: unknown): SearchResult[] {
   const seenUrls = new Set<string>()
 
   for (const value of payload.results) {
-    const result = normalizeLocalResult(value, results.length + 1)
+    // Only accept fragment links generated from this locale's public chapters.
+    const chapter =
+      isRecord(value) && chapters.find((entry) => entry.url === value.url)
+    const result = chapter || normalizeLocalResult(value, results.length + 1)
     if (!result || seenUrls.has(result.url)) continue
 
     seenUrls.add(result.url)

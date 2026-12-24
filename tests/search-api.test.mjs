@@ -158,6 +158,37 @@ test('returns only safe local Portal results from Vectorize retrieval', async ()
   assert.match(response.headers.get('X-Search-Request-Id'), /^[\da-f-]{36}$/u)
 })
 
+test('links to the original incident and later notice when semantic retrieval is empty', async () => {
+  const search = async (query, locale) => {
+    const response = await onRequestPost(
+      { request: createRequest({ query, locale }), env: createConfiguredEnv() },
+      async () => [],
+    )
+    assert.equal(response.status, 200)
+    return (await response.json()).results
+  }
+
+  const results = await search('枝豆事件', 'ja')
+  assert.deepEqual(
+    results.map((entry) => entry.url),
+    [
+      '/contributors/#chapter-2024-03-21-crisis',
+      '/contributors/#chapter-2026-08-09-crisis',
+    ],
+  )
+  assert.match(results[0].title, /枝豆事件/u)
+  assert.match(results[0].excerpt, /^2024-03-21 .*アズカバン/u)
+  assert.deepEqual(
+    results.map((entry) => entry.rank),
+    [1, 2],
+  )
+  assert.deepEqual(await search('枝豆事件', 'en'), [])
+  assert.equal(
+    (await search('EDAMAME', 'en'))[0].url,
+    '/en/contributors/#chapter-2024-03-21-crisis',
+  )
+})
+
 test('returns an empty successful result when Vectorize has no effective match', async () => {
   const response = await onRequestPost(
     {
@@ -268,6 +299,9 @@ test('permits the central related-search request and keeps Pagefind files noinde
     'utf8',
   )
 
+  const scripts = headers.match(/script-src [^;]+/u)[0]
+  assert.match(scripts, /'wasm-unsafe-eval'/u)
+  assert.doesNotMatch(scripts, /'unsafe-eval'/u)
   assert.match(headers, /connect-src 'self' https:\/\/acecore\.net/u)
   assert.match(headers, /\/pagefind\/\*\r?\n  X-Robots-Tag: noindex/u)
 })
