@@ -46,6 +46,21 @@ for (const locale of [
     const path = `/${prefix}contributors/`
     const homeNodes = [...elements(home)]
     const contributorNodes = [...elements(doc)]
+    const search = parse(
+      await readFile(`dist/${prefix}search/index.html`, 'utf8'),
+    )
+    const searchRoot = [...elements(search)].find((el) =>
+      has(el, 'data-site-search'),
+    )
+    const chapters = JSON.parse(attr(searchRoot, 'data-history'))
+    assert.ok(chapters.length > 0)
+    for (const { url } of chapters) {
+      assert.ok(url.startsWith(path + '#chapter-'))
+      assert.ok(
+        contributorNodes.some((el) => attr(el, 'id') === url.split('#')[1]),
+        url,
+      )
+    }
     for (const menu of ['desktop-nav', 'mobile-nav']) {
       const homeNav = homeNodes.find((el) => hasClass(el, menu))
       const pageNav = contributorNodes.find((el) => hasClass(el, menu))
