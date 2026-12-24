@@ -15,6 +15,23 @@ test('Japanese archive preserves roles and sources and consolidates public label
     readFileSync('dist/history-knowledge.json', 'utf8'),
   )
   assert.equal(published.schema, 1)
+  const notice = events.find((e) => e.anchor === 'chapter-2024-03-21-crisis')
+  const discussion = events.find(
+    (e) => e.anchor === 'chapter-2024-03-23-discussion',
+  )
+  assert.match(notice.summary, /アズカバン.*OP権限.*謝罪.*破棄/)
+  assert.match(discussion.summary, /参加者.*メインサーバー.*見解を待つ/)
+  assert.ok(
+    notice.sources.some((url) =>
+      url.endsWith('/774152638450237460/1220393873814065176'),
+    ),
+  )
+  assert.ok(
+    discussion.sources.some((url) =>
+      url.endsWith('/1221015548985475112/1221018116713349201'),
+    ),
+  )
+  assert.deepEqual([...notice.people, ...discussion.people], [])
   assert.deepEqual(published.groups, groups)
   assert.deepEqual(
     published.events,

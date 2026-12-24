@@ -1,14 +1,73 @@
 import type { Locale } from '../i18n/config'
 export type Chapter = {
   date: string
-  type: 'team' | 'crisis' | 'rebuild' | 'memory'
+  type: 'team' | 'crisis' | 'rebuild' | 'memory' | 'discussion'
   teamChange?: boolean
+  incidentRelated?: boolean
   headline?: Record<Locale, string>
   names: string
   sources: string[]
   text: Record<Locale, string>
 }
 export const chapters: Chapter[] = [
+  {
+    date: '2020-12-02',
+    type: 'crisis',
+    names: '',
+    sources: ['783671476573437954', '783892915407028234', '783892991911002123'],
+    headline: {
+      ja: 'モブが消え、丸一日分の作業が巻き戻る',
+      en: 'Mobs vanish and a day’s work is lost',
+      'zh-cn': '生物消失，一天的进度被回档',
+      ko: '몹 실종과 하루치 작업 손실',
+      fr: 'Disparition des créatures et perte d’une journée de travail',
+      de: 'Kreaturen verschwinden, ein Tag Arbeit geht verloren',
+      es: 'Desaparecen los mobs y se pierde un día de trabajo',
+      pt: 'Criaturas somem e um dia de trabalho se perde',
+      ru: 'Исчезли мобы, пропал целый день работы',
+    },
+    text: {
+      ja: '夜、広い範囲でモブが姿を消した。運営は参加を一時停止し、バックアップからワールドを復元した。翌日、12月2日に進めた作業が失われたと発表。建物やアイテムを個別に復元するため、Discordの「失われた成果」チャンネルで相談を受け付けた。',
+      en: 'That evening, mobs vanished across a large area. Staff paused access and restored a backup. The next day they reported that the work done on December 2 was gone. Players could request help recovering individual builds and items in a Discord channel called 失われた成果 (Lost work).',
+      'zh-cn':
+        '当晚，大范围的生物突然消失。管理团队暂停玩家进入，并用备份恢复了世界。第二天，团队宣布 12 月 2 日的进度已丢失，玩家可以在 Discord 的「失われた成果」（丢失的成果）频道申请恢复建筑和物品。',
+      ko: '저녁에 넓은 지역에서 몹이 사라졌다. 운영진은 접속을 막고 백업으로 월드를 복원했다. 이튿날 12월 2일 작업이 사라졌다고 알리고, 디스코드의 「失われた成果」(잃어버린 성과) 채널에서 건축물과 아이템 복구 요청을 받았다.',
+      fr: 'Ce soir-là, les créatures ont disparu sur une vaste zone. L’équipe a suspendu les connexions et restauré une sauvegarde. Le lendemain, elle a annoncé la perte du travail du 2 décembre. Un salon Discord, 失われた成果 (Travail perdu), accueillait les demandes de restauration de constructions et d’objets.',
+      de: 'Am Abend verschwanden in weiten Teilen der Welt die Kreaturen. Das Team sperrte den Zugang und spielte eine Sicherung ein. Am nächsten Tag meldete es den Verlust der Arbeit vom 2. Dezember. Im Discord-Kanal 失われた成果 (Verlorene Arbeit) konnte man um die Wiederherstellung einzelner Bauten und Gegenstände bitten.',
+      es: 'Esa noche desaparecieron los mobs de una zona extensa. El equipo suspendió el acceso y restauró una copia de seguridad. Al día siguiente anunció que se había perdido el trabajo del 2 de diciembre. El canal de Discord 失われた成果 (Trabajo perdido) recibió solicitudes para recuperar construcciones y objetos.',
+      pt: 'Naquela noite, as criaturas sumiram de uma grande área. A equipe suspendeu o acesso e restaurou um backup. No dia seguinte, informou que o trabalho de 2 de dezembro havia se perdido. O canal 失われた成果 (Trabalho perdido) no Discord recebeu pedidos de recuperação de construções e itens.',
+      ru: 'Вечером на большой территории исчезли мобы. Администрация закрыла доступ и восстановила мир из резервной копии. На следующий день она сообщила, что работа за 2 декабря пропала. В канале Discord 失われた成果 («Потерянные результаты») принимали заявки на восстановление построек и предметов.',
+    },
+  },
+  {
+    date: '2020-12-07',
+    type: 'crisis',
+    names: '',
+    sources: ['785411400872230922', '785442724844142634'],
+    headline: {
+      ja: 'DoS攻撃でサーバーが一時停止',
+      en: 'A DoS attack takes the server offline',
+      'zh-cn': 'DoS 攻击导致服务器暂停运行',
+      ko: 'DoS 공격으로 서버 일시 중단',
+      fr: 'Arrêt du serveur après une attaque par déni de service',
+      de: 'Serverausfall nach DoS-Angriff',
+      es: 'Una denegación de servicio interrumpe el servidor',
+      pt: 'Ataque de negação de serviço interrompe o servidor',
+      ru: 'Остановка сервера из-за DoS-атаки',
+    },
+    text: {
+      ja: '16時44分、運営はDoS攻撃でサーバーが停止したと知らせた。約2時間後、被害の確認と修繕のため、ログインできるのは運営だけになっていた。',
+      en: 'At 16:44, staff reported that a denial-of-service attack had taken the server offline. About two hours later, only staff could log in to assess the damage and make repairs.',
+      'zh-cn':
+        '16:44，管理团队通报服务器因拒绝服务攻击而停机。约两小时后，仅管理人员可以登录检查受损情况并进行修复。',
+      ko: '16시 44분, 운영진은 서비스 거부 공격으로 서버가 멈췄다고 알렸다. 약 두 시간 뒤에는 피해 확인과 복구를 위해 운영진만 접속할 수 있었다.',
+      fr: 'À 16 h 44, l’équipe a annoncé qu’une attaque par déni de service avait mis le serveur hors ligne. Environ deux heures plus tard, seule l’équipe pouvait se connecter pour évaluer les dégâts et intervenir.',
+      de: 'Um 16:44 Uhr meldete das Team einen Serverausfall durch einen DoS-Angriff. Rund zwei Stunden später konnte sich nur das Team anmelden, um Schäden zu prüfen und zu beheben.',
+      es: 'A las 16:44, el equipo anunció que el servidor había caído por un ataque de denegación de servicio. Unas dos horas después, solo el equipo podía entrar para evaluar y reparar los daños.',
+      pt: 'Às 16h44, a equipe informou que um ataque de negação de serviço havia tirado o servidor do ar. Cerca de duas horas depois, só a equipe podia entrar para avaliar e reparar os danos.',
+      ru: 'В 16:44 администрация сообщила об остановке сервера из-за DoS-атаки. Примерно через два часа доступ был только у администрации для оценки ущерба и ремонта.',
+    },
+  },
   {
     date: '2020-12-21',
     type: 'team',
@@ -76,6 +135,17 @@ export const chapters: Chapter[] = [
   {
     date: '2021-09-10',
     type: 'crisis',
+    headline: {
+      ja: 'ワールド破壊と無差別BAN',
+      en: 'World damage and random bans',
+      'zh-cn': '世界遭破坏，玩家被随机封禁',
+      ko: '월드 파괴와 무작위 이용 정지',
+      fr: 'Monde endommagé et bannissements aléatoires',
+      de: 'Zerstörungen und willkürliche Sperren',
+      es: 'Daños en el mundo y bloqueos al azar',
+      pt: 'Danos ao mundo e banimentos aleatórios',
+      ru: 'Разрушения в мире и случайные блокировки',
+    },
     names: 'てぃあ',
     sources: ['885744143253524521', '885761722000998400'],
     text: {
@@ -110,8 +180,48 @@ export const chapters: Chapter[] = [
     },
   },
   {
+    date: '2022-02-21',
+    type: 'crisis',
+    names: '',
+    sources: ['945244519811674132', '945249631120539648', '945265376235765780'],
+    headline: {
+      ja: '攻撃を受け、仮設ロビーで再開',
+      en: 'A temporary lobby after an attack',
+      'zh-cn': '遭到攻击后启用临时大厅',
+      ko: '공격 이후 임시 로비로 서버 재개',
+      fr: 'Un accueil provisoire après une attaque',
+      de: 'Nach dem Angriff geht es mit einer Übergangslobby weiter',
+      es: 'Un vestíbulo provisional tras el ataque',
+      pt: 'Um lobby provisório após o ataque',
+      ru: 'Временное лобби после атаки',
+    },
+    text: {
+      ja: '18時4分、運営が攻撃によるサーバー停止を告知。復旧作業中はログインを控えるよう呼びかけた。19時27分、参加者を迎えられるようになったのは仮設のロビーだった。',
+      en: 'At 18:04, staff announced that an attack had forced the server offline. They asked players to stay out while repairs were underway. At 19:27, a temporary lobby was ready to welcome players back.',
+      'zh-cn':
+        '18:04，管理团队宣布服务器因攻击而暂停运行，请玩家在修复期间暂时不要登录。19:27，临时大厅已经可以迎接玩家回来了。',
+      ko: '18시 4분, 운영진은 공격으로 서버가 멈췄다고 알리고 복구 중에는 접속하지 말아 달라고 부탁했다. 19시 27분, 임시 로비에서 다시 이용자를 맞았다.',
+      fr: 'À 18 h 04, l’équipe a annoncé l’arrêt du serveur à la suite d’une attaque et demandé de ne pas se connecter pendant les réparations. À 19 h 27, un hall provisoire pouvait de nouveau accueillir les joueurs.',
+      de: 'Um 18:04 Uhr meldete das Team einen Angriff und die Abschaltung des Servers. Während der Reparaturen sollten alle offline bleiben. Um 19:27 Uhr stand eine provisorische Lobby für die Rückkehr bereit.',
+      es: 'A las 18:04, el equipo anunció el cierre por un ataque y pidió que nadie entrara durante las reparaciones. A las 19:27, un vestíbulo provisional ya podía recibir a los jugadores.',
+      pt: 'Às 18h04, a equipe anunciou a interrupção do servidor por um ataque e pediu que ninguém entrasse durante os reparos. Às 19h27, um lobby provisório já podia receber os jogadores.',
+      ru: 'В 18:04 администрация сообщила об остановке сервера из-за атаки и попросила не заходить до конца ремонта. В 19:27 игроков уже могло принять временное лобби.',
+    },
+  },
+  {
     date: '2022-05-30',
     type: 'crisis',
+    headline: {
+      ja: '大規模な荒らしでサーバー閉鎖',
+      en: 'Widespread griefing shuts down the server',
+      'zh-cn': '大规模恶意破坏导致停服',
+      ko: '대규모 테러로 서버 폐쇄',
+      fr: 'Fermeture après des destructions massives',
+      de: 'Server nach massiver Zerstörung geschlossen',
+      es: 'Cierre por vandalismo a gran escala',
+      pt: 'Servidor fechado após vandalismo em massa',
+      ru: 'Закрытие сервера после массового гриферства',
+    },
     names: 'はっ · taka8621',
     sources: ['980566159323709511', '980767069870125107', '980790895026774036'],
     text: {
@@ -130,6 +240,7 @@ export const chapters: Chapter[] = [
   {
     date: '2022-06-02',
     type: 'rebuild',
+    incidentRelated: true,
     names: '株式会社帝王 · Moon',
     sources: [
       '882222021617012756/981710489690210364',
@@ -163,6 +274,7 @@ export const chapters: Chapter[] = [
   {
     date: '2022-06-04',
     type: 'rebuild',
+    incidentRelated: true,
     names: 'edamameRex_java · taiyaki5190 · YM',
     sources: [
       '982599800375623740/982604466471718982',
@@ -196,6 +308,18 @@ export const chapters: Chapter[] = [
   {
     date: '2022-06-16',
     type: 'rebuild',
+    incidentRelated: true,
+    headline: {
+      ja: '旧ワールドの地形を手作業で修復',
+      en: 'Restoring the old terrain by hand',
+      'zh-cn': '手工修复旧世界的地形',
+      ko: '옛 월드의 지형을 수작업으로 복구하다',
+      fr: 'Le terrain de l’ancien monde restauré à la main',
+      de: 'Die alte Landschaft von Hand ausbessern',
+      es: 'Reparar a mano el terreno del mundo anterior',
+      pt: 'O terreno do mundo antigo é reparado à mão',
+      ru: 'Ландшафт старого мира восстанавливают вручную',
+    },
     names: 'はっ · KITUNEKO',
     sources: ['981569443622699049', '986984729729458186'],
     text: {
@@ -214,6 +338,7 @@ export const chapters: Chapter[] = [
   {
     date: '2022-07-23',
     type: 'team',
+    incidentRelated: true,
     headline: {
       ja: '再開を託された運営代行',
       en: 'Acting administrator for reopening',
@@ -243,6 +368,18 @@ export const chapters: Chapter[] = [
   {
     date: '2022-07-23',
     type: 'rebuild',
+    incidentRelated: true,
+    headline: {
+      ja: '新しいサバイバル鯖を一部公開',
+      en: 'Part of the new survival server opens',
+      'zh-cn': '新生存服部分开放',
+      ko: '새 서바이벌 서버 일부 개방',
+      fr: 'Ouverture partielle du nouveau serveur de survie',
+      de: 'Der neue Survival-Server öffnet teilweise',
+      es: 'Abre parte del nuevo servidor de supervivencia',
+      pt: 'Abertura parcial do novo servidor de sobrevivência',
+      ru: 'Частичное открытие нового сервера выживания',
+    },
     names: '21:00 · KOTA-SAN',
     sources: ['1000325092275920896'],
     text: {
@@ -324,6 +461,40 @@ export const chapters: Chapter[] = [
     },
   },
   {
+    date: '2023-05-05',
+    type: 'crisis',
+    names: '',
+    sources: [
+      '1104058089755394048',
+      '1104058746663084053',
+      '1107315105961607268',
+      '1110428802380742696',
+    ],
+    headline: {
+      ja: '深夜の退避呼びかけとサーバー停止',
+      en: 'Players asked to leave late at night',
+      'zh-cn': '深夜紧急通知玩家退出服务器',
+      ko: '한밤중의 긴급 퇴장 안내와 서버 중단',
+      fr: 'Consigne de déconnexion en pleine nuit',
+      de: 'Kurz vor Mitternacht sollen alle den Server verlassen',
+      es: 'Aviso de salida antes de medianoche',
+      pt: 'Pedido de saída pouco antes da meia-noite',
+      ru: 'Просьба выйти с сервера перед полуночью',
+    },
+    text: {
+      ja: '23時52分、運営はサーバーが攻撃を受けていると知らせ、プレイ中の人にもすぐに退出するよう呼びかけた。3分後に停止を発表。5月14日の起動はテスト用で、23日には再開に伴い、休止中の新規参加者に付けていたDiscordの仮ロールを外した。',
+      en: 'At 23:52, staff alerted players to an attack and asked everyone online to leave immediately. Three minutes later they announced a shutdown. The May 14 startup was for tests. By May 23 the server had reopened and staff removed the temporary Discord role for newcomers.',
+      'zh-cn':
+        '23:52，管理团队通报服务器遭到攻击，要求在线玩家立即退出。三分钟后，团队宣布停服。5 月 14 日的启动仅用于测试。到 23 日，服务器已重新开放，团队撤下了停服期间给新成员的临时 Discord 身份组。',
+      ko: '23시 52분, 운영진은 공격 소식을 전하며 접속 중인 이용자에게 바로 나가 달라고 요청했다. 3분 뒤 서버 중단을 알렸다. 5월 14일에는 테스트를 위해 서버를 켰다. 23일에는 서버가 다시 열려 신규 참여자에게 부여한 임시 디스코드 역할을 해제했다.',
+      fr: 'À 23 h 52, l’équipe a signalé une attaque et demandé aux joueurs en ligne de quitter le serveur immédiatement. Trois minutes plus tard, elle annonçait sa fermeture. Le 14 mai, le démarrage servait aux tests. Le 23, le serveur avait rouvert et l’équipe a retiré le rôle Discord provisoire des nouveaux venus.',
+      de: 'Um 23:52 Uhr meldete das Team einen Angriff und bat alle im Spiel, den Server sofort zu verlassen. Drei Minuten später kündigte es die Abschaltung an. Am 14. Mai startete der Server zu Testzwecken. Am 23. Mai war er wieder offen und das Team entfernte die vorläufige Discord-Rolle für Neulinge.',
+      es: 'A las 23:52, el equipo avisó de un ataque y pidió a los jugadores conectados que salieran de inmediato. Tres minutos después anunció el cierre. El 14 de mayo se arrancó el servidor para hacer pruebas. El día 23 ya había reabierto y el equipo retiró el rol temporal de Discord para los recién llegados.',
+      pt: 'Às 23h52, a equipe avisou que o servidor estava sob ataque e pediu que todos saíssem imediatamente. Três minutos depois, anunciou a suspensão. Em 14 de maio, o servidor foi ligado para testes. No dia 23, já havia reaberto e a equipe removeu o cargo temporário dos novatos no Discord.',
+      ru: 'В 23:52 администрация сообщила об атаке и попросила игроков немедленно выйти. Через три минуты объявили об отключении сервера. 14 мая его запустили для тестов. К 23 мая сервер снова открылся, и у новичков сняли временную роль в Discord.',
+    },
+  },
+  {
     date: '2023-09-12',
     type: 'team',
     names: 'あすたん · たか',
@@ -338,6 +509,41 @@ export const chapters: Chapter[] = [
       es: 'あすたん entró en la administración y たか se encargó de los sistemas.',
       pt: 'あすたん entrou na administração e たか assumiu os sistemas.',
       ru: 'あすたん вошёл в администрацию, а たか занялся системами.',
+    },
+  },
+  {
+    date: '2023-10-08',
+    type: 'rebuild',
+    incidentRelated: true,
+    names: '',
+    sources: [
+      '1159810605801295953',
+      '1160107635861884979',
+      '1160223371582242826',
+      '773171457487929344/1160333190330851339',
+    ],
+    headline: {
+      ja: '旧メインワールドに戻れる2週間',
+      en: 'Two weeks back in the old world',
+      'zh-cn': '重返旧主世界的两周',
+      ko: '옛 메인 월드로 돌아간 2주',
+      fr: 'Deux semaines dans l’ancien monde',
+      de: 'Zwei Wochen zurück in der alten Welt',
+      es: 'Dos semanas de vuelta en el mundo anterior',
+      pt: 'Duas semanas de volta ao mundo antigo',
+      ru: 'Две недели в старом мире',
+    },
+    text: {
+      ja: '前年5月の荒らしで閉じた旧メインワールドが、2週間限定で再び開いた。クリエイティブモードで街を見て回ると、当時のアイテムが残るチェストもあった。中心部で復旧したチェストは空だった。',
+      en: 'The old main world, closed after the griefing in May 2022, reopened for two weeks. Players exploring in Creative mode could still find items in some chests. The restored chests near the center were empty.',
+      'zh-cn':
+        '因上一年 5 月的恶意破坏而关闭的旧主世界重新开放两周。玩家可以用创造模式游览城镇。有些箱子里还留着当年的物品，中心区修复过的箱子却是空的。',
+      ko: '전년도 5월 테러로 문을 닫았던 옛 메인 월드가 2주간 다시 열렸다. 크리에이티브 모드로 마을을 돌아보면 옛 물건이 든 상자도 있었다. 중심부에서 복구한 상자는 비어 있었다.',
+      fr: 'Fermé après les dégradations de mai 2022, l’ancien monde principal a rouvert pour deux semaines. En mode Créatif, on pouvait y retrouver des coffres avec leurs objets d’époque. Ceux restaurés près du centre étaient vides.',
+      de: 'Nach der Zerstörung im Mai 2022 war die alte Hauptwelt geschlossen worden. Jetzt öffnete sie für zwei Wochen im Kreativmodus. Manche Truhen enthielten noch die alten Gegenstände. Die wiederhergestellten Truhen im Zentrum waren leer.',
+      es: 'El antiguo mundo principal, cerrado tras los destrozos de mayo de 2022, reabrió durante dos semanas. Al recorrer la ciudad en modo creativo todavía se podían encontrar objetos en algunos cofres. Los cofres restaurados del centro estaban vacíos.',
+      pt: 'O antigo mundo principal, fechado após o vandalismo de maio de 2022, reabriu por duas semanas. Ao explorar a cidade no modo criativo, ainda era possível encontrar itens em alguns baús. Os baús restaurados no centro estavam vazios.',
+      ru: 'Старый основной мир, закрытый после гриферства в мае 2022 года, вновь открыли на две недели. Гуляя по городу в творческом режиме, можно было найти сундуки со старыми вещами. Восстановленные сундуки в центре были пусты.',
     },
   },
   {
@@ -370,6 +576,35 @@ export const chapters: Chapter[] = [
     },
   },
   {
+    date: '2024-03-21',
+    type: 'crisis',
+    names: '',
+    sources: ['1167394770281320509', '1220393873814065176'],
+    headline: {
+      ja: 'アズカバンでのOP権限付与騒動',
+      en: 'Operator privileges on Azkaban',
+      'zh-cn': '阿兹卡班的管理员权限风波',
+      ko: '아즈카반의 OP 권한 부여 논란',
+      fr: 'Polémique sur les droits d’opérateur à Azkaban',
+      de: 'Streit um OP-Rechte auf Azkaban',
+      es: 'Polémica por los permisos de operador en Azkaban',
+      pt: 'Polêmica sobre permissões de operador em Azkaban',
+      ru: 'Спор о правах оператора в Азкабане',
+    },
+    text: {
+      ja: '別サーバー「アズカバン」で手に入る特殊アイテムは、メインサーバーでも一部の効果を発揮した。3月21日、運営はアズカバンで一部の参加者に、管理用コマンドを使えるOP権限やクリエイティブモードを与えた。翌日午前0時29分、運営はこの対応を謝罪し、そこで得たアイテムを破棄するよう呼びかけた。',
+      en: 'Some effects of special items from Azkaban, a separate server, also worked on the main server. On March 21, staff gave some players on Azkaban operator privileges for administrative commands or access to Creative mode. At 00:29 the following day, staff apologized and asked players to discard the items they had obtained that way.',
+      'zh-cn':
+        '阿兹卡班是一个独立的服务器，在那里获得的特殊物品有些效果在主服也能生效。3 月 21 日，管理团队向阿兹卡班的部分玩家授予了能使用管理指令的 OP 权限或创造模式权限。次日凌晨 0:29，团队为此道歉，并请玩家丢弃由此获得的物品。',
+      ko: '별도 서버인 아즈카반에서 얻은 특수 아이템은 메인 서버에서도 일부 효과가 발동했다. 3월 21일, 운영진은 아즈카반에서 일부 이용자에게 관리 명령어를 쓸 수 있는 OP 권한이나 크리에이티브 모드를 부여했다. 다음 날 0시 29분, 운영진은 이 조치에 대해 사과하고 그렇게 얻은 아이템을 버려 달라고 요청했다.',
+      fr: 'Certains effets des objets spéciaux d’Azkaban, un serveur distinct, fonctionnaient aussi sur le serveur principal. Le 21 mars, l’équipe a accordé à certains joueurs d’Azkaban des droits d’opérateur donnant accès aux commandes d’administration ou le mode Créatif. Le lendemain à 0 h 29, elle a présenté ses excuses et demandé de jeter les objets obtenus de cette façon.',
+      de: 'Einige Effekte besonderer Gegenstände vom separaten Server Azkaban funktionierten auch auf dem Hauptserver. Am 21. März gab das Team einigen Spielern auf Azkaban OP-Rechte für Verwaltungsbefehle oder Zugang zum Kreativmodus. Am Folgetag um 0:29 Uhr entschuldigte sich das Team und bat darum, die so erhaltenen Gegenstände zu entsorgen.',
+      es: 'Algunos efectos de los objetos especiales de Azkaban, un servidor separado, también funcionaban en el principal. El 21 de marzo, el equipo dio a algunos jugadores de Azkaban permisos de operador para usar comandos de administración o acceso al modo creativo. A las 0:29 del día siguiente se disculpó y pidió que desecharan los objetos obtenidos de esa forma.',
+      pt: 'Alguns efeitos dos itens especiais de Azkaban, um servidor separado, também funcionavam no servidor principal. Em 21 de março, a equipe concedeu a alguns jogadores de Azkaban permissões de operador para usar comandos administrativos ou acesso ao modo criativo. À 0h29 do dia seguinte, a equipe pediu desculpas e solicitou que descartassem os itens obtidos dessa forma.',
+      ru: 'Некоторые эффекты особых предметов с отдельного сервера Азкабан действовали и на основном сервере. 21 марта администрация дала некоторым игрокам Азкабана права оператора для служебных команд или доступ к творческому режиму. На следующий день в 0:29 администрация принесла извинения и попросила избавиться от полученных таким способом предметов.',
+    },
+  },
+  {
     date: '2024-03-22',
     type: 'team',
     names: 'あすたん',
@@ -385,6 +620,41 @@ export const chapters: Chapter[] = [
       es: 'あすたん anunció su salida de la administración. Al año siguiente conectó los chats de Minecraft y Discord.',
       pt: 'あすたん anunciou a saída da administração. No ano seguinte, criou a ponte entre os chats do Minecraft e do Discord.',
       ru: 'あすたん объявил об уходе из администрации, а в следующем году связал чаты Minecraft и Discord.',
+    },
+  },
+  {
+    date: '2024-03-23',
+    type: 'discussion',
+    incidentRelated: true,
+    names: '',
+    sources: [
+      '868073783771144192/1220997973270462464',
+      '868073783771144192/1221003647391895574',
+      '1221015548985475112/1221018116713349201',
+      '1221015548985475112/1221019107592503346',
+    ],
+    headline: {
+      ja: 'アズカバンのコマンド、どこまで許される？',
+      en: 'Where should Azkaban draw the line on commands?',
+      'zh-cn': '阿兹卡班的指令能用到什么程度？',
+      ko: '아즈카반에서 명령어는 어디까지 허용될까?',
+      fr: 'Quelles limites pour les commandes à Azkaban ?',
+      de: 'Welche Befehle sollten auf Azkaban erlaubt sein?',
+      es: '¿Qué comandos se deberían permitir en Azkaban?',
+      pt: 'Quais comandos deveriam ser permitidos em Azkaban?',
+      ru: 'Какие команды допустимы в Азкабане?',
+    },
+    text: {
+      ja: 'アズカバンのあちこちに置かれたコマンドブロックは使っていいのか。Discordで参加者が疑問を投げかけた。アズカバンの中だけで済む操作と、コマンドで作ったアイテムをメインサーバーに持ち込む行為を分けて考える人もいれば、運営の正式な見解を待つ人もいた。',
+      en: 'Could players use the command blocks scattered around Azkaban? On Discord, some participants drew a distinction between actions confined to Azkaban and bringing command-generated items to the main server. Others wanted to wait for an official ruling.',
+      'zh-cn':
+        '阿兹卡班各处的命令方块能用吗？在 Discord 上，有玩家认为，只影响阿兹卡班的操作和把用指令生成的物品带回主服应当分开看待。也有人希望等待官方答复。',
+      ko: '아즈카반 곳곳에 놓인 명령 블록은 써도 될까? 디스코드에서 일부 참여자는 아즈카반 안에서 끝나는 행동과 명령어로 만든 아이템을 메인 서버에 가져가는 일을 구분하자고 했다. 운영진의 공식 입장을 기다리자는 목소리도 있었다.',
+      fr: 'Pouvait-on utiliser les blocs de commande dispersés dans Azkaban ? Sur Discord, des joueurs distinguaient les actions limitées à Azkaban du transfert d’objets créés par commande vers le serveur principal. D’autres préféraient attendre une réponse officielle.',
+      de: 'Durfte man die überall auf Azkaban verteilten Befehlsblöcke nutzen? Auf Discord unterschieden einige Spieler zwischen Aktionen, die nur Azkaban betrafen, und dem Mitbringen per Befehl erzeugter Gegenstände auf den Hauptserver. Andere wollten eine offizielle Stellungnahme abwarten.',
+      es: '¿Se podían usar los bloques de comandos repartidos por Azkaban? En Discord, algunos jugadores distinguieron entre acciones que solo afectaban a Azkaban y llevar objetos creados con comandos al servidor principal. Otros preferían esperar una respuesta oficial.',
+      pt: 'Era permitido usar os blocos de comando espalhados por Azkaban? No Discord, alguns jogadores distinguiram ações limitadas a Azkaban de levar itens criados por comandos para o servidor principal. Outros preferiam aguardar uma resposta oficial.',
+      ru: 'Можно ли пользоваться командными блоками, расставленными по всему Азкабану? В Discord игроки предлагали различать действия, затрагивающие только Азкабан, и перенос созданных командами предметов на основной сервер. Звучали и призывы дождаться официального ответа.',
     },
   },
   {
@@ -421,6 +691,35 @@ export const chapters: Chapter[] = [
       es: 'sekisei entró en la administración. Ese día タケの庭 dejó su puesto de apoyo a eventos.',
       pt: 'sekisei entrou na administração. No mesmo dia, タケの庭 deixou a função de apoio aos eventos.',
       ru: 'sekisei вошёл в администрацию. В тот же день タケの庭 оставил должность помощника по мероприятиям.',
+    },
+  },
+  {
+    date: '2025-01-25',
+    type: 'crisis',
+    names: '',
+    sources: ['1332497439575511101', '1333423305780105226'],
+    headline: {
+      ja: 'メインワールドに巻き戻しの可能性',
+      en: 'A possible rollback for the main world',
+      'zh-cn': '主世界面临回档',
+      ko: '메인 월드 롤백 가능성 공지',
+      fr: 'Risque de retour en arrière dans le monde principal',
+      de: 'Der Hauptwelt droht eine Rücksetzung',
+      es: 'Posible reversión del mundo principal',
+      pt: 'Risco de reversão no mundo principal',
+      ru: 'Возможный откат основного мира',
+    },
+    text: {
+      ja: '朝、メインワールドが正常に動かず、その日の作業が巻き戻るかもしれないと運営が知らせた。27日夜の続報で、不具合は解消し、巻き戻す予定はないと発表した。',
+      en: 'That morning, the main world malfunctioned. Staff warned that the day’s progress might be lost. On the evening of January 27, they reported that the issue was resolved and no rollback was planned.',
+      'zh-cn':
+        '当天早上，主世界运行异常，管理团队提醒当天的进度可能会被回档。1 月 27 日晚，团队宣布故障已排除，暂无回档计划。',
+      ko: '아침에 메인 월드가 제대로 작동하지 않아 운영진은 그날의 작업이 되돌아갈 수 있다고 알렸다. 1월 27일 밤에는 문제가 해결됐고 롤백 계획이 없다고 밝혔다.',
+      fr: 'Le matin, un dysfonctionnement du monde principal a fait craindre la perte du travail de la journée. Le 27 janvier au soir, l’équipe a annoncé que le problème était résolu et qu’aucun retour en arrière n’était prévu.',
+      de: 'Am Morgen funktionierte die Hauptwelt nicht richtig. Das Team warnte, dass der Fortschritt des Tages verloren gehen könnte. Am Abend des 27. Januar meldete es, der Fehler sei behoben und keine Rücksetzung geplant.',
+      es: 'Por la mañana, el equipo avisó de un fallo en el mundo principal que podía hacer perder el progreso del día. La noche del 27 de enero anunció que el problema estaba resuelto y que no se preveía revertir los cambios.',
+      pt: 'De manhã, a equipe avisou que uma falha no mundo principal poderia causar a perda do progresso do dia. Na noite de 27 de janeiro, informou que o problema estava resolvido e não havia planos de reverter as mudanças.',
+      ru: 'Утром из-за сбоя в основном мире администрация предупредила о возможной потере прогресса за день. Вечером 27 января сообщили, что проблему устранили и откат не планируется.',
     },
   },
   {
@@ -471,9 +770,70 @@ export const chapters: Chapter[] = [
       ru: 'はっ объявил о назначении Merutak. В том же месяце Merutak создал роли Discord для уведомлений о сбоях и остановках.',
     },
   },
+  {
+    date: '2026-04-30',
+    type: 'crisis',
+    names: '',
+    sources: ['1499420871280951441', '1499660333516722277'],
+    headline: {
+      ja: '生活鯖からモブや防具立てが消えた',
+      en: 'Mobs and armor stands disappear from the survival server',
+      'zh-cn': '生存服的生物和盔甲架消失',
+      ko: '생활 서버에서 몹과 갑옷 거치대가 사라지다',
+      fr: 'Disparition de créatures et de porte-armures en survie',
+      de: 'Kreaturen und Rüstungsständer verschwinden',
+      es: 'Desaparecen criaturas y soportes para armaduras',
+      pt: 'Criaturas e suportes de armadura desaparecem',
+      ru: 'Исчезновение мобов и стоек для брони',
+    },
+    text: {
+      ja: '21時15分ごろ、生活鯖でモブや防具立てが消え、運営は一時的に生活鯖を閉じた。被害はその時点で読み込まれていた範囲に限られたため、ワールド全体の巻き戻しは見送った。翌5月1日、生活鯖を再開し、モブの再配置や失った持ち物・経験値の補填を受け付けた。',
+      en: 'Around 21:15, mobs and armor stands vanished from the survival server. Staff closed it temporarily. Only areas loaded at the time were affected, so they decided against rolling back the entire world. On May 1 they reopened the server and took requests to replace mobs and restore lost items and experience.',
+      'zh-cn':
+        '21:15 左右，生存服的生物和盔甲架消失，管理团队暂时关闭了生存服。由于只有当时已加载的区域受影响，团队决定不对整个世界回档。5 月 1 日，生存服重新开放，团队开始受理重新放置生物和补偿丢失物品及经验的申请。',
+      ko: '21시 15분경 생활 서버에서 몹과 갑옷 거치대가 사라져 운영진이 서버를 잠시 닫았다. 피해가 당시 불러온 구역에 한정돼 월드 전체를 되돌리지는 않기로 했다. 다음 날인 5월 1일에 다시 문을 열고 몹 재배치와 잃어버린 아이템 및 경험치 보상 신청을 받았다.',
+      fr: 'Vers 21 h 15, des créatures et des porte-armures ont disparu du serveur de survie. L’équipe l’a fermé temporairement. Seules les zones chargées étaient touchées, ce qui a permis d’éviter un retour en arrière global. Le 1er mai, le serveur a rouvert et l’équipe a reçu les demandes de réinstallation de créatures et de restitution d’objets et d’expérience.',
+      de: 'Gegen 21:15 Uhr verschwanden Kreaturen und Rüstungsständer vom Survival-Server. Das Team schloss ihn vorübergehend. Da nur die damals geladenen Gebiete betroffen waren, verzichtete es auf eine Rücksetzung der ganzen Welt. Am 1. Mai öffnete der Server wieder. Spieler konnten Ersatz für Kreaturen, Gegenstände und Erfahrung beantragen.',
+      es: 'Hacia las 21:15 desaparecieron criaturas y soportes para armaduras del servidor de supervivencia. El equipo lo cerró temporalmente. Como solo se vieron afectadas las zonas cargadas en ese momento, descartó restaurar todo el mundo a un estado anterior. El 1 de mayo reabrió el servidor y recibió solicitudes para reponer criaturas, objetos y experiencia.',
+      pt: 'Por volta das 21h15, criaturas e suportes de armadura sumiram do servidor de sobrevivência. A equipe o fechou temporariamente. Como só as áreas carregadas naquele momento foram afetadas, decidiu preservar o progresso do mundo. Em 1º de maio, reabriu o servidor e recebeu pedidos de reposição de criaturas, itens e experiência.',
+      ru: 'Около 21:15 на сервере выживания исчезли мобы и стойки для брони. Администрация временно закрыла сервер. Пострадали только загруженные на тот момент участки, поэтому весь мир решили не откатывать. 1 мая сервер открыли и начали принимать заявки на возвращение мобов, предметов и опыта.',
+    },
+  },
+  {
+    date: '2026-08-07',
+    type: 'crisis',
+    names: '',
+    sources: ['1535267678816837682'],
+    headline: {
+      ja: '生活鯖でのOP権限乱用と対応',
+      en: 'Abuse of operator privileges on the survival server',
+      'zh-cn': '生存服的 OP 权限滥用及处理',
+      ko: '생활 서버의 OP 권한 남용과 대응',
+      fr: 'Abus de droits d’opérateur sur le serveur de survie',
+      de: 'Missbrauch von OP-Rechten auf dem Survival-Server',
+      es: 'Abuso de permisos de operador en el servidor de supervivencia',
+      pt: 'Abuso de permissões de operador no servidor de sobrevivência',
+      ru: 'Злоупотребление правами оператора на сервере выживания',
+    },
+    text: {
+      ja: '運営は、ゲーム内で他のプレイヤーを不適切に倒したことと、生活鯖でのOP権限の乱用を確認したと発表。該当者のアシスタント権限を取り上げ、イベント以外での対人戦を禁じた。',
+      en: 'Staff reported that a player had improperly killed other players in the game and abused operator privileges on the survival server. They revoked that player’s assistant privileges and barred them from PvP outside events.',
+      'zh-cn':
+        '管理团队通报，一名玩家在游戏中不当击杀其他玩家，并滥用生存服的 OP 权限。团队撤销了该玩家的助手权限，并禁止其在活动以外参与玩家对战。',
+      ko: '운영진은 게임 내에서 다른 플레이어를 부적절하게 처치하고 생활 서버의 OP 권한을 남용한 사실을 확인했다고 밝혔다. 해당 이용자의 어시스턴트 권한을 회수하고 이벤트 외의 대인전을 금지했다.',
+      fr: 'L’équipe a annoncé avoir constaté des éliminations abusives de joueurs en jeu et un abus de droits d’opérateur sur le serveur de survie. Elle a retiré à la personne concernée ses droits d’assistance et lui a interdit les combats entre joueurs en dehors des événements.',
+      de: 'Das Team meldete unzulässige Tötungen anderer Spieler im Spiel und den Missbrauch von OP-Rechten auf dem Survival-Server. Es entzog der betreffenden Person die Assistenzrechte und untersagte ihr PvP außerhalb von Veranstaltungen.',
+      es: 'El equipo informó de eliminaciones indebidas de otros jugadores en el juego y del abuso de permisos de operador en el servidor de supervivencia. Retiró a la persona implicada los permisos de asistente y le prohibió participar en combates entre jugadores fuera de eventos.',
+      pt: 'A equipe informou que uma pessoa havia eliminado outros jogadores indevidamente no jogo e abusado das permissões de operador no servidor de sobrevivência. Retirou suas permissões de assistente e proibiu sua participação em combates entre jogadores fora dos eventos.',
+      ru: 'Администрация сообщила о неправомерных убийствах других игроков в игре и злоупотреблении правами оператора на сервере выживания. У нарушителя отозвали права помощника и запретили ему участвовать в боях между игроками вне мероприятий.',
+    },
+  },
 ]
 export const legend = {
   ja: {
+    incidents: '事件・騒動・復興',
+    notice: '運営のお知らせ',
+    discussion: '参加者の議論',
     team: '運営の移り変わり',
     crisis: '荒らしと休止',
     rebuild: '再出発',
@@ -482,6 +842,9 @@ export const legend = {
     close: '閉じる',
   },
   en: {
+    incidents: 'Incidents and recovery',
+    notice: 'Staff announcement',
+    discussion: 'Player discussion',
     team: 'Team changes',
     crisis: 'Disruption',
     rebuild: 'A fresh start',
@@ -490,6 +853,9 @@ export const legend = {
     close: 'Close',
   },
   'zh-cn': {
+    incidents: '事件与重建',
+    notice: '官方公告',
+    discussion: '玩家讨论',
     team: '运营变迁',
     crisis: '破坏与停服',
     rebuild: '重新出发',
@@ -498,6 +864,9 @@ export const legend = {
     close: '关闭',
   },
   ko: {
+    incidents: '사건과 복구',
+    notice: '운영진 공지',
+    discussion: '참여자 토론',
     team: '운영진의 변화',
     crisis: '피해와 중단',
     rebuild: '새 출발',
@@ -506,6 +875,9 @@ export const legend = {
     close: '닫기',
   },
   fr: {
+    incidents: 'Incidents et reconstruction',
+    notice: 'Annonce de l’équipe',
+    discussion: 'Discussion des joueurs',
     team: 'Équipe',
     crisis: 'Perturbations',
     rebuild: 'Nouveau départ',
@@ -514,6 +886,9 @@ export const legend = {
     close: 'Fermer',
   },
   de: {
+    incidents: 'Vorfälle und Wiederaufbau',
+    notice: 'Mitteilung des Teams',
+    discussion: 'Spielerdiskussion',
     team: 'Teamwechsel',
     crisis: 'Zwischenfälle',
     rebuild: 'Neuanfang',
@@ -522,6 +897,9 @@ export const legend = {
     close: 'Schließen',
   },
   es: {
+    incidents: 'Incidentes y reconstrucción',
+    notice: 'Anuncio del equipo',
+    discussion: 'Debate de jugadores',
     team: 'Cambios de equipo',
     crisis: 'Incidentes',
     rebuild: 'Nuevo comienzo',
@@ -530,6 +908,9 @@ export const legend = {
     close: 'Cerrar',
   },
   pt: {
+    incidents: 'Incidentes e reconstrução',
+    notice: 'Aviso da equipe',
+    discussion: 'Discussão dos jogadores',
     team: 'Mudanças na equipe',
     crisis: 'Incidentes',
     rebuild: 'Recomeço',
@@ -538,6 +919,9 @@ export const legend = {
     close: 'Fechar',
   },
   ru: {
+    incidents: 'Происшествия и восстановление',
+    notice: 'Объявление администрации',
+    discussion: 'Обсуждение игроков',
     team: 'Смена команды',
     crisis: 'Происшествия',
     rebuild: 'Новое начало',

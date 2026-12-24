@@ -107,7 +107,54 @@ for (const locale of [
     const entries = nodes.filter(
       (el) => hasClass(el, 'stop') || hasClass(el, 'chapter'),
     )
-    assert.equal(entries.length, 93)
+    assert.equal(entries.length, 103)
+    const incidents = nodes.filter((el) => has(el, 'data-incident'))
+    assert.equal(incidents.length, 17)
+    const filter = nodes.find((el) => attr(el, 'id') === 'history-incidents')
+    assert.equal(attr(filter, 'data-lane'), 'incidents')
+    const index = nodes.find((el) => attr(el, 'id') === 'history-rebuild')
+    const links = [...elements(index)].filter((el) => el.tagName === 'a')
+    const targetIds = links.map((el) => attr(el, 'href').slice(1))
+    assert.deepEqual(
+      targetIds,
+      incidents.map((el) => attr(el.parentNode.parentNode, 'id')),
+    )
+    assert.ok(targetIds.includes('chapter-2022-07-23-team'))
+    assert.ok(targetIds.includes('chapter-2022-07-23-rebuild'))
+    assert.ok(!targetIds.includes('chapter-2025-09-22-rebuild'))
+    assert.ok(!targetIds.includes('chapter-2024-03-22-team'))
+    const date = (node) =>
+      attr(
+        [...elements(node)].find((n) => n.tagName === 'time'),
+        'datetime',
+      )
+    for (const [i, el] of incidents.entries()) {
+      assert.equal(date(links[i]), date(el))
+      assert.ok(
+        [...elements(el)].some((n) => attr(n, 'href') === '#history-incidents'),
+      )
+      assert.ok(
+        [...elements(el)].some((n) =>
+          attr(n, 'href')?.startsWith(
+            'https://discord.com/channels/737538781024092170/',
+          ),
+        ),
+      )
+      if (['2024-03-21', '2024-03-23'].includes(date(el))) {
+        assert.equal(attr(el, 'data-record-people'), '[]')
+        assert.ok(![...elements(el)].some((n) => has(n, 'data-person')))
+        if (locale === 'ja') {
+          const label =
+            date(el) === '2024-03-21' ? '運営のお知らせ' : '参加者の議論'
+          const posts = [...elements(el)].filter((n) =>
+            attr(n, 'href')?.startsWith('https://discord.com/'),
+          )
+          assert.equal(posts.length, date(el) === '2024-03-21' ? 2 : 4)
+          for (const link of posts)
+            assert.ok(link.childNodes.some((n) => n.value?.includes(label)))
+        }
+      }
+    }
     const personButtons = nodes.filter((el) => has(el, 'data-person'))
     assert.ok(personButtons.length > entries.length)
     assert.ok(!nodes.some((el) => hasClass(el, 'faces')))
