@@ -355,10 +355,27 @@ const stationAnchor = ({ id, feature }: Station) =>
   id ?? (feature ? `chapter-${feature.date}-${feature.type}` : undefined)
 const incidentIndex = stations.flatMap((station) => {
   const entry = station.feature
-  return entry?.incident
-    ? [{ id: stationAnchor(station), date: entry.date, title: entry.heading }]
-    : []
+  if (!entry?.incident) return []
+  return [
+    {
+      id: stationAnchor(station),
+      date: entry.date,
+      title: entry.heading,
+      series: 'series' in entry ? entry.series : undefined,
+    },
+  ]
 })
+function adjacentIncidents(station: Station) {
+  const entry = station.feature
+  if (!entry || !('series' in entry) || !entry.series) return []
+  const items = incidentIndex.filter((item) => item.series === entry.series)
+  const current = items.findIndex((item) => item.id === stationAnchor(station))
+  return items.flatMap((item, index) =>
+    Math.abs(index - current) === 1
+      ? [{ ...item, previous: index < current }]
+      : [],
+  )
+}
 const placement = new Map(
   stations.map(
     (station, index) =>
@@ -613,6 +630,16 @@ const periods = Array.from(
                         class="history-credits"
                         set:html={station.feature.remaining}
                       />
+                    )}
+                    {adjacentIncidents(station).map(
+                      ({ id, date, title, previous }) => (
+                        <a class="incident-neighbor" href={'#' + id}>
+                          <span aria-hidden="true">{previous ? '←' : '→'}</span>
+                          <span>
+                            <time datetime={date}>{date}</time> {title}
+                          </span>
+                        </a>
+                      ),
                     )}
                     {station.feature.incident && (
                       <a class="incident-return" href="#history-incidents">
@@ -1303,6 +1330,23 @@ const periods = Array.from(
   [data-incident] .kicker {
     flex-wrap: nowrap;
     overflow-wrap: anywhere;
+  }
+  .incident-neighbor {
+    display: flex;
+    gap: 0.4rem;
+    align-items: baseline;
+    border-top: 1px solid #ccdacf;
+    margin-top: 0.5rem;
+    padding-block: 0.55rem;
+    font-weight: 700;
+    font-size: 0.86rem;
+    color: #154f57;
+    overflow-wrap: anywhere;
+  }
+  .incident-neighbor time {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    margin-inline-end: 0.25rem;
   }
   .incident-return {
     display: none;

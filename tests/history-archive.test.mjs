@@ -19,8 +19,32 @@ test('Japanese archive preserves roles and sources and consolidates public label
   const discussion = events.find(
     (e) => e.anchor === 'chapter-2024-03-23-discussion',
   )
-  assert.match(notice.summary, /アズカバン.*OP権限.*謝罪.*破棄/)
+  const statement = events.find(
+    (e) => e.anchor === 'chapter-2024-04-12-discussion',
+  )
+  const reminder = events.find((e) => e.anchor === 'chapter-2026-08-09-crisis')
+  assert.match(notice.heading, /アズカバン.*枝豆事件/)
+  assert.match(notice.summary, /OP権限やクリエイティブ.*告知.*謝罪.*破棄/)
+  assert.match(notice.summary, /誰がどの権限.*記されていない/)
   assert.match(discussion.summary, /参加者.*メインサーバー.*見解を待つ/)
+  assert.match(statement.summary, /謝罪の前.*サポーターからの除名/)
+  assert.match(reminder.summary, /自分で処分せず.*枝豆事件.*まだ持っていれば/)
+  assert.deepEqual(
+    statement.sources.map((url) => url.split('/').at(-1)),
+    [
+      '1228305455751626813',
+      '1228635400226996254',
+      '1228641486074286091',
+      '1228953452126797845',
+    ],
+  )
+  for (const event of [notice, reminder]) {
+    assert.ok(
+      event.sources.some((url) =>
+        url.endsWith('/774152638450237460/1536316824780800040'),
+      ),
+    )
+  }
   assert.ok(
     notice.sources.some((url) =>
       url.endsWith('/774152638450237460/1220393873814065176'),
@@ -31,7 +55,10 @@ test('Japanese archive preserves roles and sources and consolidates public label
       url.endsWith('/1221015548985475112/1221018116713349201'),
     ),
   )
-  assert.deepEqual([...notice.people, ...discussion.people], [])
+  assert.deepEqual(
+    [notice, discussion, statement, reminder].flatMap((e) => e.people),
+    [],
+  )
   assert.deepEqual(published.groups, groups)
   assert.deepEqual(
     published.events,
