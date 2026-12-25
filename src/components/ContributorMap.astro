@@ -115,6 +115,7 @@ const milestones = chapters.map((c) => ({
   icon: {
     team: 'users-round',
     crisis: 'cloud-lightning',
+    discussion: 'messages-square',
     rebuild: 'sprout',
     memory: 'video',
   }[c.type],
@@ -200,7 +201,16 @@ const features = [...milestones, ...snapshots, ...hattEvents, ...finished]
           locale === 'ja' ? feature.html : '',
         )
       : `<p>${renderer.plain(feature.body, locale === 'ja' ? feature.body : '')}</p>`
-    return { ...feature, html, credits, remaining: renderer.remaining() }
+    const incident =
+      feature.type === 'crisis' ||
+      ('incidentRelated' in feature && feature.incidentRelated)
+    return {
+      ...feature,
+      html,
+      credits,
+      incident,
+      remaining: renderer.remaining(),
+    }
   })
   .sort((a, b) => a.date.localeCompare(b.date))
 const boatProfile = {
@@ -341,6 +351,31 @@ for (const [i, future] of roadmapEntries.entries()) {
   })
 }
 records.check()
+const stationAnchor = ({ id, feature }: Station) =>
+  id ?? (feature ? `chapter-${feature.date}-${feature.type}` : undefined)
+const incidentIndex = stations.flatMap((station) => {
+  const entry = station.feature
+  if (!entry?.incident) return []
+  return [
+    {
+      id: stationAnchor(station),
+      date: entry.date,
+      title: entry.heading,
+      series: 'series' in entry ? entry.series : undefined,
+    },
+  ]
+})
+function adjacentIncidents(station: Station) {
+  const entry = station.feature
+  if (!entry || !('series' in entry) || !entry.series) return []
+  const items = incidentIndex.filter((item) => item.series === entry.series)
+  const current = items.findIndex((item) => item.id === stationAnchor(station))
+  return items.flatMap((item, index) =>
+    Math.abs(index - current) === 1
+      ? [{ ...item, previous: index < current }]
+      : [],
+  )
+}
 const placement = new Map(
   stations.map(
     (station, index) =>
@@ -395,12 +430,15 @@ const periods = Array.from(
   aria-label={copy.map}
 >
   <div class="lanes" hidden>
-    {(['all', 'team', 'rebuild', 'memory', 'hatt', 'gallery'] as const).map(
+    {(['all', 'team', 'incidents', 'memory', 'hatt', 'gallery'] as const).map(
       (lane, i) => (
         <button
           type="button"
           id={'history-' + lane}
           data-lane={lane}
+          aria-controls={
+            lane === 'incidents' ? 'history-rebuild records' : 'records'
+          }
           aria-pressed={i === 0}
         >
           <Icon
@@ -408,7 +446,7 @@ const periods = Array.from(
               [
                 'route',
                 'users-round',
-                'sprout',
+                'cloud-lightning',
                 'camera',
                 'clapperboard',
                 'images',
@@ -420,6 +458,22 @@ const periods = Array.from(
       ),
     )}
   </div>
+  <!-- Preserve the former recovery filter's shared URL. -->
+  <ol
+    id="history-rebuild"
+    class="incident-index"
+    aria-label={key.incidents}
+    hidden
+  >
+    {incidentIndex.map(({ id, date, title }) => (
+      <li>
+        <a href={'#' + id}>
+          <time datetime={date}>{date}</time>
+          <span>{title}</span>
+        </a>
+      </li>
+    ))}
+  </ol>
   <div class="terrain" id="records">
     <div class="rail-route" aria-hidden="true"></div>
     <div class="origin" id={'year-' + years[0]} data-search>
@@ -481,15 +535,7 @@ const periods = Array.from(
                     ? 'reform'
                     : undefined
               }
-              id={
-                station.id ??
-                (station.feature
-                  ? 'chapter-' +
-                    station.feature.date +
-                    '-' +
-                    station.feature.type
-                  : undefined)
-              }
+              id={stationAnchor(station)}
               data-station
             >
               <article>
@@ -507,6 +553,7 @@ const periods = Array.from(
                     class="chapter"
                     data-search
                     data-kind={station.feature.type}
+                    data-incident={station.feature.incident || undefined}
                     data-record-people={JSON.stringify(station.feature.credits)}
                     data-team={station.feature.teamChange || undefined}
                   >
@@ -565,7 +612,11 @@ const periods = Array.from(
                           <a
                             href={`https://discord.com/channels/737538781024092170/${mid.includes('/') ? mid : '774152638450237460/' + mid}`}
                           >
-                            {labels.discordPostLink}
+                            {station.feature!.type === 'discussion'
+                              ? key.discussion
+                              : station.feature!.incident && !mid.includes('/')
+                                ? key.notice
+                                : labels.discordPostLink}
                             {station.feature!.sources.length > 1
                               ? ' ' + (i + 1)
                               : ''}
@@ -579,6 +630,22 @@ const periods = Array.from(
                         class="history-credits"
                         set:html={station.feature.remaining}
                       />
+                    )}
+                    {adjacentIncidents(station).map(
+                      ({ id, date, title, previous }) => (
+                        <a class="incident-neighbor" href={'#' + id}>
+                          <span aria-hidden="true">{previous ? '←' : '→'}</span>
+                          <span>
+                            <time datetime={date}>{date}</time> {title}
+                          </span>
+                        </a>
+                      ),
+                    )}
+                    {station.feature.incident && (
+                      <a class="incident-return" href="#history-incidents">
+                        <Icon name="list" />
+                        {key.incidents}
+                      </a>
                     )}
                   </div>
                 )}
@@ -754,11 +821,14 @@ const periods = Array.from(
     )
     const groups = map.querySelectorAll<HTMLElement>('[data-station],.archive')
     const filters = map.querySelectorAll<HTMLButtonElement>('[data-lane]')
+    const incidentIndex =
+      map.querySelector<HTMLOListElement>('.incident-index')!
     const archives = map.querySelectorAll<HTMLElement>(
       '.archive [data-records]',
     )
     let lane = 'all'
     function filter() {
+      incidentIndex.hidden = lane !== 'incidents'
       for (const { node, media } of items) {
         const kind = node.dataset.kind
         node.hidden = !(
@@ -766,7 +836,7 @@ const periods = Array.from(
           kind === lane ||
           (lane === 'gallery' && media) ||
           (lane === 'team' && node.hasAttribute('data-team')) ||
-          (lane === 'rebuild' && kind === 'crisis')
+          (lane === 'incidents' && node.hasAttribute('data-incident'))
         )
       }
       for (const archive of archives) {
@@ -886,9 +956,14 @@ const periods = Array.from(
     function reveal() {
       const target = document.getElementById(location.hash.slice(1))
       if (!target || !map?.contains(target)) return
-      lane = target.dataset.lane ?? 'all'
+      if (target === incidentIndex) lane = 'incidents'
+      else if (
+        lane !== 'incidents' ||
+        !target.matches('[data-station]:has([data-incident])')
+      )
+        lane = target.dataset.lane ?? 'all'
       filter()
-      if (target.dataset.lane) {
+      if (target.dataset.lane || target === incidentIndex) {
         map!.scrollIntoView({ block: 'start', behavior: 'instant' })
         return
       }
@@ -1225,6 +1300,67 @@ const periods = Array.from(
   .lanes button:hover {
     outline: 2px solid #537c66;
   }
+  .incident-index {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    gap: 0 1.5rem;
+    margin: 1rem 0 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+  .incident-index a {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: baseline;
+    gap: 0.8rem;
+    min-height: 44px;
+    padding: 0.7rem 0.2rem;
+    border-top: 1px solid #ccdacf;
+    color: #164f44;
+    font-weight: 700;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+  .incident-index time {
+    color: #445e56;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  [data-incident] .kicker {
+    flex-wrap: nowrap;
+    overflow-wrap: anywhere;
+  }
+  .incident-neighbor {
+    display: flex;
+    gap: 0.4rem;
+    align-items: baseline;
+    border-top: 1px solid #ccdacf;
+    margin-top: 0.5rem;
+    padding-block: 0.55rem;
+    font-weight: 700;
+    font-size: 0.86rem;
+    color: #154f57;
+    overflow-wrap: anywhere;
+  }
+  .incident-neighbor time {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    margin-inline-end: 0.25rem;
+  }
+  .incident-return {
+    display: none;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #154f57;
+    margin-top: 0.6rem;
+    min-height: 2rem;
+  }
+  .lanes:not([hidden]) ~ .terrain .incident-return {
+    display: inline-flex;
+  }
   dialog {
     position: fixed;
     inset: 0;
@@ -1525,6 +1661,10 @@ const periods = Array.from(
   [data-feature='memory'] {
     --wash: linear-gradient(#9c672261, #dda75359);
   }
+  [data-feature='discussion'] {
+    --station: #154f57;
+    --wash: linear-gradient(#125c5444, #06343299);
+  }
   dialog.viewer {
     width: min(66rem, 95vw);
   }
@@ -1645,6 +1785,10 @@ const periods = Array.from(
   [data-station],
   .stop {
     scroll-margin-top: calc(var(--site-height, 7.5rem) + 1rem);
+  }
+  /* Keep the month sign above the first visible chapter clear of the header. */
+  [data-station]:has([data-incident]) {
+    scroll-margin-top: calc(var(--site-height, 7.5rem) + 5.5rem);
   }
   .prologue {
     max-width: 52rem;

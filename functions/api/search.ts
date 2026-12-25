@@ -1,3 +1,5 @@
+import { historySearchEntries } from '../../src/lib/history-search.ts'
+import { matchHistoryHeadlines } from '../../src/lib/match-history-headlines.ts'
 import { searchAceserverPortal } from './alpha-portal-search.ts'
 import { canUseAlphaSearchEmbedding } from './alpha-search-embedding.ts'
 
@@ -125,6 +127,9 @@ export async function onRequestPost(
   }
 
   const results = normalizeResults(entries)
+  if (!results.length) {
+    results.push(...matchHistoryHeadlines(historySearchEntries(locale), query))
+  }
   return jsonResponse(
     { ok: true, requestId, results },
     200,

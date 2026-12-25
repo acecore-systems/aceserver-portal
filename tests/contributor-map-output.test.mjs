@@ -16,6 +16,16 @@ function* elements(root) {
 const attr = (node, key) => node.attrs?.find((a) => a.name === key)?.value
 const has = (node, key) => attr(node, key) !== undefined
 const hasClass = (node, key) => attr(node, 'class')?.split(/\s+/).includes(key)
+// Only channels and threads whose posts are readable by regular members.
+const incidentChannels = new Set([
+  '774152638450237460',
+  '773171457487929344',
+  '882222021617012756',
+  '779569416438415421',
+  '982599800375623740',
+  '868073783771144192',
+  '1221015548985475112',
+])
 for (const locale of [
   'ja',
   'en',
@@ -36,6 +46,21 @@ for (const locale of [
     const path = `/${prefix}contributors/`
     const homeNodes = [...elements(home)]
     const contributorNodes = [...elements(doc)]
+    const search = parse(
+      await readFile(`dist/${prefix}search/index.html`, 'utf8'),
+    )
+    const searchRoot = [...elements(search)].find((el) =>
+      has(el, 'data-site-search'),
+    )
+    const chapters = JSON.parse(attr(searchRoot, 'data-history'))
+    assert.ok(chapters.length > 0)
+    for (const { url } of chapters) {
+      assert.ok(url.startsWith(path + '#chapter-'))
+      assert.ok(
+        contributorNodes.some((el) => attr(el, 'id') === url.split('#')[1]),
+        url,
+      )
+    }
     for (const menu of ['desktop-nav', 'mobile-nav']) {
       const homeNav = homeNodes.find((el) => hasClass(el, menu))
       const pageNav = contributorNodes.find((el) => hasClass(el, menu))
@@ -107,7 +132,79 @@ for (const locale of [
     const entries = nodes.filter(
       (el) => hasClass(el, 'stop') || hasClass(el, 'chapter'),
     )
-    assert.equal(entries.length, 93)
+    assert.equal(entries.length, 108)
+    const incidents = nodes.filter((el) => has(el, 'data-incident'))
+    assert.equal(incidents.length, 22)
+    const filter = nodes.find((el) => attr(el, 'id') === 'history-incidents')
+    assert.equal(attr(filter, 'data-lane'), 'incidents')
+    const index = nodes.find((el) => attr(el, 'id') === 'history-rebuild')
+    const links = [...elements(index)].filter((el) => el.tagName === 'a')
+    const targetIds = links.map((el) => attr(el, 'href').slice(1))
+    assert.deepEqual(
+      targetIds,
+      incidents.map((el) => attr(el.parentNode.parentNode, 'id')),
+    )
+    assert.ok(targetIds.includes('chapter-2022-07-23-team'))
+    assert.ok(targetIds.includes('chapter-2022-07-23-rebuild'))
+    assert.ok(!targetIds.includes('chapter-2025-09-22-rebuild'))
+    assert.ok(!targetIds.includes('chapter-2024-03-22-team'))
+    const azkaban = [
+      'chapter-2024-03-21-crisis',
+      'chapter-2024-03-23-discussion',
+      'chapter-2024-04-12-discussion',
+      'chapter-2026-08-09-crisis',
+    ]
+    const sources = new Set()
+    const date = (node) =>
+      attr(
+        [...elements(node)].find((n) => n.tagName === 'time'),
+        'datetime',
+      )
+    for (const [i, el] of incidents.entries()) {
+      assert.equal(date(links[i]), date(el))
+      assert.ok(
+        [...elements(el)].some((n) => attr(n, 'href') === '#history-incidents'),
+      )
+      const posts = [...elements(el)].filter((n) =>
+        attr(n, 'href')?.startsWith('https://discord.com/'),
+      )
+      assert.ok(posts.length > 0)
+      for (const post of posts) {
+        const url = attr(post, 'href')
+        const channel =
+          /^https:\/\/discord\.com\/channels\/737538781024092170\/(\d+)\/\d+$/.exec(
+            url,
+          )?.[1]
+        assert.ok(incidentChannels.has(channel), url)
+        sources.add(url)
+      }
+      const neighbors = [...elements(el)]
+        .filter((n) => hasClass(n, 'incident-neighbor'))
+        .map((n) => attr(n, 'href').slice(1))
+      for (const id of neighbors) assert.ok(targetIds.includes(id))
+      const position = azkaban.indexOf(targetIds[i])
+      if (position >= 0) {
+        assert.deepEqual(
+          neighbors,
+          azkaban.filter((_, j) => Math.abs(position - j) === 1),
+        )
+      }
+      if (date(el) === '2024-08-17') assert.deepEqual(neighbors, [])
+      if (position >= 0 || ['2024-08-17', '2026-08-07'].includes(date(el))) {
+        assert.equal(attr(el, 'data-record-people'), '[]')
+        assert.ok(![...elements(el)].some((n) => has(n, 'data-person')))
+        if (locale === 'ja' && position >= 0) {
+          const label =
+            attr(el, 'data-kind') === 'discussion'
+              ? '参加者の議論'
+              : '運営のお知らせ'
+          assert.equal(posts.length, [3, 4, 4, 2][position])
+          for (const link of posts)
+            assert.ok(link.childNodes.some((n) => n.value?.includes(label)))
+        }
+      }
+    }
+    assert.equal(sources.size, 67)
     const personButtons = nodes.filter((el) => has(el, 'data-person'))
     assert.ok(personButtons.length > entries.length)
     assert.ok(!nodes.some((el) => hasClass(el, 'faces')))
