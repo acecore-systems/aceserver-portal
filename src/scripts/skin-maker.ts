@@ -15,6 +15,7 @@ import {
   type CreateRequest,
 } from '../lib/skin-maker'
 import { readSkinPng, skinPngUrl } from '../lib/skin-png'
+import { EXAMPLE_SKIN_URL, insertPromptExample } from '../lib/skin-prompt'
 import type { SkinViewer } from 'skinview3d'
 import { STORE_ID } from '../lib/skin-store'
 
@@ -104,7 +105,7 @@ export function initSkinMaker(root: HTMLElement) {
     el('[data-edit-label]').textContent = editCopy.edit
     generate.removeAttribute('data-loading')
     el('[data-stage]').removeAttribute('aria-busy')
-    el('[data-empty]').hidden = !!current
+    updateStageNotes()
   }
   let current: Uint8Array | undefined
   let uploaded = false
@@ -120,6 +121,8 @@ export function initSkinMaker(root: HTMLElement) {
   let reference: CreateRequest['reference']
   let skinModel: Model = 'classic'
   let viewer: SkinViewer | undefined
+  // Preloaded so that showing it is synchronous and cannot overwrite a skin.
+  let example: HTMLImageElement | undefined
   let enabled = false,
     busy = false,
     token = '',
@@ -149,6 +152,21 @@ export function initSkinMaker(root: HTMLElement) {
     })
     pixelEditor?.sync(busy, history.canUndo, history.canRedo)
   }
+  const updateStageNotes = () => {
+    const idle = !current && generationStarted === undefined
+    const showingExample = idle && !!viewer && !!example
+    el('[data-example-note]').hidden = !showingExample
+    el('[data-empty]').hidden = !idle || showingExample
+  }
+  const renderStage = () => {
+    if (current)
+      viewer?.loadSkin(atlas, {
+        model: skinModel === 'classic' ? 'default' : 'slim',
+      })
+    else if (example) viewer?.loadSkin(example, { model: 'default' })
+    else viewer?.loadSkin(null)
+    updateStageNotes()
+  }
   const render = () => {
     const ctx = atlas.getContext('2d')!
     ctx.clearRect(0, 0, 64, 64)
@@ -161,15 +179,11 @@ export function initSkinMaker(root: HTMLElement) {
       download.href = skinPngUrl(current)
       download.download = `minecraft-${skinModel}.png`
       download.setAttribute('aria-disabled', 'false')
-      viewer?.loadSkin(atlas, {
-        model: skinModel === 'classic' ? 'default' : 'slim',
-      })
     } else {
       download.removeAttribute('href')
       download.setAttribute('aria-disabled', 'true')
-      viewer?.loadSkin(null)
     }
-    el('[data-empty]').hidden = !!current || generationStarted !== undefined
+    renderStage()
     el('[data-open-editor]').hidden = !current
     const alreadyPublished = remix
       ? !!current && !!publishedPixels && equalPixels(current, publishedPixels)
@@ -257,6 +271,17 @@ export function initSkinMaker(root: HTMLElement) {
       render()
     } catch {
       el('[data-webgl]').hidden = false
+      return
+    }
+    try {
+      const image = new Image()
+      image.src = EXAMPLE_SKIN_URL
+      await image.decode()
+      if (disposed) return
+      example = image
+      renderStage()
+    } catch {
+      // The empty-state text stays when the example cannot be loaded.
     }
   })()
   const clearRemix = () => {
@@ -497,6 +522,22 @@ export function initSkinMaker(root: HTMLElement) {
     el<HTMLImageElement>('[data-reference-image]').removeAttribute('src')
   }
   el('[data-remove]').addEventListener('click', removeReference)
+  const prompt = el<HTMLTextAreaElement>('[name=prompt]')
+  root
+    .querySelectorAll<HTMLButtonElement>('[data-prompt-example]')
+    .forEach((button) =>
+      button.addEventListener('click', () => {
+        const next = insertPromptExample(
+          prompt.value,
+          c.promptExamples[Number(button.dataset.promptExample)],
+          c.promptExamples,
+        )
+        if (next === undefined) return
+        prompt.value = next
+        prompt.dispatchEvent(new Event('input', { bubbles: true }))
+        prompt.focus()
+      }),
+    )
   el('[data-clear]').addEventListener('click', () => {
     if (busy) return
     current = undefined
@@ -539,7 +580,7 @@ export function initSkinMaker(root: HTMLElement) {
     message.textContent = activeMode === 'edit' ? editCopy.busy : c.busy
     generationStarted = performance.now()
     loading.hidden = false
-    el('[data-empty]').hidden = true
+    updateStageNotes()
     el('[data-elapsed-row]').hidden = false
     el('[data-button-spinner]').hidden = activeMode === 'edit'
     el('[data-edit-spinner]').hidden = activeMode === 'create'

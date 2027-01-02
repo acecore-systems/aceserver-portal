@@ -111,6 +111,18 @@ const appJsonLd = serializeJsonForHtmlScript({
               required
             ></textarea>
           </label>
+          <div
+            class="prompt-examples"
+            role="group"
+            aria-labelledby="skin-prompt-examples-title"
+          >
+            <p id="skin-prompt-examples-title">{c.promptExamplesTitle}</p>
+            {c.promptExampleLabels.map((label, i) => (
+              <button type="button" data-prompt-example={i}>
+                {label}
+              </button>
+            ))}
+          </div>
           <label class="consent">
             <input type="checkbox" name="consent" required />
             <span>{c.consent}</span>
@@ -190,6 +202,9 @@ const appJsonLd = serializeJsonForHtmlScript({
           </p>
         </div>
       </div>
+      <p class="hint example-note" data-example-note hidden>
+        {c.exampleNote}
+      </p>
       <p data-webgl hidden>
         {c.webgl}
       </p>
@@ -615,6 +630,25 @@ const appJsonLd = serializeJsonForHtmlScript({
     font-size: 0.9rem;
     pointer-events: none;
     line-height: 1.8;
+  }
+  .example-note {
+    margin: -6px 0 14px;
+  }
+  .prompt-examples {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .prompt-examples p {
+    width: 100%;
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #715e42;
+  }
+  .prompt-examples button {
+    min-height: 44px;
   }
   .view-controls {
     display: flex;
