@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
 import { encode } from 'fast-png'
 import { getSkinUploadUi } from '../src/data/skin-upload-ui.ts'
 import {
@@ -786,3 +787,10 @@ for (const model of ['classic', 'slim'])
       )
     },
   )
+
+test('3D編集画面と skinview3d が同じ three を共有する', () => {
+  // 版が分かれると、編集用の線素材を skinview3d 側の描画処理が扱えず例外になる。
+  const local = createRequire(import.meta.url)
+  const viewer = createRequire(local.resolve('skinview3d'))
+  assert.equal(viewer.resolve('three'), local.resolve('three'))
+})
