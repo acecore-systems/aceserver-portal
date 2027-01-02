@@ -189,13 +189,18 @@ export async function checkDeployment(config, get, candidateId) {
     : undefined
   const service = await get('services/' + worker)
   const script = service.default_environment?.script
+  // A versions upload advances the service's script before traffic moves.
+  // Only deployments determine which version is serving requests.
+  const expected = candidate ?? active
+  const latest = (await get(scripts + '/versions?per_page=5')).items?.[0]
   if (
     service.id !== worker ||
     script?.id !== worker ||
+    latest?.id !== expected.id ||
     !script.etag ||
-    script.etag !== active.resources.script.etag
+    script.etag !== expected.resources.script.etag
   )
-    throw new Error('サービスと本番配備が一致しません')
+    throw new Error('サービスの最新登録版が照合対象と一致しません')
   const after = await deployed()
   if (
     active.id !== activeId ||
@@ -205,8 +210,8 @@ export async function checkDeployment(config, get, candidateId) {
   )
     throw new Error('照合対象の版が変わりました')
   verifyDeployment(config, active, candidate)
-  if (!candidate && script.last_deployed_from !== 'wrangler')
-    throw new Error('本番の最終更新元がWranglerではありません')
+  if (script.last_deployed_from !== 'wrangler')
+    throw new Error('最新登録版の更新元がWranglerではありません')
   return { active, candidate }
 }
 

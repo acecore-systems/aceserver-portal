@@ -109,6 +109,7 @@ test('checks the live service and rejects partial or concurrent deployments', as
   const active = fixture(id)
   active.resources.script = { etag: 'example' }
   const candidate = fixture(candidateId)
+  candidate.resources.script = { etag: 'new-version' }
   candidate.resources.bindings.reverse()
   const script = {
     id: config.name,
@@ -119,6 +120,7 @@ test('checks the live service and rejects partial or concurrent deployments', as
     id: 'deployment',
     versions: [{ version_id: id, percentage: 100 }],
   }
+  let latest = id
   const read = (next = current) => {
     let requests = 0
     return async (path) => {
@@ -127,6 +129,8 @@ test('checks the live service and rejects partial or concurrent deployments', as
           return { id: config.name, default_environment: { script } }
         case 'scripts/' + config.name + '/deployments':
           return { deployments: [requests++ === 0 ? current : next] }
+        case 'scripts/' + config.name + '/versions?per_page=5':
+          return { items: [{ id: latest }] }
         case 'scripts/' + config.name + '/versions/' + id:
           return active
         case 'scripts/' + config.name + '/versions/' + candidateId:
@@ -150,7 +154,24 @@ test('checks the live service and rejects partial or concurrent deployments', as
   )
   script.last_deployed_from = 'api'
   await assert.rejects(checkDeployment(config, read()), /Wrangler/u)
-  await checkDeployment(config, read(), candidateId)
+  active.metadata.source = 'api'
+  latest = candidateId
+  script.etag = candidate.resources.script.etag
+  await assert.rejects(
+    checkDeployment(config, read(), candidateId),
+    /Wrangler/u,
+  )
+  script.last_deployed_from = 'wrangler'
+  await assert.rejects(checkDeployment(config, read()), /サービス/u)
+  const checked = await checkDeployment(config, read(), candidateId)
+  assert.equal(checked.active.id, id)
+  assert.equal(checked.candidate.id, candidateId)
+  latest = '00000000-0000-4000-8000-000000000003'
+  await assert.rejects(
+    checkDeployment(config, read(), candidateId),
+    /サービス/u,
+  )
+  latest = candidateId
   script.etag = 'stale'
   await assert.rejects(
     checkDeployment(config, read(), candidateId),

@@ -36,7 +36,7 @@ Workers Buildsのルートは `cloudflare/dynmap-r2-cache` です。通常の配
    npx --prefix ../.. wrangler deploy --config wrangler.jsonc --keep-vars --strict --dry-run --outdir ../../.wrangler/dynmap-compare
    ```
 
-4. 同一コードの復旧が承認された場合だけ、同じディレクトリで下記を実行します。この候補作成だけは `--strict` を付けず、通常の配備設定は維持します。候補を登録しても本番の配信割合は変わりません。
+4. 同一コードの復旧が承認された場合だけ、同じディレクトリで下記を実行します。この候補作成だけは `--strict` を付けず、通常の配備設定は維持します。登録直後にサービス情報のETagと更新元は最新の候補版を指します。実際に配信中の版と割合は配備履歴から確認します。候補のUUIDを渡した検査では、この2つを区別して照合します。
 
    ```sh
    npx --prefix ../.. wrangler versions upload --config wrangler.jsonc --keep-vars --outdir ../../.wrangler/dynmap-candidate
