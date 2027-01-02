@@ -14,13 +14,30 @@ export function failureCode(stage: SkinStage, error: unknown): string {
   if (error instanceof Error) {
     if (error.name === 'TimeoutError' || error.name === 'AbortError')
       return 'timeout'
+    if (
+      stage === 'ai' &&
+      [
+        'ai_rate_limited',
+        'ai_upstream_4xx',
+        'ai_upstream_5xx',
+        'ai_bridge',
+      ].includes(error.message)
+    )
+      return error.message
     if (stage === 'completion') {
       if (error instanceof SyntaxError) return 'invalid_json'
       if (error.message === 'incomplete') return 'incomplete'
       return 'invalid_completion'
     }
     if (stage === 'design') {
-      if (error.name === 'ZodError') return 'invalid_schema'
+      if (error.name === 'ZodError') {
+        // Only the top-level field name selects a fixed code.
+        const field = (error as { issues?: { path?: unknown[] }[] }).issues?.[0]
+          ?.path?.[0]
+        if (field === 'palette') return 'schema_palette'
+        if (field === 'faces') return 'schema_faces'
+        return 'schema_other'
+      }
       if (
         ['face_grid', 'palette', 'skin_size', 'transparent_base'].includes(
           error.message,

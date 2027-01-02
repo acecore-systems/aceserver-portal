@@ -24,6 +24,7 @@ import {
   readBody,
   RESERVE_SQL,
   MAX_TOKENS,
+  REFUND_SQL,
 } from '../functions/api/skin-maker.ts'
 import { getSkinMakerUi } from '../src/data/skin-maker-ui.ts'
 import { LOCALES } from '../src/i18n/config.ts'
@@ -270,7 +271,7 @@ test('中央の設計モデルがPortalとブリッジを通り、明示モデ�
     const body = JSON.parse(request.body)
     upstreamModels.push(body.model)
     assert.equal(body.reasoning_effort, 'medium')
-    assert.equal(body.max_completion_tokens, 12000)
+    assert.equal(body.max_completion_tokens, 24000)
     assert.equal(body.store, false)
     assert.equal(body.stream, false)
     return Response.json({
@@ -481,9 +482,68 @@ test('API fails closed, verifies hostname/action and does not spend on invalid o
     assert.equal(saved.status, 502)
     assert.equal(JSON.stringify(saved).includes('private'), false)
     assert.equal(JSON.stringify(failedBody).includes('private'), false)
+    assert.equal(failedBody.refunded, true)
+    const usage = () =>
+      db
+        .prepare(
+          "SELECT client LIKE 'refund:%' AS refunded, count(*) AS n FROM skin_maker_usage GROUP BY 1 ORDER BY 1",
+        )
+        .all()
+        .map((row) => [row.refunded, row.n])
+    assert.deepEqual(usage(), [
+      [0, 1],
+      [1, 1],
+    ])
+    // The refund also releases the 60-second limit; success is never refunded.
     assert.equal(
       (await send(create(), {}, { 'cf-connecting-ip': '192.0.2.2' })).status,
-      429,
+      200,
+    )
+    assert.deepEqual(usage(), [
+      [0, 2],
+      [1, 1],
+    ])
+    const broken = {
+      AI: {
+        run: async () => ({ response: 'not json' }),
+      },
+    }
+    const ip = { 'cf-connecting-ip': '192.0.2.3' }
+    for (let i = 0; i < 3; i++)
+      assert.equal(
+        (await (await send(create(), broken, ip)).json()).refunded,
+        true,
+      )
+    const fourth = await send(create(), broken, ip)
+    assert.equal(fourth.status, 502)
+    assert.equal((await fourth.json()).refunded, false)
+    assert.equal((await send(create(), broken, ip)).status, 429)
+    assert.deepEqual(usage(), [
+      [0, 3],
+      [1, 4],
+    ])
+    // A failing refund must not replace the original error.
+    const failingRefund = {
+      SEARCH_RATE_LIMIT_DB: {
+        prepare(sql) {
+          if (sql === REFUND_SQL) throw new Error('private refund detail')
+          return env.SEARCH_RATE_LIMIT_DB.prepare(sql)
+        },
+      },
+    }
+    const unrefunded = await send(
+      create(),
+      { ...broken, ...failingRefund },
+      { 'cf-connecting-ip': '192.0.2.4' },
+    )
+    assert.equal(unrefunded.status, 502)
+    const unrefundedBody = await unrefunded.json()
+    assert.equal(unrefundedBody.refunded, false)
+    assert.equal(
+      db
+        .prepare('SELECT code FROM skin_maker_diagnostics WHERE id = ?')
+        .get(unrefundedBody.requestId).code,
+      'invalid_json',
     )
   } finally {
     globalThis.fetch = originalFetch
@@ -654,6 +714,7 @@ test('API distinguishes explicit refusal from false and still rejects malformed 
         assert.deepEqual(body, {
           error: expectedStatus === 422 ? 'refused' : 'generation_failed',
           requestId: body.requestId,
+          ...(expectedStatus === 502 ? { refunded: true } : {}),
         })
     }
   } finally {
@@ -697,8 +758,26 @@ test('diagnostics persist safe classifications and retain the original result on
     [
       'design',
       Object.assign(new Error('PRIVATE'), { name: 'ZodError' }),
-      'invalid_schema',
+      'schema_other',
     ],
+    ...[
+      ['palette', 'schema_palette'],
+      ['faces', 'schema_faces'],
+      ['refused', 'schema_other'],
+    ].map(([field, code]) => [
+      'design',
+      Object.assign(new Error('PRIVATE'), {
+        name: 'ZodError',
+        issues: [{ path: [field, 'PRIVATE'], message: 'PRIVATE' }],
+      }),
+      code,
+    ]),
+    ...[
+      'ai_rate_limited',
+      'ai_upstream_4xx',
+      'ai_upstream_5xx',
+      'ai_bridge',
+    ].map((code) => ['ai', new Error(code), code]),
     ['design', new Error('palette'), 'palette'],
     ['cleanup', privateError, 'cleanup_failed'],
   ]
@@ -725,4 +804,229 @@ test('diagnostics persist safe classifications and retain the original result on
   assert.ok(logs.some((v) => v.includes('persistence_failed')))
   assert.equal(logs.join('').includes('PRIVATE'), false)
   db.close()
+})
+
+test('refund SQL moves only the matching reservation and stops at three per UTC day', () => {
+  const db = database()
+  const insert = db.prepare('INSERT INTO skin_maker_usage VALUES (?, ?, ?, ?)')
+  const refund = (id, client = 'a', day = '2026-09-07') =>
+    db
+      .prepare(REFUND_SQL)
+      .get(`refund:${client}`, id, client, day, `refund:${client}`)
+  for (let i = 0; i < 5; i++) insert.run(`a${i}`, '2026-09-07', 'a', i)
+  insert.run('b', '2026-09-07', 'b', 0)
+  insert.run('next', '2026-09-08', 'a', 0)
+  assert.equal(refund('b'), undefined)
+  for (let i = 0; i < 3; i++) assert.ok(refund(`a${i}`))
+  assert.equal(refund('a0'), undefined)
+  assert.equal(refund('a3'), undefined)
+  assert.ok(refund('b', 'b'))
+  assert.ok(refund('next', 'a', '2026-09-08'))
+  assert.equal(
+    db.prepare('SELECT count(*) AS n FROM skin_maker_usage').get().n,
+    7,
+  )
+  db.close()
+})
+
+test('minor grid damage is repaired for new skins only, within fixed limits', () => {
+  const face = 'head.base.front'
+  const atlas = regions('classic')
+  const region = (layer) =>
+    atlas.find(
+      (r) => r.part === 'head' && r.layer === layer && r.face === 'front',
+    )
+  const pixel = (pixels, x, y, layer = 'base') => {
+    const r = region(layer)
+    const offset = ((r.y + y) * 64 + r.x + x) * 4
+    return Array.from(pixels.slice(offset, offset + 4))
+  }
+  const skinColor = [0xcc, 0x99, 0x66, 255]
+  const dark = [0x22, 0x33, 0x44, 255]
+  const withRows = (rows, key = face) => {
+    const value = design()
+    value.faces[key] = rows
+    return value
+  }
+  const plain = () => Array(8).fill('11111111')
+  const render = (rows, key) =>
+    applyDesign(withRows(rows, key), create()).pixels
+
+  // Ragged rows within +-2 are sampled by their own width.
+  const ragged = plain()
+  ragged[0] = '111222'
+  ragged[1] = '1111122222'
+  const pixels = render(ragged)
+  assert.deepEqual(pixel(pixels, 0, 0), skinColor)
+  assert.deepEqual(pixel(pixels, 7, 0), dark)
+  assert.deepEqual(pixel(pixels, 3, 1), skinColor)
+  assert.deepEqual(pixel(pixels, 7, 1), dark)
+  for (const row of ['11111', '11111111111']) {
+    const rows = plain()
+    rows[0] = row
+    assert.throws(() => render(rows), /face_grid/)
+  }
+  // A uniform width of any size keeps working.
+  assert.deepEqual(render(Array(8).fill('1')), skin())
+
+  // 6 of 64 pixels (under 10%) are filled from the nearest usable pixel.
+  const damaged = plain()
+  damaged[0] = '222z0z11'
+  damaged[1] = 'zzz11111'
+  const repaired = render(damaged)
+  assert.deepEqual(pixel(repaired, 3, 0), dark)
+  assert.deepEqual(pixel(repaired, 4, 0), skinColor)
+  assert.deepEqual(pixel(repaired, 5, 0), skinColor)
+  for (let x = 0; x < 3; x++)
+    assert.equal(pixel(repaired, x, 1)[3], 255, `x=${x}`)
+  damaged[2] = 'z1111111'
+  assert.throws(() => render(damaged), /palette/)
+  assert.throws(() => render(Array(8).fill('zzzzzzzz')), /palette/)
+
+  const outer = plain()
+  outer[0] = '0z111111'
+  const layered = render(outer, 'head.outer.front')
+  assert.equal(pixel(layered, 0, 0, 'outer')[3], 0)
+  // (1,0) is undefined: the closest usable pixel in scan order is used.
+  assert.deepEqual(pixel(layered, 1, 0, 'outer'), [0, 0, 0, 0])
+  assert.deepEqual(pixel(layered, 2, 0, 'outer'), skinColor)
+  assert.throws(
+    () => render(Array(8).fill('zzzzzzzz'), 'head.outer.front'),
+    /palette/,
+  )
+
+  // Edits stay strict.
+  const edit = {
+    mode: 'edit',
+    model: 'classic',
+    current: encodePixels(skin()),
+    selection: { part: 'head', layer: 'base', face: 'front' },
+  }
+  const editRows = (rows) =>
+    applyDesign({ palette: design().palette, faces: { [face]: rows } }, edit)
+  assert.ok(editRows(plain()))
+  for (const [first, error] of [
+    ['1111111', /face_grid/],
+    ['1111111z', /palette/],
+    ['11111110', /palette/],
+  ]) {
+    const rows = plain()
+    rows[0] = first
+    assert.throws(() => editRows(rows), error)
+  }
+})
+
+test('bridge retries one quick transient failure and reports only the status', async (t) => {
+  let statuses = []
+  let calls = 0
+  let clock = 0
+  let delay = 0
+  const signals = []
+  t.mock.method(Date, 'now', () => clock)
+  t.mock.method(globalThis, 'fetch', async (url, request) => {
+    signals.push(request.signal)
+    calls++
+    clock += delay
+    const status = statuses.shift()
+    if (status === 'throw') throw new Error('private network detail')
+    return new Response(status === 200 ? '{}' : 'private upstream body', {
+      status,
+    })
+  })
+  const send = async (plan, elapsed = 0) => {
+    statuses = [...plan]
+    calls = 0
+    delay = elapsed
+    signals.length = 0
+    const response = await skinBridge.fetch(
+      new Request('https://skin-openai.internal/v1/chat', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          model: 'muse-ember-1.0',
+          ...modelInput(create()),
+        }),
+      }),
+      { META_API_KEY_STORE: { get: async () => 'synthetic' } },
+    )
+    const body = await response.text()
+    assert.equal(body.includes('private'), false)
+    return [
+      response.status,
+      response.headers.get('x-skin-upstream-status'),
+      calls,
+    ]
+  }
+  for (const status of [429, 500, 502, 503, 504, 529]) {
+    assert.deepEqual(await send([status, 200]), [200, null, 2])
+    assert.equal(signals[0], signals[1])
+  }
+  assert.deepEqual(await send([503, 429]), [502, '429', 2])
+  assert.deepEqual(await send([503, 200], 10_000), [200, null, 2])
+  assert.deepEqual(await send([503, 200], 10_001), [502, '503', 1])
+  assert.deepEqual(await send([400, 200]), [502, '400', 1])
+  assert.deepEqual(await send(['throw', 200]), [502, null, 1])
+  assert.deepEqual(await send([200]), [200, null, 1])
+})
+
+test('Pages classifies bridge failures from the numeric header alone', async (t) => {
+  t.mock.method(console, 'error', () => {})
+  t.mock.method(console, 'info', () => {})
+  t.mock.method(globalThis, 'fetch', async () =>
+    Response.json({
+      success: true,
+      hostname: 'asv.acecore.net',
+      action: 'skin-maker',
+    }),
+  )
+  for (const [header, expected] of [
+    ['429', 'ai_rate_limited'],
+    ['401', 'ai_upstream_4xx'],
+    ['529', 'ai_upstream_5xx'],
+    ['503 private', 'ai_bridge'],
+    ['302', 'ai_bridge'],
+    [null, 'ai_bridge'],
+  ]) {
+    const db = database()
+    const response = await onRequest({
+      env: {
+        SKIN_MAKER_ENABLED: 'true',
+        SKIN_AI_MODEL: 'muse-ember-1.0',
+        SKIN_TURNSTILE_SECRET: 'synthetic',
+        SKIN_QUOTA_SALT: 'synthetic',
+        SKIN_TURNSTILE_SITE_KEY: 'synthetic',
+        SKIN_OPENAI_SERVICE: {
+          fetch: async () =>
+            new Response('private', {
+              status: 502,
+              headers: header ? { 'X-Skin-Upstream-Status': header } : {},
+            }),
+        },
+        SEARCH_RATE_LIMIT_DB: {
+          prepare: (sql) => ({
+            bind: (...args) => ({
+              first: async () => db.prepare(sql).get(...args),
+              run: async () => db.prepare(sql).run(...args),
+            }),
+          }),
+        },
+      },
+      request: new Request('https://asv.acecore.net/api/skin-maker', {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          origin: 'https://asv.acecore.net',
+          'cf-connecting-ip': '192.0.2.9',
+        },
+        body: JSON.stringify(create()),
+      }),
+    })
+    assert.equal(response.status, 502)
+    assert.equal((await response.json()).refunded, true)
+    assert.equal(
+      db.prepare('SELECT code FROM skin_maker_diagnostics').get().code,
+      expected,
+    )
+    db.close()
+  }
 })

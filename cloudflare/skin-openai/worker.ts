@@ -4,6 +4,12 @@ type Env = { META_API_KEY_STORE?: { get(): Promise<string> } }
 
 const MAX_BODY_BYTES = 1_000_000
 const MAX_RESPONSE_BYTES = 512_000
+// Pages keeps sending 12,000 (the only accepted value); the ceiling is raised
+// here so that Pages and this Worker can be deployed in either order.
+const UPSTREAM_MAX_TOKENS = 24_000
+const RETRYABLE_STATUSES = [429, 500, 502, 503, 504, 529]
+const RETRY_WITHIN_MS = 10_000
+const RETRY_DELAY_MS = 1_500
 
 function isContent(value: unknown): boolean {
   if (typeof value === 'string') return value.length <= 30_000
@@ -87,18 +93,39 @@ export default {
     if (!apiKey) return new Response(null, { status: 503 })
 
     try {
-      const response = await fetch('https://api.meta.ai/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-          Authorization: `Bearer ${apiKey}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ ...parsed, model }),
-        signal: AbortSignal.timeout(240_000),
-      })
+      // Both attempts share one deadline.
+      const signal = AbortSignal.timeout(240_000)
+      const send = () =>
+        fetch('https://api.meta.ai/v1/chat/completions', {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${apiKey}`,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            ...parsed,
+            model,
+            max_completion_tokens: UPSTREAM_MAX_TOKENS,
+          }),
+          signal,
+        })
+      const started = Date.now()
+      let response = await send()
+      if (
+        RETRYABLE_STATUSES.includes(response.status) &&
+        Date.now() - started <= RETRY_WITHIN_MS
+      ) {
+        await response.body?.cancel()
+        await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY_MS))
+        response = await send()
+      }
       if (!response.ok) {
         await response.body?.cancel()
-        return new Response(null, { status: 502 })
+        // Only the numeric status leaves this Worker, never the upstream body.
+        return new Response(null, {
+          status: 502,
+          headers: { 'X-Skin-Upstream-Status': String(response.status) },
+        })
       }
       const text = await response.text()
       if (text.length > MAX_RESPONSE_BYTES)

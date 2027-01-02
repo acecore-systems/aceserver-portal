@@ -217,6 +217,33 @@ export function validateEdit(request: EditRequest): Uint8Array {
   return pixels
 }
 
+// Nearest-neighbour fit to the canonical face. A few unusable pixels (at most
+// 10% of the face) take the color of the closest usable pixel.
+function fitFace(
+  rows: string[],
+  r: Region,
+  colorOf: (symbol: string) => number[] | undefined,
+): number[][] {
+  const sample = (index: number, size: number, length: number) =>
+    Math.min(length - 1, Math.floor(((index + 0.5) * length) / size))
+  const cells = Array.from({ length: r.w * r.h }, (_, i) => {
+    const row = rows[sample(Math.floor(i / r.w), r.h, rows.length)]
+    return colorOf(row[sample(i % r.w, r.w, row.length)])
+  })
+  const usable = cells.flatMap((color, i) =>
+    color ? [{ color, x: i % r.w, y: Math.floor(i / r.w) }] : [],
+  )
+  if (!usable.length || (cells.length - usable.length) * 10 > cells.length)
+    throw new Error('palette')
+  return cells.map((color, i) => {
+    if (color) return color
+    const distance = (p: { x: number; y: number }) =>
+      (p.x - (i % r.w)) ** 2 + (p.y - Math.floor(i / r.w)) ** 2
+    return usable.reduce((best, p) => (distance(p) < distance(best) ? p : best))
+      .color
+  })
+}
+
 export function applyDesign(
   value: unknown,
   request: Pick<SkinRequest, 'model'> | EditRequest,
@@ -249,14 +276,23 @@ export function applyDesign(
   for (const [key, rows] of Object.entries(design.faces)) {
     const r = atlas.find((r) => `${r.part}.${r.layer}.${r.face}` === key)
     if (!r) throw new Error('selection')
-    if (rows.some((row) => row.length !== rows[0].length))
+    const valid = (symbol: string) =>
+      !!palette[symbol] && !(r.layer === 'base' && symbol === '0')
+    // New skins tolerate slightly ragged rows; edits must match exactly.
+    if (
+      rows.some((row) => row.length !== rows[0].length) &&
+      (editing || rows.some((row) => Math.abs(row.length - r.w) > 2))
+    )
       throw new Error('face_grid')
-    if (editing && (rows.length !== r.h || rows[0].length !== r.w))
-      throw new Error('face_grid')
-    for (const row of rows)
-      for (const symbol of row)
-        if (!palette[symbol] || (r.layer === 'base' && symbol === '0'))
-          throw new Error('palette')
+    if (editing) {
+      if (rows.length !== r.h || rows[0].length !== r.w)
+        throw new Error('face_grid')
+      if (rows.some((row) => [...row].some((symbol) => !valid(symbol))))
+        throw new Error('palette')
+    }
+    const colors = fitFace(rows, r, (symbol) =>
+      valid(symbol) ? palette[symbol] : undefined,
+    )
     for (let y = 0; y < r.h; y++)
       for (let x = 0; x < r.w; x++) {
         if (editing && request.selection.rectangle) {
@@ -269,15 +305,7 @@ export function applyDesign(
           )
             continue
         }
-        const sy = Math.min(
-          rows.length - 1,
-          Math.floor(((y + 0.5) * rows.length) / r.h),
-        )
-        const sx = Math.min(
-          rows[0].length - 1,
-          Math.floor(((x + 0.5) * rows[0].length) / r.w),
-        )
-        const color = palette[rows[sy][sx]]
+        const color = colors[y * r.w + x]
         const offset = ((r.y + y) * 64 + r.x + x) * 4
         if (color.some((v, i) => v !== original[offset + i])) changed++
         pixels.set(color, offset)

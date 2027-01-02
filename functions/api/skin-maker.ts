@@ -62,6 +62,13 @@ function available(env: SkinEnv) {
   )
 }
 
+function upstreamCode(status: string | null): string {
+  if (status === '429') return 'ai_rate_limited'
+  if (status && /^4\d\d$/.test(status)) return 'ai_upstream_4xx'
+  if (status && /^5\d\d$/.test(status)) return 'ai_upstream_5xx'
+  return 'ai_bridge'
+}
+
 async function generateDesign(
   env: SkinEnv,
   input: SkinRequest,
@@ -94,7 +101,9 @@ async function generateDesign(
   )
   if (!response.ok) {
     await response.body?.cancel()
-    throw new Error('ai_provider')
+    throw new Error(
+      upstreamCode(response.headers.get('x-skin-upstream-status')),
+    )
   }
   const body = await response.text()
   if (body.length > 512_000) throw new Error('ai_response_size')
@@ -210,13 +219,26 @@ SELECT ?, ?, ?, ? WHERE
 (SELECT count(*) FROM skin_maker_usage WHERE client = ? AND created > ?) = 0
 RETURNING id`
 
+// A failed generation stays in the global daily count but is moved out of the
+// visitor's own limits, at most three times per UTC day.
+export const REFUND_SQL = `UPDATE skin_maker_usage SET client = ?
+WHERE id = ? AND client = ? AND
+(SELECT count(*) FROM skin_maker_usage WHERE day = ? AND client = ?) < 3
+RETURNING id`
+
 const onRequestPost: PagesFunction<SkinEnv> = async ({ request, env }) => {
   const requestId = crypto.randomUUID()
   const diagnostics = skinDiagnostics(env.SEARCH_RATE_LIMIT_DB, requestId)
   let stage: SkinStage = 'request'
-  const fail = async (error: string, status: number, code = error) => {
+  let refund: (() => Promise<boolean>) | undefined
+  const fail = async (
+    error: string,
+    status: number,
+    code = error,
+    extra: { refunded?: boolean } = {},
+  ) => {
     await diagnostics.record(stage, code, status)
-    return json({ error, requestId }, status)
+    return json({ error, requestId, ...extra }, status)
   }
   const origin = new URL(request.url).origin
   if (
@@ -299,22 +321,24 @@ const onRequestPost: PagesFunction<SkinEnv> = async ({ request, env }) => {
     )
     const client = encodePixels(new Uint8Array(signature))
     const now = Math.floor(Date.now() / 1000)
+    const reservationId = crypto.randomUUID()
     // One SQLite statement makes all quota checks and reservation atomic across PoPs.
     const reservation = await env.SEARCH_RATE_LIMIT_DB.prepare(RESERVE_SQL)
-      .bind(
-        crypto.randomUUID(),
-        day,
-        client,
-        now,
-        day,
-        day,
-        client,
-        client,
-        now - 60,
-      )
+      .bind(reservationId, day, client, now, day, day, client, client, now - 60)
       .first()
     if (!reservation) return fail('rate_limit', 429)
     diagnostics.reserve()
+    refund = async () => {
+      try {
+        const refundClient = `refund:${client}`
+        return !!(await env.SEARCH_RATE_LIMIT_DB.prepare(REFUND_SQL)
+          .bind(refundClient, reservationId, client, day, refundClient)
+          .first())
+      } catch {
+        // The original generation error must still reach the visitor.
+        return false
+      }
+    }
     stage = 'cleanup'
     await diagnostics.record(stage, 'started', 0)
     await env.SEARCH_RATE_LIMIT_DB.prepare(
@@ -322,7 +346,8 @@ const onRequestPost: PagesFunction<SkinEnv> = async ({ request, env }) => {
     )
       .bind(now - 172800)
       .run()
-    // No automatic retries: failed/refused/incomplete requests consume a reservation.
+    // No retries here. Refusals and successes consume the reservation; failures
+    // are refunded below.
     stage = 'ai'
     await diagnostics.record(stage, 'started', 0)
     const raw = await generateDesign(env, input)
@@ -358,7 +383,9 @@ const onRequestPost: PagesFunction<SkinEnv> = async ({ request, env }) => {
     await diagnostics.record(stage, 'success', 200)
     return response
   } catch (error) {
-    return fail('generation_failed', 502, failureCode(stage, error))
+    const code = failureCode(stage, error)
+    const refunded = refund ? await refund() : false
+    return fail('generation_failed', 502, code, { refunded })
   }
 }
 
