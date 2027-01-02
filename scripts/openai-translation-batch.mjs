@@ -1,4 +1,7 @@
-import { storyParts } from './portal-batch-content.mjs'
+import { isDeepStrictEqual } from 'node:util'
+import { format, resolveConfig } from 'prettier'
+import { extractMarkdownTargets } from './markdown-targets.mjs'
+import { storyParts, assertTranslatedText } from './portal-batch-content.mjs'
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -667,17 +670,157 @@ export function storyNeedsTranslation(
       checkout,
       'src/content/stories/' + locale + '/' + name,
     )
-    return source === null
-      ? translated !== null
-      : !translated
-          ?.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/u)?.[1]
-          .split(/\r?\n/u)
-          .includes('sourceHash: sha256:' + hashSourceText(source))
+    if (source === null) return translated !== null
+    if (!translated) return true
+    try {
+      return (
+        storyParts(translated).fields.sourceHash !==
+        'sha256:' + hashSourceText(source)
+      )
+    } catch {
+      // Malformed frontmatter must not suppress preparation and its checks.
+      return true
+    }
   })
 }
 
 export function storyGroups(stories, fixed) {
   return [...stories.map((path) => [path]), ...(fixed.length ? [fixed] : [])]
+}
+
+// Keep group-local failures visible without publishing provider payloads or
+// abandoning independent articles. The aggregate ceiling is still checked
+// before any journal write or paid request.
+export async function submitGroups(
+  groups,
+  prepare,
+  dispatch,
+  report = console.error,
+) {
+  const prepared = []
+  let failed = 0
+  function hold(paths, stage) {
+    failed++
+    const scope =
+      paths.length === 1 &&
+      /^src\/content\/stories\/[\w.-]+\.md$/u.test(paths[0])
+        ? paths[0]
+        : 'fixed content'
+    report(
+      '::error::Portal translation ' +
+        stage +
+        ' failed for ' +
+        scope +
+        '. Check the baseline and receipts before retrying.',
+    )
+  }
+  for (const paths of groups) {
+    try {
+      const work = await prepare(paths)
+      if (work) prepared.push({ paths, work })
+    } catch {
+      hold(paths, 'prepare')
+    }
+  }
+  assertBatchBudget(
+    prepared.flatMap(({ work: { input } }) =>
+      input
+        ? input
+            .trim()
+            .split('\n')
+            .map((line) => JSON.parse(line))
+        : [],
+    ),
+  )
+  for (const { paths, work } of prepared) {
+    try {
+      await dispatch(work)
+    } catch {
+      hold(paths, 'dispatch')
+    }
+  }
+  if (failed) throw new Error(failed + ' translation group(s) need review.')
+}
+
+// A published intent may predate formatting. Reconstruct its original bytes
+// and let publish() check the signed hashes before touching the branch.
+export async function prepareStoryFiles(stories, publication) {
+  if (publication && !Object.hasOwn(publication, 'storyFormat'))
+    return new Map(stories)
+  if (publication && publication.storyFormat !== 1)
+    throw new Error('Unknown signed Story format.')
+  const files = new Map()
+  for (const [path, raw] of stories) {
+    if (raw === null) {
+      files.set(path, null)
+      continue
+    }
+    const text = await format(raw, {
+      ...(await resolveConfig(path)),
+      filepath: path,
+    })
+    const before = storyParts(raw)
+    const after = storyParts(text)
+    if (!isDeepStrictEqual(before.fields, after.fields))
+      throw new Error('Story formatting changed frontmatter.')
+    if (before.body !== after.body) {
+      assertTranslatedText(before.body, after.body, { markdown: true })
+      const links = (md) => {
+        const { links, images, missingReferences } = extractMarkdownTargets(md)
+        return [
+          links.map((x) => x.target),
+          images.map((x) => [x.target, x.alt]),
+          missingReferences.map((x) => x.label),
+        ]
+      }
+      if (!isDeepStrictEqual(links(before.body), links(after.body)))
+        throw new Error('Story formatting changed links or images.')
+    }
+    files.set(path, text)
+  }
+  return files
+}
+
+async function pendingFixedChanges(headSha, checkout) {
+  const translations = await loadFixedTranslations(
+    readSourceFileAtCommit(checkout, MODULE),
+  )
+  const translatedFixedHashes = new Set(
+    TRANSLATED_LOCALES.map((l) => translations[l]?.sourceHash),
+  )
+  if (translatedFixedHashes.size !== 1 || translatedFixedHashes.has(undefined))
+    throw new Error(
+      'Fixed-content translations disagree about their last source version.',
+    )
+  const [expected] = translatedFixedHashes
+  if (expected === fixedHash(checkout)) return
+  const history = git(
+    'log',
+    '-n',
+    '80',
+    '--format=%H',
+    headSha,
+    '--',
+    'src/content/pages',
+    'src/content/site',
+  ).split('\n')
+  const fixedBase = history.find(
+    (candidate) => fixedHash(candidate) === expected,
+  )
+  if (!fixedBase)
+    throw new Error(
+      'Cannot establish the reviewed fixed-content translation baseline.',
+    )
+  const candidates = new Set([
+    ...fixedSources(fixedBase),
+    ...fixedSources(headSha),
+  ])
+  const pendingFixed = [...candidates].filter(
+    (path) =>
+      readSourceFileAtCommit(fixedBase, path) !==
+      readSourceFileAtCommit(headSha, path),
+  )
+  return { fixedBase, pendingFixed }
 }
 
 async function submit({ api, store, env }) {
@@ -690,74 +833,27 @@ async function submit({ api, store, env }) {
   const route = loadMetaRoute()
   const { repository, headSha } = task
   const checkout = mainSha()
-  const translations = task.changedFiles.some(
-    (path) => !path.startsWith('src/content/stories/'),
+  const groups = storyGroups(
+    task.changedFiles.filter((path) => path.startsWith('src/content/stories/')),
+    task.changedFiles.filter(
+      (path) => !path.startsWith('src/content/stories/'),
+    ),
   )
-    ? await loadFixedTranslations(readSourceFileAtCommit(checkout, MODULE))
-    : null
-  const currentFixedHash = translations ? fixedHash(checkout) : null
-  const pendingStories = task.changedFiles.filter((path) =>
-    storyNeedsTranslation(path, checkout),
-  )
-  const translatedFixedHashes = new Set(
-    Object.values(translations ?? {}).map(({ sourceHash }) => sourceHash),
-  )
-  let fixedBase = null
-  let pendingFixed = []
-  if (translations && !translatedFixedHashes.has(currentFixedHash)) {
-    if (translatedFixedHashes.size !== 1)
-      throw new Error(
-        'Fixed-content translations disagree about their last source version.',
-      )
-    const [expected] = translatedFixedHashes
-    const history = git(
-      'log',
-      '-n',
-      '80',
-      '--format=%H',
-      headSha,
-      '--',
-      'src/content/pages',
-      'src/content/site',
-    ).split('\n')
-    fixedBase = history.find((candidate) => fixedHash(candidate) === expected)
-    if (!fixedBase)
-      throw new Error(
-        'Cannot establish the reviewed fixed-content translation baseline.',
-      )
-    const candidates = new Set([
-      ...fixedSources(fixedBase),
-      ...fixedSources(headSha),
-    ])
-    pendingFixed = [...candidates].filter(
-      (path) =>
-        readSourceFileAtCommit(fixedBase, path) !==
-        readSourceFileAtCommit(headSha, path),
-    )
-  }
-  const groups = storyGroups(pendingStories, pendingFixed)
   if (!groups.length) return
   const base = task.baseSha ?? git('rev-parse', headSha + '^')
   git('merge-base', '--is-ancestor', base, headSha)
-  const prepared = []
-  for (const changedFiles of groups) {
-    const work = await prepare(changedFiles)
-    if (work) prepared.push(work)
-  }
-  // Check the full submission before the first write or billable operation.
-  assertBatchBudget(
-    prepared.flatMap(({ input }) =>
-      input
-        ? input
-            .trim()
-            .split('\n')
-            .map((line) => JSON.parse(line))
-        : [],
-    ),
-  )
-  for (const work of prepared) await dispatch(work)
+  await submitGroups(groups, prepare, dispatch)
 
   async function prepare(changedFiles) {
+    let fixedBase = null
+    if (changedFiles[0].startsWith('src/content/stories/')) {
+      if (!storyNeedsTranslation(changedFiles[0], checkout)) return
+    } else {
+      const changes = await pendingFixedChanges(headSha, checkout)
+      if (!changes?.pendingFixed.length) return
+      fixedBase = changes.fixedBase
+      changedFiles = changes.pendingFixed
+    }
     const storyBases = {}
     const story = changedFiles[0]
     if (
@@ -805,7 +901,7 @@ async function submit({ api, store, env }) {
       sourceVersions: contract.sources.map(({ path }) =>
         git('log', '-1', '--format=%H', headSha, '--', path),
       ),
-      fixedBase: changedFiles === pendingFixed ? fixedBase : null,
+      fixedBase,
       head: headSha,
       paths: contract.sources.map(({ path }) => path),
       fixedHash: changedFiles.some(
@@ -1083,7 +1179,7 @@ async function collectOne({ api, store, env, key, retry, recovery }) {
     : null
   const baseline = previous ? await loadFixedTranslations(previous) : null
   const { fixed, stories } = translatedChanges(tasks, translated, baseline)
-  const files = new Map(stories)
+  const files = await prepareStoryFiles(stories, current.state.publication)
   if (plan.fixedHash) {
     files.set(
       MODULE,
@@ -1128,7 +1224,10 @@ async function collectOne({ api, store, env, key, retry, recovery }) {
     )
     current = await store.write(
       key,
-      { ...current.state, publication: { parent, hashes, proof } },
+      {
+        ...current.state,
+        publication: { parent, hashes, proof, storyFormat: 1 },
+      },
       current.sha,
     )
     if (!current) return
