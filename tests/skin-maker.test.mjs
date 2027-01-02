@@ -28,6 +28,11 @@ import {
 } from '../functions/api/skin-maker.ts'
 import { getSkinMakerUi } from '../src/data/skin-maker-ui.ts'
 import { LOCALES } from '../src/i18n/config.ts'
+import {
+  EXAMPLE_SKIN_URL,
+  PROMPT_LIMIT,
+  insertPromptExample,
+} from '../src/lib/skin-prompt.ts'
 
 const WORKERS_MODEL = '@cf/example/chat-model'
 
@@ -1029,4 +1034,46 @@ test('Pages classifies bridge failures from the numeric header alone', async (t)
     )
     db.close()
   }
+})
+
+test('every locale offers four distinct prompt examples within the limit', () => {
+  for (const locale of LOCALES) {
+    const c = getSkinMakerUi(locale)
+    for (const list of [c.promptExampleLabels, c.promptExamples]) {
+      assert.equal(list.length, 4, locale)
+      assert.equal(new Set(list).size, 4, locale)
+      for (const text of list) assert.ok(text.trim(), locale)
+    }
+    for (const text of c.promptExamples)
+      assert.ok(text.length <= PROMPT_LIMIT, locale)
+    assert.ok(c.exampleNote && c.promptExamplesTitle, locale)
+  }
+})
+
+test('the published example skin is the verified fixture', () => {
+  const published = readFileSync(
+    new URL(`../public${EXAMPLE_SKIN_URL}`, import.meta.url),
+  )
+  const fixture = readFileSync(
+    new URL('./fixtures/skin-maker/text-classic.png', import.meta.url),
+  )
+  assert.deepEqual(published, fixture)
+  validateSkin(readSkinPng(new Uint8Array(published), 'classic'), 'classic')
+})
+
+test('prompt examples never discard the visitor’s own text', () => {
+  const examples = ['first', 'second']
+  assert.equal(insertPromptExample('', 'second', examples), 'second')
+  assert.equal(insertPromptExample(' \n ', 'second', examples), 'second')
+  assert.equal(insertPromptExample('first', 'second', examples), 'second')
+  assert.equal(
+    insertPromptExample('my idea', 'second', examples),
+    'my idea\nsecond',
+  )
+  const fits = 'a'.repeat(PROMPT_LIMIT - 'second'.length - 1)
+  assert.equal(
+    insertPromptExample(fits, 'second', examples)?.length,
+    PROMPT_LIMIT,
+  )
+  assert.equal(insertPromptExample(`${fits}a`, 'second', examples), undefined)
 })

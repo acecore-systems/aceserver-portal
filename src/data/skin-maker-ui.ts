@@ -35,6 +35,21 @@ const copy = {
     limit:
       '利用上限に達しました（1分に1回・1日5回、全体で1日100回）。時間をおいてお試しください。',
     verify: '確認チェックを完了してください。',
+    exampleNote:
+      '作例：開発時の検証でAIが実際に作ったスキンです。結果は毎回変わります。',
+    promptExamplesTitle: '入力例から選ぶ',
+    promptExampleLabels: [
+      '探検家',
+      '星読み',
+      'アマガエル配達員',
+      'キツネのパン職人',
+    ],
+    promptExamples: [
+      '栗色の短髪、青い目、深緑の探検家ジャケット、金色のスカーフ、紺のズボン、茶色のブーツ。背中に革の小さなリュック。袖口と襟にも立体レイヤーを使う。',
+      '銀色の長い髪と紫の目の星読み。濃紺のローブに金色の星の刺しゅう、白い手袋、腰に小さな真鍮の望遠鏡。フードとローブの裾は立体レイヤーにする。',
+      'アマガエルをモチーフにした配達員。丸い目がついた黄緑色のフード、黄色い雨合羽、水色のシャツ、赤い肩掛けかばん、紺の長靴。フードの目と雨合羽の裾は立体レイヤーで表現する。',
+      'オレンジ色の毛のキツネのパン職人。白い口元と先が黒い耳、生成りのコックコート、えんじ色のエプロン、胸ポケットに小さな麦の穂、茶色の靴。耳とエプロンは立体レイヤーで少し浮かせる。',
+    ],
     faceNames: ['上', '下', '右側', '正面', '左側', '背面'],
     layerNames: ['基本', '外側'],
   },
@@ -73,6 +88,21 @@ const copy = {
     limit:
       'Limit reached (1/minute, 5/day per visitor; 100/day total). Please try later.',
     verify: 'Complete the verification check.',
+    exampleNote:
+      'Example: a skin the AI actually made during development testing. Results differ every time.',
+    promptExamplesTitle: 'Start from an example',
+    promptExampleLabels: [
+      'Explorer',
+      'Stargazer',
+      'Tree frog courier',
+      'Fox baker',
+    ],
+    promptExamples: [
+      'Short chestnut hair, blue eyes, a deep green explorer jacket, a golden scarf, navy trousers and brown boots. A small leather backpack on the back. Use raised outer layers on the cuffs and collar too.',
+      'A stargazer with long silver hair and purple eyes. A midnight blue robe embroidered with golden stars, white gloves and a small brass telescope at the hip. Make the hood and robe hem raised outer layers.',
+      'A courier inspired by a tree frog. A lime green hood with round eyes, a yellow raincoat, a light blue shirt, a red shoulder bag and navy rain boots. Show the eyes on the hood and the raincoat hem with raised outer layers.',
+      'A fox baker with orange fur. A white muzzle, black-tipped ears, a cream chef jacket, a wine red apron, a small ear of wheat in the chest pocket and brown shoes. Raise the ears and apron slightly with outer layers.',
+    ],
     faceNames: ['Top', 'Bottom', 'Right', 'Front', 'Left', 'Back'],
     layerNames: ['Base', 'Outer'],
   },
@@ -107,6 +137,15 @@ const copy = {
     rotate: '自动旋转',
     limit: '已达上限（每分钟1次、每人每天5次、全站每天100次）。请稍后再试。',
     verify: '请完成验证。',
+    exampleNote: '示例：这是开发测试时AI实际生成的皮肤。每次生成的结果都不同。',
+    promptExamplesTitle: '从示例中选择',
+    promptExampleLabels: ['探险家', '观星者', '树蛙快递员', '狐狸面包师'],
+    promptExamples: [
+      '栗色短发、蓝色眼睛、深绿色探险家夹克、金色围巾、藏青色长裤、棕色靴子。背上有一个小皮背包。袖口和领子也使用立体外层。',
+      '银色长发、紫色眼睛的观星者。绣有金色星星的深蓝色长袍、白手套，腰间挂着一支黄铜小望远镜。兜帽和长袍下摆做成立体外层。',
+      '以树蛙为主题的快递员。带圆眼睛的黄绿色兜帽、黄色雨衣、浅蓝色衬衫、红色斜挎包、藏青色雨靴。兜帽上的眼睛和雨衣下摆用立体外层表现。',
+      '橙色毛发的狐狸面包师。白色的嘴部、黑色耳尖、米白色厨师服、酒红色围裙、胸前口袋里插着一小束麦穗、棕色鞋子。耳朵和围裙用立体外层稍微凸起。',
+    ],
     faceNames: ['顶部', '底部', '右侧', '正面', '左侧', '背面'],
     layerNames: ['基础', '外层'],
   },
@@ -145,6 +184,21 @@ const copy = {
     limit:
       'Límite alcanzado (1/minuto, 5/día por visitante; 100/día en total). Inténtalo más tarde.',
     verify: 'Completa la verificación.',
+    exampleNote:
+      'Ejemplo: una skin que la IA creó realmente en las pruebas de desarrollo. El resultado cambia cada vez.',
+    promptExamplesTitle: 'Elige un ejemplo',
+    promptExampleLabels: [
+      'Explorador',
+      'Astrónoma',
+      'Rana mensajera',
+      'Zorro panadero',
+    ],
+    promptExamples: [
+      'Pelo corto castaño, ojos azules, chaqueta de explorador verde oscuro, bufanda dorada, pantalones azul marino y botas marrones. Una pequeña mochila de cuero a la espalda. Usa capas exteriores en relieve también en los puños y el cuello.',
+      'Una astrónoma de pelo largo plateado y ojos morados. Túnica azul noche bordada con estrellas doradas, guantes blancos y un pequeño telescopio de latón en la cintura. La capucha y el bajo de la túnica van en capa exterior en relieve.',
+      'Un mensajero inspirado en una ranita verde. Capucha verde lima con ojos redondos, chubasquero amarillo, camisa celeste, bandolera roja y botas de agua azul marino. Los ojos de la capucha y el bajo del chubasquero van en capa exterior en relieve.',
+      'Un zorro panadero de pelaje naranja. Hocico blanco, orejas con la punta negra, chaqueta de cocinero color crudo, delantal granate, una pequeña espiga de trigo en el bolsillo del pecho y zapatos marrones. Las orejas y el delantal sobresalen un poco con la capa exterior.',
+    ],
     faceNames: ['Arriba', 'Abajo', 'Derecha', 'Frente', 'Izquierda', 'Espalda'],
     layerNames: ['Base', 'Exterior'],
   },
@@ -183,6 +237,21 @@ const copy = {
     limit:
       'Limite atingido (1/minuto, 5/dia por visitante; 100/dia no total). Tente mais tarde.',
     verify: 'Conclua a verificação.',
+    exampleNote:
+      'Exemplo: uma skin que a IA realmente criou nos testes de desenvolvimento. O resultado muda a cada vez.',
+    promptExamplesTitle: 'Escolha um exemplo',
+    promptExampleLabels: [
+      'Explorador',
+      'Astrônoma',
+      'Rã entregadora',
+      'Raposa padeira',
+    ],
+    promptExamples: [
+      'Cabelo curto castanho, olhos azuis, jaqueta de explorador verde-escura, cachecol dourado, calça azul-marinho e botas marrons. Uma pequena mochila de couro nas costas. Use camadas externas em relevo também nos punhos e na gola.',
+      'Uma astrônoma de longos cabelos prateados e olhos roxos. Manto azul-noite bordado com estrelas douradas, luvas brancas e um pequeno telescópio de latão na cintura. O capuz e a barra do manto ficam na camada externa em relevo.',
+      'Um entregador inspirado em uma perereca. Capuz verde-limão com olhos redondos, capa de chuva amarela, camisa azul-clara, bolsa transversal vermelha e galochas azul-marinho. Os olhos do capuz e a barra da capa ficam na camada externa em relevo.',
+      'Uma raposa padeira de pelo laranja. Focinho branco, orelhas com pontas pretas, dólmã cor creme, avental vinho, um pequeno ramo de trigo no bolso do peito e sapatos marrons. As orelhas e o avental ficam um pouco salientes com a camada externa.',
+    ],
     faceNames: ['Topo', 'Baixo', 'Direita', 'Frente', 'Esquerda', 'Costas'],
     layerNames: ['Base', 'Externa'],
   },
@@ -221,6 +290,21 @@ const copy = {
     limit:
       'Limite atteinte (1/minute, 5/jour par visiteur ; 100/jour au total). Réessayez plus tard.',
     verify: 'Terminez la vérification.',
+    exampleNote:
+      'Exemple : un skin réellement créé par l’IA pendant les tests de développement. Le résultat change à chaque fois.',
+    promptExamplesTitle: 'Partir d’un exemple',
+    promptExampleLabels: [
+      'Exploratrice',
+      'Astronome',
+      'Rainette coursière',
+      'Renard boulanger',
+    ],
+    promptExamples: [
+      'Cheveux courts châtains, yeux bleus, veste d’exploration vert foncé, écharpe dorée, pantalon bleu marine et bottes marron. Un petit sac à dos en cuir. Utiliser aussi la couche extérieure en relief pour les poignets et le col.',
+      'Une astronome aux longs cheveux argentés et aux yeux violets. Robe bleu nuit brodée d’étoiles dorées, gants blancs et petite longue-vue en laiton à la ceinture. La capuche et le bas de la robe sont en couche extérieure en relief.',
+      'Un coursier inspiré d’une rainette. Capuche vert pomme avec des yeux ronds, ciré jaune, chemise bleu clair, sacoche rouge en bandoulière et bottes de pluie bleu marine. Les yeux de la capuche et le bas du ciré sont en couche extérieure en relief.',
+      'Un renard boulanger au pelage orange. Museau blanc, oreilles à pointes noires, veste de chef écrue, tablier bordeaux, un petit épi de blé dans la poche de poitrine et chaussures marron. Les oreilles et le tablier ressortent un peu grâce à la couche extérieure.',
+    ],
     faceNames: ['Dessus', 'Dessous', 'Droite', 'Avant', 'Gauche', 'Dos'],
     layerNames: ['Base', 'Extérieure'],
   },
@@ -259,6 +343,21 @@ const copy = {
     limit:
       '한도에 도달했습니다 (분당 1회, 개인별 하루 5회, 전체 하루 100회). 나중에 시도하세요.',
     verify: '인증을 완료하세요.',
+    exampleNote:
+      '예시: 개발 중 검증에서 AI가 실제로 만든 스킨입니다. 결과는 매번 달라집니다.',
+    promptExamplesTitle: '예시 문장에서 고르기',
+    promptExampleLabels: [
+      '탐험가',
+      '별 관측가',
+      '청개구리 배달원',
+      '여우 제빵사',
+    ],
+    promptExamples: [
+      '밤색 짧은 머리, 파란 눈, 짙은 녹색 탐험가 재킷, 금색 스카프, 남색 바지, 갈색 부츠. 등에는 작은 가죽 배낭. 소매 끝과 옷깃에도 입체 외부 레이어를 사용해 주세요.',
+      '은빛 긴 머리와 보라색 눈의 별 관측가. 금색 별을 수놓은 짙은 남색 로브, 흰 장갑, 허리에는 작은 황동 망원경. 후드와 로브 밑단은 입체 외부 레이어로 만들어 주세요.',
+      '청개구리를 모티브로 한 배달원. 동그란 눈이 달린 연두색 후드, 노란 비옷, 하늘색 셔츠, 빨간 크로스백, 남색 장화. 후드의 눈과 비옷 밑단은 입체 외부 레이어로 표현해 주세요.',
+      '주황색 털의 여우 제빵사. 하얀 주둥이와 끝이 검은 귀, 미색 조리복, 자주색 앞치마, 가슴 주머니의 작은 밀 이삭, 갈색 신발. 귀와 앞치마는 외부 레이어로 살짝 도드라지게 해 주세요.',
+    ],
     faceNames: ['위', '아래', '오른쪽', '정면', '왼쪽', '뒷면'],
     layerNames: ['기본', '외부'],
   },
@@ -297,6 +396,21 @@ const copy = {
     limit:
       'Limit erreicht (1/Minute, 5/Tag pro Besucher; 100/Tag insgesamt). Versuche es später.',
     verify: 'Schließe die Überprüfung ab.',
+    exampleNote:
+      'Beispiel: ein Skin, den die KI bei Entwicklungstests tatsächlich erstellt hat. Das Ergebnis ist jedes Mal anders.',
+    promptExamplesTitle: 'Mit einem Beispiel starten',
+    promptExampleLabels: [
+      'Entdecker',
+      'Sternguckerin',
+      'Laubfrosch-Kurier',
+      'Fuchs-Bäcker',
+    ],
+    promptExamples: [
+      'Kurzes kastanienbraunes Haar, blaue Augen, eine dunkelgrüne Entdeckerjacke, ein goldener Schal, eine marineblaue Hose und braune Stiefel. Ein kleiner Lederrucksack auf dem Rücken. Auch an Ärmelbündchen und Kragen die erhabene Außenebene verwenden.',
+      'Eine Sternguckerin mit langem silbernem Haar und violetten Augen. Eine nachtblaue Robe mit goldenen Sternstickereien, weiße Handschuhe und ein kleines Messingfernrohr an der Hüfte. Kapuze und Robensaum als erhabene Außenebene.',
+      'Ein Kurier nach dem Vorbild eines Laubfroschs. Eine hellgrüne Kapuze mit runden Augen, ein gelber Regenmantel, ein hellblaues Hemd, eine rote Umhängetasche und marineblaue Gummistiefel. Die Augen auf der Kapuze und den Mantelsaum mit der erhabenen Außenebene darstellen.',
+      'Ein Fuchs-Bäcker mit orangefarbenem Fell. Weiße Schnauze, Ohren mit schwarzen Spitzen, eine cremefarbene Kochjacke, eine weinrote Schürze, eine kleine Weizenähre in der Brusttasche und braune Schuhe. Ohren und Schürze mit der Außenebene leicht hervorheben.',
+    ],
     faceNames: ['Oben', 'Unten', 'Rechts', 'Vorne', 'Links', 'Hinten'],
     layerNames: ['Basis', 'Außen'],
   },
@@ -335,6 +449,21 @@ const copy = {
     limit:
       'Достигнут лимит (1/минуту, 5/день на посетителя; всего 100/день). Попробуйте позже.',
     verify: 'Завершите проверку.',
+    exampleNote:
+      'Пример: скин, который ИИ действительно создал при проверке во время разработки. Результат каждый раз разный.',
+    promptExamplesTitle: 'Выбрать пример',
+    promptExampleLabels: [
+      'Исследователь',
+      'Звездочёт',
+      'Лягушка-курьер',
+      'Лис-пекарь',
+    ],
+    promptExamples: [
+      'Короткие каштановые волосы, голубые глаза, тёмно-зелёная куртка исследователя, золотистый шарф, тёмно-синие брюки и коричневые ботинки. На спине маленький кожаный рюкзак. На манжетах и воротнике тоже использовать объёмный внешний слой.',
+      'Звездочёт с длинными серебристыми волосами и фиолетовыми глазами. Тёмно-синяя мантия с вышитыми золотыми звёздами, белые перчатки и маленькая латунная подзорная труба на поясе. Капюшон и подол мантии сделать объёмным внешним слоем.',
+      'Курьер в образе квакши. Салатовый капюшон с круглыми глазами, жёлтый дождевик, голубая рубашка, красная сумка через плечо и тёмно-синие резиновые сапоги. Глаза на капюшоне и подол дождевика показать объёмным внешним слоем.',
+      'Лис-пекарь с рыжей шерстью. Белая мордочка, уши с чёрными кончиками, кремовый поварской китель, бордовый фартук, маленький пшеничный колосок в нагрудном кармане и коричневые туфли. Уши и фартук слегка приподнять внешним слоем.',
+    ],
     faceNames: ['Верх', 'Низ', 'Справа', 'Спереди', 'Слева', 'Сзади'],
     layerNames: ['Базовый', 'Внешний'],
   },
