@@ -52,7 +52,6 @@ CMS content の shape は `src/content.config.ts` の Astro Content Collections 
 | RPGサーバーワールドマップ     | `/world-map-rpg/`            |
 | ロビーワールドマップ          | `/world-map-lobby/`          |
 | RPGサブワールドマップ         | `/world-map-rpg-sub/`        |
-| Season Aワールドマップ        | `/world-map-season-a/`       |
 | Season Creativeワールドマップ | `/world-map-season-a-c/`     |
 | イベントワールドマップ        | `/world-map-event/`          |
 | タイムアタック                | `/time-attack/`              |
