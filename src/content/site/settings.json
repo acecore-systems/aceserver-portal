@@ -59,16 +59,6 @@
       "statusLabel": "マップ公開中"
     },
     {
-      "slug": "season-a",
-      "title": "Season A",
-      "href": "/world-map-season-a/",
-      "image": "/uploads/world-map-season-a-20261025.webp",
-      "imageAlt": "Season Aの最新公開マップ（2026年10月25日取得）",
-      "icon": "trees",
-      "tone": "season",
-      "statusLabel": "マップ公開中"
-    },
-    {
       "slug": "season-a-c",
       "title": "Season Creative",
       "image": "/uploads/world-map-season-a-c-20261025.webp",

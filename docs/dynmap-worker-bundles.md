@@ -16,6 +16,12 @@ DynmapワールドJSONの一括読み取りを公開ホストへ導入し、検�
 
 ## 手順
 
+### 運用を終えたシーズンα
+
+`mc-map-season-a.acecore.net` は旧リンクの転送だけに使います。トップと `/index.html` からは、座標などのクエリを引き継がずにポータルの地図一覧へ転送します。JSON、画像タイル、その他の旧パスは410を返し、R2を読みません。ポータルの旧ページは9言語とも対応する言語の地図一覧へ移します。
+
+稼働中の `season-a-c`（Season Creative）は別のホストです。世代指定、R2接続、公開案内、状態取得を維持します。旧ワールドと過去の地図データは保存します。
+
 ### 有効化
 
 Workers Buildsのルートは `cloudflare/dynmap-r2-cache` です。通常の配備には `npx --prefix ../.. wrangler deploy --config wrangler.jsonc --keep-vars --strict` を使います。`--keep-vars` は実行時の世代設定を引き継ぎ、`--strict` はダッシュボードやスクリプトAPIからの変更を検出すると上書きを止めます。ビルド用の環境変数に世代を入れても配信先は変わりません。 [Workers Buildsの設定](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) · [Wranglerの配備オプション](https://developers.cloudflare.com/workers/wrangler/commands/workers/)
@@ -29,7 +35,7 @@ Workers Buildsのルートは `cloudflare/dynmap-r2-cache` です。通常の配
 ### 自動配備が競合で停止したとき
 
 1. Workers Buildsの失敗ログで `last updated via the script API` や `Aborting the upload operation because of conflicts` を確認します。CIの `--dry-run` で検査できるのは、ビルドとローカル設定までです。競合を確認できない場合は、失敗した工程を先に調べます。
-2. リポジトリのルートで `npm run check:dynmap:deployment` を実行します。運用端末の `CLOUDFLARE_ACCOUNT_ID` と読み取り権限のある `CLOUDFLARE_API_TOKEN` を使い、配備元、単一版への100%配信、互換設定、R2接続と世代指定を照合します。8ホストすべてが一括モードの構成を前提とします。途中移行や世代変更中の差分を自動承認しません。
+2. リポジトリのルートで `npm run check:dynmap:deployment` を実行します。運用端末の `CLOUDFLARE_ACCOUNT_ID` と読み取り権限のある `CLOUDFLARE_API_TOKEN` を使い、配備元、単一版への100%配信、互換設定、R2接続と世代指定を照合します。7ホストすべてが一括モードの構成を前提とします。途中移行や世代変更中の差分を自動承認しません。
 3. 稼働版のIDを記録し、承認されたコミットで `npm ci` を実行します。Workerのディレクトリで次のコマンドを使い、生成したモジュールと稼働中のコードをバイト単位で比較します。直前の操作で何が変わったかを確認し、説明できない差分があれば停止します。
 
    ```sh

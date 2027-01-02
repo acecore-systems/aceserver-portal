@@ -66,7 +66,10 @@ test('fixed public sources yield only aggregate data and preserve a genuine zero
     new Set(seen),
     new Set([DISCORD_INVITE_API, ...COMMUNITY_WORLDS.map(worldSourceUrl)]),
   )
-  assert.equal(status.worlds.length, 8)
+  assert.equal(status.worlds.length, 7)
+  assert.equal(COMMUNITY_WORLDS.includes('season-a'), false)
+  assert.equal(COMMUNITY_WORLDS.includes('season-a-c'), true)
+  assert.throws(() => worldSourceUrl('season-a'), /Unknown world/u)
   assert.ok(
     status.worlds.every(
       (world) => world.count === 0 && world.state === 'fresh',
@@ -532,6 +535,34 @@ test('Cloudflare Pages header lines remain valid and contain one public CSP', as
   assert.ok(policy.includes("object-src 'none'"))
 })
 
+test('retired map links lead to each locale’s map list, never the creative map', async () => {
+  const redirects = (
+    await readFile(new URL('../public/_redirects', import.meta.url), 'utf8')
+  )
+    .trim()
+    .split(/\r?\n/u)
+  for (const locale of [
+    '',
+    'en/',
+    'zh-cn/',
+    'ko/',
+    'de/',
+    'es/',
+    'pt/',
+    'fr/',
+    'ru/',
+  ]) {
+    for (const suffix of ['', '/']) {
+      const path = '/' + locale + 'world-map-season-a' + suffix
+      assert.deepEqual(
+        redirects.filter((r) => r.startsWith(path + ' ')),
+        [path + ' /' + locale + 'world-map/ 301'],
+      )
+    }
+  }
+  assert(!redirects.some((r) => r.includes('world-map-season-a-c')))
+})
+
 test('daily history merges pending PR observations, deduplicates a day, retains 31 days and never keeps private fields', async () => {
   const status = await collectCommunityStatus({ now, fetcher })
   const old = {
@@ -643,13 +674,19 @@ test('verified gallery locations survive locale links and forward only bounded m
 })
 
 test('all existing map sources retain their configured default view', async () => {
+  assert.equal(mapEmbedUrl('https://mc-map-season-a.acecore.net/', ''), null)
+  assert.equal(
+    isGalleryMapLocation(
+      '/world-map-season-a/?worldname=world&mapname=flat&zoom=2&x=1&y=2&z=3',
+    ),
+    false,
+  )
   for (const id of [
     'main',
     'sigen',
     'rpg',
     'lobby',
     'rpg-sub',
-    'season-a',
     'season-a-c',
     'event',
   ]) {

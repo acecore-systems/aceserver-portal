@@ -8,7 +8,6 @@ import worldMapLobby from '../../../src/content/pages/world-map-lobby.json'
 import worldMapMain from '../../../src/content/pages/world-map-main.json'
 import worldMapRpg from '../../../src/content/pages/world-map-rpg.json'
 import worldMapRpgSub from '../../../src/content/pages/world-map-rpg-sub.json'
-import worldMapSeasonA from '../../../src/content/pages/world-map-season-a.json'
 import worldMapSeasonAC from '../../../src/content/pages/world-map-season-a-c.json'
 import worldMapSigen from '../../../src/content/pages/world-map-sigen.json'
 import youtubeSearch from '../../../src/content/pages/youtube-search-aceserver.json'
@@ -33,7 +32,6 @@ const ENUM_VALUES = new Map<string, ReadonlySet<string>>([
       'resource',
       'rpg',
       'lobby',
-      'season',
       'creative',
       'event',
     ]),
@@ -61,7 +59,6 @@ const BASELINES = new Map<string, unknown>([
   ['src/content/pages/world-map-rpg.json', worldMapRpg],
   ['src/content/pages/world-map-lobby.json', worldMapLobby],
   ['src/content/pages/world-map-rpg-sub.json', worldMapRpgSub],
-  ['src/content/pages/world-map-season-a.json', worldMapSeasonA],
   ['src/content/pages/world-map-season-a-c.json', worldMapSeasonAC],
   ['src/content/pages/world-map-event.json', worldMapEvent],
   ['src/content/pages/youtube-search-aceserver.json', youtubeSearch],

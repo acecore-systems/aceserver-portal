@@ -42,7 +42,11 @@ function fixture(id = 'current', source = 'wrangler') {
   }
 }
 
-test('keeps runtime generations outside git and retains the eight map buckets', () => {
+test('keeps runtime generations outside git and retains the seven active map buckets', () => {
+  assert.equal(config.r2_buckets.length, 7)
+  const names = config.r2_buckets.map((entry) => entry.binding)
+  assert(!names.includes('SEASON_A_BUCKET'))
+  assert(names.includes('SEASON_A_C_BUCKET'))
   verifyLocalConfig(config)
   assert.throws(
     () => verifyLocalConfig({ ...config, keep_vars: false }),

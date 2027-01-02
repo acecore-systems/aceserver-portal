@@ -274,7 +274,7 @@ export const JA_UI: UiCopy = {
 
 const en: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix: 'Official portal for the free public Minecraft server',
     homeTitleParts: ['Ace', 'server'],
@@ -407,11 +407,6 @@ const en: LocaleTranslation = {
         imageAlt: 'Current public map of RPG Subworld',
         statusLabel: 'Map available',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Current public map of Season A',
-        statusLabel: 'Map available',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Current public map of Season Creative',
@@ -506,7 +501,7 @@ const en: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       'World maps',
-      'See maps and availability for the Main, Resource, RPG, Lobby, Season, and Event worlds currently published by Aceserver.',
+      'See maps and availability for the Main, Resource, RPG, Lobby, Season Creative, and Event worlds currently published by Aceserver.',
       'See the published maps and worlds currently in operation.',
       'World-map image used on the previous Aceserver site',
     ),
@@ -530,10 +525,6 @@ const en: LocaleTranslation = {
       'RPG Subworld map',
       'A public map of the Aceserver RPG Subworld showing terrain, destinations, and nearby RPG areas.',
     ),
-    'world-map-season-a': embedPage(
-      'Season A world map',
-      'A public map of the limited-time Aceserver Season A world, including terrain, builds, and destinations.',
-    ),
     'world-map-season-a-c': embedPage(
       'Season Creative world map',
       'A public map of the Aceserver Season Creative world, including creative areas, builds, terrain, and destinations.',
@@ -551,7 +542,7 @@ const en: LocaleTranslation = {
 
 const zhCn: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix: '免费公开 Minecraft 服务器官方门户',
     homeTitleParts: ['Ace', 'server'],
@@ -676,11 +667,6 @@ const zhCn: LocaleTranslation = {
         imageAlt: 'RPG 子世界的最新公开地图',
         statusLabel: '地图已公开',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Season A的最新公开地图',
-        statusLabel: '地图已公开',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Season Creative的最新公开地图',
@@ -769,7 +755,7 @@ const zhCn: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       '世界地图',
-      '集中查看 Aceserver 已公开的主世界、资源、RPG、大厅、Season 与活动世界地图及运行情况。',
+      '集中查看 Aceserver 已公开的主世界、资源、RPG、大厅、Season Creative 与活动世界地图及运行情况。',
       '在这里查看已公开的地图和当前运行中的世界。',
       '旧版 Aceserver 网站使用的世界地图示意图',
     ),
@@ -793,10 +779,6 @@ const zhCn: LocaleTranslation = {
       'RPG 子世界地图',
       '可查看 Aceserver RPG 子世界的地形、目的地及周边区域。',
     ),
-    'world-map-season-a': embedPage(
-      'Season A 世界地图',
-      '可查看 Aceserver 限时 Season A 世界的地形、建筑和目的地。',
-    ),
     'world-map-season-a-c': embedPage(
       'Season Creative 世界地图',
       '可查看 Aceserver Season Creative 的创作区域、建筑、地形和目的地。',
@@ -814,7 +796,7 @@ const zhCn: LocaleTranslation = {
 
 const es: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix:
       'Portal oficial del servidor público gratuito de Minecraft',
@@ -944,11 +926,6 @@ const es: LocaleTranslation = {
         imageAlt: 'Mapa público actual de Submundo RPG',
         statusLabel: 'Mapa disponible',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Mapa público actual de Season A',
-        statusLabel: 'Mapa disponible',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Mapa público actual de Season Creative',
@@ -1043,7 +1020,7 @@ const es: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       'Mapas de mundos',
-      'Consulta los mapas y el estado de los mundos principal, recursos, RPG, vestíbulo, Season y eventos publicados por Aceserver.',
+      'Consulta los mapas y el estado de los mundos principal, recursos, RPG, vestíbulo, Season Creative y eventos publicados por Aceserver.',
       'Consulta los mapas publicados y los mundos actualmente en funcionamiento.',
       'Imagen de mapas utilizada en el sitio anterior de Aceserver',
     ),
@@ -1067,10 +1044,6 @@ const es: LocaleTranslation = {
       'Mapa del submundo RPG',
       'Mapa público del submundo RPG con terreno, destinos y zonas cercanas.',
     ),
-    'world-map-season-a': embedPage(
-      'Mapa de Season A',
-      'Mapa público del mundo temporal Season A con terreno, construcciones y destinos.',
-    ),
     'world-map-season-a-c': embedPage(
       'Mapa de Season Creative',
       'Mapa público de Season Creative con áreas creativas, construcciones, terreno y destinos.',
@@ -1088,7 +1061,7 @@ const es: LocaleTranslation = {
 
 const pt: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix: 'Portal oficial do servidor público gratuito de Minecraft',
     homeTitleParts: ['Ace', 'server'],
@@ -1218,11 +1191,6 @@ const pt: LocaleTranslation = {
         imageAlt: 'Mapa público atual de Submundo RPG',
         statusLabel: 'Mapa disponível',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Mapa público atual de Season A',
-        statusLabel: 'Mapa disponível',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Mapa público atual de Season Creative',
@@ -1317,7 +1285,7 @@ const pt: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       'Mapas dos mundos',
-      'Veja mapas e status dos mundos principal, recursos, RPG, lobby, Season e eventos publicados pelo Aceserver.',
+      'Veja mapas e status dos mundos principal, recursos, RPG, lobby, Season Creative e eventos publicados pelo Aceserver.',
       'Confira os mapas publicados e os mundos em funcionamento.',
       'Imagem de mapas usada no site anterior do Aceserver',
     ),
@@ -1341,10 +1309,6 @@ const pt: LocaleTranslation = {
       'Mapa do submundo RPG',
       'Mapa público do submundo RPG com terreno, destinos e áreas próximas.',
     ),
-    'world-map-season-a': embedPage(
-      'Mapa do Season A',
-      'Mapa público do mundo temporário Season A com terreno, construções e destinos.',
-    ),
     'world-map-season-a-c': embedPage(
       'Mapa do Season Creative',
       'Mapa público do Season Creative com áreas criativas, construções, terreno e destinos.',
@@ -1362,7 +1326,7 @@ const pt: LocaleTranslation = {
 
 const fr: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix: 'Portail officiel du serveur Minecraft public et gratuit',
     homeTitleParts: ['Ace', 'server'],
@@ -1491,11 +1455,6 @@ const fr: LocaleTranslation = {
         imageAlt: 'Carte publique actuelle : Sous-monde RPG',
         statusLabel: 'Carte disponible',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Carte publique actuelle : Season A',
-        statusLabel: 'Carte disponible',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Carte publique actuelle : Season Creative',
@@ -1590,7 +1549,7 @@ const fr: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       'Cartes des mondes',
-      'Consultez les cartes et l’état des mondes principal, ressources, RPG, lobby, Season et événements publiés par Aceserver.',
+      'Consultez les cartes et l’état des mondes principal, ressources, RPG, lobby, Season Creative et événements publiés par Aceserver.',
       'Consultez les cartes publiées et les mondes actuellement actifs.',
       'Image de carte utilisée sur l’ancien site Aceserver',
     ),
@@ -1614,10 +1573,6 @@ const fr: LocaleTranslation = {
       'Carte du sous-monde RPG',
       'Carte publique du sous-monde RPG montrant terrain, destinations et zones voisines.',
     ),
-    'world-map-season-a': embedPage(
-      'Carte de Season A',
-      'Carte publique du monde temporaire Season A avec terrain, constructions et destinations.',
-    ),
     'world-map-season-a-c': embedPage(
       'Carte de Season Creative',
       'Carte publique de Season Creative avec zones créatives, constructions, terrain et destinations.',
@@ -1635,7 +1590,7 @@ const fr: LocaleTranslation = {
 
 const ko: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix: '무료 공개 Minecraft 서버 공식 포털',
     homeTitleParts: ['Ace', 'server'],
@@ -1765,11 +1720,6 @@ const ko: LocaleTranslation = {
         imageAlt: 'RPG 서브 월드의 최신 공개 지도',
         statusLabel: '지도 공개 중',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Season A의 최신 공개 지도',
-        statusLabel: '지도 공개 중',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Season Creative의 최신 공개 지도',
@@ -1864,7 +1814,7 @@ const ko: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       '월드 지도',
-      'Aceserver가 공개한 메인, 자원, RPG, 로비, Season, 이벤트 월드의 지도와 운영 상태를 한곳에서 확인합니다.',
+      'Aceserver가 공개한 메인, 자원, RPG, 로비, Season Creative, 이벤트 월드의 지도와 운영 상태를 한곳에서 확인합니다.',
       '공개된 지도와 현재 운영 중인 월드를 확인할 수 있습니다.',
       '이전 Aceserver 사이트에서 사용한 월드 지도 이미지',
     ),
@@ -1888,10 +1838,6 @@ const ko: LocaleTranslation = {
       'RPG 서브 월드 지도',
       '지형, 목적지와 주변 RPG 구역을 확인할 수 있는 공개 지도입니다.',
     ),
-    'world-map-season-a': embedPage(
-      'Season A 월드 지도',
-      '기간 한정 Season A 월드의 지형, 건축물과 목적지를 확인할 수 있는 공개 지도입니다.',
-    ),
     'world-map-season-a-c': embedPage(
       'Season Creative 월드 지도',
       '창작 구역, 건축물, 지형과 목적지를 확인할 수 있는 공개 지도입니다.',
@@ -1909,7 +1855,7 @@ const ko: LocaleTranslation = {
 
 const de: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix:
       'Offizielles Portal des kostenlosen öffentlichen Minecraft-Servers',
@@ -2043,11 +1989,6 @@ const de: LocaleTranslation = {
         imageAlt: 'Aktuelle öffentliche Karte: RPG-Unterwelt',
         statusLabel: 'Karte verfügbar',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Aktuelle öffentliche Karte: Season A',
-        statusLabel: 'Karte verfügbar',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Aktuelle öffentliche Karte: Season Creative',
@@ -2142,7 +2083,7 @@ const de: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       'Weltkarten',
-      'Sieh dir Karten und Status der von Aceserver veröffentlichten Haupt-, Ressourcen-, RPG-, Lobby-, Season- und Eventwelten an.',
+      'Sieh dir Karten und Status der von Aceserver veröffentlichten Haupt-, Ressourcen-, RPG-, Lobby-, Season Creative- und Eventwelten an.',
       'Sieh die veröffentlichten Karten und derzeit aktiven Welten.',
       'Weltkartenbild der vorherigen Aceserver-Website',
     ),
@@ -2166,10 +2107,6 @@ const de: LocaleTranslation = {
       'Karte der RPG-Unterwelt',
       'Öffentliche Karte der RPG-Unterwelt mit Gelände, Zielen und angrenzenden Gebieten.',
     ),
-    'world-map-season-a': embedPage(
-      'Karte von Season A',
-      'Öffentliche Karte der zeitlich begrenzten Season-A-Welt mit Gelände, Bauwerken und Zielen.',
-    ),
     'world-map-season-a-c': embedPage(
       'Karte von Season Creative',
       'Öffentliche Karte von Season Creative mit Kreativbereichen, Bauwerken, Gelände und Zielen.',
@@ -2187,7 +2124,7 @@ const de: LocaleTranslation = {
 
 const ru: LocaleTranslation = {
   sourceHash:
-    'sha256:1bcc5802c36a6c7754115409fa5b1b3e9e39130e353a13641984759e5789181d',
+    'sha256:07e1d020a4d50f412914aad815f56b476cbcf041332dde9dd81c77c3623ca143',
   ui: {
     siteTitleSuffix:
       'Официальный портал бесплатного публичного сервера Minecraft',
@@ -2316,11 +2253,6 @@ const ru: LocaleTranslation = {
         imageAlt: 'Текущая публичная карта: Дополнительный RPG-мир',
         statusLabel: 'Карта доступна',
       },
-      'season-a': {
-        title: 'Season A',
-        imageAlt: 'Текущая публичная карта: Season A',
-        statusLabel: 'Карта доступна',
-      },
       'season-a-c': {
         title: 'Season Creative',
         imageAlt: 'Текущая публичная карта: Season Creative',
@@ -2415,7 +2347,7 @@ const ru: LocaleTranslation = {
     ),
     'world-map': worldMapPage(
       'Карты миров',
-      'Смотрите карты и состояние основного, ресурсного, RPG, лобби, Season и событийного миров Aceserver.',
+      'Смотрите карты и состояние основного, ресурсного, RPG, лобби, Season Creative и событийного миров Aceserver.',
       'Смотрите опубликованные карты и миры, работающие сейчас.',
       'Изображение карты с предыдущего сайта Aceserver',
     ),
@@ -2438,10 +2370,6 @@ const ru: LocaleTranslation = {
     'world-map-rpg-sub': embedPage(
       'Карта дополнительного RPG-мира',
       'Публичная карта дополнительного RPG-мира с рельефом, направлениями и соседними зонами.',
-    ),
-    'world-map-season-a': embedPage(
-      'Карта Season A',
-      'Публичная карта временного мира Season A с рельефом, постройками и направлениями.',
     ),
     'world-map-season-a-c': embedPage(
       'Карта Season Creative',

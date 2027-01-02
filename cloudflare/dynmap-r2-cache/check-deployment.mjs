@@ -12,7 +12,6 @@ const targets = [
   'rpg',
   'lobby',
   'rpg-sub',
-  'season-a',
   'season-a-c',
   'event',
 ]
@@ -78,7 +77,7 @@ function verifyVersion(config, version) {
         ),
     )
   ) {
-    throw new Error('稼働に必要な8個のR2接続または変数の構成が異なります')
+    throw new Error('稼働に必要な7個のR2接続または変数の構成が異なります')
   }
   const raw = bindings.find(
     (item) => item.type === 'plain_text' && item.name === variable,
@@ -99,7 +98,7 @@ function verifyVersion(config, version) {
     )
   ) {
     throw new Error(
-      '8ホストのワールド世代指定に欠落、重複または形式違反があります',
+      '7ホストのワールド世代指定に欠落、重複または形式違反があります',
     )
   }
   return raw

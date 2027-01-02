@@ -19,7 +19,6 @@ const CONTENT_FILES = new Set([
   'src/content/pages/world-map-rpg.json',
   'src/content/pages/world-map-lobby.json',
   'src/content/pages/world-map-rpg-sub.json',
-  'src/content/pages/world-map-season-a.json',
   'src/content/pages/world-map-season-a-c.json',
   'src/content/pages/world-map-event.json',
   'src/content/pages/youtube-search-aceserver.json',
