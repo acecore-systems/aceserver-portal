@@ -115,5 +115,9 @@ jobs:
       - name: Test Dynmap Worker
         run: npm run test:dynmap
 
+      - name: Bundle Dynmap Worker from the Workers Builds root
+        working-directory: cloudflare/dynmap-r2-cache
+        run: npx --no-install --prefix ../.. wrangler deploy --config wrangler.jsonc --keep-vars --strict --dry-run
+
       - name: Build site
         run: npm run build
