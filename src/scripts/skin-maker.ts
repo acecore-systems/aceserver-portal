@@ -18,6 +18,7 @@ import { readSkinPng, skinPngUrl } from '../lib/skin-png'
 import { EXAMPLE_SKIN_URL, insertPromptExample } from '../lib/skin-prompt'
 import type { SkinViewer } from 'skinview3d'
 import { STORE_ID } from '../lib/skin-store'
+import { skinDrafts, type DraftStorage } from '../lib/skin-draft'
 
 type Turnstile = {
   render: (
@@ -110,7 +111,7 @@ export function initSkinMaker(root: HTMLElement) {
   let current: Uint8Array | undefined
   let uploaded = false
   let storeTicket: string | undefined, removeTicket: string | undefined
-  let remix: { sourceId: string; ticket: string } | undefined
+  let remix: { sourceId: string; name: string; ticket: string } | undefined
   let publishedPixels: Uint8Array | undefined
   let importing: AbortController | undefined
   let remixAttempt:
@@ -132,6 +133,35 @@ export function initSkinMaker(root: HTMLElement) {
     siteKey = '',
     disposed = false
   const model = () => modelSelect.value as Model
+  let storage: DraftStorage | undefined
+  try {
+    storage = window.localStorage
+  } catch {
+    // Blocked storage: everything except autosave keeps working.
+  }
+  const drafts = skinDrafts(storage)
+  const draftStatus = el('[data-draft-status]')
+  const showDraftStatus = (text: string) => {
+    // Rewriting the same text would be announced again by screen readers.
+    if (draftStatus.textContent !== text) draftStatus.textContent = text
+  }
+  const saveDraft = () => {
+    if (!current || disposed) return
+    const result = drafts.save({
+      model: skinModel,
+      pixels: current,
+      uploaded,
+      manuallyEdited,
+      storeTicket: storeTicket === publishedTicket ? undefined : storeTicket,
+      remix: remix && {
+        sourceId: remix.sourceId,
+        name: remix.name,
+        published: !!publishedPixels && equalPixels(current, publishedPixels),
+      },
+    })
+    if (result !== 'unchanged')
+      showDraftStatus(result === 'saved' ? c.draftSaved : c.draftFailed)
+  }
   const isUploadMode = () => uploadSource.checked
   const sync = () => {
     const uploading = isUploadMode()
@@ -204,6 +234,7 @@ export function initSkinMaker(root: HTMLElement) {
     pixelEditor?.render()
     ensureEditWidget()
     sync()
+    saveDraft()
   }
   const restore = (state: SkinSnapshot | undefined) => {
     if (busy || !state) return
@@ -328,6 +359,40 @@ export function initSkinMaker(root: HTMLElement) {
       pixels,
     }
   }
+  const showRemixSource = (name: string) => {
+    // Keep whole Unicode characters within the name's 40-code-unit limit.
+    let copyName = ''
+    for (const character of name) {
+      if (copyName.length + character.length + remixCopy.suffix.length > 40)
+        break
+      copyName += character
+    }
+    el<HTMLInputElement>('[name=skin-name]').value = copyName + remixCopy.suffix
+    el('[data-remix-name]').textContent = name
+    el('[data-remix-source]').hidden = false
+  }
+  const savedDraft = drafts.load()
+  const restoreDraft = () => {
+    if (!savedDraft) return
+    const { pixels, remix: source } = savedDraft
+    current = pixels
+    skinModel = savedDraft.model
+    modelSelect.value = savedDraft.model
+    uploaded = savedDraft.uploaded
+    manuallyEdited = savedDraft.manuallyEdited
+    storeTicket = savedDraft.storeTicket
+    if (source) {
+      // No ticket is kept; publishing fetches a fresh one.
+      remix = { sourceId: source.sourceId, name: source.name, ticket: '' }
+      publishedPixels = source.published ? new Uint8Array(pixels) : undefined
+      el('[data-remix]').hidden = false
+      showRemixSource(source.name)
+    }
+    history.reset({ pixels, storeTicket, manuallyEdited })
+    pixelEditor?.reset()
+    render()
+    showDraftStatus(c.draftRestored)
+  }
   const cloneId = new URL(window.location.href).searchParams.get('clone')
   const loadCopy = async () => {
     if (!cloneId || busy || disposed) return
@@ -354,21 +419,17 @@ export function initSkinMaker(root: HTMLElement) {
       publishedTicket = undefined
       publishedPixels = undefined
       manuallyEdited = false
-      remix = { sourceId: data.sourceId, ticket: data.ticket }
+      remix = {
+        sourceId: data.sourceId,
+        name: data.name,
+        ticket: data.ticket,
+      }
       remixAttempt = undefined
       history.reset({ pixels: current })
       pixelEditor?.reset()
       editForm.reset()
       publishForm.reset()
-      // Keep whole Unicode characters within the name's 40-code-unit limit.
-      let name = ''
-      for (const character of data.name) {
-        if (name.length + character.length + remixCopy.suffix.length > 40) break
-        name += character
-      }
-      el<HTMLInputElement>('[name=skin-name]').value = name + remixCopy.suffix
-      el('[data-remix-name]').textContent = data.name
-      el('[data-remix-source]').hidden = false
+      showRemixSource(data.name)
       el('[data-remix-status]').textContent = remixCopy.hint
       render()
       el('[data-remix]').scrollIntoView({ block: 'start' })
@@ -376,6 +437,8 @@ export function initSkinMaker(root: HTMLElement) {
       if (!disposed && !controller.signal.aborted) {
         el('[data-remix-status]').textContent = remixCopy.error
         el('[data-remix-retry]').hidden = false
+        // Keep the saved work when the copy cannot be loaded.
+        if (!current) restoreDraft()
       }
     } finally {
       if (!disposed) {
@@ -570,6 +633,8 @@ export function initSkinMaker(root: HTMLElement) {
     el<HTMLInputElement>('[data-rotate]').checked = false
     el<HTMLInputElement>('[data-outer]').checked = true
     render()
+    drafts.clear()
+    showDraftStatus('')
     status.textContent = enabled ? c.ready : c.disabled
   })
   const requestSkin = async (input: SkinRequest) => {
@@ -875,5 +940,10 @@ export function initSkinMaker(root: HTMLElement) {
     },
     { once: true },
   )
-  void loadCopy()
+  // A reload of the same copy must keep its edits instead of reading it again.
+  if (!cloneId || savedDraft?.remix?.sourceId === cloneId) {
+    if (savedDraft?.remix)
+      el('[data-remix-status]').textContent = remixCopy.hint
+    restoreDraft()
+  } else void loadCopy()
 }
