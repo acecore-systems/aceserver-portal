@@ -33,6 +33,12 @@ import {
   PROMPT_LIMIT,
   insertPromptExample,
 } from '../src/lib/skin-prompt.ts'
+import {
+  isMostlyVisible,
+  isNear,
+  isStacked,
+  revealDelta,
+} from '../src/lib/skin-scroll.ts'
 
 const WORKERS_MODEL = '@cf/example/chat-model'
 
@@ -1076,4 +1082,22 @@ test('prompt examples never discard the visitor’s own text', () => {
     PROMPT_LIMIT,
   )
   assert.equal(insertPromptExample(`${fits}a`, 'second', examples), undefined)
+})
+
+test('generation scrolls only when the layout and visibility call for it', () => {
+  const box = (top, bottom) => ({ top, bottom })
+  assert.equal(isStacked(box(0, 900), box(922, 1500)), true)
+  assert.equal(isStacked(box(0, 900), box(0, 700)), false)
+  const view = box(72, 844)
+  assert.equal(isMostlyVisible(box(200, 540), view), true)
+  assert.equal(isMostlyVisible(box(800, 1140), view), false)
+  assert.equal(isMostlyVisible(box(-200, 140), view), false)
+  assert.equal(isNear(100, 84, 844), true)
+  assert.equal(isNear(600, 84, 844), false)
+  const safe = box(84, 744)
+  assert.equal(revealDelta(box(100, 300), safe), 0)
+  assert.equal(revealDelta(box(-600, -450), safe), -684)
+  assert.equal(revealDelta(box(700, 850), safe), 106)
+  assert.equal(revealDelta(box(200, 1200), safe), 116)
+  assert.equal(revealDelta(box(50, 1200), safe), -34)
 })

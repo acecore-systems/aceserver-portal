@@ -19,6 +19,12 @@ import { EXAMPLE_SKIN_URL, insertPromptExample } from '../lib/skin-prompt'
 import type { SkinViewer } from 'skinview3d'
 import { STORE_ID } from '../lib/skin-store'
 import { skinDrafts, type DraftStorage } from '../lib/skin-draft'
+import {
+  isMostlyVisible,
+  isNear,
+  isStacked,
+  revealDelta,
+} from '../lib/skin-scroll'
 
 type Turnstile = {
   render: (
@@ -637,6 +643,65 @@ export function initSkinMaker(root: HTMLElement) {
     showDraftStatus('')
     status.textContent = enabled ? c.ready : c.disabled
   })
+  // In the one-column layout the progress is below the button, off screen.
+  const followResult = () => {
+    const result = el('.result')
+    const headerBottom = () =>
+      document.querySelector('[data-header]')?.getBoundingClientRect().bottom ??
+      0
+    const scroll = (top: number) =>
+      window.scrollBy({
+        top,
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+          ? 'instant'
+          : 'smooth',
+      })
+    const view = { top: headerBottom(), bottom: window.innerHeight }
+    if (
+      !isStacked(
+        form.getBoundingClientRect(),
+        result.getBoundingClientRect(),
+      ) ||
+      isMostlyVisible(el('[data-stage]').getBoundingClientRect(), view)
+    )
+      return
+    // The offset from the sticky header at which the result comes to rest.
+    const gap = 12
+    const near = () =>
+      isNear(
+        result.getBoundingClientRect().top,
+        headerBottom() + gap,
+        window.innerHeight,
+      )
+    let arrived = false,
+      touched = false
+    const listeners = new AbortController()
+    const options = { passive: true, signal: listeners.signal }
+    window.addEventListener('scroll', () => (arrived ||= near()), options)
+    for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown'])
+      window.addEventListener(type, () => (touched = true), options)
+    scroll(result.getBoundingClientRect().top - view.top - gap)
+    return {
+      // Call before the layout changes. A fast failure can arrive while the
+      // smooth scroll is still running, so then only user input counts.
+      stayed: () => (arrived ? near() : !touched),
+      // Keeps clear of the floating widget at the bottom right.
+      revealError: () =>
+        scroll(
+          revealDelta(
+            {
+              top: generate.getBoundingClientRect().top,
+              bottom: status.getBoundingClientRect().bottom,
+            },
+            {
+              top: headerBottom() + gap,
+              bottom: window.innerHeight - 100,
+            },
+          ),
+        ),
+      stop: () => listeners.abort(),
+    }
+  }
   const requestSkin = async (input: SkinRequest) => {
     activeMode = input.mode
     const message = activeStatus()
@@ -660,6 +725,8 @@ export function initSkinMaker(root: HTMLElement) {
     el('[data-stage]').setAttribute('aria-busy', 'true')
     updateLoadingTime()
     loadingTimer = setInterval(updateLoadingTime, 1000)
+    const follow = input.mode === 'create' ? followResult() : undefined
+    let returnToError = false
     let requestId: string | null = null
     try {
       const response = await fetch('/api/skin-maker', {
@@ -678,6 +745,7 @@ export function initSkinMaker(root: HTMLElement) {
           ? result.requestId
           : null
       if (!response.ok) {
+        returnToError = !!follow?.stayed()
         message.textContent =
           response.status === 429
             ? c.limit
@@ -722,6 +790,7 @@ export function initSkinMaker(root: HTMLElement) {
             ? editCopy.noChanges
             : `${editCopy.edited}: ${result.changed}`
     } catch {
+      returnToError = !disposed && !!follow?.stayed()
       message.textContent = c.error
       if (requestId) message.textContent += ` (${c.requestId}: ${requestId})`
     } finally {
@@ -735,6 +804,8 @@ export function initSkinMaker(root: HTMLElement) {
         if (widget) window.turnstile?.reset(widget)
       }
       sync()
+      if (returnToError) follow?.revealError()
+      follow?.stop()
     }
   }
   form.addEventListener('submit', async (event) => {
