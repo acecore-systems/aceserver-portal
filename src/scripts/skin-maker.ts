@@ -580,6 +580,9 @@ export function initSkinMaker(root: HTMLElement) {
               : response.status === 503
                 ? c.disabled
                 : c.error
+        if (response.status === 502 && result?.refunded === true)
+          message.textContent +=
+            (message.textContent?.endsWith('。') ? '' : ' ') + c.refunded
         if (requestId) message.textContent += ` (${c.requestId}: ${requestId})`
         return
       }

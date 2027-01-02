@@ -448,7 +448,10 @@ test('AI edits use the exact current PNG with masked face data and fit the exist
     t.mock.method(globalThis, 'fetch', async (url, init) => {
       calls++
       assert.equal(url, 'https://api.meta.ai/v1/chat/completions')
-      assert.deepEqual(JSON.parse(init.body), body)
+      assert.deepEqual(JSON.parse(init.body), {
+        ...body,
+        max_completion_tokens: 24_000,
+      })
       return Response.json({ choices: [] })
     })
     const response = await openaiWorker.fetch(

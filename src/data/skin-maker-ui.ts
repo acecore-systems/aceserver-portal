@@ -21,6 +21,7 @@ const copy = {
     requestId: '問い合わせ用ID',
     error:
       '生成できませんでした。前のスキンは保持しています。繰り返し失敗する場合は、問い合わせ用IDをお知らせください。',
+    refunded: '今回の失敗は1日の利用回数に含めません。',
     invalid: 'PNG・JPEG・WebP形式で5 MB以下の参考画像を選んでください。',
     consent:
       '画像を使う権利があり、文章・画像を現在選択されているMetaまたはCloudflare Workers AIのモデルへ送ることに同意します。',
@@ -58,6 +59,7 @@ const copy = {
     requestId: 'Support ID',
     error:
       'Generation failed. Your previous skin is safe. If this keeps happening, share the support ID.',
+    refunded: "This failed attempt doesn't count toward your daily limit.",
     invalid: 'Choose a PNG, JPEG or WebP reference up to 5 MB.',
     consent:
       'I have rights to use these images and agree to send the text and images to the currently selected Meta or Cloudflare Workers AI model.',
@@ -93,6 +95,7 @@ const copy = {
     disabled: 'AI生成功能暂不可用。',
     requestId: '支持 ID',
     error: '生成失败。之前的皮肤已保留。如果问题持续出现，请提供支持 ID。',
+    refunded: '本次失败不计入每日使用次数。',
     invalid: '请选择不超过5 MB的PNG、JPEG或WebP参考图片。',
     consent:
       '我有权使用这些图片，并同意将文字和图片发送给当前选用的Meta或Cloudflare Workers AI模型。',
@@ -128,6 +131,7 @@ const copy = {
     requestId: 'ID de soporte',
     error:
       'No se pudo generar. Tu skin anterior se conserva. Si el problema persiste, indica el ID de soporte.',
+    refunded: 'Este intento fallido no cuenta para tu límite diario.',
     invalid: 'Elige una referencia PNG, JPEG o WebP de hasta 5 MB.',
     consent:
       'Tengo derecho a usar estas imágenes y acepto enviar el texto y las imágenes al modelo seleccionado de Meta o Cloudflare Workers AI.',
@@ -165,6 +169,7 @@ const copy = {
     requestId: 'ID de suporte',
     error:
       'Não foi possível gerar. Sua skin anterior foi mantida. Se o problema persistir, informe o ID de suporte.',
+    refunded: 'Esta tentativa com falha não conta no seu limite diário.',
     invalid: 'Escolha uma referência PNG, JPEG ou WebP de até 5 MB.',
     consent:
       'Tenho direito de usar estas imagens e concordo em enviar o texto e as imagens ao modelo selecionado da Meta ou da Cloudflare Workers AI.',
@@ -202,6 +207,7 @@ const copy = {
     requestId: 'ID de suivi',
     error:
       'La génération a échoué. Votre skin précédent est conservé. Si le problème persiste, communiquez l’ID de suivi.',
+    refunded: 'Cet échec n’est pas décompté de votre limite quotidienne.',
     invalid: 'Choisissez une référence PNG, JPEG ou WebP de 5 Mo maximum.',
     consent:
       'Je dispose des droits sur ces images et j’accepte d’envoyer le texte et les images au modèle choisi de Meta ou de Cloudflare Workers AI.',
@@ -239,6 +245,7 @@ const copy = {
     requestId: '문의 ID',
     error:
       '생성하지 못했습니다. 이전 스킨은 유지됩니다. 계속 실패하면 문의 ID를 알려 주세요.',
+    refunded: '이번 실패는 하루 이용 횟수에 포함되지 않습니다.',
     invalid: '5 MB 이하의 PNG, JPEG 또는 WebP 참고 이미지를 선택하세요.',
     consent:
       '이 이미지를 사용할 권리가 있으며 글과 이미지를 현재 선택된 Meta 또는 Cloudflare Workers AI 모델로 보내는 데 동의합니다.',
@@ -276,6 +283,7 @@ const copy = {
     requestId: 'Support-ID',
     error:
       'Generierung fehlgeschlagen. Dein vorheriger Skin bleibt erhalten. Teile bei wiederholten Fehlern die Support-ID mit.',
+    refunded: 'Dieser Fehlversuch zählt nicht zu deinem Tageslimit.',
     invalid: 'Wähle ein PNG-, JPEG- oder WebP-Referenzbild bis 5 MB.',
     consent:
       'Ich darf diese Bilder verwenden und stimme zu, Text und Bilder an das aktuell ausgewählte Modell von Meta oder Cloudflare Workers AI zu senden.',
@@ -313,6 +321,7 @@ const copy = {
     requestId: 'ID обращения',
     error:
       'Не удалось создать скин. Предыдущий скин сохранён. Если ошибка повторяется, сообщите ID обращения.',
+    refunded: 'Эта неудачная попытка не учитывается в дневном лимите.',
     invalid: 'Выберите образец PNG, JPEG или WebP размером до 5 МБ.',
     consent:
       'У меня есть право использовать эти изображения, и я согласен отправить текст и изображения выбранной модели Meta или Cloudflare Workers AI.',
