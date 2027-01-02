@@ -230,7 +230,7 @@ function initEmbeds() {
         () => {
           const url = root.dataset.mapUrl ?? ''
           if (
-            !/^https:\/\/mc-map-(?:main|sigen|rpg|lobby|rpg-sub|season-a|season-a-c|event)\.acecore\.net\/$/u.test(
+            !/^https:\/\/mc-map-(?:main|sigen|rpg|lobby|rpg-sub|season-a-c|event)\.acecore\.net\/$/u.test(
               url,
             )
           )

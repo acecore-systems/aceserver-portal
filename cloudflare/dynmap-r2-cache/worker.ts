@@ -15,7 +15,6 @@ type BucketBinding =
   | 'RPG_BUCKET'
   | 'LOBBY_BUCKET'
   | 'RPG_SUB_BUCKET'
-  | 'SEASON_A_BUCKET'
   | 'SEASON_A_C_BUCKET'
   | 'EVENT_BUCKET'
 
@@ -39,7 +38,6 @@ const TARGETS: Record<string, Target> = {
   'mc-map-rpg.acecore.net': { bucket: 'RPG_BUCKET' },
   'mc-map-lobby.acecore.net': { bucket: 'LOBBY_BUCKET' },
   'mc-map-rpg-sub.acecore.net': { bucket: 'RPG_SUB_BUCKET' },
-  'mc-map-season-a.acecore.net': { bucket: 'SEASON_A_BUCKET' },
   'mc-map-season-a-c.acecore.net': { bucket: 'SEASON_A_C_BUCKET' },
   'mc-map-event.acecore.net': { bucket: 'EVENT_BUCKET' },
 }
@@ -54,8 +52,7 @@ const ROBOTS_TXT = `User-agent: *
 Allow: /
 `
 
-function targetForRequest(request: Request, env: Env): ResolvedTarget | null {
-  const url = new URL(request.url)
+function targetForRequest(url: URL, env: Env): ResolvedTarget | null {
   const target = TARGETS[url.hostname.toLowerCase()]
 
   if (!target) {
@@ -248,15 +245,6 @@ async function handleRequest(
   request: Request,
   env: WorkerEnv,
 ): Promise<Response> {
-  const target = targetForRequest(request, env)
-
-  if (!target || !target.bucket) {
-    return new Response('Dynmap R2 target is not configured for this host.', {
-      status: 404,
-      headers: { 'cache-control': DYNAMIC_CACHE_CONTROL },
-    })
-  }
-
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     return new Response('Method Not Allowed', {
       status: 405,
@@ -264,6 +252,23 @@ async function handleRequest(
         allow: 'GET, HEAD',
         'cache-control': DYNAMIC_CACHE_CONTROL,
       },
+    })
+  }
+
+  // Keep the old hostname for bookmarks only. Never redirect map data to HTML.
+  const url = new URL(request.url)
+  if (url.hostname === 'mc-map-season-a.acecore.net') {
+    const landing = url.pathname === '/' || url.pathname === '/index.html'
+    const headers = new Headers({ 'cache-control': 'no-store' })
+    if (landing) headers.set('location', 'https://asv.acecore.net/world-map/')
+    return new Response(null, { status: landing ? 301 : 410, headers })
+  }
+
+  const target = targetForRequest(url, env)
+  if (!target || !target.bucket) {
+    return new Response('Dynmap R2 target is not configured for this host.', {
+      status: 404,
+      headers: { 'cache-control': DYNAMIC_CACHE_CONTROL },
     })
   }
 

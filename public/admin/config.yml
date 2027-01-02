@@ -206,16 +206,7 @@ collections:
                 label: プレビューマップ
                 widget: select
                 options:
-                  [
-                    main,
-                    resource,
-                    rpg,
-                    lobby,
-                    rpg-sub,
-                    season-a,
-                    season-a-c,
-                    event,
-                  ]
+                  [main, resource, rpg, lobby, rpg-sub, season-a-c, event]
               - name: gallery
                 label: 探索した建築・ワールドの写真
                 widget: list
@@ -331,13 +322,6 @@ collections:
           fields: *page_fields,
         }
       - {
-          name: world_map_season_a,
-          label: Season Aワールドマップ,
-          file: src/content/pages/world-map-season-a.json,
-          format: json,
-          fields: *page_fields,
-        }
-      - {
           name: world_map_season_a_c,
           label: Season Creativeワールドマップ,
           file: src/content/pages/world-map-season-a-c.json,
@@ -408,7 +392,6 @@ collections:
                       { label: 資源ワールド, value: resource },
                       { label: RPG, value: rpg },
                       { label: ロビー, value: lobby },
-                      { label: シーズン, value: season },
                       { label: クリエイティブ, value: creative },
                       { label: イベント, value: event },
                     ],

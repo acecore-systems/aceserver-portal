@@ -16,6 +16,59 @@ const env = {
   },
 }
 
+test('retired Season A only redirects entry points and never touches R2', async () => {
+  const noStorage = new Proxy(
+    {},
+    {
+      get() {
+        assert.fail('retired map used storage')
+      },
+    },
+  )
+  const old = 'https://mc-map-season-a.acecore.net'
+  for (const method of ['GET', 'HEAD']) {
+    for (const path of [
+      '/?worldname=world&x=3',
+      '/index.html?redirect=https://example.org',
+    ]) {
+      const r = await worker.fetch(
+        new Request(old + path, { method }),
+        noStorage,
+      )
+      assert.equal(r.status, 301)
+      assert.equal(
+        r.headers.get('location'),
+        'https://asv.acecore.net/world-map/',
+      )
+      assert.equal(r.headers.get('cache-control'), 'no-store')
+    }
+    for (const path of [
+      '/standalone/dynmap_world.json',
+      '/tiles/world/map.png',
+      '/other',
+    ]) {
+      const r = await worker.fetch(
+        new Request(old + path, { method }),
+        noStorage,
+      )
+      assert.equal(r.status, 410)
+      assert.equal(r.headers.get('location'), null)
+      assert.equal(r.headers.get('cache-control'), 'no-store')
+    }
+  }
+  assert.equal(
+    (await worker.fetch(new Request(old, { method: 'POST' }), noStorage))
+      .status,
+    405,
+  )
+  const creative = await worker.fetch(
+    new Request('https://mc-map-season-a-c.acecore.net/'),
+    { SEASON_A_C_BUCKET: env.SIGEN_BUCKET },
+  )
+  assert.equal(creative.status, 404)
+  assert.equal(creative.headers.get('x-dynmap-r2-cache'), 'MISS')
+})
+
 test('map responses prevent indexing while allowing link discovery', async () => {
   const response = await worker.fetch(
     new Request('https://mc-map-sigen.acecore.net/'),

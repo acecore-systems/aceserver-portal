@@ -1,7 +1,7 @@
 const MAP_HOST =
-  /^https:\/\/mc-map-(?:main|sigen|rpg|lobby|rpg-sub|season-a|season-a-c|event)\.acecore\.net$/u
+  /^https:\/\/mc-map-(?:main|sigen|rpg|lobby|rpg-sub|season-a-c|event)\.acecore\.net$/u
 const MAP_ROUTE =
-  /^\/world-map-(?:main|sigen|rpg|lobby|rpg-sub|season-a|season-a-c|event)\/$/u
+  /^\/world-map-(?:main|sigen|rpg|lobby|rpg-sub|season-a-c|event)\/$/u
 const LOCATION_KEYS = ['worldname', 'mapname', 'zoom', 'x', 'y', 'z'] as const
 
 // Only the location is forwarded. Player tracking, chat, arbitrary URLs and fragments are excluded.

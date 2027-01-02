@@ -5,7 +5,7 @@
   "hideFooter": false,
   "meta": {
     "title": "ワールドマップ",
-    "description": "エースサーバーで公開中のメイン、資源、RPG、ロビー、Season、イベント各ワールドのマップと稼働状況をまとめて確認できます。",
+    "description": "エースサーバーで公開中のメイン、資源、RPG、ロビー、Season Creative、イベント各ワールドのマップと稼働状況をまとめて確認できます。",
     "ogImage": "/uploads/legacy-world-map.png"
   },
   "sections": [

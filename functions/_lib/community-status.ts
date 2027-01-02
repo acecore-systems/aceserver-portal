@@ -5,7 +5,6 @@ export const COMMUNITY_WORLDS = [
   'rpg',
   'lobby',
   'rpg-sub',
-  'season-a',
   'season-a-c',
   'event',
 ] as const

@@ -91,8 +91,10 @@ export async function collectDelta({
     if (subset.length > 20)
       throw new Error('Retry exceeds the limit of 20 requests.')
     if (retry === key) return false
-    console.log(
-      'Failed delta fields: ' +
+    console.warn(
+      '::warning::Manual review required for ' +
+        phase +
+        '. Failed delta fields: ' +
         subset.reduce((n, t) => n + t.fields.length, 0) +
         '; manual retry key: ' +
         key,
