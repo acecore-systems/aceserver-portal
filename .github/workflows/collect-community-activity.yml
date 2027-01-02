@@ -90,8 +90,10 @@ jobs:
           fi
           git push --set-upstream origin "$SYNC_BRANCH"
           echo 'changed=true' >> "$GITHUB_OUTPUT"
-      - name: Create or retain the review PR and run CI
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Create or retain the history PR
         if: steps.snapshot.outputs.changed == 'true'
+        id: pull_request
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -104,7 +106,7 @@ jobs:
 
           ## 概要
 
-          - 公開Discordの概数と8ワールドの公開マップ人数を1日1点、31日分保持します。
+          - 公開Discordの概数と各ワールドの公開マップ人数を1日1点、31日分保持します。
           - 個人名・チャット・プレイヤー配列は保存しません。欠測と0人を区別します。
 
           ## 確認
@@ -112,15 +114,51 @@ jobs:
           - `npm run test:community`
           - `npx prettier "$RUNNER_TEMP/community-activity.json" --check`
           - `git diff --check`
-          - `ci.yml` を明示起動します。レビュー後にマージしてください。
+          - `ci.yml` を明示起動し、合格後に自動マージします。
 
           ## 補足
 
           - 取得日時は各観測点の `observedAt`、公開反映はこのPRのマージ後のPagesビルドです。
-          - このPRのレビュー中も専用branchの検証済みJSONだけを読み継ぎ、日次観測を保持します。
-          - 自動マージは行いません。
+          - CIの失敗などで未マージの間も、専用branchの検証済みJSONだけを読み継ぎ、日次観測を保持します。
           EOF
-            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$SYNC_BRANCH" --draft \
-              --title 'コミュニティの日次履歴を更新' --body-file "$RUNNER_TEMP/community-pr.md"
+            pr_url="$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$SYNC_BRANCH" \
+              --title 'コミュニティの日次履歴を更新' --body-file "$RUNNER_TEMP/community-pr.md")"
+            pr_number="${pr_url##*/}"
           fi
+          if [[ "$(gh pr view "$pr_number" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft')" == 'true' ]]; then
+            gh pr ready "$pr_number" --repo "$GITHUB_REPOSITORY"
+          fi
+          echo "number=${pr_number}" >> "$GITHUB_OUTPUT"
+      - name: Run and wait for the required CI check
+        if: steps.snapshot.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SYNC_SHA: ${{ steps.snapshot.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
           gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref "$SYNC_BRANCH"
+          ci_run_id=""
+          for _ in $(seq 1 30); do
+            ci_run_id="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow ci.yml --branch "$SYNC_BRANCH" --commit "$SYNC_SHA" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
+            [[ -n "$ci_run_id" ]] && break
+            sleep 2
+          done
+          if [[ -z "$ci_run_id" ]]; then
+            echo 'Dispatched CI run was not found.' >&2
+            exit 1
+          fi
+          gh run watch "$ci_run_id" --repo "$GITHUB_REPOSITORY" --exit-status
+      - name: Merge the verified history
+        if: steps.snapshot.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.pull_request.outputs.number }}
+          SYNC_SHA: ${{ steps.snapshot.outputs.sha }}
+        shell: bash
+        run: |
+          gh pr merge "$PR_NUMBER" \
+            --repo "$GITHUB_REPOSITORY" \
+            --squash \
+            --subject 'コミュニティの日次履歴を更新' \
+            --match-head-commit "$SYNC_SHA"
