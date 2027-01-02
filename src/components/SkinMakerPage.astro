@@ -84,25 +84,6 @@ const appJsonLd = serializeJsonForHtmlScript({
       <div data-create-panel id="skin-create-panel">
         <fieldset data-inputs>
           <label class="field">
-            {c.reference}
-            <input
-              name="reference"
-              type="file"
-              accept="image/png,image/jpeg,image/webp"
-            />
-          </label>
-          <div class="reference" data-reference hidden>
-            <img
-              data-reference-image
-              alt={c.reference}
-              width="96"
-              height="96"
-            />
-            <button type="button" data-remove>
-              {c.remove}
-            </button>
-          </div>
-          <label class="field">
             {c.prompt}
             <textarea
               name="prompt"
@@ -122,6 +103,25 @@ const appJsonLd = serializeJsonForHtmlScript({
                 {label}
               </button>
             ))}
+          </div>
+          <label class="field">
+            {c.reference}
+            <input
+              name="reference"
+              type="file"
+              accept="image/png,image/jpeg,image/webp"
+            />
+          </label>
+          <div class="reference" data-reference hidden>
+            <img
+              data-reference-image
+              alt={c.reference}
+              width="96"
+              height="96"
+            />
+            <button type="button" data-remove>
+              {c.remove}
+            </button>
           </div>
           <label class="consent">
             <input type="checkbox" name="consent" required />
@@ -770,8 +770,16 @@ const appJsonLd = serializeJsonForHtmlScript({
       grid-template-columns: 1fr;
       gap: 22px;
     }
+    /* Two columns, falling back to one only when a word cannot fit. */
     .source-options {
-      grid-template-columns: 1fr;
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .source-option {
+      flex: 1 1 8rem;
+      padding: 10px 8px;
+      min-height: 44px;
+      box-sizing: border-box;
     }
     .editor,
     .result {
