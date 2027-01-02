@@ -10,6 +10,9 @@ updates:
     groups:
       npm-dependencies:
         patterns: ['*']
+    ignore:
+      # skinview3d が依存する three と版をそろえる。skinview3d の更新時に合わせて見直す。
+      - dependency-name: three
   - package-ecosystem: github-actions
     directory: /
     schedule:
